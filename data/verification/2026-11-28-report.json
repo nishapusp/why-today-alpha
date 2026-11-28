@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T08:22:33.405Z",
+  "generatedAt": "2026-11-28T16:47:23.904Z",
   "results": [
     {
       "slug": "tata-sons-files-caveats-after-bombay-high-court-ruling",
@@ -57,6 +57,43 @@
       ],
       "notes": "The primary figures regarding the ₹8,500 crore total incentive package, ₹3,500 crore disbursed to date, and the 41% disbursement ratio are accurate and verified. However, background details regarding single-window portals, specific rebate mechanisms, and mid-2027 timelines are not mentioned in the cited source.",
       "digestHash": "3a495393692fcc63"
+    },
+    {
+      "slug": "rbi-strengthens-digital-fraud-protection",
+      "headline": "New RBI Rules: Banks Can Freeze Accounts Faster For Fraud!",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "The story accurately reflects the information provided in the source text regarding the RBI's new guidelines for banks to place debit holds on suspicious transactions.",
+      "digestHash": "a1c1a2f8890cb477"
+    },
+    {
+      "slug": "niti-aayog-national-missions-assessment",
+      "headline": "Government To Check 49 Schemes. Are They Actually Working?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the NITI Aayog assessment of 49 national missions, the establishment date of NITI Aayog, and the stated goals of the exercise are fully supported by the provided source text.",
+      "digestHash": "812922a9379a0c41"
+    },
+    {
+      "slug": "rbi-debit-holds-digital-fraud",
+      "headline": "Your Bank Can Now 'Hold' Suspicious Money! Why?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Fraud Incidents (FY26) = 280,000+",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any data regarding the number of fraud incidents in FY26.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the RBI's proposal as described in the source text. However, the 'Fraud Incidents' figure included in the 'Key Number Card' is not supported by the provided source.",
+      "digestHash": "4bb960f5076695ee"
     }
   ]
 }
