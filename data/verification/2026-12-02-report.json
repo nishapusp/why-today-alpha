@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T08:15:42.650Z",
+  "generatedAt": "2026-12-02T18:39:53.247Z",
   "results": [
     {
       "slug": "india-uae-brahmos-missile-deal",
@@ -214,6 +214,34 @@
       "issues": [],
       "notes": "The story accurately reflects the Ministry of External Affairs statement that India and the US are at an advanced stage of finalizing a bilateral trade agreement.",
       "digestHash": "bd23b03049903bed"
+    },
+    {
+      "slug": "mahavitaran-files-drhp-10000-crore-ipo",
+      "headline": "Why India's Largest State Power Utility Files ₹10,000 Crore IPO",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Target deployment: ₹4,000+ crore earmarked for debt reduction and grid upgrades",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the company plans to utilize a 'major portion' of the net proceeds for loan repayment, but it does not specify a figure of ₹4,000 crore or any specific allocation for grid upgrades.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The utility will direct the raised capital toward upgrading transmission links, reducing high-cost corporate borrowings, and expanding smart grid deployment across Maharashtra.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions loan repayment as the primary use of proceeds but does not explicitly list 'upgrading transmission links' or 'expanding smart grid deployment' as specific intended uses for the IPO proceeds.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core event (the ₹10,000 crore IPO filing) is verified. However, the story includes specific, unverified details regarding the allocation of funds (the ₹4,000 crore figure and the specific mention of grid upgrades/transmission links) which are not present in the provided source text.",
+      "digestHash": "b89c06acc69ef4f3"
     }
   ]
 }
