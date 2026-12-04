@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T03:19:36.051Z",
+  "results": [
+    {
+      "slug": "india-uae-brahmos-missile-deal",
+      "headline": "UAE Chooses India: Is This a New Era for Defense Trade?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "The United Arab Emirates (UAE) is set to purchase $800 million worth of BrahMos missiles from India",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention any deal, negotiations, or interest from the UAE regarding BrahMos missiles.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "FY24 Defense Exports = $2.0 billion",
+          "status": "WRONG",
+          "detail": "The source text states that defense exports in FY24 touched Rs 21,083 crore, which is approximately $2.5 billion, not $2.0 billion.",
+          "correction": "FY24 Defense Exports = ~Rs 21,083 crore (~$2.5 billion)",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "CHART DATA POINT: FY24 = 2",
+          "status": "WRONG",
+          "detail": "The source text indicates FY24 exports were Rs 21,083 crore, which contradicts the chart value of 2 ($ billion).",
+          "correction": "FY24 = 2.5",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        }
+      ],
+      "notes": "The central claim regarding an $800 million BrahMos deal with the UAE is entirely absent from the provided source. Additionally, the story misreports the FY24 defense export figures provided in the source.",
+      "digestHash": "0b0d785d307ccf61"
+    },
+    {
+      "slug": "tata-sons-listing-plan-approved",
+      "headline": "Tata Sons Board Says YES to Listing! What Happens Next?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "TCS = 0.5",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention TCS or its stock performance.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the board's approval and the RBI deadline as reported in the source. However, it includes a chart data point for 'TCS' which is not mentioned in the provided source text.",
+      "digestHash": "b53a71eb9028d626"
+    },
+    {
+      "slug": "india-current-account-deficit-widens-q2",
+      "headline": "India's Current Account Deficit Widens to $19.2 Billion",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the Q2 FY27 current account deficit, merchandise trade, services receipts, primary income outgo, and GDP percentages are supported by the provided source texts. The story correctly attributes the data to the RBI's release on December 1, 2026.",
+      "digestHash": "87205409ec4fe2ac"
+    },
+    {
+      "slug": "pnb-bank-of-india-mclr-hike",
+      "headline": "PNB, Bank of India Raise Lending Rates from December 1",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "For example, the weighted average rate on fresh rupee term deposits increased to 5.82% in October from 5.61% in September.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain data regarding the weighted average rate on fresh rupee term deposits for September or October 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the MCLR revisions for PNB and Bank of India as confirmed by the source texts. However, it includes a specific statistic regarding deposit rates that is not present in the provided source material.",
+      "digestHash": "dbffcaf9e696b2e4"
+    },
+    {
+      "slug": "monomark-engineering-ipo-anchor-investors",
+      "headline": "Monomark Engineering Raises ₹52.59 Crore From IPO Anchors",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Notable anchor investors included Taurus Mutual Fund, Holani Venture, and Mint Focused.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts provide the total amount raised and the category-wise breakdown (FPI, FVC, Mutual Fund, AIF), but they do not list the specific names of the anchor investors.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the financial figures, dates, and business risks associated with the IPO. However, it names specific anchor investors that are not mentioned in the provided source texts.",
+      "digestHash": "038352fcaf4e60cd"
+    },
+    {
+      "slug": "rbi-scales-back-oil-company-dollar-window-2026",
+      "headline": "Why Did RBI Just Stop Giving Cheap Dollars to Oil Firms?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Oil imports account for over 25% of India's total merchandise import bill",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any data regarding the percentage share of oil imports in India's total merchandise import bill.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "For commercial banks, executing billions of dollars in monthly currency orders generates significant spread revenue",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the impact of these transactions on commercial bank revenue or the specific volume of 'billions of dollars' in monthly orders.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The central event regarding the RBI scaling back the special dollar window is verified by the source. However, the story includes specific figures regarding oil import shares and bank revenue impacts that are not present in the provided source text.",
+      "digestHash": "4fd5fdfa996f3929"
+    },
+    {
+      "slug": "axis-bank-q4-margin-recovery-ai-savings-2026",
+      "headline": "How Axis Bank Plans to Save ₹1,000 Crore Using AI",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The plan involves automating loan processing, enhancing automated collections, and deploying generative AI assistants across branch network operations to reduce customer acquisition costs.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions AI initiatives in collections, wealth advisory, branch monitoring, and re-KYC, but does not mention 'automating loan processing' or 'deploying generative AI assistants across branch network operations to reduce customer acquisition costs'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Full deployment of AI credit assessment models scheduled for Q4 FY27 rollout.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 'Q4 FY27 rollout' for AI credit assessment models; it only mentions that the bank expects margin recovery from Q4 FY27.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the core financial targets (₹1,000 crore savings and Q4 FY27 margin recovery). However, it includes specific operational details regarding AI deployment (loan processing automation and specific rollout timelines for credit models) that are not present in the provided source text.",
+      "digestHash": "ae7e1d478b3eb0d5"
+    },
+    {
+      "slug": "india-us-bilateral-trade-agreement",
+      "headline": "India And US Nearing Landmark Bilateral Trade Agreement",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The negotiations are focused on resolving long-standing issues related to market access for agricultural and industrial products, intellectual property, and tariff structures.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that negotiations are to 'address tariff friction, eliminate non-tariff barriers, and boost bilateral market access', but it does not explicitly list 'agricultural and industrial products' or 'intellectual property' as the specific focus areas of the current negotiations.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "TIME MACHINE (pastEvents): [object Object],[object Object],[object Object]",
+          "status": "UNVERIFIABLE",
+          "detail": "The story provides a placeholder '[object Object]' instead of actual historical data points.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core reporting regarding the status of the trade negotiations is supported by the source. However, the story includes placeholder text for historical data and makes specific claims about the scope of negotiations (IP, agriculture) that are not explicitly detailed in the provided source text.",
+      "digestHash": "bd23b03049903bed"
+    },
+    {
+      "slug": "mahavitaran-files-drhp-10000-crore-ipo",
+      "headline": "Why India's Largest State Power Utility Files ₹10,000 Crore IPO",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The utility will direct the raised capital toward upgrading transmission links, reducing high-cost corporate borrowings, and expanding smart grid deployment across Maharashtra.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the company plans to utilize a major portion of the net proceeds to repay loans, but it does not mention 'upgrading transmission links' or 'expanding smart grid deployment' as specific uses of the IPO proceeds.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Target deployment: ₹4,000+ crore earmarked for debt reduction and grid upgrades",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the IPO size and that a major portion of proceeds will be used for loan repayment, but it does not specify a figure of ₹4,000+ crore for debt reduction or grid upgrades.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the IPO size and the fact that it is a fresh issue, but it includes specific allocation figures and project details (transmission links, smart grids, ₹4,000 crore target) that are not present in the provided source text.",
+      "digestHash": "b89c06acc69ef4f3"
+    }
+  ]
+}
