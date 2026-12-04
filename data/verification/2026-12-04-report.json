@@ -1,221 +1,320 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T03:19:36.051Z",
+  "generatedAt": "2026-12-04T16:46:25.089Z",
   "results": [
     {
-      "slug": "india-uae-brahmos-missile-deal",
-      "headline": "UAE Chooses India: Is This a New Era for Defense Trade?",
+      "slug": "iex-power-trading-volume-jumps-november-2026",
+      "headline": "Why Did Indian Power Trading Volumes Suddenly Jump 19% in November?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Increased industrial demand pushed market prices higher across short-term trading segments.",
+          "status": "WRONG",
+          "detail": "The source text explicitly states that supply liquidity improved in November compared to October, leading to a decline in average clearing prices in both DAM and RTM segments on a month-on-month basis.",
+          "correction": "The source indicates that improved supply liquidity led to lower prices in the DAM and RTM segments on a month-on-month basis.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Implementation of nationwide real-time market coupling rules expected to streamline price discovery by Q2 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of 'real-time market coupling rules' or any projections for Q2 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly reports the primary volume and growth figures. However, it incorrectly characterizes the price trend as rising due to industrial demand, whereas the source explicitly notes a month-on-month price decline due to improved supply liquidity. Additionally, the 'Time Machine (future)' claim regarding market coupling is not supported by the source.",
+      "digestHash": "44af3c32db156d59"
+    },
+    {
+      "slug": "rbi-monetary-policy-hikes-repo-rate-to-six-percent",
+      "headline": "Why Did India's Central Bank Just Unexpectedly Shock Borrowers?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The central bank raised borrowing costs to 6.00%",
+          "status": "WRONG",
+          "detail": "Source 1 explicitly states the RBI hiked the repo rate to 6% (headline: 'RBI hikes repo rate by 50 bps to 6%'), but the story claims the previous rate was 5.25%. Source 1 does not confirm the previous rate was 5.25%; it only confirms the new rate is 6%.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The decision comes alongside an upward revision of India's GDP growth forecast for the current fiscal year to 7.5%, compared to the earlier projection of 7.2%.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any information regarding GDP growth forecasts or revisions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Potential interest cost addition on a ₹50 lakh home loan estimated near ₹10.8 lakh over full tenure.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any calculations or estimates regarding home loan interest costs.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This echoes 2022's off-cycle rate hike by the RBI, when an sudden 40 basis point increase in the repo rate curbed runaway retail inflation",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention historical 2022 rate hikes or their specific basis point values.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "While the central event (the 50 bps repo rate hike to 6%) is verified by Source 1, the story includes several specific figures regarding GDP forecasts, historical rate hike comparisons, and home loan interest calculations that are not present in the provided source texts.",
+      "digestHash": "df5d5c43d91149df"
+    },
+    {
+      "slug": "india-unsc-statement-seafarer-deaths-maritime-security",
+      "headline": "Why Are Indian Ships Facing Unprecedented Danger in Global Seas?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "At a UN Security Council briefing on international peace and security on Friday",
+          "status": "WRONG",
+          "detail": "The source states the meeting was held on Thursday, December 3, 2026.",
+          "correction": "The meeting was held on Thursday.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "India chose the UN Security Council session on Friday",
+          "status": "WRONG",
+          "detail": "The source states the meeting was held on Thursday.",
+          "correction": "The meeting was held on Thursday.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "KEY NUMBER CARD: India Global Seafarer Share = 15% (previous: 12% — Prior Decade Share)",
+          "status": "WRONG",
+          "detail": "The source explicitly states India accounts for over 12 per cent of the global seafaring workforce.",
+          "correction": "12 per cent",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        },
+        {
+          "claim": "QUIZ CLAIM: \"What proportion of the world's commercial seafaring workforce is supplied by India?\" — stated correct answer: \"Nearly 15%\"",
+          "status": "WRONG",
+          "detail": "The source states India accounts for over 12 per cent of the global seafaring workforce.",
+          "correction": "Over 12 per cent",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story incorrectly identifies the day of the UN Security Council meeting as Friday instead of Thursday and provides an incorrect figure for India's share of the global seafaring workforce (15% vs the source's 12%).",
+      "digestHash": "88233338fffcbb69"
+    },
+    {
+      "slug": "itc-advanced-talks-acquire-vahdam-india-tea-wellness",
+      "headline": "Why Is a ₹6 Lakh Crore Giant Buying This Premium Tea Startup?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "paras-defence-shares-rally-airbus-unmanned-aerial-systems-partnership",
+      "headline": "Why Did European Aerospace Giant Airbus Pick This Indian Defence Firm?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Paras Defence and Airbus will establish joint technical teams over the next three months to begin platform assembly and localization testing at domestic production facilities.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention establishing joint technical teams within three months.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Local platform assembly and flight trials will begin at domestic manufacturing facilities by March 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention March 2027 or provide a specific calendar date for when local assembly and flight trials will begin.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The central event and core details of the 36-month Airbus-Paras Defence partnership covering 5 UAS platforms and the 9% stock surge are fully verified. However, future operational timelines mentioned in the text and time machine section do not appear in the source text.",
+      "digestHash": "100a49dd5a4d90d0"
+    },
+    {
+      "slug": "tmc-transformers-opens-550-crore-ipo-subscription",
+      "headline": "Why Are Investors Eyeing This ₹550 Crore Electrical Grid IPO?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "us-flags-chinese-inputs-rerouted-through-third-countries",
+      "headline": "Why Is US Flagging Chinese Products Flowing Into India via Third Countries?",
       "verdict": "FAIL",
       "centralEventConfirmed": false,
       "issues": [
         {
-          "claim": "The United Arab Emirates (UAE) is set to purchase $800 million worth of BrahMos missiles from India",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention any deal, negotiations, or interest from the UAE regarding BrahMos missiles.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "FY24 Defense Exports = $2.0 billion",
+          "claim": "US Trade Representative Jamieson Greer announced on Friday that India and partner countries have formally flagged concerns regarding cheap Chinese inputs entering international markets through intermediate nations.",
           "status": "WRONG",
-          "detail": "The source text states that defense exports in FY24 touched Rs 21,083 crore, which is approximately $2.5 billion, not $2.0 billion.",
-          "correction": "FY24 Defense Exports = ~Rs 21,083 crore (~$2.5 billion)",
-          "source": "SOURCE 1",
+          "detail": "The source states Greer spoke at the Harvard Kennedy School on 'Thursday', not Friday. The publication date of the source is December 4, 2026, which was a Friday, but the event occurred on Thursday.",
+          "correction": "Greer spoke on Thursday.",
+          "source": "Source 1",
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "CHART DATA POINT: FY24 = 2",
+          "claim": "On Friday, US officials emphasized that transshipment practices undermine established tariff frameworks",
           "status": "WRONG",
-          "detail": "The source text indicates FY24 exports were Rs 21,083 crore, which contradicts the chart value of 2 ($ billion).",
-          "correction": "FY24 = 2.5",
-          "source": "SOURCE 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        }
-      ],
-      "notes": "The central claim regarding an $800 million BrahMos deal with the UAE is entirely absent from the provided source. Additionally, the story misreports the FY24 defense export figures provided in the source.",
-      "digestHash": "0b0d785d307ccf61"
-    },
-    {
-      "slug": "tata-sons-listing-plan-approved",
-      "headline": "Tata Sons Board Says YES to Listing! What Happens Next?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "TCS = 0.5",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention TCS or its stock performance.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the board's approval and the RBI deadline as reported in the source. However, it includes a chart data point for 'TCS' which is not mentioned in the provided source text.",
-      "digestHash": "b53a71eb9028d626"
-    },
-    {
-      "slug": "india-current-account-deficit-widens-q2",
-      "headline": "India's Current Account Deficit Widens to $19.2 Billion",
-      "verdict": "PASS",
-      "centralEventConfirmed": true,
-      "issues": [],
-      "notes": "All factual claims regarding the Q2 FY27 current account deficit, merchandise trade, services receipts, primary income outgo, and GDP percentages are supported by the provided source texts. The story correctly attributes the data to the RBI's release on December 1, 2026.",
-      "digestHash": "87205409ec4fe2ac"
-    },
-    {
-      "slug": "pnb-bank-of-india-mclr-hike",
-      "headline": "PNB, Bank of India Raise Lending Rates from December 1",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "For example, the weighted average rate on fresh rupee term deposits increased to 5.82% in October from 5.61% in September.",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source texts do not contain data regarding the weighted average rate on fresh rupee term deposits for September or October 2026.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the MCLR revisions for PNB and Bank of India as confirmed by the source texts. However, it includes a specific statistic regarding deposit rates that is not present in the provided source material.",
-      "digestHash": "dbffcaf9e696b2e4"
-    },
-    {
-      "slug": "monomark-engineering-ipo-anchor-investors",
-      "headline": "Monomark Engineering Raises ₹52.59 Crore From IPO Anchors",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Notable anchor investors included Taurus Mutual Fund, Holani Venture, and Mint Focused.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source texts provide the total amount raised and the category-wise breakdown (FPI, FVC, Mutual Fund, AIF), but they do not list the specific names of the anchor investors.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the financial figures, dates, and business risks associated with the IPO. However, it names specific anchor investors that are not mentioned in the provided source texts.",
-      "digestHash": "038352fcaf4e60cd"
-    },
-    {
-      "slug": "rbi-scales-back-oil-company-dollar-window-2026",
-      "headline": "Why Did RBI Just Stop Giving Cheap Dollars to Oil Firms?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Oil imports account for over 25% of India's total merchandise import bill",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain any data regarding the percentage share of oil imports in India's total merchandise import bill.",
-          "correction": null,
-          "source": null,
+          "detail": "The source reports the event occurred on Thursday, December 3, 2026.",
+          "correction": "The event occurred on Thursday.",
+          "source": "Source 1",
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "For commercial banks, executing billions of dollars in monthly currency orders generates significant spread revenue",
+          "claim": "This trade surveillance push mirrors the 2019 US-Vietnam trade enforcement pact",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the impact of these transactions on commercial bank revenue or the specific volume of 'billions of dollars' in monthly orders.",
+          "detail": "The provided source text contains no mention of a '2019 US-Vietnam trade enforcement pact'.",
           "correction": null,
           "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The central event regarding the RBI scaling back the special dollar window is verified by the source. However, the story includes specific figures regarding oil import shares and bank revenue impacts that are not present in the provided source text.",
-      "digestHash": "4fd5fdfa996f3929"
-    },
-    {
-      "slug": "axis-bank-q4-margin-recovery-ai-savings-2026",
-      "headline": "How Axis Bank Plans to Save ₹1,000 Crore Using AI",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "The plan involves automating loan processing, enhancing automated collections, and deploying generative AI assistants across branch network operations to reduce customer acquisition costs.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions AI initiatives in collections, wealth advisory, branch monitoring, and re-KYC, but does not mention 'automating loan processing' or 'deploying generative AI assistants across branch network operations to reduce customer acquisition costs'.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Full deployment of AI credit assessment models scheduled for Q4 FY27 rollout.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a 'Q4 FY27 rollout' for AI credit assessment models; it only mentions that the bank expects margin recovery from Q4 FY27.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the core financial targets (₹1,000 crore savings and Q4 FY27 margin recovery). However, it includes specific operational details regarding AI deployment (loan processing automation and specific rollout timelines for credit models) that are not present in the provided source text.",
-      "digestHash": "ae7e1d478b3eb0d5"
-    },
-    {
-      "slug": "india-us-bilateral-trade-agreement",
-      "headline": "India And US Nearing Landmark Bilateral Trade Agreement",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "The negotiations are focused on resolving long-standing issues related to market access for agricultural and industrial products, intellectual property, and tariff structures.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions that negotiations are to 'address tariff friction, eliminate non-tariff barriers, and boost bilateral market access', but it does not explicitly list 'agricultural and industrial products' or 'intellectual property' as the specific focus areas of the current negotiations.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
+          "inBroaderConnections": true,
           "isChartOrKeyNumber": false
         },
         {
           "claim": "TIME MACHINE (pastEvents): [object Object],[object Object],[object Object]",
           "status": "UNVERIFIABLE",
-          "detail": "The story provides a placeholder '[object Object]' instead of actual historical data points.",
+          "detail": "The provided text contains no historical data points or 'pastEvents' list to verify these objects.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core reporting regarding the status of the trade negotiations is supported by the source. However, the story includes placeholder text for historical data and makes specific claims about the scope of negotiations (IP, agriculture) that are not explicitly detailed in the provided source text.",
-      "digestHash": "bd23b03049903bed"
+      "notes": "The story incorrectly identifies the day of the USTR's speech as Friday instead of Thursday. Additionally, it references a '2019 US-Vietnam trade enforcement pact' which is not mentioned in the provided source text.",
+      "digestHash": "f7ab811904bd0fa1"
     },
     {
-      "slug": "mahavitaran-files-drhp-10000-crore-ipo",
-      "headline": "Why India's Largest State Power Utility Files ₹10,000 Crore IPO",
+      "slug": "rbi-tightens-universal-banking-licence-norms-for-sfbs",
+      "headline": "Why Did RBI Raise the Bar for Small Banks Wanting Full Licenses?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "finmin-notifies-new-tax-residency-rules-post-tiger-global",
+      "headline": "Why Did India Just Overhaul Tax Residency Rules for Foreign Investors?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "The utility will direct the raised capital toward upgrading transmission links, reducing high-cost corporate borrowings, and expanding smart grid deployment across Maharashtra.",
+          "claim": "This regulatory update connects directly to the 2012 Vodafone retrospective tax controversy, when India sought to tax indirect transfer of domestic assets. While that earlier effort sparked intense litigation and was eventually repealed, today's rules rely on the internationally accepted BEPS (Base Erosion and Profit Shifting) framework developed by the OECD.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text states the company plans to utilize a major portion of the net proceeds to repay loans, but it does not mention 'upgrading transmission links' or 'expanding smart grid deployment' as specific uses of the IPO proceeds.",
+          "detail": "The provided source text does not mention the 2012 Vodafone controversy, the repeal of that effort, or the BEPS framework.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the Finance Ministry's notification and the Supreme Court's Tiger Global ruling as described in the source. However, it includes historical and international context (Vodafone, BEPS) that is not present in the provided source text.",
+      "digestHash": "544965155c598695"
+    },
+    {
+      "slug": "india-to-chair-ai-supply-chain-group-of-us-pax-silica",
+      "headline": "Why Did the US Pick India to Lead Its Strategic AI Supply Chain Alliance?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "india-inc-raises-record-1-77-lakh-crore-through-ipos-in-2026",
+      "headline": "How Did Indian Companies Raise a Record ₹1.77 Lakh Crore via IPOs?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "123 companies completed public listings during the year, setting a new benchmark for both total capital raised and the total number of issuing corporations / setting an all-time annual volume record.",
+          "status": "WRONG",
+          "detail": "Source 1 explicitly states that 123 companies in 2026 is the highest number since 1996, when 1,067 companies tapped the primary market. Thus, 123 is not an all-time record for the total number of issuing corporations.",
+          "correction": "123 companies launching IPOs in 2026 is the highest number since 1996 (when 1,067 companies launched IPOs), not an all-time record.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Monthly SIP inflows surged past ₹20,000 crore, creating a massive, predictable pool of domestic capital.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions domestic participation via mutual funds, but does not state or quantify monthly SIP inflows surging past ₹20,000 crore.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Target deployment: ₹4,000+ crore earmarked for debt reduction and grid upgrades",
+          "claim": "Over 40 companies hold active SEBI approvals, aiming to launch primary issues before the end of the current financial year / in Q1 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the IPO size and that a major portion of proceeds will be used for loan repayment, but it does not specify a figure of ₹4,000+ crore for debt reduction or grid upgrades.",
+          "detail": "The source text does not mention any data on pipeline numbers or 40 SEBI-approved companies scheduled for Q1 2027.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story correctly identifies the IPO size and the fact that it is a fresh issue, but it includes specific allocation figures and project details (transmission links, smart grids, ₹4,000 crore target) that are not present in the provided source text.",
-      "digestHash": "b89c06acc69ef4f3"
+      "notes": "The core fact that corporate India raised a record ₹1.77 lakh crore through 123 IPOs in 2026 is verified by the source. However, the claim that 123 represents an all-time volume record for total issuing companies is wrong (1,067 listed in 1996), and claims about SIP inflow figures and SEBI-approved upcoming pipelines are unverifiable from the source.",
+      "digestHash": "d68a80383f6d1cbc"
     }
   ]
 }
