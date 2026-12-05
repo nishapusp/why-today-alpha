@@ -1,5 +1,131 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T04:39:26.781Z",
-  "results": []
+  "generatedAt": "2026-12-05T16:52:06.851Z",
+  "results": [
+    {
+      "slug": "sebi-revamps-closing-auction-and-fo-settlement-rules",
+      "headline": "Why Is SEBI Changing How Stock Prices Are Set at 3:30 PM?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "₹65 lakh crore: Scale of mutual fund assets whose valuations rely on daily closing prices.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any mention of mutual fund asset values or the figure ₹65 lakh crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story's central claim regarding the SEBI closing-auction framework is not supported by the provided source text, which is a general news aggregator page containing no information about SEBI, stock market regulations, or the mentioned policy changes. The story is entirely unverified by the provided source.",
+      "digestHash": "13b70fab2ea8a00e"
+    },
+    {
+      "slug": "fibe-receives-sebi-approval-750-crore-ipo",
+      "headline": "Why Did SEBI Just Clear This ₹750 Crore Fintech IPO?",
+      "verdict": "UNVERIFIABLE",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "Consumer lending platform Fibe has secured regulatory approval from SEBI for its initial public offering featuring a ₹750 crore fresh issue.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text (Source 1) is a news aggregator page containing headlines about various topics (e.g., Reko Diq, Pakistan, Bollywood, Cricket) and does not contain any information regarding Fibe, SEBI, or an IPO.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Market regulator SEBI granted final observation approval on Saturday for consumer lending startup Fibe's public market prospectus.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention Fibe or any SEBI IPO approvals.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The update emerged as SEBI cleared a batch of primary market prospectus applications on December 5, 2026.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention SEBI clearing any prospectus applications on this date.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The provided source text is a generic news aggregator page that contains no information about Fibe, SEBI, or the IPO mentioned in the story. Consequently, all claims regarding the company and the regulatory approval are unverifiable.",
+      "digestHash": "2cf0d225d94a4dbc"
+    },
+    {
+      "slug": "india-overhauls-customs-warehousing-rules-january-2027",
+      "headline": "Why Is India Overhauling Rules for Importers Storing Goods in Warehouses?",
+      "verdict": "UNVERIFIABLE",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "The Central Board of Indirect Taxes and Customs (CBIC) notified a revised regulatory structure for customs bonded warehouses on Saturday, December 5, 2026.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any information regarding a CBIC notification or new regulations for bonded warehouses.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The new compliance protocol becomes legally binding on all registered warehouse operators starting January 1, 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention any such compliance protocol or deadline.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Government data revealed that manual record-keeping in private bonded units led to compliance loopholes and delayed duty recovery on stored industrial components.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention government data regarding manual record-keeping or duty recovery issues in bonded warehouses.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The entire story regarding the CBIC's new regulatory framework for bonded warehouses is absent from the provided source text. The source text focuses on unrelated topics such as gold prices, Tata Sons, and various lifestyle/tech news.",
+      "digestHash": "608a68555d429c43"
+    },
+    {
+      "slug": "rbi-raises-floating-rate-bond-yield",
+      "headline": "Why Did RBI Boost Floating Rate Bond Returns by 91 Bps?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "swara-baby-products-ipo-subscription-update",
+      "headline": "Why Did This ₹800 Crore Consumer IPO Struggle on Day Three?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
 }
