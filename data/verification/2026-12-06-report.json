@@ -1,85 +1,56 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T07:03:13.544Z",
+  "generatedAt": "2026-12-06T22:36:16.781Z",
   "results": [
     {
-      "slug": "sebi-revamps-closing-auction-and-fo-settlement-rules",
-      "headline": "Why Is SEBI Changing How Stock Prices Are Set at 3:30 PM?",
+      "slug": "india-ai-drone-tech",
+      "headline": "India Tests 1,000 Km Range Strike Drone With AI Navigation",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "₹65 lakh crore: Scale of mutual fund assets whose valuations rely on daily closing prices.",
+          "claim": "The drone's ability to execute complex maneuvers without satellite connectivity differentiates it from existing platforms like the Shahed series, which have seen wide usage in international conflicts.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain any mention of mutual fund assets or the figure ₹65 lakh crore.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story's central claim regarding the SEBI closing-auction framework is not supported by the provided source text, which is a general news aggregator page containing no financial regulatory announcements or market data. The specific figure regarding mutual fund assets is also entirely absent from the source.",
-      "digestHash": "13b70fab2ea8a00e"
-    },
-    {
-      "slug": "fibe-receives-sebi-approval-750-crore-ipo",
-      "headline": "Why Did SEBI Just Clear This ₹750 Crore Fintech IPO?",
-      "verdict": "FABRICATED",
-      "centralEventConfirmed": false,
-      "issues": [
-        {
-          "claim": "Consumer lending platform Fibe has secured regulatory approval from SEBI for its initial public offering featuring a ₹750 crore fresh issue.",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text (Source 1) contains no mention of Fibe, its IPO, SEBI approval, or any financial figures related to the company.",
+          "detail": "The source text mentions the drone's navigation capabilities but does not mention the Shahed series or provide a comparison to it.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "The update emerged as SEBI cleared a batch of primary market prospectus applications on December 5, 2026.",
+          "claim": "India’s journey toward autonomous aerial systems began in earnest over a decade ago with the development of the Rustom and Nishant series.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention SEBI clearing any prospectus applications on December 5, 2026.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The entire story is based on an event (Fibe's IPO approval) that is not mentioned in the provided source text. The source text is a general news aggregator page that does not contain any information regarding Fibe or its regulatory status.",
-      "digestHash": "2cf0d225d94a4dbc"
-    },
-    {
-      "slug": "india-overhauls-customs-warehousing-rules-january-2027",
-      "headline": "Why Is India Overhauling Rules for Importers Storing Goods in Warehouses?",
-      "verdict": "FABRICATED",
-      "centralEventConfirmed": false,
-      "issues": [
-        {
-          "claim": "The Central Board of Indirect Taxes and Customs (CBIC) notified a revised regulatory structure for customs bonded warehouses on Saturday, December 5, 2026.",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text contains no mention of the CBIC, customs bonded warehouses, or any new regulatory framework for them.",
+          "detail": "The source text does not mention the Rustom or Nishant series or the history of India's autonomous aerial systems development.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "The Finance Ministry released the updated regulations today to provide logistics companies and import-export businesses a clear one-year setup timeline before full enforcement starts.",
+          "claim": "This echoes the development of Israel's Harpy system (1990s), which revolutionized loitering munitions by emphasizing autonomous target acquisition.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text contains no mention of the Finance Ministry releasing updated regulations regarding bonded warehouses.",
+          "detail": "The source text does not mention Israel's Harpy system or the 1990s.",
           "correction": null,
           "source": null,
-          "inBroaderConnections": false,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The 2026 test is the culmination of years of iterative R&D, much like how the BrahMos cruise missile program (started in 1998) eventually allowed India to enter the elite club of supersonic missile technology.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the BrahMos cruise missile program or its start date.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The entire story is fabricated. The provided source text is a collection of unrelated news headlines and snippets (e.g., SpiceJet losses, iPhone 18 rumors, RBI MPC meetings) and contains zero information regarding a CBIC overhaul of customs bonded warehouse regulations.",
-      "digestHash": "608a68555d429c43"
+      "notes": "The core facts regarding the test of the KAL drone, its range, and the export contract with Oman are verified by the source. However, the story includes significant background information and historical comparisons that are not present in the provided source text.",
+      "digestHash": "dda6bc79d816a3dd"
     },
     {
-      "slug": "rbi-raises-floating-rate-bond-yield",
-      "headline": "Why Did RBI Boost Floating Rate Bond Returns by 91 Bps?",
+      "slug": "rbi-monetary-policy-signal",
+      "headline": "RBI Governor Malhotra's 29-Word Cue for Markets and Masses",
       "verdict": "WARN",
       "neverVerified": true,
       "issues": [
@@ -94,8 +65,8 @@
       "notes": "Re-run with --mode grounded once quota resets."
     },
     {
-      "slug": "swara-baby-products-ipo-subscription-update",
-      "headline": "Why Did This ₹800 Crore Consumer IPO Struggle on Day Three?",
+      "slug": "tata-sons-ipo-valuation",
+      "headline": "Tata Sons IPO: How 'Holding Company Discount' May Affect Listing",
       "verdict": "WARN",
       "neverVerified": true,
       "issues": [
@@ -108,6 +79,68 @@
         }
       ],
       "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "flipkart-phonepe-lending",
+      "headline": "Flipkart Seeks RBI Nod to Transfer Lending License to PhonePe",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "ather-energy-global-expansion",
+      "headline": "Ather Energy Sees Global Electric Two-Wheeler Opportunity",
+      "verdict": "FAIL",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "Ather Energy has announced its intent to tap into the global electric two-wheeler market, citing Japan's nascent but emerging transition as a primary target.",
+          "status": "WRONG",
+          "detail": "The source text reports that Ather Energy is discussing the global opportunity and the competitive landscape, but it does not state that Ather has announced an intent to enter the Japanese market or that Japan is a primary target.",
+          "correction": "Ather Energy is discussing the global opportunity and the competitive landscape, but has not announced an entry into the Japanese market.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Ather Energy has announced its strategy to target the Japanese market as part of its global expansion.",
+          "status": "WRONG",
+          "detail": "The source text contains no announcement of a strategy to target the Japanese market.",
+          "correction": null,
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Which market has Ather Energy identified as a key target for its global expansion? — stated correct answer: Japan",
+          "status": "WRONG",
+          "detail": "The source text does not identify Japan as a target market for Ather Energy; it discusses Japan as a competitor nation that has not yet committed to electrification.",
+          "correction": "The source does not identify Japan as a target market.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Ather is essentially following the 'Honda playbook' in reverse, leveraging the ruggedness and engineering efficiency learned from Indian roads to penetrate sophisticated overseas markets where efficiency is the primary metric of success.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 'Honda playbook' or any specific strategy regarding penetrating overseas markets using this analogy.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story fabricates a corporate strategy (entering the Japanese market) that is not present in the source text. The source text merely quotes an executive discussing the competitive landscape and the potential for Indian manufacturers to exploit the gap left by Japanese manufacturers.",
+      "digestHash": "00a469f9d44d6798"
     }
   ]
 }
