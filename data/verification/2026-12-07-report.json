@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T10:30:29.300Z",
+  "results": [
+    {
+      "slug": "telangana-semiconductor-politics",
+      "headline": "Telangana Minister Calls for Fair Play in National Semiconductor Mission",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Telangana Jobs Target = 11 lakh",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the state's economic goals ($1-trillion by 2034 and $3-trillion by 2047) and past job creation figures (70,000 government jobs and over one lakh private jobs), but it does not mention an '11 lakh' jobs target.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the Minister's statements regarding semiconductor projects and the upcoming summit. However, the '11 lakh' jobs target figure is not supported by the provided source text.",
+      "digestHash": "5d48979daba8f987"
+    },
+    {
+      "slug": "indian-banks-rush-dollar-debt-rbi-hedging-window",
+      "headline": "Why Are Indian Banks Rushing to Raise Dollar Debt Right Now?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "During that crisis, the RBI opened a dedicated concessionary swap facility that successfully attracted $34 billion in foreign inflows",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the 2013 Taper Tantrum or the $34 billion figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the current plans of Union Bank and IDFC First Bank as reported in the source. However, it includes historical context regarding the 2013 Taper Tantrum and a $34 billion figure that is not present in the provided source text.",
+      "digestHash": "3a61d9904461e340"
+    },
+    {
+      "slug": "adani-enterprises-raises-1000-crore-ncd-debt-repayment",
+      "headline": "Adani Enterprises Borrows ₹1,000 Crore: Where Is the Money Going?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The base issue size is structured with a greenshoe option to retain oversubscriptions up to a total of ₹1,000 crore.",
+          "status": "WRONG",
+          "detail": "The source states the issue comprises a base size of ₹500 crore and a green shoe option of an additional ₹500 crore, totaling ₹1,000 crore. The story incorrectly implies the base size itself is ₹1,000 crore with an additional greenshoe option.",
+          "correction": "The issue has a base size of ₹500 crore with a green shoe option of ₹500 crore.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Debt Repayment Share = 75% (previous: 60% — Previous NCD Allocation)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a previous NCD allocation of 60% for debt repayment.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story mischaracterizes the structure of the NCD issue by stating the base size is ₹1,000 crore, whereas the source clarifies the base is ₹500 crore with a ₹500 crore greenshoe option. Additionally, the claim regarding a 'previous 60% allocation' is not supported by the provided source.",
+      "digestHash": "0e57c7ade6514014"
+    },
+    {
+      "slug": "demat-account-additions-drop-november-2026-market-slowdown",
+      "headline": "Why Did 23% Fewer Indians Open Demat Accounts Last Month?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Total Demat Accounts = 246.52M (previous: 242.10M — October Total)",
+          "status": "WRONG",
+          "detail": "The source text explicitly states that the total number of demat accounts in October was 243.95 million, not 242.10 million.",
+          "correction": "October total demat accounts were 243.95 million.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly reports the primary figures regarding the 23.5% decline and the 246.52 million total for November. However, it provides an incorrect figure for the October total account count in the 'KEY NUMBER CARD' section, contradicting its own cited source.",
+      "digestHash": "5b7846aeccef7477"
+    },
+    {
+      "slug": "goldman-sachs-names-top-indian-ai-beneficiaries",
+      "headline": "Goldman Sachs Picks Three Surprising Indian Sectors for AI Gains",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "fm-urges-banks-slow-gold-loan-auctions-borrower-relief",
+      "headline": "Why Is the Government Asking Banks to Pause Gold Auctions?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Bank reports indicate that gold loan default notices rose slightly following recent gold price volatility.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that banks are seeking to auction gold to maintain LTV ratios and that gold loan disbursements jumped, but it does not contain any data or reports regarding a rise in default notices.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to 2024: Banks then auctioned collateral rapidly without public pushback",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide information or comparisons regarding bank auction practices or public sentiment in 2024.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This policy intervention mirrors 2020's pandemic loan moratorium",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the 2020 pandemic loan moratorium or draw any comparisons to it.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "KEY NUMBER CARD: Gold Loan LTV Cap = 75%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text discusses LTV ratios but does not explicitly state or define a 75% cap.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        }
+      ],
+      "notes": "The story accurately captures the Finance Minister's comments regarding gold auctions and the context of falling gold prices. However, it includes several claims about historical comparisons and specific default data that are not supported by the provided source text.",
+      "digestHash": "7a1c3d2193271af4"
+    },
+    {
+      "slug": "banks-eye-dollar-debt-issuance",
+      "headline": "Union Bank and IDFC First Bank Eye New Dollar Debt Issuance",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "RBI Repo Rate = 5.75% (previous: 5.25% — August 2026)",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the RBI repo rate or any changes to it.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the details regarding the dollar bond issuances by Union Bank and IDFC First Bank as reported in the source. However, the story includes a specific figure for the RBI repo rate that is not present in the provided source text.",
+      "digestHash": "c6e7b575ff525c08"
+    },
+    {
+      "slug": "rbi-survey-inflation-expectations",
+      "headline": "RBI Survey Reveals Households Expect Inflation to Rise",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "sebi-closing-auction-rules",
+      "headline": "SEBI's Revised Closing Auction Rules Face Initial Market Challenges",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Closing Auction Window = 10 minutes (previous: 20 minutes — Pre-Revision)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source confirms the new window is 10 minutes, but it does not state that the previous window was 20 minutes.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This strategy is similar to the 2017 SEBI move to standardize how Indian exchanges handle the opening of trade",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 2017 SEBI move regarding the opening of trade.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the new 10-minute auction window and the 30-minute VWAP settlement. However, it includes historical context regarding a 20-minute pre-revision window and a 2017 SEBI policy change that are not supported by the provided source text.",
+      "digestHash": "29917a0767f36dfc"
+    },
+    {
+      "slug": "iit-bombay-startup-chip-failure-tech",
+      "headline": "IIT Bombay Startup Develops Tech to Predict Semiconductor Chip Failures",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "telangana-sectoral-policies",
+      "headline": "Telangana Unveils 13 Sectoral Policies to Attract Global Investment",
+      "verdict": "FABRICATED",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "Telangana has formally approved 13 new industrial policies.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text is exclusively about the Namma Metro Pink Line in Bengaluru and contains no information regarding Telangana, industrial policies, or job creation targets.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The state is targeting an ambitious 11 lakh new jobs through these initiatives.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no information regarding Telangana or job creation targets.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "51 new industrial parks will serve as the logistical backbone for this expansion.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no information regarding industrial parks in Telangana.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The unveiling on December 7 is timed precisely for the 'Invest Telangana Global Summit,'",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no information regarding an 'Invest Telangana Global Summit'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Which city is hosting the Invest Telangana Global Summit? — stated correct answer: Hyderabad (Bharat Future City)",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no information regarding this event or its location.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The entire story is fabricated as the provided source text is exclusively about the Namma Metro Pink Line in Bengaluru and does not mention Telangana, industrial policies, or job targets.",
+      "digestHash": "7ab034ba20e6dfcb"
+    }
+  ]
+}
