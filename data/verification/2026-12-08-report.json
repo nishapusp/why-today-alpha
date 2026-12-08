@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T14:28:59.847Z",
+  "results": [
+    {
+      "slug": "capri-global-fund-close",
+      "headline": "Capri Global Closes Stressed Assets Fund at ₹903 Crore",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Fund Size = 903 (previous: 228 — ₹ Crore (Existing commitments))",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the firm manages total commitments of ₹1,131 crore across two funds (CSAF and CSSF1), but it does not provide a breakdown of the previous fund's size as ₹228 crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "TIME MACHINE (pastEvents): [object Object],[object Object],[object Object]",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain a list of past events or a timeline of historical milestones for the firm.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core news regarding the fund closure at ₹903 crore and total commitments of ₹1,131 crore is verified. However, the story includes specific historical data points and a 'past events' list that are not supported by the provided source text.",
+      "digestHash": "27dd307a705d9707"
+    }
+  ]
+}
