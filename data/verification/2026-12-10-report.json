@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T17:29:06.383Z",
+  "generatedAt": "2026-12-10T21:17:24.854Z",
   "results": [
     {
       "slug": "india-myanmar-coastal-shipping-pact",
@@ -29,70 +29,6 @@
       ],
       "notes": "The story accurately reports the Cabinet approval of the India-Myanmar coastal shipping agreement. However, it includes specific quantitative claims regarding cost savings and transit times that are not present in the provided source text.",
       "digestHash": "26cc5dd7f9e5edb4"
-    },
-    {
-      "slug": "sidbi-equifax-microfinance-overdue-loans-september-2026",
-      "headline": "Why India's Smallest Borrowers Are Unexpectedly Paying Back Loans Faster",
-      "verdict": "FAIL",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Lenders achieved this asset quality turnaround by lowering maximum loan sizes and enforcing mandatory credit bureau verifications before disbursing new funds.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions that lenders shifted towards larger ticket sizes (average ticket size rose to ₹64,027 from ₹58,764), which contradicts the claim that they lowered maximum loan sizes. The source does not mention mandatory credit bureau verifications as the specific cause for the turnaround.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "₹3.5 lakh crore: Total active microfinance loan balance across India's formal lending sector",
-          "status": "WRONG",
-          "detail": "The source text states the industry's portfolio stood at ₹3.29 trillion as of September 30.",
-          "correction": "₹3.29 trillion",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "In early 2025, overdue loans exceeded 4.5% due to uncoordinated multi-lending",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text states the overdue rate was 5.3% a year ago (September 2025), not 4.5% in early 2025.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Microfinance lenders plan to launch unified digital income-verification tools by early 2027 to further automate underwriting.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any plans for unified digital income-verification tools.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Ratings agencies expect micro-lending credit growth to stabilize at a healthy 15% annual rate over the coming fiscal year.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention ratings agencies or a 15% growth forecast.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "KEY NUMBER CARD: Overdue Loan Rate (30-179 DPD) = 1.8% (previous: 4.5% — )",
-          "status": "WRONG",
-          "detail": "The source text states the previous year's figure was 5.3%, not 4.5%.",
-          "correction": "1.8% (previous: 5.3%)",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        }
-      ],
-      "notes": "The story contains several fabricated or unverifiable claims regarding loan sizes, future technology plans, and growth forecasts. It also misquotes the year-ago overdue loan percentage.",
-      "digestHash": "3cd5853925980fc8"
     }
   ]
 }
