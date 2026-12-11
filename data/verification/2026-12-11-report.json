@@ -1,5 +1,359 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:04:21.293Z",
-  "results": []
+  "generatedAt": "2026-12-11T18:15:42.951Z",
+  "results": [
+    {
+      "slug": "citi-record-2-4-billion-india-capital-injection",
+      "headline": "Why Is Citi Pouring a Record $2.4 Billion Into India?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "14%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states 'Bank credit surges 20.3% at November-end', but does not mention a 14% growth rate for corporate loan demand.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the $2.4 billion capital infusion reported in the source text. However, the 14% corporate loan growth figure is not supported by the provided source, which instead reports a 20.3% surge in bank credit.",
+      "digestHash": "4ba34859ad117de2"
+    },
+    {
+      "slug": "carborundum-universal-infineon-semiconductor-plant",
+      "headline": "Why Is a 70-Year-Old Abrasives Maker Building India's Next Chip Plant?",
+      "verdict": "FABRICATED",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "Murugappa Group firm Carborundum Universal has partnered with German semiconductor leader Infineon Technologies to build a ₹1,307 crore silicon carbide wafer manufacturing facility in India.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of Carborundum Universal, Infineon Technologies, or any such partnership/investment.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Shares of the industrial materials maker surged 15% following the announcement of its semiconductor foray.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of Carborundum Universal's stock performance or any such announcement.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The entire story is fabricated. None of the claims regarding Carborundum Universal, its partnership with Infineon, the ₹1,307 crore investment, or the associated stock market movement appear in the provided source text.",
+      "digestHash": "09457115892155d9"
+    },
+    {
+      "slug": "new-bot-toll-annuity-highway-ppp-model",
+      "headline": "Why Is Government Sweetening Highway Projects With a New Annuity Model?",
+      "verdict": "UNVERIFIABLE",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "The Ministry of Road Transport and Highways has unveiled a new Build-Operate-Transfer (BOT) Toll-cum-Annuity public-private partnership model",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any information regarding a new BOT Toll-cum-Annuity model or any policy announcement from the Ministry of Road Transport and Highways.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "13%: Current cost of logistics in India as a percentage of GDP, targeted for reduction.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention logistics costs or GDP percentages.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The entire story is based on a policy announcement that is not mentioned in the provided source text. As the source text contains no information about the Ministry of Road Transport and Highways, the BOT Toll-cum-Annuity model, or logistics costs, these claims are unverifiable.",
+      "digestHash": "b5090523ef2ec01a"
+    },
+    {
+      "slug": "nabard-aiib-climate-loan-2026",
+      "headline": "Why Is a Global Bank Pouring $200 Million Into Rural India?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The funds will help smallholders build solar irrigation and climate-resilient farming systems.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text specifies the funding is for 'renewable energy, energy storage, power transmission and distribution, smart metering, and electric and hydrogen-based mobility projects'. It does not mention smallholders, solar irrigation, or climate-resilient farming systems.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "NABARD will channel these funds through state cooperative banks and regional rural lenders to finance solar micro-irrigation, climate-resilient warehouses, and drip irrigation systems.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention state cooperative banks, regional rural lenders, solar micro-irrigation, warehouses, or drip irrigation systems.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "NABARD aims to leverage an additional ₹3,000 crore in private rural investments over the next three years",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this leverage target or the ₹3,000 crore figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Today's loan agreement establishes an operational timeline to disburse the first tranche of ₹500 crore before the upcoming Kharif sowing season.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a ₹500 crore tranche or a timeline related to the Kharif sowing season.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "15-year concessional repayment horizon with a grace period for smallholder borrowers.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 15-year repayment horizon or grace periods.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "2 million farm households targeted for solar irrigation and water conservation support.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a target of 2 million farm households.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to 2020, when multilateral climate funding for Indian agriculture stood below $50 million annually, today's $200 million deal represents a quadrupling of direct multilateral engagement in green farming infrastructure.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain data regarding 2020 multilateral climate funding for agriculture.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "That historical intervention cut solar adoption costs by 35% within three years",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the 2017 National Solar Mission or a 35% cost reduction.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "While the core event (the $200 million loan agreement between NABARD and AIIB) is verified, the story fabricates extensive details regarding the specific use of funds (agriculture/smallholders), financial targets, and historical comparisons that are entirely absent from the provided source text.",
+      "digestHash": "95f37ed642c033c3"
+    },
+    {
+      "slug": "navi-technologies-ipo-drhp-2026",
+      "headline": "Why Is Sachin Bansal's Fintech Highlighting Legal Risks in IPO?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Navi's microfinance operations over interest rate caps",
+          "status": "WRONG",
+          "detail": "The source text states the RBI action against Navi Finserv was over concerns around its pricing policy, interest spreads, risk management practices and privacy policy, not specifically 'microfinance operations' or 'interest rate caps'.",
+          "correction": "The RBI action concerned pricing policy, interest spreads, risk management practices, and privacy policy.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "₹323.7 million equivalent global issue size",
+          "status": "WRONG",
+          "detail": "The source text does not mention a dollar equivalent for the IPO size. Furthermore, ₹3,000 crore is approximately $350 million USD (at current exchange rates), not $323.7 million.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "4 key risks explicitly highlighted: ED probe into Sachin Bansal, past RBI curbs, cyber vulnerabilities, and key person dependency.",
+          "status": "UNVERIFIABLE",
+          "detail": "While the source mentions these risks, it does not categorize them as a specific list of '4 key risks' or use that specific terminology.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "wiping out 60% of market capitalization within months",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any figure regarding the percentage of market capitalization wiped out for One97 Communications.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the core event (the DRHP filing) and the primary risks mentioned in the source. However, it introduces several unverified or incorrect figures regarding the dollar equivalent of the IPO, the specific nature of the RBI's past concerns, and external market data points not present in the source text.",
+      "digestHash": "20bb2e3834a4eb02"
+    },
+    {
+      "slug": "raphe-mphibr-first-defence-unicorn-2026",
+      "headline": "How Did a Drone Maker Become India's First Defence Unicorn?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "india-us-critical-minerals-alliance-2026",
+      "headline": "Why Are India and the US Teaming Up for Battery Minerals?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "India and the US signed the official accord establishing the Energy Security Alliance on Thursday.",
+          "status": "WRONG",
+          "detail": "The source states the countries launched an 'Energy Security Partnership', not an 'Energy Security Alliance'.",
+          "correction": "Energy Security Partnership",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Under the deal, India and the US will establish a shared critical mineral reserve mechanism and co-finance refining plants in both countries.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source mentions a critical minerals pillar focusing on recovery, processing, and recycling, but does not mention a shared reserve mechanism or co-financing refining plants.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The alliance commits both nations to aligning technical standards for battery recycling and green hydrogen.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention aligning technical standards for battery recycling or green hydrogen.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "By partnering directly with American technology providers, Indian battery chemical makers gain immediate access to advanced refining IP while securing long-term raw material off-take agreements.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention immediate access to refining IP or long-term raw material off-take agreements.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "KABIL and American state funds will deploy their first joint $1 billion mineral development fund early next year.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention a $1 billion mineral development fund or KABIL partnering with American state funds for such a fund.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The joint India-US Energy Steering Committee will hold its first investment session in Washington in February 2027 to finalize initial mineral processing locations.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention an Energy Steering Committee or an investment session in February 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Bidding for lithium and cobalt extraction blocks in South America will begin under joint KABIL-US financing by mid-2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention bidding for extraction blocks in South America or joint KABIL-US financing.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Bilateral technical standards for green hydrogen trade are scheduled for finalization by November 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention technical standards for green hydrogen trade or a November 2027 deadline.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "$1 billion initial target capital allocation for joint critical mineral extraction and refining projects.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention a $1 billion capital allocation.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "4 key minerals prioritized: lithium, cobalt, nickel, and rare earth elements.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source mentions a critical minerals pillar but does not list these four specific minerals.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "2 sovereign entities—KABIL and US DFC—partnering for global mining asset acquisition.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention the US DFC or a partnership with KABIL for global mining asset acquisition.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The new India-US agreement updates that strategy for the 21st century, replacing crude oil reserves with a strategic reserve and processing framework for battery minerals.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source does not mention replacing crude oil reserves with a strategic reserve for battery minerals.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story fabricates numerous specific details regarding the scope, financial commitments, and future operational plans of the partnership that are not present in the source text.",
+      "digestHash": "aee9e28436c93d84"
+    },
+    {
+      "slug": "rbi-nbfc-ownership-fit-proper-norms-2026",
+      "headline": "Why Is RBI Unmasking the Real Owners of Shadow Banks?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
 }
