@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:18:57.131Z",
+  "results": [
+    {
+      "slug": "bank-credit-growth-tops-20-percent-outpaces-deposits",
+      "headline": "Why Is Bank Lending Outpacing Deposits at a 32-Month High?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "several major lenders recently hiked fixed deposit interest rates up to 8.25%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that several banks have revised rates on certain tenures, but it does not specify or confirm that any lender has hiked rates up to 8.25%.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "previous: 77.5% — Year-Ago CD Ratio",
+          "status": "WRONG",
+          "detail": "The source text explicitly states the CD ratio was 80.5% a year ago, not 77.5%.",
+          "correction": "80.5%",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the primary credit and deposit growth figures and the current CD ratio. However, it includes an unverified claim regarding specific deposit interest rate hikes and provides an incorrect figure for the year-ago CD ratio.",
+      "digestHash": "5ea6d459e202c661"
+    },
+    {
+      "slug": "rbi-nbfc-trust-rules",
+      "headline": "RBI Scrutinizes Trust Structures in NBFC Ownership: New Rules Incoming",
+      "verdict": "UNVERIFIABLE",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "The Reserve Bank of India is tightening oversight on Non-Banking Financial Company (NBFC) ownership, particularly focusing on complex trust structures used to control these lenders.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text discusses Odisha's economic roadmap and mentions shadow lenders only in the title of a separate, unprovided article. It contains no information regarding RBI regulations on NBFCs or trust structures.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "major industrial conglomerates, including the Tata Group, are evaluating the specific impacts these changes will have on their internal structures.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the Tata Group or any evaluation of RBI rules by industrial conglomerates.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "NBFC Registrations Cancelled (Dec 11) = 36",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain any data regarding the cancellation of NBFC registrations.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The provided source text is entirely about the Odisha government's 'Vikash Manthan 2.0' roadmap and does not contain any information regarding RBI regulations, NBFCs, or the Tata Group. Consequently, all claims in the story are unverifiable based on the provided source.",
+      "digestHash": "eeb58f9f7e740aa5"
+    },
+    {
+      "slug": "rbi-cancels-registration-36-nbfcs-december-2026",
+      "headline": "Why Did RBI Shut Down 36 Shadow Lenders in One Day?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
+}
