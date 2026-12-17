@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T10:16:59.919Z",
+  "results": [
+    {
+      "slug": "carlsberg-india-ipo",
+      "headline": "Carlsberg India IPO: Brewing Opportunity With a ₹3,673 Crore Goal",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "21.9% market volume share in its target regions.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention Carlsberg India having a 21.9% market volume share or any volume share statistic.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story's core details regarding Carlsberg India's ₹3,673-crore IPO launch, anchor book size of ₹1,102 crore, dates, and OFS structure are fully supported by the source. However, the market volume share figure of 21.9% is not present in the provided source text.",
+      "digestHash": "6a36400caaff14a7"
+    },
+    {
+      "slug": "nifty-it-drop",
+      "headline": "Tech Stocks Brace for Impact as Nifty IT Falls 2.7%",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
+}
