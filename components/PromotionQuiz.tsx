@@ -136,7 +136,7 @@ export default function PromotionQuiz() {
             Bank promotion mock tests
           </h1>
           <p className="relative text-[14px] text-white/75 mt-2">
-            Scale I to VI, Budget &amp; Economy 2026-27, and six sets of 2026 banking updates:{" "}
+            Scale I to VI, banking laws, Budget &amp; Economy 2026-27 and 2026 banking updates:{" "}
             {QUIZ_LEVELS.reduce((n, l) => n + l.qs.length, 0)} questions with an explanation for every
             answer. Free, no sign-up.
           </p>
@@ -164,6 +164,7 @@ export default function PromotionQuiz() {
         {(
           [
             ["promotion", "Promotion levels", "Concepts and rules by scale, plus Budget & Economy 2026-27"],
+            ["laws", "Banking laws & general banking", "BR Act, RBI Act, NI Act, SARFAESI, IBC, contracts, KYC/AML: 25 each"],
             ["updates", "Banking updates 2026", "Current affairs in sets of 25: RBI circulars, schemes, payments, insurance"],
           ] as const
         ).map(([group, title, blurb]) => {
@@ -363,7 +364,7 @@ export default function PromotionQuiz() {
         : `${pct}%. Go through the review below and retry. Each attempt shuffles the questions.`;
   const shareUrl =
     typeof window !== "undefined" ? `${window.location.origin}/promotion-quiz` : "https://whytoday.in/promotion-quiz";
-  const shareText = `I scored ${sc}/${n} on the ${level.name} bank promotion mock test on Why Today 🏦\n\nFree practice for Scale I to VI, Budget 2026-27 and 2026 banking updates, with explanations.\nTry it: ${shareUrl}`;
+  const shareText = `I scored ${sc}/${n} on the ${level.name} bank promotion mock test on Why Today 🏦\n\nFree practice for Scale I to VI, banking laws, Budget 2026-27 and 2026 updates, with explanations.\nTry it: ${shareUrl}`;
 
   return (
     <main className="max-w-2xl mx-auto px-4 py-6 pb-16">

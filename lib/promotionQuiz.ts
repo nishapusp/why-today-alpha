@@ -7,7 +7,7 @@
 // meeting and Budget; next MPC: 3-5 Feb 2027, next Budget: 1 Feb 2027.
 
 export type QuizQuestion = { t: string; q: string; o: string[]; a: number; e: string };
-export type QuizLevel = { id: string; group: "promotion" | "updates"; name: string; sub: string; qs: QuizQuestion[] };
+export type QuizLevel = { id: string; group: "promotion" | "laws" | "updates"; name: string; sub: string; qs: QuizQuestion[] };
 
 export const QUIZ_UPDATED = "18 Dec 2026";
 
@@ -1559,6 +1559,1854 @@ export const QUIZ_LEVELS: QuizLevel[] = [
       }
     ],
     "group": "promotion"
+  },
+  {
+    "id": "law1",
+    "name": "Banking Regulation Act, 1949",
+    "sub": "Key sections: licensing, SLR, reserves, directions, nomination",
+    "qs": [
+      {
+        "t": "BR Act",
+        "q": "The Banking Regulation Act came into force on:",
+        "o": [
+          "1 April 1935",
+          "16 March 1949",
+          "19 July 1969",
+          "1 March 1966"
+        ],
+        "a": 1,
+        "e": "16 March 1949, as the Banking Companies Act. It was renamed the Banking Regulation Act from 1 March 1966."
+      },
+      {
+        "t": "BR Act",
+        "q": "\"Banking\" (accepting deposits from the public for lending or investment, repayable on demand or otherwise and withdrawable by cheque, draft or order) is defined in:",
+        "o": [
+          "Section 5(b)",
+          "Section 5(c)",
+          "Section 6",
+          "Section 22"
+        ],
+        "a": 0,
+        "e": "Section 5(b). Section 5(c) defines \"banking company\"."
+      },
+      {
+        "t": "BR Act",
+        "q": "The forms of business a banking company may carry on are listed in:",
+        "o": [
+          "Section 5",
+          "Section 6",
+          "Section 8",
+          "Section 49A"
+        ],
+        "a": 1,
+        "e": "Section 6 lists permitted businesses. Section 8 prohibits trading."
+      },
+      {
+        "t": "BR Act",
+        "q": "Section 7 of the BR Act deals with:",
+        "o": [
+          "Minimum capital",
+          "Use of the words \"bank\", \"banker\" or \"banking\"",
+          "Reserve fund",
+          "Licensing"
+        ],
+        "a": 1,
+        "e": "Only banking companies may use these words in their names."
+      },
+      {
+        "t": "BR Act",
+        "q": "Section 8 of the BR Act prohibits banks from:",
+        "o": [
+          "Lending to directors",
+          "Directly or indirectly trading in goods (except as allowed under Section 6)",
+          "Opening branches abroad",
+          "Paying dividends"
+        ],
+        "a": 1,
+        "e": "Banks cannot buy, sell or barter goods except in realising security."
+      },
+      {
+        "t": "BR Act",
+        "q": "Under Section 9, immovable property acquired by a bank in satisfaction of claims must be disposed of within:",
+        "o": [
+          "3 years",
+          "5 years",
+          "7 years (RBI may extend by 5 more)",
+          "10 years"
+        ],
+        "a": 2,
+        "e": "Seven years, which RBI may extend by up to five years."
+      },
+      {
+        "t": "BR Act",
+        "q": "The RBI can cap a shareholder’s voting rights in a private bank under Section 12; the current ceiling it has notified is:",
+        "o": [
+          "10%",
+          "15%",
+          "26%",
+          "49%"
+        ],
+        "a": 2,
+        "e": "26%."
+      },
+      {
+        "t": "BR Act",
+        "q": "Section 15 of the BR Act deals with:",
+        "o": [
+          "CRR",
+          "Restrictions on payment of dividend",
+          "Inspection",
+          "Licensing"
+        ],
+        "a": 1,
+        "e": "No dividend until capitalised expenses (preliminary expenses, losses etc.) are written off."
+      },
+      {
+        "t": "BR Act",
+        "q": "Under Section 17, before declaring dividend a bank must transfer to its reserve fund at least:",
+        "o": [
+          "10% of profit",
+          "20% of profit",
+          "25% of profit",
+          "50% of profit"
+        ],
+        "a": 1,
+        "e": "The Act requires at least 20%. RBI has prescribed 25% for scheduled commercial banks."
+      },
+      {
+        "t": "BR Act",
+        "q": "Under Section 19(2), a bank cannot hold shares in a company exceeding the lower of 30% of that company’s paid-up capital or:",
+        "o": [
+          "10% of its own paid-up capital and reserves",
+          "20% of its own paid-up capital and reserves",
+          "30% of its own paid-up capital and reserves",
+          "5% of its deposits"
+        ],
+        "a": 2,
+        "e": "30% of the company’s paid-up capital or 30% of the bank’s own paid-up capital and reserves, whichever is less."
+      },
+      {
+        "t": "BR Act",
+        "q": "Restrictions on loans and advances to a bank’s own directors are in:",
+        "o": [
+          "Section 20",
+          "Section 21",
+          "Section 23",
+          "Section 35"
+        ],
+        "a": 0,
+        "e": "Section 20. Section 21 gives RBI power to control advances in general."
+      },
+      {
+        "t": "BR Act",
+        "q": "A company needs a licence from RBI to carry on banking business under:",
+        "o": [
+          "Section 11",
+          "Section 22",
+          "Section 23",
+          "Section 26"
+        ],
+        "a": 1,
+        "e": "Section 22. Section 23 covers opening of branches."
+      },
+      {
+        "t": "BR Act",
+        "q": "Under Section 24, the maximum SLR RBI can prescribe is:",
+        "o": [
+          "25%",
+          "30%",
+          "40%",
+          "50%"
+        ],
+        "a": 2,
+        "e": "40% of NDTL. The 2007 amendment removed the 25% floor."
+      },
+      {
+        "t": "BR Act",
+        "q": "Deposits not claimed for 10 years are transferred to the Depositor Education and Awareness (DEA) Fund under:",
+        "o": [
+          "Section 26",
+          "Section 26A",
+          "Section 45ZA",
+          "Section 35A"
+        ],
+        "a": 1,
+        "e": "Section 26A, added in 2013. Section 26 requires annual returns of unclaimed deposits."
+      },
+      {
+        "t": "BR Act",
+        "q": "Bank balance sheets and profit and loss accounts are prepared in forms set out in which Schedule of the BR Act?",
+        "o": [
+          "First",
+          "Second",
+          "Third",
+          "Fifth"
+        ],
+        "a": 2,
+        "e": "The Third Schedule, under Section 29."
+      },
+      {
+        "t": "BR Act",
+        "q": "RBI’s power to inspect any banking company is under:",
+        "o": [
+          "Section 30",
+          "Section 35",
+          "Section 36",
+          "Section 47A"
+        ],
+        "a": 1,
+        "e": "Section 35. Section 30 covers audit."
+      },
+      {
+        "t": "BR Act",
+        "q": "RBI’s power to issue binding directions to banks in public or depositor interest is under:",
+        "o": [
+          "Section 21",
+          "Section 35A",
+          "Section 36AA",
+          "Section 45"
+        ],
+        "a": 1,
+        "e": "Section 35A."
+      },
+      {
+        "t": "BR Act",
+        "q": "Section 35AA (2017) allows the Central Government to authorise RBI to:",
+        "o": [
+          "Merge banks",
+          "Direct banks to start insolvency proceedings under IBC for a default",
+          "Fix interest rates",
+          "Approve CEOs"
+        ],
+        "a": 1,
+        "e": "RBI can direct banks to file IBC cases against specific defaulters."
+      },
+      {
+        "t": "BR Act",
+        "q": "RBI can supersede the board of a private bank for up to 12 months under:",
+        "o": [
+          "Section 36AA",
+          "Section 36ACA",
+          "Section 45",
+          "Section 35B"
+        ],
+        "a": 1,
+        "e": "Section 36ACA, and appoint an administrator. Section 36AA covers removal of managerial persons."
+      },
+      {
+        "t": "BR Act",
+        "q": "Under Section 45, RBI may apply to the Central Government for a moratorium on a bank, for a maximum of:",
+        "o": [
+          "3 months",
+          "6 months",
+          "12 months",
+          "24 months"
+        ],
+        "a": 1,
+        "e": "Up to 6 months, during which a scheme of reconstruction or amalgamation can be prepared."
+      },
+      {
+        "t": "BR Act",
+        "q": "Nomination for deposits, safe custody articles and locker contents is governed by:",
+        "o": [
+          "Section 45ZA to 45ZF",
+          "Section 26A",
+          "Section 49A",
+          "Section 56"
+        ],
+        "a": 0,
+        "e": "Sections 45ZA–45ZF. Since the 2025 amendment, up to four nominees are allowed."
+      },
+      {
+        "t": "BR Act",
+        "q": "Section 49A of the BR Act bars any entity other than a bank or specified institutions from:",
+        "o": [
+          "Lending money",
+          "Accepting deposits withdrawable by cheque",
+          "Issuing credit cards",
+          "Buying gold"
+        ],
+        "a": 1,
+        "e": "Only banks (and specified entities) may accept cheque-withdrawable deposits."
+      },
+      {
+        "t": "BR Act",
+        "q": "The BR Act applies to cooperative banks with modifications set out in:",
+        "o": [
+          "Section 51",
+          "Section 56",
+          "Section 22",
+          "Section 5"
+        ],
+        "a": 1,
+        "e": "Section 56. Section 51 applies certain provisions to SBI and nationalised banks."
+      },
+      {
+        "t": "BR Act",
+        "q": "The Banking Laws (Amendment) Act, 2025 raised the \"substantial interest\" threshold for shareholding from ₹5 lakh to:",
+        "o": [
+          "₹50 lakh",
+          "₹1 crore",
+          "₹2 crore",
+          "₹5 crore"
+        ],
+        "a": 2,
+        "e": "₹2 crore, the first revision since 1968."
+      },
+      {
+        "t": "BR Act",
+        "q": "A scheduled bank is one included in the Second Schedule of:",
+        "o": [
+          "BR Act, 1949",
+          "RBI Act, 1934",
+          "Banking Companies (Acquisition) Act, 1970",
+          "SBI Act, 1955"
+        ],
+        "a": 1,
+        "e": "Inclusion is under Section 42(6) of the RBI Act."
+      }
+    ],
+    "group": "laws"
+  },
+  {
+    "id": "law2",
+    "name": "RBI Act & banking institutions",
+    "sub": "RBI Act, DICGC, MPC, nationalisation, NABARD, RRBs",
+    "qs": [
+      {
+        "t": "RBI Act",
+        "q": "The Central Government can give directions to RBI, after consulting the Governor, under:",
+        "o": [
+          "Section 7",
+          "Section 17",
+          "Section 22",
+          "Section 45"
+        ],
+        "a": 0,
+        "e": "Section 7 of the RBI Act. The RBI Central Board otherwise manages RBI’s affairs."
+      },
+      {
+        "t": "RBI Act",
+        "q": "The maximum number of Deputy Governors of RBI under the RBI Act is:",
+        "o": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "a": 2,
+        "e": "Up to four Deputy Governors (Section 8)."
+      },
+      {
+        "t": "RBI Act",
+        "q": "The business RBI may transact, such as accepting deposits and buying and selling securities, is listed in:",
+        "o": [
+          "Section 17",
+          "Section 18",
+          "Section 21",
+          "Section 42"
+        ],
+        "a": 0,
+        "e": "Section 17."
+      },
+      {
+        "t": "RBI Act",
+        "q": "RBI acts as banker to the Central Government under Section 21, and to State Governments under:",
+        "o": [
+          "Section 20",
+          "Section 21A (by agreement)",
+          "Section 22",
+          "Section 24"
+        ],
+        "a": 1,
+        "e": "Section 21A, by agreement with each state."
+      },
+      {
+        "t": "RBI Act",
+        "q": "RBI’s sole right to issue bank notes is under:",
+        "o": [
+          "Section 22",
+          "Section 24",
+          "Section 26",
+          "Section 31"
+        ],
+        "a": 0,
+        "e": "Section 22."
+      },
+      {
+        "t": "RBI Act",
+        "q": "Under Section 24, the highest denomination bank note RBI may issue is:",
+        "o": [
+          "₹2,000",
+          "₹5,000",
+          "₹10,000",
+          "No limit"
+        ],
+        "a": 2,
+        "e": "₹10,000. Higher denominations need an amendment."
+      },
+      {
+        "t": "RBI Act",
+        "q": "The Central Government can declare notes of a denomination as no longer legal tender, on the RBI Board’s recommendation, under:",
+        "o": [
+          "Section 24(2)",
+          "Section 26(2)",
+          "Section 31",
+          "Section 42"
+        ],
+        "a": 1,
+        "e": "Section 26(2), used in the 2016 demonetisation."
+      },
+      {
+        "t": "RBI Act",
+        "q": "Under Section 31, only RBI and the Central Government may issue:",
+        "o": [
+          "Cheques",
+          "Bills of exchange or promissory notes payable to bearer on demand",
+          "Demand drafts",
+          "Treasury bills"
+        ],
+        "a": 1,
+        "e": "Nobody else may issue bearer instruments payable on demand."
+      },
+      {
+        "t": "RBI Act",
+        "q": "Coins in India are issued by:",
+        "o": [
+          "RBI",
+          "Government of India",
+          "SPMCIL",
+          "State governments"
+        ],
+        "a": 1,
+        "e": "The Government issues coins under the Coinage Act, 2011. RBI only distributes them."
+      },
+      {
+        "t": "RBI Act",
+        "q": "A one-rupee note is signed by:",
+        "o": [
+          "RBI Governor",
+          "Finance Secretary",
+          "Finance Minister",
+          "Deputy Governor"
+        ],
+        "a": 1,
+        "e": "The ₹1 note is a Government of India note, so it carries the Finance Secretary’s signature."
+      },
+      {
+        "t": "RBI Act",
+        "q": "Non-banking financial companies must register with RBI under:",
+        "o": [
+          "Section 45-IA",
+          "Section 45-IC",
+          "Section 45ZB",
+          "Section 42"
+        ],
+        "a": 0,
+        "e": "Section 45-IA."
+      },
+      {
+        "t": "RBI Act",
+        "q": "Under Section 45-IC, an NBFC must transfer to a reserve fund at least:",
+        "o": [
+          "10% of net profit",
+          "20% of net profit",
+          "25% of net profit",
+          "50% of net profit"
+        ],
+        "a": 1,
+        "e": "20% of net profit every year, before declaring dividend."
+      },
+      {
+        "t": "RBI Act",
+        "q": "Under Section 45ZI, the Monetary Policy Committee must meet at least:",
+        "o": [
+          "Twice a year",
+          "Four times a year",
+          "Six times a year",
+          "Monthly"
+        ],
+        "a": 1,
+        "e": "At least four times a year. In practice it meets six times."
+      },
+      {
+        "t": "RBI Act",
+        "q": "MPC meeting minutes are published under Section 45ZL on:",
+        "o": [
+          "The 7th day after the meeting",
+          "The 14th day after the meeting",
+          "The 30th day",
+          "Same day"
+        ],
+        "a": 1,
+        "e": "The 14th day after the meeting."
+      },
+      {
+        "t": "RBI Act",
+        "q": "RBI transfers its surplus profit to the Central Government under:",
+        "o": [
+          "Section 17",
+          "Section 42",
+          "Section 47",
+          "Section 58"
+        ],
+        "a": 2,
+        "e": "Section 47."
+      },
+      {
+        "t": "Deposit Insurance",
+        "q": "DICGC is:",
+        "o": [
+          "A government department",
+          "A wholly owned subsidiary of RBI",
+          "A company under SEBI",
+          "Part of NABARD"
+        ],
+        "a": 1,
+        "e": "DICGC was set up under the DICGC Act, 1961, and is wholly owned by RBI."
+      },
+      {
+        "t": "Deposit Insurance",
+        "q": "The DICGC insurance premium is paid by:",
+        "o": [
+          "Depositors",
+          "Banks",
+          "Government",
+          "RBI"
+        ],
+        "a": 1,
+        "e": "Banks pay it. It cannot be passed on to depositors."
+      },
+      {
+        "t": "Deposit Insurance",
+        "q": "The 2021 amendment to the DICGC Act requires interim payment to depositors of a bank under restriction within:",
+        "o": [
+          "30 days",
+          "45 days",
+          "90 days",
+          "180 days"
+        ],
+        "a": 2,
+        "e": "Within 90 days of the moratorium."
+      },
+      {
+        "t": "Payments",
+        "q": "The Payment and Settlement Systems Act was enacted in:",
+        "o": [
+          "2002",
+          "2005",
+          "2007",
+          "2010"
+        ],
+        "a": 2,
+        "e": "2007. RBI regulates through the Board for Regulation and Supervision of Payment and Settlement Systems (BPSS)."
+      },
+      {
+        "t": "Banking History",
+        "q": "The first nationalisation of 14 banks took place on:",
+        "o": [
+          "1 July 1955",
+          "19 July 1969",
+          "15 April 1980",
+          "1 January 1949"
+        ],
+        "a": 1,
+        "e": "19 July 1969, by ordinance, later the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970. Six more followed on 15 April 1980."
+      },
+      {
+        "t": "Banking History",
+        "q": "State Bank of India was formed on 1 July 1955 by taking over:",
+        "o": [
+          "Allahabad Bank",
+          "Imperial Bank of India",
+          "Punjab National Bank",
+          "Bank of Bengal only"
+        ],
+        "a": 1,
+        "e": "Imperial Bank of India, under the SBI Act, 1955."
+      },
+      {
+        "t": "RRBs",
+        "q": "The shareholding pattern of a Regional Rural Bank is:",
+        "o": [
+          "Centre 50%, sponsor bank 35%, state 15%",
+          "Centre 35%, sponsor 50%, state 15%",
+          "Centre 51%, sponsor 49%",
+          "Equal thirds"
+        ],
+        "a": 0,
+        "e": "Centre 50%, sponsor bank 35% and state government 15%, under the RRB Act, 1976."
+      },
+      {
+        "t": "DFIs",
+        "q": "NABARD was established on:",
+        "o": [
+          "1 July 1955",
+          "12 July 1982",
+          "2 April 1990",
+          "1 January 1982"
+        ],
+        "a": 1,
+        "e": "12 July 1982, under the NABARD Act, 1981. SIDBI followed on 2 April 1990."
+      },
+      {
+        "t": "Credit Information",
+        "q": "Credit Information Companies are registered with RBI under the:",
+        "o": [
+          "BR Act, 1949",
+          "Credit Information Companies (Regulation) Act, 2005",
+          "SARFAESI Act, 2002",
+          "Companies Act, 2013"
+        ],
+        "a": 1,
+        "e": "CICRA 2005. India has four CICs: TransUnion CIBIL, Equifax, Experian and CRIF High Mark."
+      },
+      {
+        "t": "FEMA",
+        "q": "FEMA, 1999 replaced:",
+        "o": [
+          "FERA, 1973",
+          "Banking Companies Act",
+          "Exchange Control Act, 1947",
+          "PMLA"
+        ],
+        "a": 0,
+        "e": "FERA 1973. FEMA made forex contraventions civil rather than criminal."
+      }
+    ],
+    "group": "laws"
+  },
+  {
+    "id": "law3",
+    "name": "NI Act & banker–customer",
+    "sub": "Cheques, crossing, Section 138, lien, set-off, garnishee",
+    "qs": [
+      {
+        "t": "NI Act",
+        "q": "Under Section 13 of the NI Act, negotiable instruments are:",
+        "o": [
+          "Promissory note, bill of exchange, cheque",
+          "Cheque, draft, deposit receipt",
+          "Bill, hundi, share certificate",
+          "Cheque, bond, warrant"
+        ],
+        "a": 0,
+        "e": "Section 13 names these three. Other instruments can be negotiable by custom."
+      },
+      {
+        "t": "NI Act",
+        "q": "A promissory note is defined in:",
+        "o": [
+          "Section 4",
+          "Section 5",
+          "Section 6",
+          "Section 13"
+        ],
+        "a": 0,
+        "e": "Section 4. Section 5 defines a bill of exchange and Section 6 a cheque."
+      },
+      {
+        "t": "NI Act",
+        "q": "Under Section 6, a \"cheque\" includes:",
+        "o": [
+          "Only paper cheques",
+          "Electronic image of a truncated cheque and a cheque in electronic form",
+          "Demand drafts only",
+          "Pay orders only"
+        ],
+        "a": 1,
+        "e": "Since 2002 the definition covers truncated images and electronic cheques."
+      },
+      {
+        "t": "NI Act",
+        "q": "The three parties to a bill of exchange are:",
+        "o": [
+          "Drawer, drawee, payee",
+          "Banker, customer, payee",
+          "Maker, holder, endorser",
+          "Creditor, debtor, surety"
+        ],
+        "a": 0,
+        "e": "The drawer orders the drawee to pay the payee."
+      },
+      {
+        "t": "NI Act",
+        "q": "Days of grace allowed on a time bill or note payable otherwise than on demand are:",
+        "o": [
+          "None",
+          "1 day",
+          "3 days",
+          "7 days"
+        ],
+        "a": 2,
+        "e": "Three days (Section 22). None for demand instruments."
+      },
+      {
+        "t": "NI Act",
+        "q": "If an instrument matures on a public holiday, it is payable on:",
+        "o": [
+          "The next business day",
+          "The preceding business day",
+          "The same day",
+          "Any day within 3 days"
+        ],
+        "a": 1,
+        "e": "The preceding business day (Section 25)."
+      },
+      {
+        "t": "NI Act",
+        "q": "Protection to a paying banker for paying an order cheque in due course despite a forged endorsement is under:",
+        "o": [
+          "Section 85",
+          "Section 89",
+          "Section 123",
+          "Section 131"
+        ],
+        "a": 0,
+        "e": "Section 85(1). Section 85A covers drafts drawn by one branch on another."
+      },
+      {
+        "t": "NI Act",
+        "q": "Protection to a collecting banker who receives payment in good faith and without negligence is under:",
+        "o": [
+          "Section 85",
+          "Section 126",
+          "Section 131",
+          "Section 138"
+        ],
+        "a": 2,
+        "e": "Section 131."
+      },
+      {
+        "t": "NI Act",
+        "q": "A general crossing consists of:",
+        "o": [
+          "A bank’s name between two lines",
+          "Two parallel transverse lines, with or without \"& Co.\"",
+          "\"Account payee\" written on the face",
+          "The drawer’s signature twice"
+        ],
+        "a": 1,
+        "e": "Section 123. Adding a bank’s name makes it a special crossing (Section 124)."
+      },
+      {
+        "t": "NI Act",
+        "q": "\"Account payee\" crossing is:",
+        "o": [
+          "Defined in Section 123",
+          "Not defined in the NI Act, recognised by banking practice and courts",
+          "Defined in RBI Act",
+          "Defined in Section 6"
+        ],
+        "a": 1,
+        "e": "It developed through practice. Banks must credit only the named payee’s account."
+      },
+      {
+        "t": "NI Act",
+        "q": "A cheque crossed \"Not negotiable\" (Section 130):",
+        "o": [
+          "Cannot be transferred",
+          "Can be transferred, but the transferee gets no better title than the transferor",
+          "Can only be paid in cash",
+          "Is void"
+        ],
+        "a": 1,
+        "e": "It stays transferable, but title is no better than the transferor’s."
+      },
+      {
+        "t": "NI Act",
+        "q": "A material alteration of a negotiable instrument without consent makes it void against parties prior to the alteration under:",
+        "o": [
+          "Section 87",
+          "Section 89",
+          "Section 98",
+          "Section 118"
+        ],
+        "a": 0,
+        "e": "Section 87."
+      },
+      {
+        "t": "Section 138",
+        "q": "For a cheque bounce case, the payee must send a demand notice to the drawer within how long of being told of dishonour?",
+        "o": [
+          "15 days",
+          "30 days",
+          "45 days",
+          "3 months"
+        ],
+        "a": 1,
+        "e": "30 days. The drawer then has 15 days to pay, and the complaint must be filed within a month after that."
+      },
+      {
+        "t": "Section 138",
+        "q": "The maximum punishment under Section 138 is imprisonment up to ___ or fine up to ___:",
+        "o": [
+          "1 year; the cheque amount",
+          "2 years; twice the cheque amount",
+          "3 years; three times the amount",
+          "7 years; unlimited"
+        ],
+        "a": 1,
+        "e": "Up to 2 years, or a fine of up to twice the cheque amount, or both."
+      },
+      {
+        "t": "Section 138",
+        "q": "Under Section 143A (2018), the court may order the drawer to pay interim compensation of up to:",
+        "o": [
+          "10% of the cheque amount",
+          "20% of the cheque amount",
+          "50%",
+          "100%"
+        ],
+        "a": 1,
+        "e": "Up to 20%, payable within 60 days."
+      },
+      {
+        "t": "NI Act",
+        "q": "Noting and protest of a dishonoured bill are done by:",
+        "o": [
+          "The bank manager",
+          "A Notary Public",
+          "A magistrate",
+          "The payee"
+        ],
+        "a": 1,
+        "e": "A Notary Public (Sections 99 and 100)."
+      },
+      {
+        "t": "NI Act",
+        "q": "A minor may draw, endorse or negotiate an instrument but:",
+        "o": [
+          "Becomes fully liable",
+          "Is not liable, though other parties are bound",
+          "Makes it void for everyone",
+          "Needs a court order"
+        ],
+        "a": 1,
+        "e": "Section 26. The minor is not liable, but the instrument binds all other parties."
+      },
+      {
+        "t": "Banker-Customer",
+        "q": "The relationship between a banker and a customer for a savings deposit is mainly:",
+        "o": [
+          "Trustee and beneficiary",
+          "Debtor and creditor",
+          "Agent and principal",
+          "Bailee and bailor"
+        ],
+        "a": 1,
+        "e": "The bank owes the depositor money. For safe custody it becomes a bailee."
+      },
+      {
+        "t": "Banker-Customer",
+        "q": "The banker’s general lien is recognised under which section of the Indian Contract Act?",
+        "o": [
+          "Section 126",
+          "Section 148",
+          "Section 171",
+          "Section 176"
+        ],
+        "a": 2,
+        "e": "Section 171. Courts treat it as an implied pledge."
+      },
+      {
+        "t": "Banker-Customer",
+        "q": "A banker cannot exercise lien over:",
+        "o": [
+          "A fixed deposit of the borrower",
+          "Articles kept in safe custody for a specific purpose or in a locker",
+          "Cheques sent for collection",
+          "Dividend warrants"
+        ],
+        "a": 1,
+        "e": "Items held for a specific purpose, such as safe custody, are excluded."
+      },
+      {
+        "t": "Banker-Customer",
+        "q": "A garnishee order on a customer’s account is issued under:",
+        "o": [
+          "Order XXI Rule 46 of the CPC",
+          "Section 138 NI Act",
+          "Section 35A BR Act",
+          "SARFAESI Section 13"
+        ],
+        "a": 0,
+        "e": "Order XXI Rule 46 CPC. It attaches the balance in the account when the order is served."
+      },
+      {
+        "t": "Banker-Customer",
+        "q": "The right of set-off lets a bank combine accounts when they are:",
+        "o": [
+          "In different names",
+          "In the same name, same right and capacity, with sums due and certain",
+          "Joint and individual",
+          "Trust and personal"
+        ],
+        "a": 1,
+        "e": "Accounts must be in the same right. A trust account cannot be set off against a personal debt."
+      },
+      {
+        "t": "Evidence",
+        "q": "Certified copies of entries in bank books are admissible as evidence under:",
+        "o": [
+          "Bankers’ Books Evidence Act, 1891",
+          "NI Act, 1881",
+          "BR Act, 1949",
+          "Evidence (Bank) Act, 1950"
+        ],
+        "a": 0,
+        "e": "Bankers’ Books Evidence Act, 1891 (Section 4)."
+      },
+      {
+        "t": "Banker-Customer",
+        "q": "A bank that wrongfully dishonours a cheque despite sufficient funds is liable to compensate the drawer under:",
+        "o": [
+          "Section 31 NI Act",
+          "Section 85 NI Act",
+          "Section 138 NI Act",
+          "Section 20 BR Act"
+        ],
+        "a": 0,
+        "e": "Section 31."
+      },
+      {
+        "t": "Payments",
+        "q": "Under the Cheque Truncation System, the physical cheque:",
+        "o": [
+          "Travels to the drawee branch",
+          "Stays with the presenting bank; only the image and data move",
+          "Goes to RBI",
+          "Is returned to the drawer"
+        ],
+        "a": 1,
+        "e": "The presenting bank keeps the paper. The image is cleared electronically."
+      }
+    ],
+    "group": "laws"
+  },
+  {
+    "id": "law4",
+    "name": "Recovery & insolvency laws",
+    "sub": "SARFAESI, DRT, IBC, Limitation Act, Lok Adalat",
+    "qs": [
+      {
+        "t": "SARFAESI",
+        "q": "Under Section 13(3A) of SARFAESI, a bank must reply to the borrower’s representation against the demand notice within:",
+        "o": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "60 days"
+        ],
+        "a": 1,
+        "e": "15 days, giving reasons if it rejects the objection."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "Which is NOT a measure available to a secured creditor under Section 13(4)?",
+        "o": [
+          "Taking possession of secured assets",
+          "Taking over management of the business",
+          "Arresting the borrower",
+          "Asking the borrower’s debtors to pay the bank"
+        ],
+        "a": 2,
+        "e": "Arrest is not a SARFAESI measure."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "To get physical possession of secured assets, a bank can seek help from the CMM or District Magistrate under:",
+        "o": [
+          "Section 13(2)",
+          "Section 14",
+          "Section 17",
+          "Section 31"
+        ],
+        "a": 1,
+        "e": "Section 14."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "A borrower aggrieved by SARFAESI action can appeal to the DRT under Section 17 within:",
+        "o": [
+          "15 days",
+          "30 days",
+          "45 days",
+          "90 days"
+        ],
+        "a": 2,
+        "e": "45 days of the measure."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "For an appeal from DRT to DRAT under SARFAESI Section 18, the borrower must deposit:",
+        "o": [
+          "25% of debt",
+          "50% of debt (DRAT can reduce to 25%)",
+          "75% of debt",
+          "Nothing"
+        ],
+        "a": 1,
+        "e": "50% of the debt claimed or determined, which DRAT may reduce to not less than 25%."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "SARFAESI does NOT apply to:",
+        "o": [
+          "A residential flat",
+          "Agricultural land",
+          "Plant and machinery",
+          "Book debts"
+        ],
+        "a": 1,
+        "e": "Section 31 excludes agricultural land, pledges, liens and certain small loans."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "In a consortium loan, SARFAESI action needs consent of secured creditors holding at least what share of the outstanding?",
+        "o": [
+          "51%",
+          "60%",
+          "66%",
+          "75%"
+        ],
+        "a": 1,
+        "e": "60% by value (Section 13(9))."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "Before selling immovable property under SARFAESI, the bank must give the borrower a notice of at least:",
+        "o": [
+          "15 days",
+          "30 days",
+          "45 days",
+          "60 days"
+        ],
+        "a": 1,
+        "e": "30 days, under the Security Interest (Enforcement) Rules."
+      },
+      {
+        "t": "SARFAESI",
+        "q": "CERSAI, the central registry of security interests, was set up under:",
+        "o": [
+          "RDB Act",
+          "Section 20 of SARFAESI",
+          "IBC",
+          "Companies Act"
+        ],
+        "a": 1,
+        "e": "Section 20. Security interests must be registered with CERSAI within 30 days of creation."
+      },
+      {
+        "t": "ARCs",
+        "q": "Asset Reconstruction Companies must register with:",
+        "o": [
+          "SEBI",
+          "RBI",
+          "IBBI",
+          "Ministry of Finance"
+        ],
+        "a": 1,
+        "e": "RBI, under Section 3 of SARFAESI. The minimum net owned fund is ₹300 crore."
+      },
+      {
+        "t": "DRT",
+        "q": "DRTs were set up under:",
+        "o": [
+          "RDB Act, 1993",
+          "SARFAESI, 2002",
+          "IBC, 2016",
+          "Lok Adalat Act"
+        ],
+        "a": 0,
+        "e": "The Recovery of Debts Due to Banks and Financial Institutions Act, 1993, now the Recovery of Debts and Bankruptcy Act."
+      },
+      {
+        "t": "DRT",
+        "q": "A DRT should try to dispose of a recovery application within:",
+        "o": [
+          "90 days",
+          "180 days",
+          "270 days",
+          "1 year"
+        ],
+        "a": 1,
+        "e": "180 days."
+      },
+      {
+        "t": "IBC",
+        "q": "Under IBC, the Adjudicating Authority for companies is ___, and for individuals and partnership firms it is ___:",
+        "o": [
+          "NCLT; DRT",
+          "DRT; NCLT",
+          "NCLAT; High Court",
+          "IBBI; DRT"
+        ],
+        "a": 0,
+        "e": "NCLT for corporate persons, DRT for individuals and firms. Personal guarantors of companies go to NCLT."
+      },
+      {
+        "t": "IBC",
+        "q": "An operational creditor must first serve a demand notice under Section 8, giving the corporate debtor how long to pay or dispute?",
+        "o": [
+          "7 days",
+          "10 days",
+          "14 days",
+          "30 days"
+        ],
+        "a": 1,
+        "e": "10 days. Only then can a Section 9 application be filed."
+      },
+      {
+        "t": "IBC",
+        "q": "The moratorium on suits and recovery after CIRP admission is under:",
+        "o": [
+          "Section 7",
+          "Section 12",
+          "Section 14",
+          "Section 29A"
+        ],
+        "a": 2,
+        "e": "Section 14."
+      },
+      {
+        "t": "IBC",
+        "q": "A CIRP application can be withdrawn after admission with approval of what share of the CoC?",
+        "o": [
+          "51%",
+          "66%",
+          "75%",
+          "90%"
+        ],
+        "a": 3,
+        "e": "90% of voting share, under Section 12A."
+      },
+      {
+        "t": "IBC",
+        "q": "Section 29A of IBC deals with:",
+        "o": [
+          "Liquidation waterfall",
+          "Persons not eligible to be resolution applicants",
+          "Moratorium",
+          "Pre-packs"
+        ],
+        "a": 1,
+        "e": "For example, wilful defaulters and promoters of accounts NPA for over a year, unless dues are cleared."
+      },
+      {
+        "t": "IBC",
+        "q": "In liquidation, which comes first in the Section 53 waterfall?",
+        "o": [
+          "Secured creditors",
+          "Workmen’s dues",
+          "Insolvency resolution and liquidation costs",
+          "Government dues"
+        ],
+        "a": 2,
+        "e": "Costs first. Then workmen’s dues (24 months) ranking equally with secured creditors who give up their security."
+      },
+      {
+        "t": "IBC",
+        "q": "The minimum default for a pre-packaged insolvency of an MSME is:",
+        "o": [
+          "₹1 lakh",
+          "₹10 lakh",
+          "₹1 crore",
+          "₹5 crore"
+        ],
+        "a": 1,
+        "e": "₹10 lakh. A pre-pack should finish within 120 days."
+      },
+      {
+        "t": "IBC",
+        "q": "The regulator of insolvency professionals is:",
+        "o": [
+          "RBI",
+          "SEBI",
+          "IBBI",
+          "NCLT"
+        ],
+        "a": 2,
+        "e": "The Insolvency and Bankruptcy Board of India."
+      },
+      {
+        "t": "Limitation Act",
+        "q": "The limitation period to file a suit for recovery of money lent is:",
+        "o": [
+          "1 year",
+          "3 years",
+          "12 years",
+          "30 years"
+        ],
+        "a": 1,
+        "e": "3 years. Enforcing a mortgage by sale gets 12 years."
+      },
+      {
+        "t": "Limitation Act",
+        "q": "A written acknowledgment of debt, signed before the limitation expires, gives a fresh limitation period under:",
+        "o": [
+          "Section 3",
+          "Section 5",
+          "Section 18",
+          "Section 25"
+        ],
+        "a": 2,
+        "e": "Section 18. Section 19 gives the same effect to part payment."
+      },
+      {
+        "t": "Lok Adalat",
+        "q": "A Lok Adalat award is:",
+        "o": [
+          "Appealable to the High Court",
+          "A decree of a civil court, final and not appealable",
+          "Advisory only",
+          "Valid only if registered"
+        ],
+        "a": 1,
+        "e": "Under the Legal Services Authorities Act, 1987 it is deemed a civil court decree."
+      },
+      {
+        "t": "Lok Adalat",
+        "q": "Banks may settle NPA cases through Lok Adalats for outstanding amounts up to:",
+        "o": [
+          "₹5 lakh",
+          "₹10 lakh",
+          "₹20 lakh",
+          "₹50 lakh"
+        ],
+        "a": 2,
+        "e": "₹20 lakh, per RBI guidelines."
+      },
+      {
+        "t": "Recovery",
+        "q": "Execution of a civil court decree for money is governed by:",
+        "o": [
+          "Order XXI of the CPC",
+          "Section 138 NI Act",
+          "IBC Section 7",
+          "SARFAESI Section 14"
+        ],
+        "a": 0,
+        "e": "Order XXI of the Code of Civil Procedure."
+      }
+    ],
+    "group": "laws"
+  },
+  {
+    "id": "law5",
+    "name": "Contracts, securities & documentation",
+    "sub": "Guarantee, pledge, mortgage, charges, partnership, LC",
+    "qs": [
+      {
+        "t": "Contract Act",
+        "q": "The essentials of a valid contract (free consent, competent parties, lawful consideration and object) are in which section?",
+        "o": [
+          "Section 2",
+          "Section 10",
+          "Section 23",
+          "Section 124"
+        ],
+        "a": 1,
+        "e": "Section 10 of the Indian Contract Act, 1872."
+      },
+      {
+        "t": "Contract Act",
+        "q": "An agreement with a minor is:",
+        "o": [
+          "Voidable at the minor’s option",
+          "Void from the start",
+          "Valid if beneficial",
+          "Valid with guardian’s signature"
+        ],
+        "a": 1,
+        "e": "Void ab initio, as held in Mohori Bibee v Dharmodas Ghose (1903)."
+      },
+      {
+        "t": "Contract Act",
+        "q": "A contract of indemnity is defined in ___ and a contract of guarantee in ___:",
+        "o": [
+          "Section 124; Section 126",
+          "Section 126; Section 124",
+          "Section 148; Section 172",
+          "Section 171; Section 176"
+        ],
+        "a": 0,
+        "e": "Indemnity has two parties. A guarantee has three: creditor, principal debtor and surety."
+      },
+      {
+        "t": "Contract Act",
+        "q": "A guarantee that covers a series of transactions is a:",
+        "o": [
+          "Specific guarantee",
+          "Continuing guarantee (Section 129)",
+          "Performance guarantee",
+          "Fidelity guarantee"
+        ],
+        "a": 1,
+        "e": "Section 129."
+      },
+      {
+        "t": "Contract Act",
+        "q": "A continuing guarantee can be revoked by the surety for future transactions by:",
+        "o": [
+          "Oral request only",
+          "Notice to the creditor (Section 130)",
+          "Court order only",
+          "It cannot be revoked"
+        ],
+        "a": 1,
+        "e": "Section 130. The surety’s death also revokes it for future transactions (Section 131), unless the contract says otherwise."
+      },
+      {
+        "t": "Contract Act",
+        "q": "A surety is discharged if the creditor and principal debtor change the contract without the surety’s consent under:",
+        "o": [
+          "Section 133",
+          "Section 135",
+          "Section 141",
+          "Section 145"
+        ],
+        "a": 0,
+        "e": "Section 133, variance in terms."
+      },
+      {
+        "t": "Contract Act",
+        "q": "If a creditor loses a security without the surety’s consent, the surety is discharged to the extent of that security under:",
+        "o": [
+          "Section 133",
+          "Section 139",
+          "Section 141",
+          "Section 171"
+        ],
+        "a": 2,
+        "e": "Section 141."
+      },
+      {
+        "t": "Contract Act",
+        "q": "Bailment is defined in:",
+        "o": [
+          "Section 124",
+          "Section 148",
+          "Section 172",
+          "Section 176"
+        ],
+        "a": 1,
+        "e": "Section 148. A pledge is a bailment of goods as security for a debt (Section 172)."
+      },
+      {
+        "t": "Contract Act",
+        "q": "A pawnee may sell pledged goods after the pawnor defaults, after giving reasonable notice, under:",
+        "o": [
+          "Section 171",
+          "Section 172",
+          "Section 176",
+          "Section 180"
+        ],
+        "a": 2,
+        "e": "Section 176."
+      },
+      {
+        "t": "Securities",
+        "q": "Hypothecation, a charge on movables without transfer of possession, is defined in:",
+        "o": [
+          "Indian Contract Act",
+          "Transfer of Property Act",
+          "SARFAESI Act, Section 2(n)",
+          "Sale of Goods Act"
+        ],
+        "a": 2,
+        "e": "SARFAESI Section 2(n). The Contract Act covers pledge but not hypothecation."
+      },
+      {
+        "t": "Securities",
+        "q": "Mortgage and its six types are defined in which section of the Transfer of Property Act, 1882?",
+        "o": [
+          "Section 54",
+          "Section 58",
+          "Section 100",
+          "Section 130"
+        ],
+        "a": 1,
+        "e": "Section 58."
+      },
+      {
+        "t": "Securities",
+        "q": "A mortgage by deposit of title deeds (equitable mortgage) is permitted only:",
+        "o": [
+          "Anywhere in India",
+          "In towns notified by the State Government",
+          "Only for agricultural land",
+          "Only by companies"
+        ],
+        "a": 1,
+        "e": "Section 58(f) allows it only in notified towns."
+      },
+      {
+        "t": "Securities",
+        "q": "In a usufructuary mortgage, the mortgagee:",
+        "o": [
+          "Gets possession and the rents/profits",
+          "Has no possession and only a personal covenant",
+          "Gets absolute ownership",
+          "Holds only title deeds"
+        ],
+        "a": 0,
+        "e": "The mortgagee takes possession and the income from the property."
+      },
+      {
+        "t": "Securities",
+        "q": "Book debts are assigned to a bank as an actionable claim under:",
+        "o": [
+          "Section 58 TPA",
+          "Section 130 TPA",
+          "Section 172 Contract Act",
+          "Section 19 BR Act"
+        ],
+        "a": 1,
+        "e": "Section 130 of the Transfer of Property Act."
+      },
+      {
+        "t": "Company Law",
+        "q": "A charge created by a company must be registered with the Registrar of Companies within:",
+        "o": [
+          "15 days",
+          "30 days",
+          "60 days",
+          "90 days"
+        ],
+        "a": 1,
+        "e": "30 days under Section 77, extendable on payment of additional fees."
+      },
+      {
+        "t": "Company Law",
+        "q": "The board of a company can borrow beyond its paid-up capital, free reserves and securities premium only with a special resolution under:",
+        "o": [
+          "Section 77",
+          "Section 179",
+          "Section 180(1)(c)",
+          "Section 186"
+        ],
+        "a": 2,
+        "e": "Section 180(1)(c). Banks check this before lending."
+      },
+      {
+        "t": "Company Law",
+        "q": "The maximum number of members of a private company is:",
+        "o": [
+          "50",
+          "100",
+          "200",
+          "500"
+        ],
+        "a": 2,
+        "e": "200, excluding employees. A public company needs at least 7 members."
+      },
+      {
+        "t": "Partnership",
+        "q": "The maximum number of partners in a partnership firm (under Companies Act rules) is:",
+        "o": [
+          "10",
+          "20",
+          "50",
+          "100"
+        ],
+        "a": 2,
+        "e": "50."
+      },
+      {
+        "t": "Partnership",
+        "q": "An unregistered partnership firm:",
+        "o": [
+          "Is illegal",
+          "Cannot sue third parties to enforce contract rights (Section 69)",
+          "Cannot open a bank account",
+          "Cannot borrow"
+        ],
+        "a": 1,
+        "e": "Registration is optional, but an unregistered firm cannot sue to enforce contracts."
+      },
+      {
+        "t": "LLP",
+        "q": "An LLP must have at least how many designated partners?",
+        "o": [
+          "1",
+          "2",
+          "3",
+          "7"
+        ],
+        "a": 1,
+        "e": "Two, under the LLP Act, 2008."
+      },
+      {
+        "t": "Stamp Act",
+        "q": "A document that is not properly stamped:",
+        "o": [
+          "Is void",
+          "Is not admissible as evidence until duty and penalty are paid",
+          "Is valid for all purposes",
+          "Is a criminal offence"
+        ],
+        "a": 1,
+        "e": "Section 35 of the Indian Stamp Act, 1899."
+      },
+      {
+        "t": "HUF",
+        "q": "In an HUF account, the account is operated by:",
+        "o": [
+          "All coparceners jointly",
+          "The Karta",
+          "The eldest daughter",
+          "A court-appointed manager"
+        ],
+        "a": 1,
+        "e": "The Karta. Since 2005, daughters are also coparceners."
+      },
+      {
+        "t": "Trade Finance",
+        "q": "Documentary letters of credit are governed by:",
+        "o": [
+          "UCP 600",
+          "URC 522",
+          "URDG 758",
+          "ISP98"
+        ],
+        "a": 0,
+        "e": "UCP 600 of the ICC. URC 522 covers collections and URDG 758 demand guarantees."
+      },
+      {
+        "t": "Contract Act",
+        "q": "Consent obtained by threatening to commit an act forbidden by the IPC is:",
+        "o": [
+          "Undue influence",
+          "Coercion (Section 15)",
+          "Fraud",
+          "Misrepresentation"
+        ],
+        "a": 1,
+        "e": "Coercion. Such a contract is voidable by the party coerced."
+      },
+      {
+        "t": "Powers of Attorney",
+        "q": "Powers of attorney are governed by:",
+        "o": [
+          "Powers of Attorney Act, 1882",
+          "Contract Act only",
+          "Registration Act only",
+          "Trusts Act"
+        ],
+        "a": 0,
+        "e": "Powers of Attorney Act, 1882. A power of attorney ends on the principal’s death or insolvency."
+      }
+    ],
+    "group": "laws"
+  },
+  {
+    "id": "law6",
+    "name": "KYC/AML & other laws",
+    "sub": "PMLA, KYC, consumer protection, RTI, IT Act, new criminal laws",
+    "qs": [
+      {
+        "t": "PMLA",
+        "q": "The offence of money laundering is defined in which section of the PMLA, 2002?",
+        "o": [
+          "Section 2",
+          "Section 3",
+          "Section 12",
+          "Section 45"
+        ],
+        "a": 1,
+        "e": "Section 3. Section 4 sets punishment of 3 to 7 years (up to 10 for NDPS cases)."
+      },
+      {
+        "t": "PMLA",
+        "q": "Banks must keep transaction and KYC records for at least how long after the relationship ends or the transaction?",
+        "o": [
+          "3 years",
+          "5 years",
+          "8 years",
+          "10 years"
+        ],
+        "a": 1,
+        "e": "5 years under PMLA Section 12 and the KYC Master Direction."
+      },
+      {
+        "t": "PMLA",
+        "q": "A Suspicious Transaction Report must be filed with FIU-IND:",
+        "o": [
+          "Within 24 hours",
+          "Within 7 working days of being satisfied the transaction is suspicious",
+          "By the 15th of next month",
+          "Within 30 days"
+        ],
+        "a": 1,
+        "e": "Within 7 working days of reaching that conclusion."
+      },
+      {
+        "t": "PMLA",
+        "q": "The Counterfeit Currency Report is filed with FIU-IND:",
+        "o": [
+          "Daily",
+          "By the 15th of the following month",
+          "Within 7 days",
+          "Quarterly"
+        ],
+        "a": 1,
+        "e": "By the 15th of the next month, like the CTR."
+      },
+      {
+        "t": "PMLA",
+        "q": "Under PMLA rules (2023), a beneficial owner of a company is a person holding more than:",
+        "o": [
+          "5%",
+          "10%",
+          "15%",
+          "25%"
+        ],
+        "a": 1,
+        "e": "10% ownership or entitlement, reduced from 25% in 2023."
+      },
+      {
+        "t": "KYC",
+        "q": "Which is NOT an Officially Valid Document for KYC?",
+        "o": [
+          "Passport",
+          "Driving licence",
+          "PAN card",
+          "Voter ID"
+        ],
+        "a": 2,
+        "e": "PAN (or Form 60) is mandatory but is not an OVD. Proof of Aadhaar possession, NREGA job card and NPR letter are OVDs."
+      },
+      {
+        "t": "KYC",
+        "q": "The authority responsible for ensuring PMLA reporting in a bank is the:",
+        "o": [
+          "Chief Risk Officer",
+          "Principal Officer",
+          "Company Secretary",
+          "Chief Vigilance Officer"
+        ],
+        "a": 1,
+        "e": "The Principal Officer, supported by a Designated Director."
+      },
+      {
+        "t": "KYC",
+        "q": "CKYC records are maintained by:",
+        "o": [
+          "RBI",
+          "NPCI",
+          "CERSAI",
+          "UIDAI"
+        ],
+        "a": 2,
+        "e": "CERSAI runs the Central KYC Records Registry."
+      },
+      {
+        "t": "Consumer Protection",
+        "q": "Under the Consumer Protection Act, 2019 (as revised in 2021), District Commissions hear claims up to:",
+        "o": [
+          "₹20 lakh",
+          "₹50 lakh",
+          "₹1 crore",
+          "₹2 crore"
+        ],
+        "a": 1,
+        "e": "Up to ₹50 lakh. State Commissions handle ₹50 lakh to ₹2 crore, National above ₹2 crore."
+      },
+      {
+        "t": "Consumer Protection",
+        "q": "A consumer complaint must be filed within how long of the cause of action?",
+        "o": [
+          "6 months",
+          "1 year",
+          "2 years",
+          "3 years"
+        ],
+        "a": 2,
+        "e": "2 years."
+      },
+      {
+        "t": "IT Act",
+        "q": "Identity theft, such as misusing someone’s password or electronic signature, is an offence under which section of the IT Act, 2000?",
+        "o": [
+          "Section 43",
+          "Section 66C",
+          "Section 67",
+          "Section 72"
+        ],
+        "a": 1,
+        "e": "Section 66C. Section 66D covers cheating by personation using computers."
+      },
+      {
+        "t": "RTI",
+        "q": "Under the RTI Act, 2005, information must normally be supplied within:",
+        "o": [
+          "15 days",
+          "30 days",
+          "45 days",
+          "60 days"
+        ],
+        "a": 1,
+        "e": "30 days, or 48 hours where life or liberty is involved."
+      },
+      {
+        "t": "RTI",
+        "q": "Which is NOT a public authority under the RTI Act?",
+        "o": [
+          "RBI",
+          "State Bank of India",
+          "A private sector bank",
+          "NABARD"
+        ],
+        "a": 2,
+        "e": "Private banks are not covered, though RBI can share information about them."
+      },
+      {
+        "t": "Credit Information",
+        "q": "Each Credit Information Company must give an individual how many free full credit reports a year?",
+        "o": [
+          "None",
+          "1",
+          "2",
+          "4"
+        ],
+        "a": 1,
+        "e": "One free full report a year from each CIC."
+      },
+      {
+        "t": "Criminal Law",
+        "q": "From 1 July 2024, the Indian Penal Code was replaced by:",
+        "o": [
+          "Bharatiya Nagarik Suraksha Sanhita",
+          "Bharatiya Nyaya Sanhita, 2023",
+          "Bharatiya Sakshya Adhiniyam",
+          "Indian Criminal Code"
+        ],
+        "a": 1,
+        "e": "BNS. The CrPC was replaced by BNSS and the Evidence Act by BSA."
+      },
+      {
+        "t": "Criminal Law",
+        "q": "The Indian Evidence Act, 1872 was replaced from 1 July 2024 by:",
+        "o": [
+          "Bharatiya Sakshya Adhiniyam, 2023",
+          "Bharatiya Nyaya Sanhita, 2023",
+          "Digital Evidence Act",
+          "BNSS"
+        ],
+        "a": 0,
+        "e": "The Bharatiya Sakshya Adhiniyam, 2023."
+      },
+      {
+        "t": "Economic Offences",
+        "q": "A person can be declared a Fugitive Economic Offender if the offence involves at least:",
+        "o": [
+          "₹10 crore",
+          "₹50 crore",
+          "₹100 crore",
+          "₹500 crore"
+        ],
+        "a": 2,
+        "e": "₹100 crore, under the Fugitive Economic Offenders Act, 2018."
+      },
+      {
+        "t": "Unclaimed Deposits",
+        "q": "RBI’s central portal for searching unclaimed deposits across banks is:",
+        "o": [
+          "UDGAM",
+          "SAKSHAM",
+          "PRAVAAH",
+          "SACHET"
+        ],
+        "a": 0,
+        "e": "UDGAM, launched in 2023. PRAVAAH is for regulatory applications and SACHET for reporting illegal deposit-taking."
+      },
+      {
+        "t": "Regulators",
+        "q": "IRDAI was constituted under:",
+        "o": [
+          "Insurance Act, 1938",
+          "IRDA Act, 1999",
+          "LIC Act, 1956",
+          "SEBI Act, 1992"
+        ],
+        "a": 1,
+        "e": "The IRDA Act, 1999."
+      },
+      {
+        "t": "Regulators",
+        "q": "PFRDA got statutory status under:",
+        "o": [
+          "PFRDA Act, 2013",
+          "NPS Act, 2004",
+          "EPF Act, 1952",
+          "SEBI Act, 1992"
+        ],
+        "a": 0,
+        "e": "The PFRDA Act, 2013."
+      },
+      {
+        "t": "Factoring",
+        "q": "The law governing factoring of receivables (amended in 2021) is:",
+        "o": [
+          "SARFAESI Act",
+          "Factoring Regulation Act, 2011",
+          "TReDS Act",
+          "MSMED Act"
+        ],
+        "a": 1,
+        "e": "Factoring Regulation Act, 2011. The 2021 amendment widened who can do factoring."
+      },
+      {
+        "t": "MSME",
+        "q": "Under the MSMED Act, 2006, a buyer must pay an MSE supplier within the agreed period, which cannot exceed:",
+        "o": [
+          "30 days",
+          "45 days (15 days if there is no agreement)",
+          "60 days",
+          "90 days"
+        ],
+        "a": 1,
+        "e": "45 days at most, or 15 days without a written agreement. Delays attract compound interest at three times the RBI bank rate."
+      },
+      {
+        "t": "Benami",
+        "q": "Benami transactions are governed by:",
+        "o": [
+          "PMLA, 2002",
+          "Prohibition of Benami Property Transactions Act, 1988 (amended 2016)",
+          "FEMA, 1999",
+          "Income-tax Act, 2025"
+        ],
+        "a": 1,
+        "e": "The 1988 Act, substantially amended in 2016."
+      },
+      {
+        "t": "FEMA",
+        "q": "Contraventions of FEMA are:",
+        "o": [
+          "Criminal offences",
+          "Civil in nature and can be compounded",
+          "Non-compoundable",
+          "Handled only by police"
+        ],
+        "a": 1,
+        "e": "FEMA is a civil law. Contraventions can be compounded by RBI or the Enforcement Directorate."
+      },
+      {
+        "t": "Cyber Fraud",
+        "q": "The national helpline number for reporting cyber financial fraud is:",
+        "o": [
+          "100",
+          "1930",
+          "1098",
+          "14440"
+        ],
+        "a": 1,
+        "e": "1930, or online at cybercrime.gov.in."
+      }
+    ],
+    "group": "laws"
   },
   {
     "id": "upd1",
