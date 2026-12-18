@@ -18,9 +18,10 @@ import { challengeQuery, QuizChallenge, quizCatLabel } from "@/lib/promotionQuiz
  *
  * - Each test is 25 questions drawn from a topic pool (or all topics, or a
  *   promotion scale chosen from the optional dropdown).
- * - Sign-in is required to start, so each user's seen questions are stored
- *   (Netlify Blobs via /api/promotion-quiz/progress) and new tests prefer
- *   questions they have not seen. Once a pool is exhausted, repeats fill
+ * - Sign-in is optional. Signed-in users' seen questions are stored
+ *   (Netlify Blobs via /api/promotion-quiz/progress) so new tests prefer
+ *   questions they have not seen; guests get the same on one device only
+ *   (localStorage). Once a pool is exhausted, repeats fill
  *   the gap and the user is told.
  * - Two modes: learn (answer + explanation after each question) and timed
  *   (1 minute per question, results at the end).
@@ -94,6 +95,25 @@ async function shareLink(url: string, text: string) {
   window.open(`https://wa.me/?text=${encodeURIComponent(`${text}\n${url}`)}`, "_blank", "noopener");
 }
 
+// Guests (not signed in) get best-effort no-repeat tracking on this
+// device only; signed-in users are tracked server-side across devices.
+const GUEST_KEY = "wt_promo_guest_seen";
+function readGuestSeen(): string[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(GUEST_KEY) || "[]");
+    return Array.isArray(v) ? v.filter((x) => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
+}
+function addGuestSeen(ids: string[]) {
+  try {
+    localStorage.setItem(GUEST_KEY, JSON.stringify(Array.from(new Set([...readGuestSeen(), ...ids]))));
+  } catch {
+    /* storage unavailable: nothing to do */
+  }
+}
+
 const btnPrimary = "rounded-xl py-3 text-[15px] font-semibold text-white min-h-[44px]";
 const btnOutline = "rounded-xl border-[1.5px] py-3 text-[15px] font-semibold min-h-[44px] disabled:opacity-40";
 const startCls = "shrink-0 rounded-lg px-3.5 py-2 text-[13px] font-semibold text-white min-h-[40px]";
@@ -142,11 +162,13 @@ export default function PromotionQuiz({ challenge }: { challenge: QuizChallenge 
   };
 
   const seen = new Set(progress?.seen ?? []);
-  const ready = Boolean(isSignedIn) && progress !== null;
+  // Signed-in users wait for their saved progress; guests can start at once.
+  // (If Clerk is slow or blocked, people can still start as guests.)
+  const ready = !isSignedIn || progress !== null;
 
   const start = (key: string) => {
     stopTimer();
-    const picked = pick(poolsFor(key), seen);
+    const picked = pick(poolsFor(key), isSignedIn ? seen : new Set(readGuestSeen()));
     setTest({ key, ...picked });
     setIdx(0);
     setAns(new Array(picked.qs.length).fill(null));
@@ -172,6 +194,10 @@ export default function PromotionQuiz({ challenge }: { challenge: QuizChallenge 
     // out does not use up the rest of the pool.
     const answeredIds = test.qs.filter((_, i) => ans[i] !== null).map((q) => q.id);
     if (answeredIds.length === 0) return;
+    if (!isSignedIn) {
+      addGuestSeen(answeredIds);
+      return;
+    }
     fetch("/api/promotion-quiz/progress", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -192,22 +218,6 @@ export default function PromotionQuiz({ challenge }: { challenge: QuizChallenge 
 
   // A Start button that asks for sign-in first when needed.
   const startButton = (k: string, label = "Start") => {
-    if (!isLoaded) {
-      return (
-        <span className={startCls} style={{ background: "var(--navy)", opacity: 0.5 }}>
-          {label}
-        </span>
-      );
-    }
-    if (!isSignedIn) {
-      return (
-        <SignInButton mode="modal">
-          <button className={startCls} style={{ background: "var(--navy)" }}>
-            {label}
-          </button>
-        </SignInButton>
-      );
-    }
     return (
       <button
         onClick={() => start(k)}
@@ -254,7 +264,7 @@ export default function PromotionQuiz({ challenge }: { challenge: QuizChallenge 
           </p>
           <h1 className="relative font-display text-[24px] leading-tight text-white mt-1">Bank promotion mock tests</h1>
           <p className="relative text-[14px] text-white/75 mt-2">
-            {`${QUIZ_QUESTIONS.length} questions in 6 topics. Each test is ${QUIZ_SET_SIZE} questions with an explanation for every answer, and you won’t see the same question twice.`}
+            {`${QUIZ_QUESTIONS.length} questions in 6 topics. Each test is ${QUIZ_SET_SIZE} quick questions with an explanation for every answer.`}
           </p>
           <button
             onClick={() =>
@@ -289,12 +299,14 @@ export default function PromotionQuiz({ challenge }: { challenge: QuizChallenge 
         {isLoaded && !isSignedIn && (
           <div className="mt-4 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4">
             <p className="text-[14px] text-[var(--text-primary)]">
-              <b>Sign in free to start.</b> Your progress is saved, so every test gives you new questions until you
-              have covered the whole topic.
+              You can start without signing in, but your progress may not be saved and questions may repeat.
             </p>
             <SignInButton mode="modal">
-              <button className={btnPrimary + " w-full mt-3"} style={{ background: "var(--navy)" }}>
-                Sign in to start
+              <button
+                className={btnOutline + " w-full mt-3"}
+                style={{ borderColor: "var(--navy)", color: "var(--navy)" }}
+              >
+                Sign in to track progress
               </button>
             </SignInButton>
           </div>
@@ -596,6 +608,16 @@ export default function PromotionQuiz({ challenge }: { challenge: QuizChallenge 
           {sc}/{n}
         </p>
         <p className="text-[14px] text-[var(--text-secondary)] mt-2">{verdict}</p>
+        {isLoaded && !isSignedIn && (
+          <p className="text-[12px] text-[var(--text-secondary)] mt-1">
+            Not signed in: this result is saved only on this device.{" "}
+            <SignInButton mode="modal">
+              <button className="underline font-semibold" style={{ color: "var(--navy)" }}>
+                Sign in to track progress
+              </button>
+            </SignInButton>
+          </p>
+        )}
         {saveError && (
           <p className="text-[12px] mt-1" style={{ color: "var(--crimson)" }}>
             Couldn&apos;t save this result. Check your connection; the next test may repeat some questions.
