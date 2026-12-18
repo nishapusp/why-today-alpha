@@ -8,6 +8,7 @@ import Top10List from "@/components/Top10List";
 import CategoryArchive from "@/components/CategoryArchive";
 import PersonalizedName from "@/components/PersonalizedName";
 import ShareWebsiteButton from "@/components/ShareWebsiteButton";
+import PromotionQuizPromo from "@/components/PromotionQuizPromo";
 
 export const revalidate = 300; // re-check Airtable at most every 5 minutes
 
@@ -82,6 +83,8 @@ export default async function Home() {
             <p className="font-mono text-[11px] tracking-wide text-white/70">{dateLabel}</p>
           </div>
         </div>
+
+        <PromotionQuizPromo />
 
         <div>
           <h2 className="font-display text-lg text-[var(--text-primary)] mb-3">

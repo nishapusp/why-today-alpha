@@ -40,6 +40,15 @@ function FeedbackIcon() {
   );
 }
 
+function QuizIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <rect x="4.5" y="3.5" width="15" height="17" rx="2" stroke="var(--navy)" strokeWidth={1.6} />
+      <path d="M8 8.5h8M8 12h8M8 15.5h5" stroke="var(--navy)" strokeWidth={1.6} strokeLinecap="round" />
+    </svg>
+  );
+}
+
 function GlossaryIcon() {
   return (
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
@@ -156,6 +165,15 @@ export default function HamburgerMenu() {
           >
             <GlossaryIcon />
             Glossary
+          </Link>
+          <Link
+            href="/promotion-quiz"
+            onClick={() => setOpen(false)}
+            className="flex items-center gap-3 px-3 py-3 rounded-lg text-[14.5px] font-medium hover:bg-[var(--surface)] transition-colors"
+            style={{ color: "var(--text-primary)" }}
+          >
+            <QuizIcon />
+            Promotion mock tests
           </Link>
           <Link
             href="/progress"
