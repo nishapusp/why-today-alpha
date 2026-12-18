@@ -16,7 +16,7 @@ export default function PromotionQuizPromo() {
           Promotion season
         </span>
         <span className="block font-display text-[16px] text-[var(--text-primary)] leading-snug">
-          Bank promotion mock tests: 425 questions, Scale I–VI, banking laws, 2026 updates
+          Bank promotion mock tests: 424 questions by topic. Challenge your colleagues
         </span>
       </span>
       <span
