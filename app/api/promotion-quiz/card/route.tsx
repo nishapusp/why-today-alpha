@@ -108,18 +108,18 @@ export async function GET(req: NextRequest) {
         </div>
       </div>
       <div style={{ fontSize: 40, fontWeight: 800, color: "#ffffff", display: "flex" }}>Can you beat it?</div>
-      {cta("Take the free test →")}
+      {cta("Attempt 25 quick questions →")}
     </div>
   ) : (
     <div style={{ display: "flex", flexDirection: "column", gap: 18, width: 720 }}>
-      {pill("BANK PROMOTION 2026-27 · FREE MOCK TEST")}
+      {pill("BANK PROMOTION 2026-27 · QUICK QUIZ")}
       <div style={{ fontSize: 76, fontWeight: 800, color: "#ffffff", display: "flex", lineHeight: 1.02 }}>
         Can you score 20/25?
       </div>
       <div style={{ fontSize: 27, color: "rgba(255,255,255,0.75)", display: "flex", lineHeight: 1.35 }}>
-        Banking laws · Credit · Risk · Economy & Budget · KYC & AML · 2026 current affairs
+        {"Banking laws · Credit · Risk · Economy & Budget · KYC\u00a0&\u00a0AML · 2026 current affairs"}
       </div>
-      {cta("Start now →")}
+      {cta("Attempt 25 quick questions →")}
     </div>
   );
 
