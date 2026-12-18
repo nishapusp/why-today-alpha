@@ -3,7 +3,7 @@ import PromotionQuiz from "@/components/PromotionQuiz";
 export const metadata = {
   title: "Bank Promotion Mock Tests 2026-27 — Why Today",
   description:
-    "Free promotion exam practice for bankers: Scale I to VI mock tests plus a Budget & Economy 2026-27 set, covering banking, credit, risk, RBI policy and the economy, with explanations.",
+    "Free promotion exam practice for bankers: Scale I to VI mock tests plus Budget & Economy 2026-27 and 2026 banking updates sets, covering banking, credit, risk, RBI policy and the economy, with explanations.",
   openGraph: {
     title: "Bank Promotion Mock Tests 2026-27 — Why Today",
     description:

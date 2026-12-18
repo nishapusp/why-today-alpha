@@ -16,7 +16,7 @@ export default function PromotionQuizPromo() {
           Promotion season
         </span>
         <span className="block font-display text-[16px] text-[var(--text-primary)] leading-snug">
-          Bank promotion mock tests: Scale I to VI + Budget 2026-27
+          Bank promotion mock tests: 275 questions, Scale I–VI + 2026 updates
         </span>
       </span>
       <span

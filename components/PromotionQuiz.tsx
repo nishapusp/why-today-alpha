@@ -136,8 +136,9 @@ export default function PromotionQuiz() {
             Bank promotion mock tests
           </h1>
           <p className="relative text-[14px] text-white/75 mt-2">
-            Scale I to VI, plus a Budget &amp; Economy 2026-27 set. Banking, credit, risk, RBI policy
-            and the economy, with an explanation for every answer. Free, no sign-up.
+            Scale I to VI, Budget &amp; Economy 2026-27, and six sets of 2026 banking updates:{" "}
+            {QUIZ_LEVELS.reduce((n, l) => n + l.qs.length, 0)} questions with an explanation for every
+            answer. Free, no sign-up.
           </p>
         </div>
 
@@ -160,9 +161,19 @@ export default function PromotionQuiz() {
           ))}
         </div>
 
-        <h2 className="font-display text-lg text-[var(--text-primary)] mt-6 mb-3">Choose your level</h2>
-        <div className="space-y-2.5">
-          {QUIZ_LEVELS.map((l) => (
+        {(
+          [
+            ["promotion", "Promotion levels", "Concepts and rules by scale, plus Budget & Economy 2026-27"],
+            ["updates", "Banking updates 2026", "Current affairs in sets of 25: RBI circulars, schemes, payments, insurance"],
+          ] as const
+        ).map(([group, title, blurb]) => {
+          const levels = QUIZ_LEVELS.filter((l) => l.group === group);
+          return (
+            <section key={group}>
+              <h2 className="font-display text-lg text-[var(--text-primary)] mt-6">{title}</h2>
+              <p className="text-[12px] text-[var(--text-secondary)] mb-3">{blurb}</p>
+              <div className="space-y-2.5">
+          {levels.map((l) => (
             <button
               key={l.id}
               onClick={() => start(l)}
@@ -188,7 +199,10 @@ export default function PromotionQuiz() {
               </span>
             </button>
           ))}
-        </div>
+              </div>
+            </section>
+          );
+        })}
 
         <p className="text-[12px] text-[var(--text-secondary)] mt-8">
           Practice questions compiled by Why Today from RBI publications, Union Budget 2026-27
@@ -349,7 +363,7 @@ export default function PromotionQuiz() {
         : `${pct}%. Go through the review below and retry. Each attempt shuffles the questions.`;
   const shareUrl =
     typeof window !== "undefined" ? `${window.location.origin}/promotion-quiz` : "https://whytoday.in/promotion-quiz";
-  const shareText = `I scored ${sc}/${n} on the ${level.name} bank promotion mock test on Why Today 🏦\n\nFree practice for Scale I to VI + Budget 2026-27, with explanations.\nTry it: ${shareUrl}`;
+  const shareText = `I scored ${sc}/${n} on the ${level.name} bank promotion mock test on Why Today 🏦\n\nFree practice for Scale I to VI, Budget 2026-27 and 2026 banking updates, with explanations.\nTry it: ${shareUrl}`;
 
   return (
     <main className="max-w-2xl mx-auto px-4 py-6 pb-16">

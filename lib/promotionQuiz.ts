@@ -1,11 +1,13 @@
 // Bank promotion exam practice questions (Scale I-VI + Budget & Economy).
 // Compiled 18 Dec 2026 from RBI publications, Union Budget 2026-27 documents,
 // 16th Finance Commission report and MoSPI data. Current-affairs items
+// Banking Updates sets (Jan–Dec 2026) were rewritten from a list of
+// monthly update topics and fact-checked where sources conflicted.
 // (tag "Current Affairs" / "Budget 2026-27") need refreshing after each MPC
 // meeting and Budget; next MPC: 3-5 Feb 2027, next Budget: 1 Feb 2027.
 
 export type QuizQuestion = { t: string; q: string; o: string[]; a: number; e: string };
-export type QuizLevel = { id: string; name: string; sub: string; qs: QuizQuestion[] };
+export type QuizLevel = { id: string; group: "promotion" | "updates"; name: string; sub: string; qs: QuizQuestion[] };
 
 export const QUIZ_UPDATED = "18 Dec 2026";
 
@@ -209,15 +211,15 @@ export const QUIZ_LEVELS: QuizLevel[] = [
       },
       {
         "t": "MSME",
-        "q": "Banks must not take collateral for loans to Micro and Small Enterprises up to:",
+        "q": "From 1 April 2026, banks must not take collateral for loans to Micro and Small Enterprises up to:",
         "o": [
-          "₹2 lakh",
           "₹5 lakh",
           "₹10 lakh",
-          "₹25 lakh"
+          "₹20 lakh",
+          "₹50 lakh"
         ],
         "a": 2,
-        "e": "RBI mandates collateral-free loans to MSE units up to ₹10 lakh."
+        "e": "RBI doubled the mandatory collateral-free limit from ₹10 lakh to ₹20 lakh for loans sanctioned or renewed from 1 April 2026. Banks may go up to ₹25 lakh for units with a good track record."
       },
       {
         "t": "Current Affairs",
@@ -255,7 +257,8 @@ export const QUIZ_LEVELS: QuizLevel[] = [
         "a": 1,
         "e": "The National Payments Corporation of India (NPCI) launched UPI in 2016."
       }
-    ]
+    ],
+    "group": "promotion"
   },
   {
     "id": "s23",
@@ -502,7 +505,8 @@ export const QUIZ_LEVELS: QuizLevel[] = [
         "a": 2,
         "e": "MSF = repo + 25 bps = 6.25%. The SDF is 5.75%."
       }
-    ]
+    ],
+    "group": "promotion"
   },
   {
     "id": "s34",
@@ -749,7 +753,8 @@ export const QUIZ_LEVELS: QuizLevel[] = [
         "a": 2,
         "e": "FY27 capex BE is ₹12.2 lakh crore, about 11.5% above FY26 RE of ₹10.9 lakh crore."
       }
-    ]
+    ],
+    "group": "promotion"
   },
   {
     "id": "s45",
@@ -996,7 +1001,8 @@ export const QUIZ_LEVELS: QuizLevel[] = [
         "a": 2,
         "e": "5.5% CET1 + 2.5% CCB = 8%. D-SIBs need an additional CET1 surcharge on top."
       }
-    ]
+    ],
+    "group": "promotion"
   },
   {
     "id": "s56",
@@ -1303,7 +1309,8 @@ export const QUIZ_LEVELS: QuizLevel[] = [
         "a": 2,
         "e": "States do nearly two-thirds of general government capex. That is why the Budget’s capex loans to states and Finance Commission grants matter for growth."
       }
-    ]
+    ],
+    "group": "promotion"
   },
   {
     "id": "budget",
@@ -1549,6 +1556,1855 @@ export const QUIZ_LEVELS: QuizLevel[] = [
         ],
         "a": 1,
         "e": "It shows the deficit excluding the cost of past borrowing. It is a key indicator of whether debt can be brought down."
+      }
+    ],
+    "group": "promotion"
+  },
+  {
+    "id": "upd1",
+    "group": "updates",
+    "name": "Banking Updates · Set 1",
+    "sub": "Jan–Feb 2026 · RBI circulars, schemes, payments, insurance",
+    "qs": [
+      {
+        "t": "Current Accounts",
+        "q": "Under RBI’s revised current-account rules effective 1 April 2026, a bank can open a current or OD account without restriction if the borrower’s total banking-system exposure (fund and non-fund based) is below:",
+        "o": [
+          "₹5 crore",
+          "₹10 crore",
+          "₹15 crore",
+          "₹20 crore"
+        ],
+        "a": 1,
+        "e": "The threshold is ₹10 crore of aggregate exposure across all banks, counting both fund-based and non-fund-based limits."
+      },
+      {
+        "t": "Current Accounts",
+        "q": "If a bank finds it is no longer eligible to keep a customer’s current/OD account, it must convert it to a collection account or close it within:",
+        "o": [
+          "2 months",
+          "3 months",
+          "4 months",
+          "6 months"
+        ],
+        "a": 1,
+        "e": "Three months from noticing the ineligibility. The customer must be told within one month."
+      },
+      {
+        "t": "FEMA",
+        "q": "Under the amended FEMA rules, travellers (other than those from Pakistan and Bangladesh) carrying Indian currency notes below ₹100 denomination face a limit of:",
+        "o": [
+          "₹5,000",
+          "₹15,000",
+          "₹25,000",
+          "No limit"
+        ],
+        "a": 3,
+        "e": "There is no cap for notes below ₹100 for this category of traveller."
+      },
+      {
+        "t": "Credit Information",
+        "q": "From 1 July 2026, lenders must report credit information to Credit Information Companies:",
+        "o": [
+          "Monthly",
+          "Fortnightly (1st and 16th)",
+          "Weekly, as on the 9th, 16th, 23rd and last day of the month",
+          "Every two months"
+        ],
+        "a": 2,
+        "e": "Reporting moved to four fixed dates a month: the 9th, 16th, 23rd and month-end."
+      },
+      {
+        "t": "D-SIBs",
+        "q": "Which bank is NOT on RBI’s 2025 list of Domestic Systemically Important Banks?",
+        "o": [
+          "SBI",
+          "Bank of India",
+          "HDFC Bank",
+          "ICICI Bank"
+        ],
+        "a": 1,
+        "e": "The three D-SIBs are SBI, HDFC Bank and ICICI Bank."
+      },
+      {
+        "t": "Insurance",
+        "q": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025 cut the Net Owned Fund requirement for foreign reinsurance branches from ₹5,000 crore to:",
+        "o": [
+          "₹4,000 crore",
+          "₹2,500 crore",
+          "₹1,000 crore",
+          "₹3,000 crore"
+        ],
+        "a": 2,
+        "e": "The NOF requirement fell to ₹1,000 crore."
+      },
+      {
+        "t": "Government Schemes",
+        "q": "The UPI-linked RuPay credit card for PM-SVANidhi borrowers who repaid the second tranche has a maximum limit of:",
+        "o": [
+          "₹10,000",
+          "₹15,000",
+          "₹20,000",
+          "₹30,000"
+        ],
+        "a": 3,
+        "e": "Up to ₹30,000, usually starting at ₹10,000 and raised with good usage. Loan tranches are ₹15,000, ₹25,000 and ₹50,000."
+      },
+      {
+        "t": "UPI",
+        "q": "Which BHIM feature lets a user authorise trusted contacts to pay from their account within a set monthly limit?",
+        "o": [
+          "BHIM Vistar",
+          "UPI Circle",
+          "UPI Delegate",
+          "UPI ACT"
+        ],
+        "a": 1,
+        "e": "UPI Circle allows partial or full delegation of payments to trusted secondary users."
+      },
+      {
+        "t": "UPI",
+        "q": "Under UPI Circle full delegation, the monthly spending limit the primary user can set is up to:",
+        "o": [
+          "₹5,000",
+          "₹10,000",
+          "₹15,000",
+          "₹20,000"
+        ],
+        "a": 2,
+        "e": "Up to ₹15,000 a month under full delegation."
+      },
+      {
+        "t": "Data Protection",
+        "q": "Under the DPDP Act, 2023, the maximum penalty for a Data Fiduciary failing to take reasonable security safeguards against a data breach is:",
+        "o": [
+          "₹50 crore",
+          "₹150 crore",
+          "₹200 crore",
+          "₹250 crore"
+        ],
+        "a": 3,
+        "e": "Up to ₹250 crore per contravention. The Data Protection Board decides the actual amount."
+      },
+      {
+        "t": "Data Protection",
+        "q": "Under the DPDP Act, 2023, failing to notify the Board or affected persons about a personal data breach can attract a penalty of up to:",
+        "o": [
+          "₹10,000",
+          "₹150 crore",
+          "₹200 crore",
+          "₹250 crore"
+        ],
+        "a": 2,
+        "e": "Up to ₹200 crore, separate from the ₹250 crore safeguards penalty."
+      },
+      {
+        "t": "Taxation",
+        "q": "Section 44C caps the deduction for head-office expenses of a foreign company’s Indian business at what share of adjusted total income?",
+        "o": [
+          "5%",
+          "10%",
+          "15%",
+          "20%"
+        ],
+        "a": 0,
+        "e": "5%. The provision continues as Section 60 of the Income-tax Act, 2025."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "In RBI’s Ombudsman Scheme annual report for FY 2024-25, which category of banks drew the most complaints?",
+        "o": [
+          "Public sector banks",
+          "Private sector banks",
+          "Payments banks",
+          "Small finance banks"
+        ],
+        "a": 1,
+        "e": "Private banks had about 37.5% of complaints against about 34.8% for public sector banks. Loans and credit cards were the top grievances."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "The Reserve Bank–Integrated Ombudsman Scheme (RB-IOS), 2026 takes effect from:",
+        "o": [
+          "1 July 2026",
+          "1 January 2026",
+          "1 June 2026",
+          "1 September 2026"
+        ],
+        "a": 0,
+        "e": "RB-IOS 2026 came into force on 1 July 2026."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "Under RB-IOS 2026, an RBI Ombudsman or Deputy Ombudsman is appointed for a term of up to:",
+        "o": [
+          "2 years",
+          "5 years",
+          "4 years",
+          "3 years"
+        ],
+        "a": 3,
+        "e": "Appointments are for three years at a time."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "The Appellate Authority under RB-IOS 2026 is:",
+        "o": [
+          "Deputy Governor in charge of CEPD",
+          "Executive Director in charge of the Consumer Education and Protection Department (CEPD)",
+          "Deputy Governor in charge of Banking Regulation",
+          "Executive Director in charge of Banking Regulation"
+        ],
+        "a": 1,
+        "e": "Appeals go to the Executive Director in charge of CEPD."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "Under RB-IOS 2026, the maximum compensation an Ombudsman can award (loss + time, expense and harassment) is:",
+        "o": [
+          "₹10 lakh + ₹1 lakh",
+          "₹20 lakh + ₹1 lakh",
+          "₹30 lakh + ₹2 lakh",
+          "₹30 lakh + ₹3 lakh"
+        ],
+        "a": 3,
+        "e": "Up to ₹30 lakh for loss, plus up to ₹3 lakh for the complainant’s time, expenses and mental anguish."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "If a bank does not reply within 30 days or the reply is unsatisfactory, the customer can approach the Ombudsman within:",
+        "o": [
+          "1 year",
+          "1 year and 1 month",
+          "60 days",
+          "90 days"
+        ],
+        "a": 3,
+        "e": "90 days from the later of the 30-day expiry or the bank’s last reply."
+      },
+      {
+        "t": "Supervision",
+        "q": "The Supervisory Data Quality Index (sDQI) of scheduled commercial banks for the quarter ended September 2025 was:",
+        "o": [
+          "89.9",
+          "89.2",
+          "90.7",
+          "91.2"
+        ],
+        "a": 2,
+        "e": "90.7, up from 89.9 in June 2025. It later reached 93.3 in June 2026."
+      },
+      {
+        "t": "Forex",
+        "q": "Which body was recognised by RBI as a Self-Regulatory Organisation for Authorised Dealers?",
+        "o": [
+          "FIMMDA",
+          "IBA",
+          "FEDAI",
+          "FBIL"
+        ],
+        "a": 2,
+        "e": "FEDAI (Foreign Exchange Dealers’ Association of India)."
+      },
+      {
+        "t": "Capital Adequacy",
+        "q": "RBI added ratings of which agency for risk-weighting claims on non-resident corporates?",
+        "o": [
+          "India Ratings",
+          "CRISIL International Ratings",
+          "CareEdge Global IFSC Ltd",
+          "Brickwork Ratings"
+        ],
+        "a": 2,
+        "e": "CareEdge Global IFSC Limited."
+      },
+      {
+        "t": "Rural Employment",
+        "q": "The VB-G RAM G Act, 2025 guarantees each rural household at least how many days of wage employment a year?",
+        "o": [
+          "100",
+          "150",
+          "200",
+          "125"
+        ],
+        "a": 3,
+        "e": "125 days, up from the 100-day benchmark under MGNREGA."
+      },
+      {
+        "t": "Agri Credit",
+        "q": "Under the Modified Interest Subvention Scheme for FY 2025-26, KCC short-term loans up to what amount get what subvention and prompt-repayment incentive?",
+        "o": [
+          "₹3 lakh; 1.5%; 3%",
+          "₹5 lakh; 1.5%; 3%",
+          "₹3 lakh; 2%; 3%",
+          "₹5 lakh; 2%; 3%"
+        ],
+        "a": 0,
+        "e": "Up to ₹3 lakh (₹2 lakh for allied activities), 1.5% subvention and 3% prompt-repayment incentive."
+      },
+      {
+        "t": "Export Credit",
+        "q": "Under NIRYAT PROTSAHAN, MSME exporters get interest subvention on rupee export credit of:",
+        "o": [
+          "2.5%, capped at ₹50 lakh a year",
+          "2.5%, capped at ₹100 lakh a year",
+          "2.75%, capped at ₹50 lakh a year",
+          "2.75%, capped at ₹100 lakh a year"
+        ],
+        "a": 2,
+        "e": "2.75%, with a maximum benefit of ₹50 lakh per financial year."
+      },
+      {
+        "t": "FEMA",
+        "q": "After the FEMA amendment effective 1 October 2026, export proceeds of goods and services must be realised and repatriated within:",
+        "o": [
+          "6 months",
+          "9 months",
+          "15 months",
+          "18 months"
+        ],
+        "a": 1,
+        "e": "The period went from 9 to 15 months in Nov 2025 as trade relief, then back to 9 months from 1 Oct 2026. Rupee-invoiced exports get 12 months."
+      }
+    ]
+  },
+  {
+    "id": "upd2",
+    "group": "updates",
+    "name": "Banking Updates · Set 2",
+    "sub": "Feb–Apr 2026 · RBI circulars, schemes, payments, insurance",
+    "qs": [
+      {
+        "t": "Internal Ombudsman",
+        "q": "The maximum age for appointment as a bank’s Internal Ombudsman or Deputy Internal Ombudsman is:",
+        "o": [
+          "65 years",
+          "68 years",
+          "70 years",
+          "75 years"
+        ],
+        "a": 2,
+        "e": "70 years."
+      },
+      {
+        "t": "RBI",
+        "q": "RBI’s podcast series launched on 1 January 2026 to explain finance to the public is called:",
+        "o": [
+          "RBI Talks: Know Your Money",
+          "RBI Talks: Paisa to Policy",
+          "RBI Talks: Paisa to Wealth",
+          "RBI Talks: Paisa Bolta Hai"
+        ],
+        "a": 1,
+        "e": "\"RBI Talks: Paisa to Policy\". The first episode was on KYC."
+      },
+      {
+        "t": "DFIs",
+        "q": "The Union Cabinet approved ₹5,000 crore equity support for which development finance institution?",
+        "o": [
+          "EXIM Bank",
+          "NABARD",
+          "SIDBI",
+          "NaBFID"
+        ],
+        "a": 2,
+        "e": "SIDBI."
+      },
+      {
+        "t": "Pensions",
+        "q": "The Cabinet extended Atal Pension Yojana up to:",
+        "o": [
+          "2029-30",
+          "2030-31",
+          "2031-32",
+          "2032-33"
+        ],
+        "a": 1,
+        "e": "Up to 2030-31."
+      },
+      {
+        "t": "Acquisition Finance",
+        "q": "Under RBI’s acquisition-financing directions, the acquiring company must have a minimum net worth of:",
+        "o": [
+          "₹100 crore",
+          "₹250 crore",
+          "₹500 crore",
+          "₹1,000 crore"
+        ],
+        "a": 2,
+        "e": "₹500 crore."
+      },
+      {
+        "t": "Acquisition Finance",
+        "q": "An acquisition financed by a bank must be completed within how long of the acquisition agreement?",
+        "o": [
+          "12 months",
+          "18 months",
+          "24 months",
+          "36 months"
+        ],
+        "a": 0,
+        "e": "12 months."
+      },
+      {
+        "t": "Acquisition Finance",
+        "q": "Bank finance for an acquisition cannot exceed what share of the acquisition value as independently assessed by the bank?",
+        "o": [
+          "25%",
+          "40%",
+          "60%",
+          "75%"
+        ],
+        "a": 3,
+        "e": "75%. The acquirer brings at least 25% as margin."
+      },
+      {
+        "t": "Acquisition Finance",
+        "q": "After the acquisition, the acquirer’s consolidated debt-to-equity must stay at or below:",
+        "o": [
+          "2.5:1",
+          "3:1",
+          "2:1",
+          "4:1"
+        ],
+        "a": 1,
+        "e": "3:1, on a continuous basis."
+      },
+      {
+        "t": "Acquisition Finance",
+        "q": "A listed acquirer may take bridge finance to meet its 25% margin for a maximum tenure of:",
+        "o": [
+          "6 months",
+          "9 months",
+          "18 months",
+          "12 months"
+        ],
+        "a": 3,
+        "e": "12 months."
+      },
+      {
+        "t": "Capital Market Lending",
+        "q": "The maximum loan a bank may give an individual to subscribe to an IPO is:",
+        "o": [
+          "₹1 crore",
+          "₹10 lakh",
+          "₹30 lakh",
+          "₹25 lakh"
+        ],
+        "a": 3,
+        "e": "₹25 lakh per individual."
+      },
+      {
+        "t": "Capital Market Lending",
+        "q": "Under the revised norms, the ceiling on a bank loan to an individual against shares is:",
+        "o": [
+          "₹20 lakh",
+          "₹25 lakh",
+          "₹50 lakh",
+          "₹1 crore"
+        ],
+        "a": 3,
+        "e": "₹1 crore."
+      },
+      {
+        "t": "MSME",
+        "q": "From 1 April 2026, banks must not take collateral for loans to Micro and Small Enterprises up to:",
+        "o": [
+          "₹10 lakh",
+          "₹15 lakh",
+          "₹20 lakh",
+          "₹30 lakh"
+        ],
+        "a": 2,
+        "e": "Doubled from ₹10 lakh to ₹20 lakh, the first change since 2010. Banks may go up to ₹25 lakh for units with a good track record."
+      },
+      {
+        "t": "Customs",
+        "q": "Under the revised baggage rules, duty-free jewellery for a resident returning from abroad is:",
+        "o": [
+          "20 g (female) / 10 g (others)",
+          "25 g / 15 g",
+          "40 g (female) / 20 g (others)",
+          "50 g / 25 g"
+        ],
+        "a": 2,
+        "e": "40 grams for a female passenger and 20 grams for others."
+      },
+      {
+        "t": "Priority Sector",
+        "q": "Bank loans to which entity for on-lending to cooperative societies now qualify as priority sector?",
+        "o": [
+          "NBFCs",
+          "Housing finance companies",
+          "National Dairy Development Board",
+          "National Cooperative Development Corporation (NCDC)"
+        ],
+        "a": 3,
+        "e": "Loans to NCDC for on-lending to cooperatives count under the respective PSL categories."
+      },
+      {
+        "t": "Derivatives",
+        "q": "From 1 January 2027, the Unique Transaction Identifier for OTC derivatives can be up to how many characters?",
+        "o": [
+          "12",
+          "20",
+          "36",
+          "52"
+        ],
+        "a": 3,
+        "e": "Up to 52 characters, starting with the LEI of the generating entity, per CPMI-IOSCO guidance."
+      },
+      {
+        "t": "ECB",
+        "q": "Trade credit with a tenor beyond how many years is treated as an External Commercial Borrowing?",
+        "o": [
+          "2 years",
+          "3 years",
+          "5 years",
+          "7 years"
+        ],
+        "a": 1,
+        "e": "Beyond 3 years."
+      },
+      {
+        "t": "ECB",
+        "q": "Under the revised ECB framework, an Indian company can borrow up to:",
+        "o": [
+          "USD 1 bn or 200% of net worth",
+          "USD 2 bn or 200% of net worth",
+          "USD 1 bn or 300% of net worth",
+          "USD 2 bn or 100% of net worth"
+        ],
+        "a": 2,
+        "e": "USD 1 billion or 300% of net worth."
+      },
+      {
+        "t": "Deposit Insurance",
+        "q": "The proposed formula for risk-based deposit insurance premium is:",
+        "o": [
+          "Card rate × (1 − risk-model incentive) × (1 − vintage incentive)",
+          "Card rate × (1 + risk-model incentive) × (1 − vintage incentive)",
+          "Card rate × (1 − risk-model incentive) × (1 + vintage incentive)",
+          "Card rate × (1 + risk-model incentive) ÷ (1 − vintage incentive)"
+        ],
+        "a": 0,
+        "e": "Both incentives reduce the card rate, rewarding safer and older banks."
+      },
+      {
+        "t": "Digital Payments",
+        "q": "RBI’s Digital Payments Index for September 2025 (base March 2018 = 100) was:",
+        "o": [
+          "493.22",
+          "498.12",
+          "505.12",
+          "516.76"
+        ],
+        "a": 3,
+        "e": "516.76. It reached 536.85 by March 2026."
+      },
+      {
+        "t": "AI in Payments",
+        "q": "The domain-specific AI model built by NPCI for payments and integrated with UPI HelpAssistant is:",
+        "o": [
+          "QUICK",
+          "AI-HELP",
+          "AI-NPCI",
+          "FiMI (Finance Model for India)"
+        ],
+        "a": 3,
+        "e": "FiMI, the Finance Model for India."
+      },
+      {
+        "t": "Income-tax Act 2025",
+        "q": "Under the Income-tax Act, 2025, \"previous year\" and \"assessment year\" are replaced by:",
+        "o": [
+          "Financial Year",
+          "Tax Calculation Year",
+          "Tax Year",
+          "Income Year"
+        ],
+        "a": 2,
+        "e": "A single \"tax year\", the 12 months starting 1 April."
+      },
+      {
+        "t": "Income-tax Act 2025",
+        "q": "Under the Income-tax Act, 2025, TDS provisions are consolidated in which sections?",
+        "o": [
+          "354 & 365",
+          "194 & 197",
+          "392 & 393",
+          "415 & 416"
+        ],
+        "a": 2,
+        "e": "Sections 392 and 393."
+      },
+      {
+        "t": "Income-tax Act 2025",
+        "q": "Forms 15G and 15H are replaced under Section 393(6) by:",
+        "o": [
+          "Form 221",
+          "Forms 221 & 222",
+          "Form 121",
+          "Forms 121 & 122"
+        ],
+        "a": 2,
+        "e": "A single Form 121."
+      },
+      {
+        "t": "Income-tax Act 2025",
+        "q": "Forms 15CA and 15CB for foreign remittances are replaced by:",
+        "o": [
+          "Forms 221 & 222",
+          "Forms 12 & 13",
+          "Forms 16AB & 16CD",
+          "Forms 145 & 146"
+        ],
+        "a": 3,
+        "e": "Forms 145 and 146."
+      },
+      {
+        "t": "Income-tax Act 2025",
+        "q": "Form 16 (salary TDS) and Form 16A (non-salary TDS) are replaced respectively by:",
+        "o": [
+          "Forms 150, 151",
+          "Forms 135, 136",
+          "Forms 145, 146",
+          "Forms 130, 131"
+        ],
+        "a": 3,
+        "e": "Form 130 and Form 131."
+      }
+    ]
+  },
+  {
+    "id": "upd3",
+    "group": "updates",
+    "name": "Banking Updates · Set 3",
+    "sub": "Apr–May 2026 · RBI circulars, schemes, payments, insurance",
+    "qs": [
+      {
+        "t": "Dividends",
+        "q": "Under RBI’s latest norms, a bank’s total dividend cannot exceed what share of profit after tax?",
+        "o": [
+          "50%",
+          "60%",
+          "65%",
+          "75%"
+        ],
+        "a": 3,
+        "e": "75% of PAT, within RBI’s prescribed limits."
+      },
+      {
+        "t": "Company Law",
+        "q": "The revised thresholds for a \"Small Company\" (paid-up capital and turnover) are up to:",
+        "o": [
+          "₹4 cr & ₹40 cr",
+          "₹5 cr & ₹50 cr",
+          "₹7.5 cr & ₹75 cr",
+          "₹10 cr & ₹100 cr"
+        ],
+        "a": 3,
+        "e": "Paid-up capital up to ₹10 crore and turnover up to ₹100 crore."
+      },
+      {
+        "t": "Credit Guarantee",
+        "q": "Guarantee cover under the Credit Guarantee Scheme for Microfinance Institutions 2.0 (CGSMFI 2.0) is provided by:",
+        "o": [
+          "CGTMSE",
+          "NCGTC",
+          "IFCI",
+          "NABARD"
+        ],
+        "a": 1,
+        "e": "NCGTC. The scheme targets ₹20,000 crore of lending to about 36 lakh borrowers."
+      },
+      {
+        "t": "MSME",
+        "q": "Under the modified Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME), the maximum guaranteed loan for exporters is:",
+        "o": [
+          "₹10 crore",
+          "₹20 crore",
+          "₹25 crore",
+          "₹50 crore"
+        ],
+        "a": 1,
+        "e": "₹20 crore."
+      },
+      {
+        "t": "Government Finance",
+        "q": "RBI’s Ways and Means Advances limit for the Centre for H1 of FY 2026-27 is:",
+        "o": [
+          "₹1,00,000 crore",
+          "₹1,50,000 crore",
+          "₹2,00,000 crore",
+          "₹2,50,000 crore"
+        ],
+        "a": 3,
+        "e": "₹2.5 lakh crore. WMA covers temporary mismatches in government receipts and payments."
+      },
+      {
+        "t": "MSME",
+        "q": "The maximum limit on the new micro credit card for micro enterprises with CGTMSE cover is:",
+        "o": [
+          "₹1 lakh",
+          "₹2.5 lakh",
+          "₹4 lakh",
+          "₹5 lakh"
+        ],
+        "a": 3,
+        "e": "₹5 lakh."
+      },
+      {
+        "t": "Forex",
+        "q": "Authorised Dealers’ end-of-day Net Open Position in INR in the onshore deliverable market must not exceed:",
+        "o": [
+          "US$ 100 million",
+          "US$ 50 million",
+          "US$ 25 million",
+          "US$ 10 million"
+        ],
+        "a": 0,
+        "e": "US$ 100 million."
+      },
+      {
+        "t": "Export Support",
+        "q": "The nodal agency for the ₹497 crore RELIEF scheme for exporters hit by the West Asia crisis is:",
+        "o": [
+          "RBI",
+          "EXIM Bank",
+          "ECGC Ltd",
+          "SIDBI"
+        ],
+        "a": 2,
+        "e": "ECGC Ltd."
+      },
+      {
+        "t": "LEI",
+        "q": "For non-derivative forex transactions, an LEI is needed for transactions of at least:",
+        "o": [
+          "USD 1 million",
+          "USD 2 million",
+          "USD 5 million",
+          "USD 10 million"
+        ],
+        "a": 0,
+        "e": "USD 1 million or equivalent."
+      },
+      {
+        "t": "Payments",
+        "q": "The theme of RBI’s Payments Vision 2028 is:",
+        "o": [
+          "Shaping India’s Payment Frontier",
+          "Shaping India’s Future",
+          "Secure Payment Framework",
+          "India Grows Digitally"
+        ],
+        "a": 0,
+        "e": "\"Shaping India’s Payment Frontier\"."
+      },
+      {
+        "t": "RBI Strategy",
+        "q": "RBI’s medium-term strategy framework for 2026-29 is called:",
+        "o": [
+          "Utkarsh 2.0",
+          "Utkarsh 3.0",
+          "Vision 4.0",
+          "Daksh 3.0"
+        ],
+        "a": 1,
+        "e": "Utkarsh 3.0. Daksh is RBI’s supervisory monitoring system."
+      },
+      {
+        "t": "Cooperatives",
+        "q": "The cooperative-led ride-hailing platform launched by the Ministry of Cooperation is:",
+        "o": [
+          "Sahakar Taxi",
+          "India Taxi",
+          "Bharat Taxi",
+          "Sarathi Taxi"
+        ],
+        "a": 2,
+        "e": "Bharat Taxi."
+      },
+      {
+        "t": "Fiscal",
+        "q": "Which state topped NITI Aayog’s Fiscal Health Index 2026 (for FY 2023-24)?",
+        "o": [
+          "Kerala",
+          "Goa",
+          "Odisha",
+          "Gujarat"
+        ],
+        "a": 2,
+        "e": "Odisha."
+      },
+      {
+        "t": "Housing Finance",
+        "q": "The NHB portal that helps defence and government personnel get home loans from their posting location is:",
+        "o": [
+          "Gruh Vikas",
+          "Gruh Samruddhi",
+          "Gruh Sugam",
+          "Gruh Samarth"
+        ],
+        "a": 2,
+        "e": "Gruh Sugam."
+      },
+      {
+        "t": "Bilateral",
+        "q": "India renewed its USD 75 billion Bilateral Swap Arrangement with:",
+        "o": [
+          "Australia",
+          "UK",
+          "France",
+          "Japan"
+        ],
+        "a": 3,
+        "e": "Japan."
+      },
+      {
+        "t": "E-mandates",
+        "q": "Under RBI’s 2026 e-mandate framework, the pre-debit notification must reach the customer at least:",
+        "o": [
+          "2 working days before",
+          "3 working days before",
+          "5 working days before",
+          "24 hours before"
+        ],
+        "a": 3,
+        "e": "At least 24 hours before the debit."
+      },
+      {
+        "t": "E-mandates",
+        "q": "Recurring e-mandates for insurance premiums, mutual funds and credit card bills can run without additional factor authentication up to:",
+        "o": [
+          "₹5,000",
+          "₹15,000",
+          "₹1 lakh",
+          "₹5 lakh"
+        ],
+        "a": 2,
+        "e": "₹1 lakh per transaction for these categories. The general limit is ₹15,000."
+      },
+      {
+        "t": "Cross-border Payments",
+        "q": "For faster inward cross-border payments, RBI advised that Nostro account credits be reconciled at intervals not exceeding:",
+        "o": [
+          "2 hours",
+          "4 hours",
+          "24 hours",
+          "1 hour"
+        ],
+        "a": 3,
+        "e": "One hour."
+      },
+      {
+        "t": "G-Secs",
+        "q": "The coupon on GOI Floating Rate Bond 2028 for 4 April to 3 October 2026 was:",
+        "o": [
+          "6.00%",
+          "6.15%",
+          "6.17%",
+          "6.25%"
+        ],
+        "a": 2,
+        "e": "6.17%, reset every half-year."
+      },
+      {
+        "t": "FPI",
+        "q": "FPI limits for FY 2026-27 under the general route in G-Secs, SDLs and corporate bonds are:",
+        "o": [
+          "6%, 2% and 15%",
+          "5%, 1% and 12%",
+          "5%, 2% and 20%",
+          "6%, 5% and 20%"
+        ],
+        "a": 0,
+        "e": "6% of G-Secs, 2% of SDLs and 15% of corporate bonds outstanding."
+      },
+      {
+        "t": "Insurance",
+        "q": "Which is NOT a Domestic Systemically Important Insurer (D-SII) for FY 2025-26?",
+        "o": [
+          "LIC",
+          "New India Assurance",
+          "GIC Re",
+          "Oriental Insurance"
+        ],
+        "a": 3,
+        "e": "The D-SIIs are LIC, GIC Re and New India Assurance."
+      },
+      {
+        "t": "Insurance",
+        "q": "IRDAI mandated Ind AS for all insurers from:",
+        "o": [
+          "1 April 2027",
+          "1 April 2028",
+          "1 April 2029",
+          "1 April 2026"
+        ],
+        "a": 3,
+        "e": "1 April 2026."
+      },
+      {
+        "t": "Export Credit",
+        "q": "As trade relief, RBI allowed pre- and post-shipment export credit disbursed till 30 June 2026 to run for up to:",
+        "o": [
+          "180 days",
+          "270 days",
+          "360 days",
+          "450 days"
+        ],
+        "a": 3,
+        "e": "450 days, up from one year."
+      },
+      {
+        "t": "Insurance",
+        "q": "The National Reinsurer of India is:",
+        "o": [
+          "LIC",
+          "New India Assurance",
+          "GIC Re",
+          "Oriental Insurance"
+        ],
+        "a": 2,
+        "e": "GIC Re."
+      },
+      {
+        "t": "Customer Service",
+        "q": "Banks may waive or relax fees for customers in calamity-declared areas for up to:",
+        "o": [
+          "4 years",
+          "3 years",
+          "2 years",
+          "1 year"
+        ],
+        "a": 3,
+        "e": "Up to one year."
+      }
+    ]
+  },
+  {
+    "id": "upd4",
+    "group": "updates",
+    "name": "Banking Updates · Set 4",
+    "sub": "May–Jun 2026 · RBI circulars, schemes, payments, insurance",
+    "qs": [
+      {
+        "t": "AI in Banking",
+        "q": "Which bank launched SAMVAD, an AI-driven platform in 22 Indian languages?",
+        "o": [
+          "SBI",
+          "Axis Bank",
+          "PNB",
+          "Bank of Baroda"
+        ],
+        "a": 3,
+        "e": "Bank of Baroda."
+      },
+      {
+        "t": "Payment Systems",
+        "q": "The first private fintech to get direct membership of RBI’s Centralised Payment Systems is:",
+        "o": [
+          "Razorpay",
+          "CRED",
+          "Pay Point India Network",
+          "PhonePe"
+        ],
+        "a": 2,
+        "e": "Pay Point India Network."
+      },
+      {
+        "t": "Insurance",
+        "q": "The sovereign guarantee approved for the Bharat Maritime Insurance Pool is:",
+        "o": [
+          "₹10,000 crore",
+          "₹12,980 crore",
+          "₹15,980 crore",
+          "₹7,500 crore"
+        ],
+        "a": 1,
+        "e": "₹12,980 crore (about USD 1.4 billion)."
+      },
+      {
+        "t": "Digital Economy",
+        "q": "NITI Aayog’s DPI@2047 projects India’s Digital Public Infrastructure contribution to GDP rising from about 1% to what by 2030?",
+        "o": [
+          "2%",
+          "3%",
+          "4%",
+          "5%"
+        ],
+        "a": 2,
+        "e": "About 4% of GDP by 2030."
+      },
+      {
+        "t": "PSUs",
+        "q": "The government announced the merger of Power Finance Corporation with:",
+        "o": [
+          "NaBFID",
+          "NARCL",
+          "REC Ltd",
+          "IFCI"
+        ],
+        "a": 2,
+        "e": "REC Ltd, which is already a PFC subsidiary."
+      },
+      {
+        "t": "Cooperative Banks",
+        "q": "RBI’s capacity-building programme for Urban Cooperative Banks is:",
+        "o": [
+          "Mission Unnati",
+          "Mission Growth",
+          "Mission SAKSHAM",
+          "Mission Prerana"
+        ],
+        "a": 2,
+        "e": "Mission SAKSHAM."
+      },
+      {
+        "t": "UPI",
+        "q": "NPCI increased the limit for on-device biometric authentication in UPI (introduced at ₹5,000) to:",
+        "o": [
+          "₹10,000",
+          "₹15,000",
+          "₹20,000",
+          "₹25,000"
+        ],
+        "a": 0,
+        "e": "₹10,000. Biometric approval was launched on BHIM at ₹5,000."
+      },
+      {
+        "t": "Capital Markets",
+        "q": "SEBI recognised which agency under the Past Risk and Return Verification Agency (PaRRVA) initiative?",
+        "o": [
+          "CRISIL",
+          "ICRA",
+          "CARE Ratings",
+          "India Ratings"
+        ],
+        "a": 2,
+        "e": "CARE Ratings."
+      },
+      {
+        "t": "AML",
+        "q": "Which agency analyses and disseminates information on suspicious financial transactions?",
+        "o": [
+          "Enforcement Directorate",
+          "FIU-IND",
+          "CERT-In",
+          "I4C"
+        ],
+        "a": 1,
+        "e": "FIU-IND, under the Department of Revenue."
+      },
+      {
+        "t": "ECLGS 5.0",
+        "q": "Guarantee cover under ECLGS 5.0 is provided by:",
+        "o": [
+          "CGTMSE",
+          "SIDBI",
+          "IFCI",
+          "NCGTC"
+        ],
+        "a": 3,
+        "e": "NCGTC."
+      },
+      {
+        "t": "ECLGS 5.0",
+        "q": "Total credit proposed to flow through lenders under ECLGS 5.0 is:",
+        "o": [
+          "₹5,00,000 crore",
+          "₹4,50,000 crore",
+          "₹3,00,000 crore",
+          "₹2,55,000 crore"
+        ],
+        "a": 3,
+        "e": "₹2.55 lakh crore."
+      },
+      {
+        "t": "ECLGS 5.0",
+        "q": "Under ECLGS 5.0, the maximum facility for MSME/non-MSME borrowers and for airlines is respectively:",
+        "o": [
+          "₹50 cr, ₹1,000 cr",
+          "₹100 cr, ₹1,000 cr",
+          "₹50 cr, ₹500 cr",
+          "₹100 cr, ₹1,500 cr"
+        ],
+        "a": 3,
+        "e": "₹100 crore for MSME/non-MSME, ₹1,500 crore for airlines."
+      },
+      {
+        "t": "ECLGS 5.0",
+        "q": "Maximum tenure of ECLGS 5.0 credit for MSMEs/non-MSMEs (excluding airlines) is:",
+        "o": [
+          "7 years",
+          "10 years",
+          "5 years",
+          "8 years"
+        ],
+        "a": 2,
+        "e": "5 years."
+      },
+      {
+        "t": "Forex",
+        "q": "Minimum net worth for AD Category II and AD Category III is respectively:",
+        "o": [
+          "₹100 cr & ₹50 cr",
+          "₹50 cr & ₹10 cr",
+          "₹10 cr & ₹2 cr",
+          "₹5 cr & ₹2 cr"
+        ],
+        "a": 2,
+        "e": "₹10 crore and ₹2 crore."
+      },
+      {
+        "t": "Forex",
+        "q": "AD Category I/II dealers may appoint agents for limited forex business, called:",
+        "o": [
+          "Full-Fledged Money Changers",
+          "Restricted Money Changers",
+          "Free Forex Dealers",
+          "Forex Correspondents"
+        ],
+        "a": 3,
+        "e": "Forex Correspondents."
+      },
+      {
+        "t": "Bank Accounts",
+        "q": "RBI recently discontinued the requirement for commercial banks to maintain which reserve?",
+        "o": [
+          "Capital Reserve",
+          "Statutory Reserve",
+          "Investment Fluctuation Reserve",
+          "Revaluation Reserve"
+        ],
+        "a": 2,
+        "e": "The Investment Fluctuation Reserve."
+      },
+      {
+        "t": "Capital",
+        "q": "Banks can now include interim profits in CET1 capital on what basis?",
+        "o": [
+          "Quarterly",
+          "Half-yearly",
+          "Yearly",
+          "Monthly"
+        ],
+        "a": 0,
+        "e": "Quarterly."
+      },
+      {
+        "t": "Capital",
+        "q": "The main indicator RBI uses to decide the Countercyclical Capital Buffer is:",
+        "o": [
+          "GDP growth",
+          "Inflation",
+          "Credit-to-GDP gap",
+          "Credit-deposit ratio"
+        ],
+        "a": 2,
+        "e": "The credit-to-GDP gap."
+      },
+      {
+        "t": "UCB Governance",
+        "q": "A UCB director who has served 10 continuous years can be reappointed after a cooling-off of:",
+        "o": [
+          "3 years",
+          "5 years",
+          "7 years",
+          "Never"
+        ],
+        "a": 0,
+        "e": "3 years."
+      },
+      {
+        "t": "Payments",
+        "q": "Which payment system has the largest share of transaction value in India?",
+        "o": [
+          "NEFT",
+          "RTGS",
+          "IMPS",
+          "UPI"
+        ],
+        "a": 1,
+        "e": "RTGS leads by value. UPI leads by volume."
+      },
+      {
+        "t": "Credit Cards",
+        "q": "Which bank group has the largest share of outstanding credit cards?",
+        "o": [
+          "Public sector banks",
+          "Private sector banks",
+          "Foreign banks",
+          "Small finance banks"
+        ],
+        "a": 1,
+        "e": "Private sector banks."
+      },
+      {
+        "t": "Financial Sector",
+        "q": "The most profitable financial company in Q4 FY 2025-26 was:",
+        "o": [
+          "SBI",
+          "HDFC Bank",
+          "ICICI Bank",
+          "LIC"
+        ],
+        "a": 3,
+        "e": "LIC."
+      },
+      {
+        "t": "Insurance",
+        "q": "The total corpus of the Bharat Maritime Insurance Pool is:",
+        "o": [
+          "USD 1.5 billion",
+          "USD 1.8 billion",
+          "USD 2.0 billion",
+          "USD 2.5 billion"
+        ],
+        "a": 0,
+        "e": "About USD 1.5 billion, backed by a USD 1.4 billion (₹12,980 crore) sovereign guarantee."
+      },
+      {
+        "t": "Regulators",
+        "q": "The Financial Stability and Development Council (FSDC) is chaired by:",
+        "o": [
+          "RBI Governor",
+          "Prime Minister",
+          "Chief Economic Adviser",
+          "Finance Minister"
+        ],
+        "a": 3,
+        "e": "The Finance Minister."
+      },
+      {
+        "t": "RBI",
+        "q": "RBI’s recent surplus transfer to the Government was:",
+        "o": [
+          "₹1.09 lakh crore",
+          "₹2.05 lakh crore",
+          "₹2.86 lakh crore",
+          "₹2.25 lakh crore"
+        ],
+        "a": 2,
+        "e": "₹2.86 lakh crore."
+      }
+    ]
+  },
+  {
+    "id": "upd5",
+    "group": "updates",
+    "name": "Banking Updates · Set 5",
+    "sub": "Jun–Aug 2026 · RBI circulars, schemes, payments, insurance",
+    "qs": [
+      {
+        "t": "RRBs",
+        "q": "The implementation period of DFS’s Viability Plan 2.0 for Regional Rural Banks is:",
+        "o": [
+          "FY24–FY27",
+          "FY26–FY30",
+          "FY26–FY29",
+          "FY26–FY28"
+        ],
+        "a": 3,
+        "e": "FY 2026 to FY 2028."
+      },
+      {
+        "t": "Agriculture",
+        "q": "The Fair and Remunerative Price of sugarcane for 2026-27 (at 10.25% recovery) is:",
+        "o": [
+          "₹400/quintal",
+          "₹395/quintal",
+          "₹375/quintal",
+          "₹365/quintal"
+        ],
+        "a": 3,
+        "e": "₹365 per quintal."
+      },
+      {
+        "t": "Public Finance",
+        "q": "Government health expenditure rose from 1.15% of GDP in 2013-14 to what in 2022-23?",
+        "o": [
+          "1.52%",
+          "1.43%",
+          "1.35%",
+          "1.65%"
+        ],
+        "a": 1,
+        "e": "1.43% of GDP."
+      },
+      {
+        "t": "Customs",
+        "q": "From 13 May 2026, the effective import duty on gold and silver was raised from 6% to:",
+        "o": [
+          "8%",
+          "10%",
+          "15%",
+          "20%"
+        ],
+        "a": 2,
+        "e": "15%: 10% basic customs duty plus 5% AIDC, to curb imports and protect forex reserves."
+      },
+      {
+        "t": "KCC 2026",
+        "q": "Under the revised KCC scheme 2026, crop seasons are standardised at:",
+        "o": [
+          "12 / 24 months",
+          "12 / 18 months (short / long duration)",
+          "6 / 18 months",
+          "12 / 21 months"
+        ],
+        "a": 1,
+        "e": "12 months for short-duration and 18 months for long-duration crops."
+      },
+      {
+        "t": "KCC 2026",
+        "q": "The maximum validity of a KCC under the 2026 scheme is:",
+        "o": [
+          "4 years",
+          "5 years",
+          "6 years",
+          "7 years"
+        ],
+        "a": 2,
+        "e": "6 years."
+      },
+      {
+        "t": "KCC 2026",
+        "q": "A Flexi KCC for marginal farmers, assessed without reference to land value, ranges from:",
+        "o": [
+          "₹10,000–₹1,00,000",
+          "₹50,000–₹1,00,000",
+          "₹10,000–₹50,000",
+          "₹50,000–₹2,00,000"
+        ],
+        "a": 2,
+        "e": "₹10,000 to ₹50,000."
+      },
+      {
+        "t": "KCC 2026",
+        "q": "Collateral-free KCC limit, and the limit with a recovery tie-up, are:",
+        "o": [
+          "₹1.6 lakh, ₹3 lakh",
+          "₹1.6 lakh, ₹2 lakh",
+          "₹2 lakh, ₹3 lakh",
+          "₹2 lakh, ₹5 lakh"
+        ],
+        "a": 2,
+        "e": "₹2 lakh, rising to ₹3 lakh with a tie-up for recovery."
+      },
+      {
+        "t": "KCC 2026",
+        "q": "Banks report KCC loans sanctioned to RBI:",
+        "o": [
+          "Monthly",
+          "Quarterly",
+          "Half-yearly",
+          "Yearly"
+        ],
+        "a": 1,
+        "e": "Quarterly."
+      },
+      {
+        "t": "Startups",
+        "q": "The turnover ceiling for recognition as a startup was raised to:",
+        "o": [
+          "₹100 crore",
+          "₹150 crore",
+          "₹200 crore",
+          "₹300 crore"
+        ],
+        "a": 2,
+        "e": "₹200 crore."
+      },
+      {
+        "t": "CGSMFI 2.0",
+        "q": "Under CGSMFI 2.0, a medium NBFC-MFI has AUM of:",
+        "o": [
+          "₹500 cr–₹1,000 cr",
+          "₹1,000 cr–₹2,000 cr",
+          "₹500 cr to below ₹2,000 cr",
+          "₹1,000 cr–₹2,500 cr"
+        ],
+        "a": 2,
+        "e": "₹500 crore to below ₹2,000 crore, with 75% guarantee cover. Small MFIs get 80% and large ones 70%."
+      },
+      {
+        "t": "TReDS",
+        "q": "An entity setting up a TReDS platform needs RBI authorisation and minimum net worth of:",
+        "o": [
+          "₹50 crore",
+          "₹10 crore",
+          "₹100 crore",
+          "₹25 crore"
+        ],
+        "a": 3,
+        "e": "₹25 crore."
+      },
+      {
+        "t": "Taxation",
+        "q": "The tax rate on FPIs’ interest and capital gains from G-Secs was cut to:",
+        "o": [
+          "5%",
+          "3%",
+          "2%",
+          "0%"
+        ],
+        "a": 3,
+        "e": "Nil, for the specified income."
+      },
+      {
+        "t": "REITs/InvITs",
+        "q": "Aggregate bank exposure to a REIT/InvIT (with its SPVs) cannot exceed what share of its asset value?",
+        "o": [
+          "74%",
+          "51%",
+          "49%",
+          "20%"
+        ],
+        "a": 2,
+        "e": "49%."
+      },
+      {
+        "t": "REITs/InvITs",
+        "q": "REIT exposures as commercial real estate carry a risk weight of ___, or ___ if they are capital-market exposures:",
+        "o": [
+          "100%, 125%",
+          "75%, 100%",
+          "100%, 150%",
+          "75%, 150%"
+        ],
+        "a": 0,
+        "e": "100% as CRE, 125% as capital-market exposure."
+      },
+      {
+        "t": "TReDS",
+        "q": "Under the credit guarantee scheme for TReDS, maximum exposure per MSE buyer and per MSE seller is:",
+        "o": [
+          "₹2 cr, ₹1 cr",
+          "₹5 cr, ₹2 cr",
+          "₹10 cr, ₹2 cr",
+          "₹10 cr, ₹1 cr"
+        ],
+        "a": 2,
+        "e": "₹10 crore per buyer, ₹2 crore per seller."
+      },
+      {
+        "t": "Customer Protection",
+        "q": "Banks must send instant SMS alerts for electronic banking transactions above:",
+        "o": [
+          "₹5,000",
+          "₹2,000",
+          "₹1,000",
+          "₹500"
+        ],
+        "a": 3,
+        "e": "₹500."
+      },
+      {
+        "t": "UPI International",
+        "q": "NPCI linked UPI with Bakong’s KHQR, the QR system of:",
+        "o": [
+          "UK",
+          "South Africa",
+          "France",
+          "Cambodia"
+        ],
+        "a": 3,
+        "e": "Cambodia."
+      },
+      {
+        "t": "Remittances",
+        "q": "India launched a peer-to-peer cross-border remittance link with:",
+        "o": [
+          "Nepal",
+          "Bangladesh",
+          "USA",
+          "Japan"
+        ],
+        "a": 0,
+        "e": "Nepal."
+      },
+      {
+        "t": "FATF",
+        "q": "Who became FATF Vice-President, the first time India has held the post?",
+        "o": [
+          "Vivek Aggarwal",
+          "Nagaraj T",
+          "Amitabh Kant",
+          "Suman Bery"
+        ],
+        "a": 0,
+        "e": "Vivek Aggarwal."
+      },
+      {
+        "t": "RBI",
+        "q": "RBI’s physical gold stock at the end of May 2026 was:",
+        "o": [
+          "880.52 tonnes",
+          "635.42 tonnes",
+          "745.12 tonnes",
+          "550.25 tonnes"
+        ],
+        "a": 0,
+        "e": "880.52 tonnes."
+      },
+      {
+        "t": "Account Aggregators",
+        "q": "The Self-Regulatory Organisation recognised for Account Aggregators is:",
+        "o": [
+          "Unnati",
+          "Share Finserve",
+          "Sahamati",
+          "CRED"
+        ],
+        "a": 2,
+        "e": "Sahamati."
+      },
+      {
+        "t": "Statistics",
+        "q": "The base year of the Wholesale Price Index was revised to:",
+        "o": [
+          "2021-22",
+          "2020-21",
+          "2022-23",
+          "2024-25"
+        ],
+        "a": 2,
+        "e": "2022-23, matching the new GDP base year."
+      },
+      {
+        "t": "Governance",
+        "q": "Under RBI directions, ultimate responsibility for a bank’s strategy and risk governance rests with:",
+        "o": [
+          "Chairman",
+          "Board of Directors",
+          "MD & CEO",
+          "Executive Director"
+        ],
+        "a": 1,
+        "e": "The Board. Management executes within the Board-approved framework."
+      },
+      {
+        "t": "Statistics",
+        "q": "The revised base year of the Index of Core Industries is:",
+        "o": [
+          "2020-21",
+          "2022-23",
+          "2023-24",
+          "2024-25"
+        ],
+        "a": 1,
+        "e": "2022-23."
+      }
+    ]
+  },
+  {
+    "id": "upd6",
+    "group": "updates",
+    "name": "Banking Updates · Set 6",
+    "sub": "Aug–Dec 2026 · RBI circulars, schemes, payments, insurance",
+    "qs": [
+      {
+        "t": "Infra Finance",
+        "q": "For PPP infrastructure projects, at least what share of land must be available before a bank disburses?",
+        "o": [
+          "25%",
+          "50%",
+          "60%",
+          "75%"
+        ],
+        "a": 1,
+        "e": "50%."
+      },
+      {
+        "t": "Recovery",
+        "q": "A bank must dispose of a \"Specified Non-Financial Asset\" acquired in satisfaction of claims within:",
+        "o": [
+          "5 years",
+          "10 years",
+          "7 years",
+          "15 years"
+        ],
+        "a": 2,
+        "e": "7 years."
+      },
+      {
+        "t": "Customer Protection",
+        "q": "For a third-party breach, a customer has zero liability if the unauthorised electronic transaction is reported within:",
+        "o": [
+          "21 days",
+          "5 calendar days",
+          "5 working days",
+          "7 calendar days"
+        ],
+        "a": 1,
+        "e": "5 calendar days."
+      },
+      {
+        "t": "Deposits",
+        "q": "Banks must publish bulk deposit rates on their website daily at:",
+        "o": [
+          "9:00 AM",
+          "9:15 AM",
+          "9:30 AM",
+          "10:00 AM"
+        ],
+        "a": 3,
+        "e": "10:00 AM, with 10 minutes’ grace."
+      },
+      {
+        "t": "Financial Inclusion",
+        "q": "RBI’s Financial Inclusion Index for March 2026 was:",
+        "o": [
+          "67.0",
+          "68.0",
+          "70.0",
+          "74.0"
+        ],
+        "a": 2,
+        "e": "70.0. It measures access, usage and quality."
+      },
+      {
+        "t": "FATF",
+        "q": "FATF is headquartered in:",
+        "o": [
+          "Paris",
+          "Geneva",
+          "New York",
+          "Kathmandu"
+        ],
+        "a": 0,
+        "e": "Paris."
+      },
+      {
+        "t": "Agriculture",
+        "q": "PM-KISAN was continued with a ₹3.15 lakh crore outlay for:",
+        "o": [
+          "2026-27 to 2030-31",
+          "2026-27 to 2029-30",
+          "2026-27 to 2028-29",
+          "2026-27 to 2031-32"
+        ],
+        "a": 0,
+        "e": "2026-27 to 2030-31."
+      },
+      {
+        "t": "UPI International",
+        "q": "UPI was integrated with \"Favara\", the fast payment system of:",
+        "o": [
+          "UAE",
+          "South Africa",
+          "Maldives",
+          "Myanmar"
+        ],
+        "a": 2,
+        "e": "Maldives."
+      },
+      {
+        "t": "Pensions",
+        "q": "The minimum initial and annual contribution under NPS Vatsalya is:",
+        "o": [
+          "₹1,000",
+          "₹500",
+          "₹250",
+          "₹100"
+        ],
+        "a": 2,
+        "e": "₹250."
+      },
+      {
+        "t": "UPI",
+        "q": "NPCI’s proposed framework for one-click checkout by saving a preferred UPI app or ID with merchants is:",
+        "o": [
+          "UPI Chalega",
+          "UPI Tez",
+          "UPI Direct",
+          "UPI Meta"
+        ],
+        "a": 3,
+        "e": "UPI Meta."
+      },
+      {
+        "t": "KYC",
+        "q": "The version of the Central KYC system CERSAI planned to launch from 1 August 2026 is:",
+        "o": [
+          "CKYC 1.0",
+          "CKYC 2.0",
+          "CKYC 3.0",
+          "CKYC 4.0"
+        ],
+        "a": 1,
+        "e": "CKYC 2.0."
+      },
+      {
+        "t": "Basel III",
+        "q": "Market discipline through disclosure of key risk metrics is the core of:",
+        "o": [
+          "Pillar 1",
+          "Pillar 2",
+          "Pillar 3",
+          "Pillar 4"
+        ],
+        "a": 2,
+        "e": "Pillar 3. Pillar 1 is minimum capital and Pillar 2 supervisory review."
+      },
+      {
+        "t": "Global",
+        "q": "Which country most recently exited OPEC?",
+        "o": [
+          "Angola",
+          "Qatar",
+          "UAE",
+          "Ecuador"
+        ],
+        "a": 2,
+        "e": "UAE. Angola left in 2024 and Qatar in 2019."
+      },
+      {
+        "t": "Forex",
+        "q": "The FX Global Code is mainly:",
+        "o": [
+          "A regulation of exchange rates",
+          "Global principles of good practice for the FX market",
+          "A method for official exchange rates",
+          "Accounting standards for foreign currency"
+        ],
+        "a": 1,
+        "e": "A voluntary code of good practice for wholesale FX markets. It does not set rates."
+      },
+      {
+        "t": "Monetary Policy",
+        "q": "In October 2026, the MPC began a tightening cycle by raising the repo rate by:",
+        "o": [
+          "25 bps to 5.50%",
+          "50 bps to 5.75%",
+          "25 bps to 5.25%",
+          "35 bps to 5.60%"
+        ],
+        "a": 0,
+        "e": "25 bps to 5.50%, the first hike since February 2023. December added 50 bps more, to 6.00%."
+      },
+      {
+        "t": "Monetary Policy",
+        "q": "The next MPC meeting after December 2026 is scheduled for:",
+        "o": [
+          "6–8 January 2027",
+          "3–5 February 2027",
+          "3–5 March 2027",
+          "7–9 April 2027"
+        ],
+        "a": 1,
+        "e": "3–5 February 2027."
+      },
+      {
+        "t": "FPI/NRI",
+        "q": "Alongside the December 2026 policy, RBI allowed NRIs and OCIs to invest in:",
+        "o": [
+          "Only G-Secs up to 5%",
+          "All corporate debt securities without investment limits",
+          "Unlisted equity only",
+          "Only bank deposits"
+        ],
+        "a": 1,
+        "e": "All corporate debt securities, with no investment limits."
+      },
+      {
+        "t": "Bank Funding",
+        "q": "RBI’s December 2026 regulatory statement announced a framework for:",
+        "o": [
+          "Bank mergers",
+          "Issuance of bonds by banks",
+          "Closing payments banks",
+          "Abolishing SLR"
+        ],
+        "a": 1,
+        "e": "Issuance of bonds by banks, including infrastructure and affordable housing bonds, to diversify funding."
+      },
+      {
+        "t": "Economy",
+        "q": "In Q2 FY27, India’s nominal GDP grew by:",
+        "o": [
+          "8.4%",
+          "10.0%",
+          "11.4%",
+          "12.5%"
+        ],
+        "a": 3,
+        "e": "12.5%, a series high, against 7.9% real growth."
+      },
+      {
+        "t": "Economy",
+        "q": "The first inflation reading on the new CPI series (base 2024), for January 2026, was:",
+        "o": [
+          "1.33%",
+          "2.75%",
+          "4.0%",
+          "5.1%"
+        ],
+        "a": 1,
+        "e": "2.75%. The old 2012-base series showed 1.33% in December 2025."
+      },
+      {
+        "t": "Customs",
+        "q": "The 15% effective duty on gold from May 2026 is made up of:",
+        "o": [
+          "15% basic customs duty",
+          "10% basic customs duty + 5% AIDC",
+          "5% BCD + 10% AIDC",
+          "12% BCD + 3% cess"
+        ],
+        "a": 1,
+        "e": "BCD went from 5% to 10% and AIDC from 1% to 5%."
+      },
+      {
+        "t": "MSME",
+        "q": "Under RBI’s 2026 MSME directions, banks may waive collateral for MSE units with a good track record up to:",
+        "o": [
+          "₹20 lakh",
+          "₹25 lakh",
+          "₹50 lakh",
+          "₹1 crore"
+        ],
+        "a": 1,
+        "e": "Up to ₹25 lakh under internal policy, above the mandatory ₹20 lakh."
+      },
+      {
+        "t": "MSME",
+        "q": "Collateral-free loans up to ₹20 lakh also apply to all units financed under:",
+        "o": [
+          "PMEGP (administered by KVIC)",
+          "Stand-Up India only",
+          "PM Vishwakarma only",
+          "MUDRA Tarun only"
+        ],
+        "a": 0,
+        "e": "All PMEGP units. Gold or silver pledged voluntarily within the limit is not a violation."
+      },
+      {
+        "t": "Income-tax Act 2025",
+        "q": "The Income-tax Act, 2025 received Presidential assent on:",
+        "o": [
+          "1 February 2025",
+          "21 August 2025",
+          "1 April 2026",
+          "15 August 2025"
+        ],
+        "a": 1,
+        "e": "21 August 2025. It came into force on 1 April 2026."
+      },
+      {
+        "t": "Ombudsman",
+        "q": "Before approaching the RBI Ombudsman, a customer must first complain to the bank and wait for a reply for up to:",
+        "o": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "60 days"
+        ],
+        "a": 2,
+        "e": "30 days. If there is no reply, or the reply is unsatisfactory, the customer can go to the Ombudsman."
       }
     ]
   }
