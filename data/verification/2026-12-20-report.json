@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T19:38:20.971Z",
+  "generatedAt": "2026-12-19T22:30:57.265Z",
   "results": [
     {
       "slug": "government-sets-twenty-percent-export-financing-growth-target-psu-banks",
@@ -282,6 +282,71 @@
       ],
       "notes": "The core event (the torch rally on Dec 19) is confirmed by the source, but the story includes significant additional context, political claims, and future projections that are not supported by the provided source text.",
       "digestHash": "f1e912d796abf48f"
+    },
+    {
+      "slug": "india-us-farm-trade",
+      "headline": "India Offers Tariff Cuts On Select US Farm Goods",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Review of the tariff quotas expected in late 2027 based on domestic supply performance.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the quota amounts for the first, second, and third years, but it does not contain any information regarding a scheduled review of these quotas in late 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "TIME MACHINE (pastEvents): [object Object],[object Object],[object Object]",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided text does not contain a list of past events or any data corresponding to the 'TIME MACHINE (pastEvents)' field.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the details of the trade agreement as reported in the source text. However, it includes placeholders for 'pastEvents' and a specific future review date that are not supported by the provided source material.",
+      "digestHash": "1b126e227ef979a8"
+    },
+    {
+      "slug": "us-tech-blacklist",
+      "headline": "US Blacklists 51 Entities Over Tech Diversion Risks",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "The story accurately reflects the details provided in the source text regarding the US Department of Commerce's addition of 51 entities to the trade blacklist, the sectors involved, and the historical context provided.",
+      "digestHash": "8cadb171f965324e"
+    },
+    {
+      "slug": "black-sea-drone-attack-indian-seafarers",
+      "headline": "Why Did a Black Sea Drone Strike Trigger Emergency Indian Rescue?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "India supplies over 250,000 active seafarers to the international merchant fleet",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain information regarding the total number of Indian seafarers in the international merchant fleet.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Global Seafarer Share = 15%",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the global seafarer share percentage.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core facts regarding the drone attack on the MT ORIS SOFI and the rescue of the two Indian seafarers are verified by the source. However, the story includes background statistics about India's global seafarer population and market share that are not present in the provided source text.",
+      "digestHash": "15e61227537b9fa5"
     }
   ]
 }
