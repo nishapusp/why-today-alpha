@@ -34,14 +34,19 @@ on:
   # overnight), and exactly one top-up at 1:15 PM — 45 minutes AFTER the
   # ~12:30 PM IST reset, so it always gets a clean bucket rather than
   # competing with the morning run. generate-edition.js exits immediately
-  # if the day's target is already met, so the 1:15 PM run costs nothing
+  # if the day's target is already met, so the 1:45 PM run costs nothing
   # on a day the 5 AM run already finished.
   # Cron is in UTC:
   #   5:00 AM IST  = 23:30 UTC (previous day)
-  #   1:15 PM IST  = 07:45 UTC  (quota resets ~07:00 UTC / 12:30 PM IST)
+  #   1:45 PM IST  = 08:15 UTC
+  # Gemini's daily quota resets at midnight US Pacific: 07:00 UTC (12:30 PM
+  # IST) in US summer time but 08:00 UTC (1:30 PM IST) in US winter time.
+  # The old 1:15 PM IST slot fell BEFORE the winter reset, so from Nov 2026
+  # the afternoon run shared the morning run's spent quota. 1:45 PM IST is
+  # after the reset in both seasons (changed 2026-12-19).
   schedule:
     - cron: "30 23 * * *"
-    - cron: "45 7 * * *"
+    - cron: "15 8 * * *"
 
 permissions:
   contents: write # needed so the script can git push the updated edition.json
