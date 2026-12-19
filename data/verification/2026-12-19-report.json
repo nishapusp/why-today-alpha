@@ -1,5 +1,71 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T02:53:48.495Z",
-  "results": []
+  "generatedAt": "2026-12-19T03:11:55.809Z",
+  "results": [
+    {
+      "slug": "semicon-2-0-push",
+      "headline": "India Pours ₹24,000 Crore Into Homegrown Chip Design Powerhouse",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "This strategy shift coincides with recent announcements from companies like Unimech Aerospace, which are already breaking ground on semiconductor plants in Bengaluru",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention Unimech Aerospace or any semiconductor plants being built by them in Bengaluru.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "TIME MACHINE (future): Expect an application portal for startups to open in early 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts do not mention an application portal or a timeline for its opening.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "TIME MACHINE (pastEvents): [object Object],[object Object],[object Object]",
+          "status": "UNVERIFIABLE",
+          "detail": "The content of these objects is not provided or defined in the source texts.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core claims regarding the ₹24,000 crore incentive package, the 200 startup target, and the 40% workforce goal are verified by the provided sources. However, the story includes specific claims about a company (Unimech Aerospace) and future administrative timelines (application portal) that are not supported by the source material.",
+      "digestHash": "3dc5b89ae69a5ec9"
+    },
+    {
+      "slug": "sebi-ad-regulation-celebrity",
+      "headline": "SEBI Mandates Prior Approval for Celebrity-Led Financial Ads",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "The story accurately reflects the details provided in the source text regarding SEBI's new common advertisement code, including the effective date, the requirement for prior approval for celebrity-led ads, and the nature of the required disclaimers.",
+      "digestHash": "ad174c1c8690815e"
+    },
+    {
+      "slug": "delhi-metro-japan-loan",
+      "headline": "Japan Commits ₹6,624 Crore ODA Loan for Delhi Metro Phase 5A",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "What is a major benefit of the Delhi Metro expansion? — stated correct answer: \"It reduces road congestion and air pollution\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text describes the project scope, corridors, and stations, but it does not explicitly state the environmental or traffic benefits of the expansion.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the loan amount and project details as provided in the source. The quiz claim regarding the benefits of the metro expansion is not supported by the provided source text, leading to an UNVERIFIABLE status for that specific claim.",
+      "digestHash": "e3edada76e3a8042"
+    }
+  ]
 }
