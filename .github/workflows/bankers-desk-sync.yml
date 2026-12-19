@@ -1,0 +1,33 @@
+name: Bankers' Desk sync
+
+# Publishes desk/*.json from this data-only branch to Netlify Blobs.
+# No Netlify build or deploy happens (see netlify.toml: ignore), so
+# daily publishing costs no Netlify credits.
+on:
+  push:
+    branches: [bankers-desk-data]
+    paths: ["desk/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: bankers-desk-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --no-save --no-audit --no-fund @netlify/blobs@10
+      - name: Validate and sync the newest day
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          f=$(ls desk/*.json | sort | tail -1)
+          node validate.js "$f"
+          node sync.js "$f"
