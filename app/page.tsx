@@ -8,7 +8,6 @@ import Top10List from "@/components/Top10List";
 import CategoryArchive from "@/components/CategoryArchive";
 import PersonalizedName from "@/components/PersonalizedName";
 import ShareWebsiteButton from "@/components/ShareWebsiteButton";
-import PromotionQuizPromo from "@/components/PromotionQuizPromo";
 import QuickReadsFill from "@/components/QuickReadsFill";
 import BankersDeskSection from "@/components/BankersDeskSection";
 
@@ -86,7 +85,9 @@ export default async function Home() {
           </div>
         </div>
 
-        <PromotionQuizPromo />
+        {/* Bankers' Desk hub: daily banking stories (scheduled Claude run,
+            Netlify Blobs, no deploy per day) plus the banker's toolkit. */}
+        <BankersDeskSection />
 
         <div>
           <h2 className="font-display text-lg text-[var(--text-primary)] mb-3">
@@ -99,9 +100,6 @@ export default async function Home() {
             researched stories fall short (free-tier Gemini limits). */}
         <QuickReadsFill storyCount={homeStories.length} />
 
-        {/* Daily banking-sector desk, written by a scheduled Claude run
-            and served from Netlify Blobs (no deploy per day). */}
-        <BankersDeskSection />
 
         <CategoryArchive byCategory={categoryArchive} />
 

@@ -12,6 +12,12 @@ import { kindColor } from "@/lib/bankersDeskStyle";
  */
 const MAX_AGE_DAYS = 4;
 
+// Banker's toolkit tiles. Add calculators and other tools here as they ship.
+const TOOLS = [
+  { href: "/promotion-quiz", icon: "🎯", color: "#c8952f", title: "Promotion mock tests", sub: "424 questions by topic, Scale I to V" },
+  { href: "/glossary", icon: "📘", color: "#3767c9", title: "Banking glossary", sub: "Terms explained in plain English" },
+];
+
 function shortDate(date: string) {
   const d = new Date(`${date}T00:00:00+05:30`);
   return Number.isNaN(d.getTime())
@@ -37,9 +43,7 @@ export default function BankersDeskSection() {
     };
   }, []);
 
-  if (!day) return null;
-
-  const [lead, ...rest] = day.stories;
+  const [lead, ...rest] = day?.stories ?? [];
 
   return (
     <section
@@ -54,18 +58,20 @@ export default function BankersDeskSection() {
       <div className="relative flex items-end justify-between gap-3">
         <div>
           <p className="font-mono text-[10.5px] tracking-[0.18em] uppercase" style={{ color: "var(--gold-light)" }}>
-            For bankers · {shortDate(day.date)}
+            For bankers{day ? ` · ${shortDate(day.date)}` : ""}
           </p>
           <h2 id="bankers-desk-title" className="font-display text-[22px] leading-tight text-white mt-0.5">
             Bankers&apos; Desk
           </h2>
         </div>
-        <Link href="/bankers-desk" className="text-[12.5px] font-semibold shrink-0" style={{ color: "var(--gold-light)" }}>
-          All {day.stories.length} →
-        </Link>
+        {day && (
+          <Link href="/bankers-desk" className="text-[12.5px] font-semibold shrink-0" style={{ color: "var(--gold-light)" }}>
+            All {day.stories.length} →
+          </Link>
+        )}
       </div>
       <p className="relative text-[12.5px] text-white/65 mt-1">
-        Circulars, compliance, pay and careers, explained with the history behind them.
+        Circulars, pay and careers explained daily, plus tools for your work and promotion prep.
       </p>
 
       {lead && (
@@ -102,7 +108,7 @@ export default function BankersDeskSection() {
       )}
 
       <ol className="relative mt-2.5 space-y-2">
-        {rest.map((s) => (
+        {rest.slice(0, 3).map((s) => (
           <li key={s.slug}>
             <Link
               href={`/bankers-desk/${s.slug}`}
@@ -120,6 +126,25 @@ export default function BankersDeskSection() {
           </li>
         ))}
       </ol>
+
+      <div className="relative mt-5">
+        <p className="font-mono text-[10.5px] tracking-[0.18em] uppercase text-white/55 mb-2">Banker&apos;s toolkit</p>
+        <div className="grid grid-cols-2 gap-2">
+          {TOOLS.map((t) => (
+            <Link
+              key={t.href}
+              href={t.href}
+              className="rounded-2xl bg-white/[0.06] border border-white/10 p-3 active:scale-[0.98] transition-transform"
+            >
+              <span className="flex h-8 w-8 items-center justify-center rounded-xl text-[16px]" style={{ background: t.color }} aria-hidden>
+                {t.icon}
+              </span>
+              <span className="block font-display text-[15px] leading-snug text-white mt-2">{t.title}</span>
+              <span className="block text-[11.5px] leading-snug text-white/60 mt-0.5">{t.sub}</span>
+            </Link>
+          ))}
+        </div>
+      </div>
     </section>
   );
 }
