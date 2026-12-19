@@ -182,7 +182,21 @@ export interface QuickRead {
   image: QuickReadImage | null;
 }
 
+export interface BoardExplainer {
+  whatHappened: string;
+  whyItMatters: string;
+  whatNext: string; // may be ""
+}
+
+/** A top Quick Read promoted to the home page's main board (when the day's
+ *  researched stories fall short), with a short source-anchored explainer.
+ *  Board items are NOT repeated in QuickReadsFeed.items. */
+export interface BoardItem extends QuickRead {
+  explainer: BoardExplainer | null;
+}
+
 export interface QuickReadsFeed {
   generatedAt: string;
   items: QuickRead[];
+  board?: BoardItem[];
 }

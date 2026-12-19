@@ -70,6 +70,7 @@ const {
   API_KEY,
   describeQuotaViolations,
 } = require("./generate-edition.js");
+const { fetchStorySources } = require("./verify-edition.js");
 
 // Batched enrichment: one ungrounded Gemini call per run writes a short
 // Inshorts-style blurb (2-3 plain sentences, not a repeated headline) and
@@ -345,6 +346,133 @@ function cleanSnippet(raw) {
     .slice(0, 200);
 }
 
+// ---------- Main board ("board") ----------------------------------------
+// 2026-12-19: when the day's researched (flagship) stories fall short of
+// BOARD_TARGET, the top Quick Reads move to the home page's main board,
+// each with a short explainer shown in a pop-up. Items moved to the board
+// are removed from the Quick Reads feed so the two never repeat. Explainers
+// are written ONLY from the fetched original article (source-anchored), by
+// the 500/day model, in one batched call per run, and reused across runs
+// by item id so a story that stays on the board costs one call in total.
+const BOARD_TARGET = parseInt(process.env.BOARD_TARGET || "15", 10);
+
+function flagshipStoryCount() {
+  try {
+    const edition = JSON.parse(fs.readFileSync(EDITION_PATH, "utf8"));
+    return (edition.stories || []).length;
+  } catch {
+    return 0;
+  }
+}
+
+const EXPLAINER_PROMPT = `You write short explainers for Why Today, an Indian financial news publication for bankers and finance professionals.
+
+For EACH article below, write an explainer of 150-200 words in total, in three parts:
+- "whatHappened": the news itself, 2-3 sentences.
+- "whyItMatters": why it matters for India's economy, markets, banks, businesses or savers, 2-3 sentences.
+- "whatNext": what to watch next, 1-2 sentences. Use "" if the article gives no basis for it.
+
+Strict rules:
+- Use ONLY facts stated in that article's text. Do not add figures, names, dates or background from memory, even if you believe them to be true.
+- If the article text is a paywall notice, a cookie page or otherwise not the actual report, set all three fields to "".
+- Plain English, neutral tone, no headings or markdown, no hype.
+
+Return ONLY a JSON object of the exact shape {"items": [{"id": "...", "whatHappened": "...", "whyItMatters": "...", "whatNext": "..."}]}, one entry per article, using the given ids. No other text.`;
+
+async function writeExplainers(articles) {
+  if (!API_KEY || articles.length === 0) return new Map();
+  const body = articles
+    .map((a) => `ARTICLE id=${a.id}\nHEADLINE: ${a.headline}\nSOURCE: ${a.source}\nTEXT:\n${a.text.slice(0, 6000)}`)
+    .join("\n\n=====\n\n");
+  const models = [FALLBACK_MODEL, MODEL];
+  for (const model of models) {
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const res = await fetch(`${GEMINI_API_BASE}/${model}:generateContent`, {
+          method: "POST",
+          headers: { "x-goog-api-key": API_KEY, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            system_instruction: { parts: [{ text: EXPLAINER_PROMPT }] },
+            contents: [{ role: "user", parts: [{ text: body }] }],
+            generationConfig: { maxOutputTokens: Math.min(32000, articles.length * 600 + 1000), responseMimeType: "application/json", temperature: 0.2 },
+          }),
+          signal: AbortSignal.timeout(120000),
+        });
+        if (!res.ok) {
+          const bodyText = await res.text();
+          const err = new Error(`HTTP ${res.status}`);
+          err.status = res.status;
+          err.body = bodyText;
+          throw err;
+        }
+        const data = await res.json();
+        const text = data.candidates?.[0]?.content?.parts?.filter((p) => !p.thought).map((p) => p.text || "").join("") ?? "";
+        const parsed = JSON.parse(extractJson(text));
+        const list = Array.isArray(parsed) ? parsed : parsed?.items;
+        if (!Array.isArray(list)) throw new Error("explainer response had no items array");
+        const out = new Map();
+        for (const e of list) {
+          const parts = ["whatHappened", "whyItMatters", "whatNext"].map((k) => (typeof e?.[k] === "string" ? e[k].trim() : ""));
+          if (e?.id && parts[0] && parts[1]) {
+            out.set(String(e.id), { whatHappened: parts[0], whyItMatters: parts[1], whatNext: parts[2] });
+          }
+        }
+        return out;
+      } catch (e) {
+        const longWindow = e.status === 429 && describeQuotaViolations(e.body || "").isLongWindow;
+        if (e.status === 429 && !longWindow && attempt < 3) {
+          await new Promise((r) => setTimeout(r, 8000 * attempt));
+          continue;
+        }
+        if (!e.status && attempt < 3) continue; // malformed JSON: retry same model
+        console.warn(`Board explainers failed on ${model}: ${e.message}`);
+        break; // next model
+      }
+    }
+  }
+  return new Map();
+}
+
+async function buildBoard(rankedItems, existingFeed) {
+  const need = Math.max(0, BOARD_TARGET - flagshipStoryCount());
+  if (need === 0) {
+    console.log(`Main board: edition already has ${BOARD_TARGET}+ researched stories — no board this run.`);
+    return { board: [], rest: rankedItems };
+  }
+  const picked = rankedItems.slice(0, need);
+  const rest = rankedItems.slice(need);
+  const previous = new Map((existingFeed.board || []).map((b) => [b.id, b]));
+
+  // Reuse explainers from earlier runs; fetch articles only for new ones.
+  const toWrite = [];
+  for (const item of picked) {
+    if (previous.get(item.id)?.explainer) continue;
+    if (!item.link) continue;
+    try {
+      const fetched = await fetchStorySources({ officialSources: [{ url: item.link, label: item.source }] });
+      if (fetched[0]?.text) {
+        toWrite.push({ id: item.id, headline: item.headline, source: item.source, text: fetched[0].text, url: fetched[0].url });
+      }
+    } catch {
+      /* unfetchable: this card keeps its short summary */
+    }
+  }
+  const written = await writeExplainers(toWrite);
+  const resolvedUrl = new Map(toWrite.map((a) => [a.id, a.url]));
+
+  const board = picked.map((item) => {
+    const prev = previous.get(item.id);
+    const explainer = prev?.explainer || written.get(item.id) || null;
+    const link = prev?.link || resolvedUrl.get(item.id) || item.link;
+    return { ...item, link, explainer };
+  });
+  console.log(
+    `Main board: ${board.length} item(s) to fill ${need} slot(s); explainers: ${board.filter((b) => b.explainer).length} ` +
+      `(${written.size} new, ${board.filter((b) => previous.get(b.id)?.explainer).length} reused, ${toWrite.length - written.size} failed or skipped).`
+  );
+  return { board, rest };
+}
+
 async function main() {
   const store = quickReadsStore();
 
@@ -463,13 +591,19 @@ async function main() {
     });
   }
 
+  // Top items go to the home page's main board (with explainers) when the
+  // researched edition is short; they are removed from the Quick Reads
+  // list so nothing appears in both places.
+  const { board, rest } = await buildBoard(items, existing);
+
   const output = {
     generatedAt: new Date().toISOString(),
-    items,
+    items: rest,
+    board,
   };
 
   await store.set("feed", JSON.stringify(output));
-  console.log(`Wrote ${items.length} Quick Reads to Netlify Blobs (store: why-today-quick-reads, key: feed).`);
+  console.log(`Wrote ${rest.length} Quick Reads + ${board.length} main-board item(s) to Netlify Blobs (store: why-today-quick-reads, key: feed).`);
   console.log(`Corroborated by 2+ outlets: ${items.filter((i) => i.corroboratedBy.length >= 2).length}/${items.length}`);
   console.log(`With image: ${items.filter((i) => i.image).length}/${items.length}`);
 }
@@ -481,4 +615,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { guessCategory, slugify, cleanSnippet };
+module.exports = { guessCategory, slugify, cleanSnippet, buildBoard, writeExplainers };
