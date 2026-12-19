@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T03:11:55.809Z",
+  "generatedAt": "2026-12-19T14:38:15.155Z",
   "results": [
     {
       "slug": "semicon-2-0-push",
@@ -66,6 +66,167 @@
       ],
       "notes": "The story accurately reports the loan amount and project details as provided in the source. The quiz claim regarding the benefits of the metro expansion is not supported by the provided source text, leading to an UNVERIFIABLE status for that specific claim.",
       "digestHash": "e3edada76e3a8042"
+    },
+    {
+      "slug": "gujarat-fintech-policy-20200-crore-investment",
+      "headline": "Gujarat offers massive incentives to build India's next fintech capital",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "deloitte-nvidia-digital-twin-ai-data-centers",
+      "headline": "Tech giants build digital replicas of facilities to save AI energy",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "centre-three-gst-amendment-bills-parliament",
+      "headline": "Three new tax law changes are coming to speed up refunds",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The legislation introduces automated refund processing workflows that aim to settle export tax credit returns within 14 days, compared to previous manual verification cycles that often took over two months.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the government aims to 'expedite refunds' and allow 'faster, system-based processing of certain refund claims', but it does not specify a 14-day target or a 60-day (two-month) historical baseline.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Target Export Refund Window = 14 days (previous: 60 days — Manual Cycle)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain these specific figures regarding refund timelines.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Automated tax refunds processed within 14 days",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 14-day timeline for refund processing.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the introduction of three GST amendment bills and their general purpose as described in the source. However, it includes specific claims about a '14-day' refund window and a '60-day' historical baseline that are not present in the provided source text.",
+      "digestHash": "825395f2a5881157"
+    },
+    {
+      "slug": "8th-pay-commission-gdp-impact-morgan-stanley",
+      "headline": "Why a Coming Salary Hike Could Strain India's National Budget",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "equivalent to roughly ₹3.5 lakh crore based on current economic estimates",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a specific rupee amount of ₹3.5 lakh crore; it only discusses the impact in terms of percentage of GDP.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This expenditure shock is nearly double the annual outlay allocated to the national highway expansion program.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text contains no information regarding the national highway expansion program or a comparison to its budget.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to the 7th Pay Commission in 2016, which added approximately 0.7% of GDP to central expenses",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide the 0.7% of GDP figure for the 7th Pay Commission.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The 7th Pay Commission, implemented in 2016 under Chairman Justice A.K. Mathur, recommended an average 23.55% increase in overall pay and pensions, which expanded central government spending by ₹1.02 lakh crore in its initial year.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain these specific figures (23.55% increase or ₹1.02 lakh crore cost) regarding the 7th Pay Commission.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "10 years: The standard operational interval between successive Central Pay Commissions in India.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not state that 10 years is the standard operational interval for Pay Commissions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the core Morgan Stanley report findings regarding the 1% GDP impact and the number of employees/pensioners. However, it includes several specific historical and comparative figures (rupee amounts, highway budget comparisons, and 7th Pay Commission statistics) that are not present in the provided source text.",
+      "digestHash": "2d2e658eae5af464"
+    },
+    {
+      "slug": "rbi-board-external-review-kyc-customer-service",
+      "headline": "Why RBI Is Ordering External Audits on Bank Customer Rules",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The board also examined the performance of the Depositor Education and Awareness Fund, which holds over ₹60,000 crore in inactive bank balances.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the board approved the DEA Fund Scheme for external review, but it does not state the current balance of the fund or that it holds over ₹60,000 crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to five years ago, when paper-based documentation dominated banking, instant digital onboarding now accounts for over 80% of new retail accounts",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain any statistics regarding the percentage of new retail accounts opened via digital onboarding.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What happens to money in a bank account that remains inactive for 10 years? — stated correct answer: \"It is transferred to the RBI's Depositor Education and Awareness Fund while remaining claimable\"",
+          "status": "UNVERIFIABLE",
+          "detail": "While this is a general fact about the DEA Fund, the provided source text does not contain this information or define the 10-year rule.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the RBI board's decision to refer KYC, AML, and customer service norms to the ITRC. However, it includes several specific figures and claims regarding the DEA Fund balance and digital onboarding statistics that are not present in the provided source text.",
+      "digestHash": "ea8ea2fa07fa7a09"
     }
   ]
 }
