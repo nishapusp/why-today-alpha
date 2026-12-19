@@ -356,21 +356,73 @@ function cleanSnippet(raw) {
 // by item id so a story that stays on the board costs one call in total.
 const BOARD_TARGET = parseInt(process.env.BOARD_TARGET || "15", 10);
 
-function flagshipStoryCount() {
+// Mirrors lib/getData.ts getHomeStories(): today's edition, topped up with
+// the latest archived day's stories, capped at 15. The board must count
+// (and avoid repeating) everything the home page already shows above it.
+function homePageStories() {
   try {
     const edition = JSON.parse(fs.readFileSync(EDITION_PATH, "utf8"));
-    return (edition.stories || []).length;
+    const today = (edition.stories || []).slice(0, 15);
+    if (today.length >= 15) return today;
+    const archiveDir = path.join(path.dirname(EDITION_PATH), "archive");
+    const index = JSON.parse(fs.readFileSync(path.join(archiveDir, "index.json"), "utf8"));
+    const entries = Array.isArray(index) ? index : index.entries || [];
+    const prev = entries.find((e) => e.date !== edition.date);
+    if (!prev) return today;
+    const prevEdition = JSON.parse(fs.readFileSync(path.join(archiveDir, `${prev.date}.json`), "utf8"));
+    const slugs = new Set(today.map((x) => x.slug));
+    return [...today, ...(prevEdition.stories || []).filter((x) => !slugs.has(x.slug))].slice(0, 15);
   } catch {
-    return 0;
+    try {
+      return (JSON.parse(fs.readFileSync(EDITION_PATH, "utf8")).stories || []).slice(0, 15);
+    } catch {
+      return [];
+    }
   }
+}
+
+// The board is stricter than Quick Reads: Indian business, banking,
+// markets, policy and economy first; no entertainment/sport, no live blogs,
+// and world news only when it names India.
+const BOARD_CATEGORIES = new Set(["Banking", "Economy", "Policy", "Corporate", "IPO", "Startups", "AI", "World"]);
+const BOARD_BLOCK = /\b(box office|movie|film|bollywood|ott|trailer|web series|cricket|ipl|match|tournament|celebrity|horoscope|zodiac|recipe|weather)\b/i;
+const LIVE_BLOG = /\b(live updates?|live blog|share price live|stock market live|today live)\b|\blive:/i;
+// isSameEvent misses same-company follow-ups worded differently ("Carlsberg
+// India IPO fully subscribed" vs "Carlsberg India IPO: brewing opportunity").
+// For the board only: a shared distinctive proper noun plus one more shared
+// keyword counts as the same story. A false match just leaves the item in
+// Quick Reads, so erring towards exclusion is cheap.
+const COMMON_NAMES = new Set(["india", "indian", "indias", "rbi", "sebi", "govt", "government", "centre", "union", "bank", "banks", "us", "usa", "uk", "china", "pm", "modi", "sensex", "nifty", "bse", "nse", "budget", "gst", "fy27", "fy28", "the", "why", "how", "what", "new", "rs", "crore", "lakh"]);
+function words(h) {
+  return (h || "").replace(/[’']s\b/g, "").split(/[^A-Za-z0-9]+/).filter(Boolean);
+}
+function sameStoryForBoard(a, b) {
+  if (isSameEvent(a, b)) return true;
+  const wa = words(a), wb = words(b);
+  const names = (ws) => new Set(ws.filter((w) => /^[A-Z]/.test(w) && w.length >= 3 && !COMMON_NAMES.has(w.toLowerCase())).map((w) => w.toLowerCase()));
+  const keys = (ws) => new Set(ws.filter((w) => w.length >= 3).map((w) => w.toLowerCase()).filter((w) => !COMMON_NAMES.has(w)));
+  const na = names(wa), nb = names(wb);
+  const sharedName = [...na].some((n) => nb.has(n));
+  if (!sharedName) return false;
+  const ka = keys(wa), kb = keys(wb);
+  return [...ka].filter((k) => kb.has(k)).length >= 2;
+}
+
+function boardEligible(item) {
+  const h = item.headline || "";
+  if (!BOARD_CATEGORIES.has(item.category)) return false;
+  if (BOARD_BLOCK.test(h) || LIVE_BLOG.test(h)) return false;
+  if (item.category === "World" && !/\bindia|indian\b/i.test(`${h} ${item.snippet || ""}`)) return false;
+  return true;
 }
 
 const EXPLAINER_PROMPT = `You write short explainers for Why Today, an Indian financial news publication for bankers and finance professionals.
 
-For EACH article below, write an explainer of 150-200 words in total, in three parts:
-- "whatHappened": the news itself, 2-3 sentences.
-- "whyItMatters": why it matters for India's economy, markets, banks, businesses or savers, 2-3 sentences.
-- "whatNext": what to watch next, 1-2 sentences. Use "" if the article gives no basis for it.
+For EACH article below, write an explainer of 150-200 words in total (count them), in three parts:
+- "whatHappened": the news itself, with the key figures, names and dates the article gives: 60-80 words.
+- "whyItMatters": why it matters for India's economy, markets, banks, businesses or savers, using the article's own context, reasons and quotes: 60-80 words.
+- "whatNext": what to watch next (dates, decisions, deadlines the article mentions): 25-40 words. Use "" if the article gives no basis for it.
+Aim for the full length whenever the article has enough detail; only go shorter when the article itself is short.
 
 Strict rules:
 - Use ONLY facts stated in that article's text. Do not add figures, names, dates or background from memory, even if you believe them to be true.
@@ -433,23 +485,37 @@ async function writeExplainers(articles) {
   return new Map();
 }
 
-async function buildBoard(rankedItems, existingFeed) {
-  const need = Math.max(0, BOARD_TARGET - flagshipStoryCount());
+async function buildBoard(rankedItems, existingFeed, altLinksById = new Map()) {
+  const home = homePageStories();
+  const need = Math.max(0, BOARD_TARGET - home.length);
   if (need === 0) {
-    console.log(`Main board: edition already has ${BOARD_TARGET}+ researched stories — no board this run.`);
+    console.log(`Main board: home page already shows ${BOARD_TARGET} stories — no board this run.`);
     return { board: [], rest: rankedItems };
   }
-  const picked = rankedItems.slice(0, need);
-  const rest = rankedItems.slice(need);
+  const homeHeadlines = home.map((x) => x.headline).filter(Boolean);
+  const picked = [];
+  for (const item of rankedItems) {
+    if (picked.length >= need) break;
+    if (!boardEligible(item)) continue;
+    if (homeHeadlines.some((h) => sameStoryForBoard(item.headline, h))) continue; // e.g. yesterday's carried-over story
+    picked.push(item);
+  }
+  const pickedIds = new Set(picked.map((p) => p.id));
+  const rest = rankedItems.filter((x) => !pickedIds.has(x.id));
   const previous = new Map((existingFeed.board || []).map((b) => [b.id, b]));
 
   // Reuse explainers from earlier runs; fetch articles only for new ones.
   const toWrite = [];
   for (const item of picked) {
     if (previous.get(item.id)?.explainer) continue;
-    if (!item.link) continue;
+    // Prefer a direct publisher link: Google News redirect links in their
+    // current format can't be decoded, so their article can't be fetched.
+    const candidates = [item.link, ...(altLinksById.get(item.id) || [])].filter(Boolean);
+    const direct = candidates.filter((u) => !/news\.google\.com/.test(u));
+    const urls = direct.length ? direct.slice(0, 2) : candidates.slice(0, 1);
+    if (urls.length === 0) continue;
     try {
-      const fetched = await fetchStorySources({ officialSources: [{ url: item.link, label: item.source }] });
+      const fetched = await fetchStorySources({ officialSources: urls.map((url) => ({ url, label: item.source })) });
       if (fetched[0]?.text) {
         toWrite.push({ id: item.id, headline: item.headline, source: item.source, text: fetched[0].text, url: fetched[0].url });
       }
@@ -466,9 +532,10 @@ async function buildBoard(rankedItems, existingFeed) {
     const link = prev?.link || resolvedUrl.get(item.id) || item.link;
     return { ...item, link, explainer };
   });
+  const reused = board.filter((b) => previous.get(b.id)?.explainer).length;
   console.log(
-    `Main board: ${board.length} item(s) to fill ${need} slot(s); explainers: ${board.filter((b) => b.explainer).length} ` +
-      `(${written.size} new, ${board.filter((b) => previous.get(b.id)?.explainer).length} reused, ${toWrite.length - written.size} failed or skipped).`
+    `Main board: ${board.length} item(s) to fill ${need} slot(s) (home page shows ${home.length}); explainers: ${board.filter((b) => b.explainer).length} ` +
+      `(${written.size} new, ${reused} reused, ${board.length - written.size - reused} without one: article not fetchable or model skipped it).`
   );
   return { board, rest };
 }
@@ -594,7 +661,8 @@ async function main() {
   // Top items go to the home page's main board (with explainers) when the
   // researched edition is short; they are removed from the Quick Reads
   // list so nothing appears in both places.
-  const { board, rest } = await buildBoard(items, existing);
+  const altLinksById = new Map(selected.map((it) => [slugify(it.title, it.link || it.title), it.altLinks || []]));
+  const { board, rest } = await buildBoard(items, existing, altLinksById);
 
   const output = {
     generatedAt: new Date().toISOString(),

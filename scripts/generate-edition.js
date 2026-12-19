@@ -577,6 +577,13 @@ async function fetchRssHeadlines() {
     if (dupOf) {
       dupOf.sources = dupOf.sources || [dupOf.source];
       if (!dupOf.sources.includes(item.source)) dupOf.sources.push(item.source);
+      // 2026-12-19: also keep the other outlets' links (used by the Quick
+      // Reads main board to fetch a direct article when the kept item's own
+      // link is an undecodable Google News redirect). Ignored elsewhere.
+      if (item.link) {
+        dupOf.altLinks = dupOf.altLinks || [];
+        if (item.link !== dupOf.link && !dupOf.altLinks.includes(item.link)) dupOf.altLinks.push(item.link);
+      }
       continue;
     }
     deduped.push(item);
