@@ -127,9 +127,15 @@ function buildKnownFactsBlock() {
   );
 }
 
-function extractRetryDelayMs(errBody, fallbackMs) {
+// Capped at 60s (see generate-edition.js): an uncapped daily-quota
+// retryDelay can be hours and silently stalls the whole workflow.
+const MAX_RETRY_WAIT_MS = 60000;
+function retryDelayRaw(errBody) {
   const m = /"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"/.exec(errBody || "");
-  return m ? Math.ceil(Number(m[1]) * 1000) + 1000 : fallbackMs;
+  return m ? Math.ceil(Number(m[1]) * 1000) + 1000 : null;
+}
+function extractRetryDelayMs(errBody, fallbackMs) {
+  return Math.min(retryDelayRaw(errBody) ?? fallbackMs, MAX_RETRY_WAIT_MS);
 }
 
 function describeQuotaViolations(errBody) {
@@ -1102,7 +1108,8 @@ async function enrichStoryWithSourceFigures(story, sources, maxRetries = 2) {
   const userPrompt = `SOURCE TEXTS:\n\n${srcBlock}\n\n====\n\nSTORY FIELDS:\n\n${fieldBlock}`;
 
   let attempt = 0;
-  let currentModel = MODEL;
+  // Ungrounded call: start on the 500/day model, not the 20/day one.
+  let currentModel = FALLBACK_MODEL;
   const deadModels = new Set();
   while (attempt <= maxRetries) {
     try {
@@ -1134,7 +1141,12 @@ async function enrichStoryWithSourceFigures(story, sources, maxRetries = 2) {
       }
       return changes;
     } catch (err) {
-      if (err.status === 404) {
+      // A missing model, or a 429 asking us to wait more than a minute
+      // (i.e. the model's daily quota is gone), means try the other model
+      // or skip enrichment — never sleep for hours on a nice-to-have.
+      const longWait = err.status === 429 && (retryDelayRaw(err.body) ?? 0) > MAX_RETRY_WAIT_MS;
+      if (err.status === 404 || longWait) {
+        if (longWait) console.warn(`  enrichment: ${currentModel} is out of quota for now — ${deadModels.size ? "skipping enrichment" : "trying the other model"}.`);
         deadModels.add(currentModel);
         const other = currentModel === MODEL ? FALLBACK_MODEL : MODEL;
         if (deadModels.has(other)) return null; // enrichment is a nice-to-have — never block publishing over it
@@ -1145,6 +1157,7 @@ async function enrichStoryWithSourceFigures(story, sources, maxRetries = 2) {
       if (attempt > maxRetries) return null; // same reasoning — fail open, story publishes as-is
       if (err.status === 429) {
         const waitMs = extractRetryDelayMs(err.body, 15000);
+        console.warn(`  enrichment: rate-limited on ${currentModel}, waiting ${Math.round(waitMs / 1000)}s...`);
         await sleep(waitMs);
       } else if (err.status === 503 || err.status === 500) {
         await sleep(5000);

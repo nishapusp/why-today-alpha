@@ -795,10 +795,15 @@ function sleep(ms) {
 // Pulls the server-suggested wait time out of a 429 error body, if present
 // (Gemini returns retryDelay in seconds, e.g. "20s"). Falls back to a safe
 // default so we never hammer the API immediately after a rate-limit hit.
+// Capped at 60s: Gemini's retryDelay on a daily-quota 429 can be hours,
+// and an uncapped sleep silently stalled whole runs until GitHub's 6h job
+// limit cancelled them (17-18 Dec 2026). Callers treat anything longer as
+// "this model is out for the day" via their own quota checks.
+const MAX_RETRY_WAIT_MS = 60000;
 function extractRetryDelayMs(errBody, fallbackMs) {
   const match = (errBody || "").match(/"retryDelay"\s*:\s*"(\d+)s"/);
-  if (match) return (parseInt(match[1], 10) + 2) * 1000; // +2s buffer
-  return fallbackMs;
+  if (match) return Math.min((parseInt(match[1], 10) + 2) * 1000, MAX_RETRY_WAIT_MS); // +2s buffer
+  return Math.min(fallbackMs, MAX_RETRY_WAIT_MS);
 }
 
 // Digs the specific violated quota IDs out of a 429 body so the log tells
