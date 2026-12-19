@@ -19,8 +19,8 @@ export default function CmaPage() {
         </p>
         <h1 className="font-display text-[28px] leading-tight text-white mt-1">CMA preparation</h1>
         <p className="text-[14.5px] leading-relaxed text-white/70 mt-2">
-          Upload the financial statements and your assumptions. We prepare the CMA in the bank&apos;s break-up format or a general format,
-          with live formulas, check rows and notes on anything unclear.
+          Upload the financial statements and your assumptions. We prepare the CMA in the bank&apos;s break-up format, with live formulas,
+          MPBF assessment, check rows and notes on anything unclear.
         </p>
       </header>
       <CmaPilot />

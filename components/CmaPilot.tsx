@@ -168,20 +168,6 @@ export default function CmaPilot() {
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Facility</label>
         <input className={input} placeholder="e.g. CC enhancement 200 to 650 lakh" value={form.facility} onChange={(e) => setForm({ ...form, facility: e.target.value })} />
 
-        <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Format</label>
-        <div className="grid grid-cols-2 gap-2">
-          {(["bank", "general"] as const).map((f) => (
-            <button
-              key={f}
-              onClick={() => setForm({ ...form, format: f })}
-              className="rounded-xl border py-2.5 text-[14px] font-semibold"
-              style={form.format === f ? { background: "var(--navy)", color: "white", borderColor: "var(--navy)" } : { borderColor: "var(--border)", color: "var(--text-primary)" }}
-            >
-              {f === "bank" ? "Bank break-up format" : "General CMA format"}
-            </button>
-          ))}
-        </div>
-
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Assumptions and instructions</label>
         <textarea
           className={`${input} min-h-[120px]`}
