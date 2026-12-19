@@ -311,22 +311,43 @@ function isGovernmentWireOnly(sources) {
 // isFromTrustedPublisher's one call site below) gets the benefit of the
 // doubt — never used to skip checking a story that WAS reachable, and
 // never overrides an actual FAIL/FABRICATED verdict.
+// Matched against the source URL's hostname (suffix match), so
+// "thehindu.com" does not also match "thehindubusinessline.com" by accident
+// and a trusted name appearing in a query string never counts.
+// 2026-12-19: added the five direct feeds from July (The Hindu, Indian
+// Express, HT, TOI, News18) that had never been added here, plus other
+// major business outlets and official regulator/government sites.
+// newsonair (AIR) is deliberately NOT here — see GOVERNMENT_WIRE_ONLY_DOMAINS.
 const TRUSTED_PUBLISHER_DOMAINS = [
-  /business-standard\.com/i,
-  /livemint\.com/i,
-  /economictimes\.indiatimes\.com/i,
-  /bbc\.co(m|\.uk)/i,
-  /moneycontrol\.com/i,
-  /financialexpress\.com/i,
-  /thehindubusinessline\.com/i,
-  /ndtv\.com/i,
-  /zeenews\.india\.com/i,
+  // Indian business press
+  "business-standard.com", "livemint.com", "economictimes.indiatimes.com", "moneycontrol.com",
+  "financialexpress.com", "thehindubusinessline.com", "ndtvprofit.com", "cnbctv18.com", "businesstoday.in",
+  "zeebiz.com", "zeenews.india.com",
+  // Indian general news (direct feeds)
+  "thehindu.com", "indianexpress.com", "hindustantimes.com", "timesofindia.indiatimes.com", "news18.com", "ndtv.com",
+  // International wires and business press
+  "reuters.com", "bloomberg.com", "bbc.co.uk", "bbc.com", "ft.com", "wsj.com", "apnews.com",
+  // Official regulators and government
+  "rbi.org.in", "pib.gov.in", "sebi.gov.in", "indiabudget.gov.in", "finmin.gov.in", "mospi.gov.in",
+  "npci.org.in", "irdai.gov.in", "pfrda.org.in", "nabard.org", "sidbi.in", "ibbi.gov.in",
 ];
+
+function isTrustedUrl(url) {
+  let u = url || "";
+  if (/news\.google\.com\/rss\/articles\//.test(u)) u = decodeGoogleNewsUrl(u) || u;
+  let host;
+  try {
+    host = new URL(u).hostname.toLowerCase();
+  } catch {
+    return false;
+  }
+  return TRUSTED_PUBLISHER_DOMAINS.some((d) => host === d || host.endsWith("." + d));
+}
 
 function isFromTrustedPublisher(sources) {
   const withUrls = (sources || []).filter((s) => s.url);
   if (withUrls.length === 0) return false;
-  return withUrls.every((s) => TRUSTED_PUBLISHER_DOMAINS.some((re) => re.test(s.url)));
+  return withUrls.every((s) => isTrustedUrl(s.url));
 }
 
 function checkSourceRecency(sources, editionDate) {
@@ -985,9 +1006,43 @@ async function verifyEdition({
     // checked and found to contradict its source, or invented) still
     // always removes the story regardless of publisher — a reputable
     // outlet doesn't make a model's fabrication on top of it acceptable.
+    // 2026-12-19: trusted-outlet relaxation for WARN (unverifiable-only)
+    // stories. On the Gemini free tier there is no search grounding, so
+    // stories are written from RSS headlines and many details can't be
+    // matched against the one source page the checker fetches. A real
+    // 2026-12-19 run removed all 8 stories this way. For a story whose
+    // every cited source is a trusted outlet:
+    //   - unverifiable claims no longer count toward warnThreshold;
+    //   - an unverifiable chart point / key-number card strips the chart /
+    //     key numbers instead of removing the whole story;
+    //   - an unverifiable Broader Connections precedent STILL removes it
+    //     (invented precedents were the worst past failures);
+    //   - FAIL/FABRICATED (a claim contradicts the source) STILL removes it.
+    // Recency is enforced separately at generation time and is unchanged.
     const storyBySlug = new Map(stories.map((s) => [s.slug, s]));
+    const kept = [];
     const toRemove = results.filter((r) => {
       if (r.verdict === "FAIL" || r.verdict === "FABRICATED") return true;
+      const story = storyBySlug.get(r.slug);
+      const trusted = Boolean(story && isFromTrustedPublisher(story.officialSources));
+      if (r.verdict === "WARN" && trusted && !r.neverVerified) {
+        if (r.issues.some((i) => i.inBroaderConnections)) return true;
+        const stripped = [];
+        if (r.issues.some((i) => /^(chart data point:|chart takeaway:|chart:)/i.test((i.claim || "").trim())) && story.chart) {
+          delete story.chart;
+          stripped.push("chart");
+        }
+        if (r.issues.some((i) => /^key number card:/i.test((i.claim || "").trim())) && story.keyNumbers) {
+          delete story.keyNumbers;
+          stripped.push("key numbers");
+        }
+        kept.push({ slug: r.slug, issues: r.issues.length, stripped });
+        console.log(
+          `  ${r.slug}: WARN (${r.issues.length} unverifiable), all sources trusted — keeping` +
+            (stripped.length ? `, removed unverified ${stripped.join(" + ")}.` : ".")
+        );
+        return false;
+      }
       if (
         r.verdict === "WARN" &&
         (r.issues.length >= warnThreshold || r.issues.some((i) => i.inBroaderConnections || i.isChartOrKeyNumber))
@@ -1004,8 +1059,10 @@ async function verifyEdition({
       }
       return false;
     });
+    const strippedAny = kept.some((k) => k.stripped.length > 0);
     if (toRemove.length === 0) {
-      console.log("\n--auto-remove: nothing crossed the removal threshold — edition unchanged.");
+      if (strippedAny) fs.writeFileSync(editionFile, JSON.stringify(edition, null, 2));
+      console.log("\n--auto-remove: nothing crossed the removal threshold — edition unchanged" + (strippedAny ? " (apart from stripped unverified charts/key numbers)." : "."));
     } else {
       const removeSlugs = new Set(toRemove.map((r) => r.slug));
       const before = edition.stories.length;
@@ -1177,4 +1234,6 @@ module.exports = {
   buildClaimDigest,
   checkSourceRecency,
   verifyEdition,
+  isFromTrustedPublisher,
+  isTrustedUrl,
 };

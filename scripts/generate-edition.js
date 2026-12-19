@@ -369,6 +369,18 @@ const DIRECT_FEEDS = [
   { source: "Indian Express", url: "https://indianexpress.com/feed/" },
   { source: "Hindustan Times", url: "https://www.hindustantimes.com/feeds/rss/latest/rssfeed.xml" },
   { source: "Times of India", url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms" },
+  // 2026-12-19: more business-desk feeds from outlets already trusted, plus
+  // official sources (RBI press releases, PIB). Not live-verified from the
+  // dev sandbox (it cannot reach news sites); a dead URL fails like any other
+  // feed — a logged warning, not a broken run. Check the next run's log for
+  // "RSS feed failed for ..." lines.
+  { source: "Economic Times", url: "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms" },
+  { source: "Economic Times", url: "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms" },
+  { source: "LiveMint", url: "https://www.livemint.com/rss/economy" },
+  { source: "LiveMint", url: "https://www.livemint.com/rss/markets" },
+  { source: "CNBC-TV18", url: "https://www.cnbctv18.com/commonfeeds/v1/cne/rss/economy.xml" },
+  { source: "RBI", url: "https://www.rbi.org.in/pressreleases_rss.xml" },
+  { source: "PIB", url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3" },
   { source: "News18", url: "https://www.news18.com/commonfeeds/v1/eng/rss/text.xml" },
 ];
 
