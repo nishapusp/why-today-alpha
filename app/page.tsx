@@ -9,6 +9,7 @@ import CategoryArchive from "@/components/CategoryArchive";
 import PersonalizedName from "@/components/PersonalizedName";
 import ShareWebsiteButton from "@/components/ShareWebsiteButton";
 import PromotionQuizPromo from "@/components/PromotionQuizPromo";
+import QuickReadsFill from "@/components/QuickReadsFill";
 
 export const revalidate = 300; // re-check Airtable at most every 5 minutes
 
@@ -92,6 +93,10 @@ export default async function Home() {
           </h2>
           <Top10List stories={homeStories} />
         </div>
+
+        {/* Fills the main board up to 15 from Quick Reads when the day's
+            researched stories fall short (free-tier Gemini limits). */}
+        <QuickReadsFill storyCount={homeStories.length} />
 
         <CategoryArchive byCategory={categoryArchive} />
 
