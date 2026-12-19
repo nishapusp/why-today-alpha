@@ -10,6 +10,7 @@ import PersonalizedName from "@/components/PersonalizedName";
 import ShareWebsiteButton from "@/components/ShareWebsiteButton";
 import PromotionQuizPromo from "@/components/PromotionQuizPromo";
 import QuickReadsFill from "@/components/QuickReadsFill";
+import BankersDeskSection from "@/components/BankersDeskSection";
 
 export const revalidate = 300; // re-check Airtable at most every 5 minutes
 
@@ -97,6 +98,10 @@ export default async function Home() {
         {/* Fills the main board up to 15 from Quick Reads when the day's
             researched stories fall short (free-tier Gemini limits). */}
         <QuickReadsFill storyCount={homeStories.length} />
+
+        {/* Daily banking-sector desk, written by a scheduled Claude run
+            and served from Netlify Blobs (no deploy per day). */}
+        <BankersDeskSection />
 
         <CategoryArchive byCategory={categoryArchive} />
 

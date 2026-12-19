@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: BASE, changeFrequency: "daily", priority: 1 },
     { url: `${BASE}/archive`, changeFrequency: "daily", priority: 0.7 },
     { url: `${BASE}/glossary`, changeFrequency: "daily", priority: 0.5 },
+    { url: `${BASE}/bankers-desk`, changeFrequency: "daily", priority: 0.8 },
     { url: `${BASE}/promotion-quiz`, changeFrequency: "weekly", priority: 0.6 },
   ];
 

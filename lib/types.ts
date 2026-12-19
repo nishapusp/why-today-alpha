@@ -200,3 +200,37 @@ export interface QuickReadsFeed {
   items: QuickRead[];
   board?: BoardItem[];
 }
+
+// ── Bankers' Desk (2026-12-19) ────────────────────────────────────────
+// Banking-sector stories researched and written daily by a scheduled
+// Claude session, stored in Netlify Blobs (store "why-today-bankers-desk")
+// by .github/workflows/bankers-desk-sync.yml on the bankers-desk-data
+// branch. No deploy per day. Schema is validated by validate.js there.
+export interface BankersDeskNumber {
+  value: string; // "₹5 lakh", "3.25%", "90 days"
+  label: string;
+}
+export interface BankersDeskStory {
+  slug: string;
+  date: string; // YYYY-MM-DD edition date
+  kind: string; // "RBI circular", "Compliance", "PSB news", "Pay & HR", "Exams & careers", "Payments", "Rates & markets", "Credit"
+  headline: string;
+  dek: string; // one-line standfirst
+  appliesTo?: string[]; // "All commercial banks", "UCBs", "Branch staff"
+  effectiveDate?: string; // human label, e.g. "1 April 2027"
+  issuedBy?: string; // "RBI", "IBA", "DFS"
+  atAGlance: string[]; // 3 bullets
+  keyNumbers?: BankersDeskNumber[]; // 0-4
+  whatChanged: string; // paragraphs separated by blank lines
+  forBankers: string;
+  forCustomers?: string;
+  actionPoints?: string[]; // practical checklist for branch / officers
+  timeMachine: { today: string; pastEvents: { period: string; headline: string; detail: string }[]; future: string };
+  sources: { name: string; url: string; primary?: boolean }[];
+  readMinutes?: number;
+}
+export interface BankersDeskDay {
+  date: string;
+  generatedAt: string;
+  stories: BankersDeskStory[];
+}

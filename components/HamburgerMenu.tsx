@@ -167,6 +167,15 @@ export default function HamburgerMenu() {
             Glossary
           </Link>
           <Link
+            href="/bankers-desk"
+            onClick={() => setOpen(false)}
+            className="flex items-center gap-3 px-3 py-3 rounded-lg text-[14.5px] font-medium hover:bg-[var(--surface)] transition-colors"
+            style={{ color: "var(--text-primary)" }}
+          >
+            <QuizIcon />
+            Bankers&apos; Desk
+          </Link>
+          <Link
             href="/promotion-quiz"
             onClick={() => setOpen(false)}
             className="flex items-center gap-3 px-3 py-3 rounded-lg text-[14.5px] font-medium hover:bg-[var(--surface)] transition-colors"
