@@ -15,6 +15,7 @@ const MAX_AGE_DAYS = 4;
 // Banker's toolkit tiles. Add calculators and other tools here as they ship.
 const TOOLS = [
   { href: "/promotion-quiz", icon: "🎯", color: "#c8952f", title: "Promotion mock tests", sub: "424 questions by topic, Scale I to V" },
+  { href: "/cma", icon: "📊", color: "#0e9d6e", title: "CMA preparation", sub: "Pilot for approved officers" },
   { href: "/glossary", icon: "📘", color: "#3767c9", title: "Banking glossary", sub: "Terms explained in plain English" },
 ];
 
