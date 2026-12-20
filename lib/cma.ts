@@ -19,7 +19,7 @@ import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
  * Everything for a job is deleted RETENTION_DAYS after it was created.
  */
 export const RETENTION_DAYS = 7;
-export const MAX_FILES = 8;
+export const MAX_FILES = 15; // room for several photographed pages
 export const MAX_FILE_BYTES = 5 * 1024 * 1024; // Netlify function body limit is ~6 MB
 export const DAILY_JOB_LIMIT = 3; // per officer, pilot cap on Claude usage
 export const ALLOWED_TYPES: Record<string, string> = {
@@ -30,6 +30,9 @@ export const ALLOWED_TYPES: Record<string, string> = {
   jpg: "image/jpeg",
   jpeg: "image/jpeg",
   png: "image/png",
+  webp: "image/webp",
+  heic: "image/heic",
+  heif: "image/heif",
 };
 
 export type CmaStatus = "draft" | "pending" | "processing" | "done" | "failed";

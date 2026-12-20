@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { SignInButton, useUser } from "@clerk/nextjs";
 import CmaProposalForm, { emptyProposal, LOANS_TABLE_PREFIX, type Proposal } from "@/components/CmaProposalForm";
+import { isImage, prepareImage } from "@/lib/cmaImage";
 
 type Job = {
   id: string;
@@ -72,6 +73,34 @@ export default function CmaPilot() {
       alive = false;
     };
   }, [isLoaded, isSignedIn]);
+
+  // Add picked or photographed files to the list (appends, so officers can mix a PDF
+  // with several camera shots). Photos are downscaled to stay under the size limit.
+  async function addFiles(list: FileList | null, fromCamera = false) {
+    if (!list || list.length === 0) return;
+    setErr("");
+    setBusy("Preparing files…");
+    try {
+      const taken = new Set(files.map((f) => f.name.toLowerCase()));
+      const out: File[] = [];
+      for (const f of Array.from(list)) {
+        let file = f;
+        if (isImage(f)) {
+          const stamp = new Date().toTimeString().slice(0, 8).replace(/:/g, "");
+          const base = fromCamera ? `photo-${stamp}` : f.name.replace(/\.[^.]+$/, "");
+          file = await prepareImage(f, base);
+        }
+        let name = file.name;
+        for (let i = 2; taken.has(name.toLowerCase()); i++) name = file.name.replace(/(\.[^.]+)?$/, `-${i}$1`);
+        if (name !== file.name) file = new File([file], name, { type: file.type });
+        taken.add(name.toLowerCase());
+        out.push(file);
+      }
+      setFiles((prev) => [...prev, ...out]);
+    } finally {
+      setBusy("");
+    }
+  }
 
   async function submit() {
     if (me?.access !== "ok") return;
@@ -193,23 +222,50 @@ export default function CmaPilot() {
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">
           Documents (audited / provisional statements, existing CMA, repayment schedules)
         </label>
-        <input
-          type="file"
-          multiple
-          accept=".pdf,.xlsx,.xls,.csv,.jpg,.jpeg,.png"
-          onChange={(e) => setFiles(Array.from(e.target.files || []))}
-          className="block w-full text-[14px] text-[var(--text-secondary)] file:mr-3 file:rounded-xl file:border-0 file:px-4 file:py-2.5 file:font-semibold file:text-white file:bg-[var(--navy)]"
-        />
+        <div className="flex gap-2">
+          <label className="flex-1 cursor-pointer rounded-xl py-2.5 text-center text-[14px] font-semibold text-white" style={{ background: "var(--navy)" }}>
+            Choose files
+            <input
+              type="file"
+              multiple
+              accept=".pdf,.xlsx,.xls,.csv,.jpg,.jpeg,.png,.webp,.heic,.heif,image/*"
+              className="hidden"
+              onChange={(e) => {
+                addFiles(e.target.files);
+                e.target.value = "";
+              }}
+            />
+          </label>
+          <label className="flex-1 cursor-pointer rounded-xl border border-[var(--navy)] py-2.5 text-center text-[14px] font-semibold text-[var(--navy)]">
+            Take photo
+            <input
+              type="file"
+              accept="image/*"
+              capture="environment"
+              className="hidden"
+              onChange={(e) => {
+                addFiles(e.target.files, true);
+                e.target.value = "";
+              }}
+            />
+          </label>
+        </div>
         {files.length > 0 && (
           <ul className="mt-2 space-y-1">
-            {files.map((f) => (
-              <li key={f.name} className="text-[12.5px] text-[var(--text-secondary)]">
-                {`${f.name} · ${(f.size / 1048576).toFixed(1)} MB`}
+            {files.map((f, i) => (
+              <li key={`${f.name}-${i}`} className="flex items-center justify-between gap-2 text-[12.5px] text-[var(--text-secondary)]">
+                <span className="truncate">{`${f.name} · ${(f.size / 1048576).toFixed(1)} MB`}</span>
+                <button type="button" className="shrink-0 underline" onClick={() => setFiles((prev) => prev.filter((_, k) => k !== i))}>
+                  Remove
+                </button>
               </li>
             ))}
           </ul>
         )}
-        <p className="text-[12px] text-[var(--text-secondary)] mt-2">{`PDF, Excel, CSV or photos · up to ${ok.limits.maxFiles} files, ${ok.limits.maxFileMb} MB each · ${ok.limits.daily} requests a day`}</p>
+        <p className="text-[12px] leading-relaxed text-[var(--text-secondary)] mt-2">
+          Photos work: CIBIL screens, repayment schedules, sanction letters. Shoot one page per photo, flat and in good light, with the whole table in frame.
+        </p>
+        <p className="text-[12px] text-[var(--text-secondary)] mt-2">{`PDF, Excel, CSV or photos (resized automatically) · up to ${ok.limits.maxFiles} files, ${ok.limits.maxFileMb} MB each · ${ok.limits.daily} requests a day`}</p>
 
         {err && <p className="text-[13.5px] text-[#c93b3b] mt-3">{err}</p>}
         <button
