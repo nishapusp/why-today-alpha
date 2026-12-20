@@ -85,8 +85,8 @@ export default async function Home() {
           </div>
         </div>
 
-        {/* Bankers' Desk hub: daily banking stories (scheduled Claude run,
-            Netlify Blobs, no deploy per day) plus the banker's toolkit. */}
+        {/* Bankers' Desk: one card that opens /bankers-desk, where the daily
+            banking stories and the banker's toolkit (CMA, mock tests, glossary) live. */}
         <BankersDeskSection />
 
         <div>

@@ -83,9 +83,9 @@ export interface CmaExistingLoan {
   amount: number; // sanctioned
   outstanding: number;
   openMonth: string; // "YYYY-MM"
-  tenorMonths: number;
+  tenorMonths: number; // unsecured default 36 when not given; 0 = not known
   repayment: "emi" | "fixed";
-  roi: number;
+  roi: number; // 0 = not known (imply from P&L interest)
 }
 export interface CmaProposal {
   type: "wc" | "wc_tl" | "tl";
@@ -131,7 +131,9 @@ export function cleanProposal(v: unknown): CmaProposal | undefined {
       return {
         lender: o.lender === "our" ? "our" : "other", kind: o.kind === "secured" ? "secured" : "unsecured",
         amount: num(o.amount), outstanding: num(o.outstanding), openMonth: month(o.openMonth),
-        tenorMonths: num(o.tenorMonths, 0, 360) || 60, repayment: o.repayment === "fixed" ? "fixed" : "emi", roi: roi(o.roi),
+        // Unsecured loan with no tenor given: 36 months (pilot owner's default); secured: 0 = not known.
+        tenorMonths: num(o.tenorMonths, 0, 360) || (o.kind === "secured" ? 0 : 36),
+        repayment: o.repayment === "fixed" ? "fixed" : "emi", roi: num(o.roi, 0, 40),
       };
     }),
     stockMargin: num(p.stockMargin, 0, 100) || 25,

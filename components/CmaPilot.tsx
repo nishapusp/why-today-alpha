@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { SignInButton, useUser } from "@clerk/nextjs";
-import CmaProposalForm, { emptyProposal, type Proposal } from "@/components/CmaProposalForm";
+import CmaProposalForm, { emptyProposal, LOANS_TABLE_PREFIX, type Proposal } from "@/components/CmaProposalForm";
 
 type Job = {
   id: string;
@@ -46,6 +46,7 @@ export default function CmaPilot() {
   const [err, setErr] = useState("");
   const [form, setForm] = useState({ pseudoName: "", facility: "", format: "bank", notes: "" });
   const [proposal, setProposal] = useState<Proposal>(emptyProposal);
+  const [loansFile, setLoansFile] = useState<File | null>(null);
   const [files, setFiles] = useState<File[]>([]);
   const [allow, setAllow] = useState("");
 
@@ -80,8 +81,11 @@ export default function CmaPilot() {
     if (proposal.type !== "tl" && !proposal.wc.some((w) => pos(w.proposed))) return setErr("Enter the working capital limit requested.");
     if (proposal.type !== "wc" && !proposal.tl.some((t) => pos(t.amount))) return setErr("Enter the term loan amount requested.");
     if (files.length === 0) return setErr("Add at least one file.");
-    if (files.length > me.limits.maxFiles) return setErr(`Up to ${me.limits.maxFiles} files.`);
-    const big = files.find((f) => f.size > me.limits.maxFileMb * 1048576);
+    const all = loansFile
+      ? [...files, new File([loansFile], `${LOANS_TABLE_PREFIX}${loansFile.name}`, { type: loansFile.type })]
+      : files;
+    if (all.length > me.limits.maxFiles) return setErr(`Up to ${me.limits.maxFiles} files in all, including the loans table.`);
+    const big = all.find((f) => f.size > me.limits.maxFileMb * 1048576);
     if (big) return setErr(`${big.name} is over ${me.limits.maxFileMb} MB. Split or compress it.`);
     try {
       setBusy("Creating request…");
@@ -93,15 +97,15 @@ export default function CmaPilot() {
       let d = await r.json();
       if (!r.ok) throw new Error(d.error || "Could not create the request.");
       const id = d.id as string;
-      for (let i = 0; i < files.length; i++) {
-        setBusy(`Uploading ${i + 1} of ${files.length}…`);
+      for (let i = 0; i < all.length; i++) {
+        setBusy(`Uploading ${i + 1} of ${all.length}…`);
         r = await fetch(`/api/cma/jobs/${id}/files`, {
           method: "POST",
-          headers: { "X-File-Name": encodeURIComponent(files[i].name), "Content-Type": "application/octet-stream" },
-          body: files[i],
+          headers: { "X-File-Name": encodeURIComponent(all[i].name), "Content-Type": "application/octet-stream" },
+          body: all[i],
         });
         d = await r.json();
-        if (!r.ok) throw new Error(`${files[i].name}: ${d.error || "upload failed"}`);
+        if (!r.ok) throw new Error(`${all[i].name}: ${d.error || "upload failed"}`);
       }
       setBusy("Submitting…");
       r = await fetch(`/api/cma/jobs/${id}/submit`, { method: "POST" });
@@ -109,6 +113,7 @@ export default function CmaPilot() {
       if (!r.ok) throw new Error(d.error || "Could not submit.");
       setForm({ pseudoName: "", facility: "", format: "bank", notes: "" });
       setProposal(emptyProposal());
+      setLoansFile(null);
       setFiles([]);
       await load();
     } catch (e) {
@@ -175,7 +180,7 @@ export default function CmaPilot() {
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Borrower pseudonym</label>
         <input className={input} placeholder="e.g. Unit A-17" value={form.pseudoName} onChange={(e) => setForm({ ...form, pseudoName: e.target.value })} />
 
-        <CmaProposalForm value={proposal} onChange={setProposal} />
+        <CmaProposalForm value={proposal} onChange={setProposal} loansFile={loansFile} onLoansFile={setLoansFile} />
 
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-5 mb-1.5">Other assumptions and instructions (optional)</label>
         <textarea

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getLatestBankersDay, formatDeskDate } from "@/lib/bankersDesk";
 import { kindColor } from "@/lib/bankersDeskStyle";
+import { BANKER_TOOLS } from "@/lib/bankersTools";
 
 export const dynamic = "force-dynamic";
 
@@ -27,12 +28,36 @@ export default async function BankersDeskPage() {
         </p>
         <h1 className="relative font-display text-[30px] leading-tight text-white mt-1">Bankers&apos; Desk</h1>
         <p className="relative text-[14.5px] leading-relaxed text-white/70 mt-2">
-          The day&apos;s banking news that matters at work: RBI circulars, compliance, pay and pension, PSB developments and careers.
-          Each one explained, with what to do and how we got here.
+          Tools for your work and promotion prep, and the day&apos;s banking news that matters at work: RBI circulars, compliance,
+          pay and pension, PSB developments and careers, each explained with what to do and how we got here.
         </p>
       </header>
 
-      <div className="px-5 mt-5 space-y-3">
+      <section className="px-5 mt-5" aria-labelledby="toolkit-title">
+        <h2 id="toolkit-title" className="font-mono text-[11px] tracking-[0.18em] uppercase text-[var(--text-secondary)] mb-2">
+          Banker&apos;s toolkit
+        </h2>
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+          {BANKER_TOOLS.map((t) => (
+            <Link
+              key={t.href}
+              href={t.href}
+              className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3.5 active:scale-[0.98] transition-transform"
+            >
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl text-[17px]" style={{ background: t.color }} aria-hidden>
+                {t.icon}
+              </span>
+              <span className="block font-display text-[15.5px] leading-snug text-[var(--text-primary)] mt-2">{t.title}</span>
+              <span className="block text-[12px] leading-snug text-[var(--text-secondary)] mt-0.5">{t.sub}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <h2 className="px-5 mt-7 mb-2 font-mono text-[11px] tracking-[0.18em] uppercase text-[var(--text-secondary)]">
+        {stories.length ? `Today's banking news (${stories.length})` : "Today's banking news"}
+      </h2>
+      <div className="px-5 space-y-3">
         {stories.length === 0 && <p className="text-[15px] text-[var(--text-secondary)]">Today&apos;s desk is being prepared. Check back soon.</p>}
         {stories.map((s, i) => (
           <Link

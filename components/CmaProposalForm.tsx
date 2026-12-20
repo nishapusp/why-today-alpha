@@ -22,8 +22,10 @@ export const newTl = (): Tl => ({
   startMonth: "", land: "", building: "", plant: "",
 });
 export const newEx = (): Ex => ({
-  lender: "other", kind: "unsecured", amount: "", outstanding: "", openMonth: "", tenorMonths: "60", repayment: "emi", roi: "",
+  lender: "other", kind: "unsecured", amount: "", outstanding: "", openMonth: "", tenorMonths: "", repayment: "emi", roi: "",
 });
+// Uploaded table of existing loans goes with the documents under this file-name prefix.
+export const LOANS_TABLE_PREFIX = "existing-loans-table_";
 export const emptyProposal = (): Proposal => ({ type: "wc", wc: [newWc()], tl: [], existing: [], stockMargin: "25", debtorMargin: "25" });
 
 const input =
@@ -44,7 +46,17 @@ function F({ label, children, className = "" }: { label: string; children: React
   );
 }
 
-export default function CmaProposalForm({ value: p, onChange }: { value: Proposal; onChange: (p: Proposal) => void }) {
+export default function CmaProposalForm({
+  value: p,
+  onChange,
+  loansFile,
+  onLoansFile,
+}: {
+  value: Proposal;
+  onChange: (p: Proposal) => void;
+  loansFile: File | null;
+  onLoansFile: (f: File | null) => void;
+}) {
   const set = (patch: Partial<Proposal>) => onChange({ ...p, ...patch });
   const setType = (type: Proposal["type"]) =>
     set({
@@ -127,7 +139,34 @@ export default function CmaProposalForm({ value: p, onChange }: { value: Proposa
 
       <div className="mt-5">
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mb-1">Existing term loans / unsecured business loans (optional)</label>
-        <p className="text-[12px] text-[var(--text-secondary)]">Used for instalments due in the next 12 months (CMTL). Skip if the documents show them.</p>
+        <p className="text-[12px] text-[var(--text-secondary)]">
+          Used for instalments due in the next 12 months (CMTL). Skip if the documents show them. If an unsecured loan&apos;s tenor is not
+          known, 36 months is taken.
+        </p>
+        <div className={sub}>
+          <span className="block text-[13.5px] font-semibold text-[var(--text-primary)]">Upload a table instead</span>
+          <p className="text-[12px] text-[var(--text-secondary)] mt-1">
+            Excel or CSV with one loan per row: lender type, secured/unsecured, sanctioned, outstanding, month opened, tenor, EMI or fixed,
+            rate.{" "}
+            <a href="/cma-existing-loans-template.csv" download className="font-semibold underline">
+              Download the template
+            </a>
+          </p>
+          <input
+            type="file"
+            accept=".xlsx,.xls,.csv"
+            onChange={(e) => onLoansFile(e.target.files?.[0] ?? null)}
+            className="mt-2 block w-full text-[13.5px] text-[var(--text-secondary)] file:mr-3 file:rounded-xl file:border-0 file:px-3.5 file:py-2 file:font-semibold file:text-white file:bg-[var(--navy)]"
+          />
+          {loansFile && (
+            <p className="text-[12.5px] text-[var(--text-secondary)] mt-1.5">
+              {`${loansFile.name} · ${(loansFile.size / 1024).toFixed(0)} KB `}
+              <button type="button" className={rmBtn} onClick={() => onLoansFile(null)}>
+                Remove
+              </button>
+            </p>
+          )}
+        </div>
         {p.existing.map((x, i) => (
           <div key={`ex${i}`} className={sub}>
             <div className="flex items-center justify-between mb-2">
@@ -150,7 +189,15 @@ export default function CmaProposalForm({ value: p, onChange }: { value: Proposa
               <F label="Sanctioned (lakh)"><input className={input} inputMode="decimal" value={x.amount} onChange={(e) => upd("existing", i, { amount: e.target.value })} /></F>
               <F label="Outstanding now (lakh)"><input className={input} inputMode="decimal" value={x.outstanding} onChange={(e) => upd("existing", i, { outstanding: e.target.value })} /></F>
               <F label="Opened (month)"><input className={input} type="month" value={x.openMonth} onChange={(e) => upd("existing", i, { openMonth: e.target.value })} /></F>
-              <F label="Tenor (months)"><input className={input} inputMode="numeric" value={x.tenorMonths} onChange={(e) => upd("existing", i, { tenorMonths: e.target.value })} /></F>
+              <F label="Tenor (months)">
+                <input
+                  className={input}
+                  inputMode="numeric"
+                  placeholder={x.kind === "unsecured" ? "36 if not known" : ""}
+                  value={x.tenorMonths}
+                  onChange={(e) => upd("existing", i, { tenorMonths: e.target.value })}
+                />
+              </F>
               <F label="Repayment">
                 <select className={input} value={x.repayment} onChange={(e) => upd("existing", i, { repayment: e.target.value as Ex["repayment"] })}>
                   <option value="emi">EMI</option>
