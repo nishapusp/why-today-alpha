@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T02:28:28.167Z",
+  "generatedAt": "2026-12-20T14:31:36.516Z",
   "results": [
     {
       "slug": "government-sets-twenty-percent-export-financing-growth-target-psu-banks",
@@ -347,6 +347,50 @@
       ],
       "notes": "The core facts regarding the drone attack on the MT ORIS SOFI and the rescue of the two Indian seafarers are verified by the source. However, the story includes background statistics about India's global seafarer population and market share that are not present in the provided source text.",
       "digestHash": "15e61227537b9fa5"
+    },
+    {
+      "slug": "brics-chairmanship-transfer",
+      "headline": "India Hands Over Brics Chairship to China for 2027",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "What is the primary role of the Brics chair? — stated correct answer: \"Setting the agenda and hosting summits\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text mentions India's activities as chair (hosting the summit, setting an agenda focused on the Global South), but it does not explicitly define the 'primary role' of the Brics chair in a general or structural sense.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Which term best describes the Brics organizational structure? — stated correct answer: \"Rotating leadership\"",
+          "status": "UNVERIFIABLE",
+          "detail": "While the text mentions India's 'capacity as the chair' and the handover to China, it does not explicitly define the organizational structure as 'rotating leadership'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core news regarding the handover of the BRICS chairship from India to China is verified by the source. However, the quiz claims regarding the definition of the chair's role and the organizational structure are not explicitly stated in the provided text.",
+      "digestHash": "9bef9dce9bb12606"
+    },
+    {
+      "slug": "bank-of-maharashtra-cyberattack",
+      "headline": "Bank of Maharashtra Recovers BCCI Funds After Cyber Breach",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
     }
   ]
 }
