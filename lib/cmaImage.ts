@@ -57,3 +57,25 @@ export async function prepareImage(file: File, label: string): Promise<File> {
 function renamed(file: File, label: string): File {
   return new File([file], `${label}.jpg`, { type: file.type });
 }
+
+/**
+ * Prepare picked or photographed files for upload: photos are downscaled and
+ * camera shots named photo-HHMMSS; names already in `taken` get a -2, -3… suffix.
+ */
+export async function prepareFiles(list: FileList | File[], taken: string[], fromCamera = false): Promise<File[]> {
+  const seen = new Set(taken.map((n) => n.toLowerCase()));
+  const out: File[] = [];
+  for (const f of Array.from(list)) {
+    let file = f;
+    if (isImage(f)) {
+      const stamp = new Date().toTimeString().slice(0, 8).replace(/:/g, "");
+      file = await prepareImage(f, fromCamera ? `photo-${stamp}` : f.name.replace(/\.[^.]+$/, ""));
+    }
+    let name = file.name;
+    for (let i = 2; seen.has(name.toLowerCase()); i++) name = file.name.replace(/(\.[^.]+)?$/, `-${i}$1`);
+    if (name !== file.name) file = new File([file], name, { type: file.type });
+    seen.add(name.toLowerCase());
+    out.push(file);
+  }
+  return out;
+}

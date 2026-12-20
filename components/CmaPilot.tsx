@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { SignInButton, useUser } from "@clerk/nextjs";
 import CmaProposalForm, { emptyProposal, LOANS_TABLE_PREFIX, type Proposal } from "@/components/CmaProposalForm";
-import { isImage, prepareImage } from "@/lib/cmaImage";
+import { prepareFiles } from "@/lib/cmaImage";
 
 type Job = {
   id: string;
@@ -47,7 +47,7 @@ export default function CmaPilot() {
   const [err, setErr] = useState("");
   const [form, setForm] = useState({ pseudoName: "", facility: "", format: "bank", notes: "" });
   const [proposal, setProposal] = useState<Proposal>(emptyProposal);
-  const [loansFile, setLoansFile] = useState<File | null>(null);
+  const [loansFiles, setLoansFiles] = useState<File[]>([]);
   const [files, setFiles] = useState<File[]>([]);
   const [allow, setAllow] = useState("");
 
@@ -76,26 +76,12 @@ export default function CmaPilot() {
 
   // Add picked or photographed files to the list (appends, so officers can mix a PDF
   // with several camera shots). Photos are downscaled to stay under the size limit.
-  async function addFiles(list: FileList | null, fromCamera = false) {
+  async function addFiles(list: File[] | null, fromCamera = false) {
     if (!list || list.length === 0) return;
     setErr("");
     setBusy("Preparing files…");
     try {
-      const taken = new Set(files.map((f) => f.name.toLowerCase()));
-      const out: File[] = [];
-      for (const f of Array.from(list)) {
-        let file = f;
-        if (isImage(f)) {
-          const stamp = new Date().toTimeString().slice(0, 8).replace(/:/g, "");
-          const base = fromCamera ? `photo-${stamp}` : f.name.replace(/\.[^.]+$/, "");
-          file = await prepareImage(f, base);
-        }
-        let name = file.name;
-        for (let i = 2; taken.has(name.toLowerCase()); i++) name = file.name.replace(/(\.[^.]+)?$/, `-${i}$1`);
-        if (name !== file.name) file = new File([file], name, { type: file.type });
-        taken.add(name.toLowerCase());
-        out.push(file);
-      }
+      const out = await prepareFiles(list, [...files, ...loansFiles].map((f) => f.name), fromCamera);
       setFiles((prev) => [...prev, ...out]);
     } finally {
       setBusy("");
@@ -110,9 +96,7 @@ export default function CmaPilot() {
     if (proposal.type !== "tl" && !proposal.wc.some((w) => pos(w.proposed))) return setErr("Enter the working capital limit requested.");
     if (proposal.type !== "wc" && !proposal.tl.some((t) => pos(t.amount))) return setErr("Enter the term loan amount requested.");
     if (files.length === 0) return setErr("Add at least one file.");
-    const all = loansFile
-      ? [...files, new File([loansFile], `${LOANS_TABLE_PREFIX}${loansFile.name}`, { type: loansFile.type })]
-      : files;
+    const all = [...files, ...loansFiles.map((f) => new File([f], `${LOANS_TABLE_PREFIX}${f.name}`, { type: f.type }))];
     if (all.length > me.limits.maxFiles) return setErr(`Up to ${me.limits.maxFiles} files in all, including the loans table.`);
     const big = all.find((f) => f.size > me.limits.maxFileMb * 1048576);
     if (big) return setErr(`${big.name} is over ${me.limits.maxFileMb} MB. Split or compress it.`);
@@ -142,7 +126,7 @@ export default function CmaPilot() {
       if (!r.ok) throw new Error(d.error || "Could not submit.");
       setForm({ pseudoName: "", facility: "", format: "bank", notes: "" });
       setProposal(emptyProposal());
-      setLoansFile(null);
+      setLoansFiles([]);
       setFiles([]);
       await load();
     } catch (e) {
@@ -209,7 +193,7 @@ export default function CmaPilot() {
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Borrower pseudonym</label>
         <input className={input} placeholder="e.g. Unit A-17" value={form.pseudoName} onChange={(e) => setForm({ ...form, pseudoName: e.target.value })} />
 
-        <CmaProposalForm value={proposal} onChange={setProposal} loansFile={loansFile} onLoansFile={setLoansFile} />
+        <CmaProposalForm value={proposal} onChange={setProposal} loansFiles={loansFiles} onLoansFiles={setLoansFiles} takenNames={files.map((f) => f.name)} />
 
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-5 mb-1.5">Other assumptions and instructions (optional)</label>
         <textarea
@@ -231,7 +215,7 @@ export default function CmaPilot() {
               accept=".pdf,.xlsx,.xls,.csv,.jpg,.jpeg,.png,.webp,.heic,.heif,image/*"
               className="hidden"
               onChange={(e) => {
-                addFiles(e.target.files);
+                addFiles(e.target.files ? Array.from(e.target.files) : null);
                 e.target.value = "";
               }}
             />
@@ -244,7 +228,7 @@ export default function CmaPilot() {
               capture="environment"
               className="hidden"
               onChange={(e) => {
-                addFiles(e.target.files, true);
+                addFiles(e.target.files ? Array.from(e.target.files) : null, true);
                 e.target.value = "";
               }}
             />
