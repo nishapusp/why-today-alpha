@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T02:30:00Z",
+  "stories": [
+    {
+      "slug": "npci-upi-p2m-disputes-payee-psp-dec23-20261220",
+      "date": "2026-12-20",
+      "kind": "Payments",
+      "headline": "From 23 December, UPI merchant-payment disputes go to the merchant's bank, not yours",
+      "dek": "NPCI is rerouting most person-to-merchant UPI disputes to the payee PSP bank. Branch and back-office teams handling UPI complaints need to know where a case now lands.",
+      "issuedBy": "NPCI",
+      "effectiveDate": "23 December 2026",
+      "appliesTo": [
+        "UPI member banks",
+        "Payee PSP banks",
+        "UPI third-party app providers"
+      ],
+      "atAGlance": [
+        "NPCI circular OC No. 241/2026-27, dated 4 November 2026, changes who receives disputes on merchant (P2M) UPI payments.",
+        "From 23 December, eligible P2M disputes route to the merchant's payee PSP bank instead of the beneficiary bank.",
+        "Chargebacks, deferred chargebacks, online refunds and some other dispute types still go to the beneficiary bank."
+      ],
+      "keyNumbers": [
+        {
+          "value": "23 Dec 2026",
+          "label": "New P2M dispute routing starts"
+        },
+        {
+          "value": "OC 241",
+          "label": "NPCI circular number (2026-27)"
+        },
+        {
+          "value": "25 Nov 2026",
+          "label": "New UPI complaint reason codes took effect"
+        }
+      ],
+      "whatChanged": "UPI disputes are raised and settled through NPCI's dispute system, URCS. Until now, a dispute on a payment to a merchant usually went to the beneficiary bank, the bank holding the account that received the money. NPCI's circular OC No. 241/2026-27 of 4 November changes that for person-to-merchant (P2M) payments. From 23 December 2026, applicable P2M disputes will be sent to the payee PSP bank, the bank that onboarded the merchant onto UPI. The rule is the same whether the merchant set-up is a two-, three- or four-party model.\n\nNot everything moves. Chargebacks, deferred chargebacks, online refunds, negative good-faith chargebacks, transaction credit confirmations and plain complaints stay with the beneficiary bank. So do disputes where no payee PSP is recorded, such as payments made to an IFSC and account number, and cases where BHIM Services is the payee PSP. Disputes raised before 23 December continue on the old routing.\n\nThe same logic applies in UDIR, the in-app dispute channel, and in MyUPI. NPCI has said timelines, RBI turnaround times, customer compensation and settlement duties do not change. Settlement entries for these disputes will reach payee PSP banks through the DC1 and DC2 settlement cycles.\n\nThis follows a companion circular, OC No. 240, which from 25 November renamed some dispute types and added new reason codes for overcharging, duplicate debits, and goods that were faulty, returned or never delivered.",
+      "forBankers": "If your bank is a payee PSP for merchants, expect a new stream of P2M disputes from 23 December and make sure the team that manages merchant acquiring can see and answer them in URCS. If you are the customer's bank, staff should know that a merchant-payment complaint may now be resolved by another bank, so the customer is not told to wait on the wrong party. Check that operations staff are using the new reason codes from OC 240, and that UTR numbers are captured at the counter for every UPI complaint. The 15-day deemed-acceptance rule for fraud and wrong-credit chargebacks still applies.",
+      "forCustomers": "If a payment to a shop or website fails, is charged twice, or the goods never arrive, you still complain through your UPI app or your bank. What changes is behind the scenes: the merchant's bank will now handle most such disputes. Keep the UTR number of the payment. If there is no reply within 30 days, you can approach the RBI Ombudsman.",
+      "actionPoints": [
+        "Brief branch and call-centre staff on the 23 December routing change for P2M disputes.",
+        "If your bank acquires merchants, confirm the merchant-acquiring team has URCS access and an owner for incoming disputes.",
+        "Record the UTR and the correct OC 240 reason code on every UPI complaint.",
+        "Keep tracking fraud and wrong-credit chargebacks against the 15-day turnaround."
+      ],
+      "timeMachine": {
+        "today": "NPCI is shifting the work on merchant UPI disputes to the bank closest to the merchant, the latest in a run of rule changes aimed at faster, clearer UPI complaint handling.",
+        "pastEvents": [
+          {
+            "period": "October 2019",
+            "headline": "Failed-payment deadlines set",
+            "detail": "NPCI aligned UPI and IMPS with RBI's turnaround rules for transactions from 15 October 2019: reversals within T+1, with compensation of ₹100 a day for delays on P2P payments."
+          },
+          {
+            "period": "February 2025",
+            "headline": "Chargebacks auto-decided",
+            "detail": "Circular OC 213 of 10 February 2025 made URCS automatically accept or reject chargebacks based on the beneficiary bank's response, from 15 February 2025."
+          },
+          {
+            "period": "August 2026",
+            "headline": "Fraud chargeback window cut",
+            "detail": "From 1 August 2026, under OC 235, beneficiary banks got 15 calendar days instead of 35 to answer fraud and wrong-credit chargebacks, failing which they are deemed accepted."
+          },
+          {
+            "period": "November 2026",
+            "headline": "New complaint reason codes",
+            "detail": "OC 240 brought new reason codes for overcharging, duplicate debits and undelivered goods into URCS from 25 November 2026."
+          }
+        ],
+        "future": "The new routing starts on 23 December 2026 for disputes raised from that date. Separately, NPCI has yet to decide on the 31 December 2026 deadline for the 30% UPI app market-share cap."
+      },
+      "sources": [
+        {
+          "name": "TeamLease RegTech: NPCI revises dispute routing for UPI P2M transactions (OC 241)",
+          "url": "https://teamleaseregtech.com/updates/article/61113/npci-revises-dispute-routing-logic-for-upi-p2m-transactions-in-urcs",
+          "primary": false
+        },
+        {
+          "name": "TeamLease RegTech: NPCI standardises UPI dispute rules in URCS (OC 240)",
+          "url": "https://teamleaseregtech.com/updates/article/61096/npci-standardisation-of-upi-dispute-management-rules-in-urcs/",
+          "primary": false
+        },
+        {
+          "name": "NPCI: UPI circulars",
+          "url": "https://npci.org.in/what-we-do/upi/circular",
+          "primary": true
+        },
+        {
+          "name": "NPCI OC 213: Auto acceptance/rejection of chargeback",
+          "url": "https://npci.org.in/PDF/npci/upi/circular/2025/UPI-OC-No-213-FY-2024-25-Auto-Acceptance-Rejection-of-Chargeback.pdf",
+          "primary": true
+        }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "rbi-fcnrb-swap-deposit-death-claim-lock-in-20261220",
+      "date": "2026-12-20",
+      "kind": "RBI circular",
+      "headline": "RBI lets banks settle swapped FCNR(B) deposits early if the depositor dies",
+      "dek": "Deposits raised under this year's FCNR(B) swap window carry a one-year lock-in. RBI has clarified that death claims can be paid before it ends, but the bank's swap with RBI stays.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Immediately (circular dated 15 December 2026)",
+      "appliesTo": [
+        "Authorised Dealer Category-I banks"
+      ],
+      "atAGlance": [
+        "RBI's 15 December circular clarifies the June 2026 FCNR(B) swap scheme on what happens when a depositor dies.",
+        "Banks may settle the claim on the deceased's deposit even inside the one-year lock-in.",
+        "The bank's matching dollar swap with RBI will not be cancelled and runs to its original term."
+      ],
+      "keyNumbers": [
+        {
+          "value": "1 year",
+          "label": "Lock-in on swapped FCNR(B) deposits"
+        },
+        {
+          "value": "$52.3 bn",
+          "label": "FCNR(B) money raised by 13 August 2026"
+        },
+        {
+          "value": "3–5 years",
+          "label": "Required deposit tenor under the scheme"
+        }
+      ],
+      "whatChanged": "In June 2026 RBI opened a window that let banks swap fresh FCNR(B) dollar deposits with it, so that banks could raise foreign currency from non-resident Indians without carrying the currency risk. The circular of 8 June set conditions: deposits had to be for three to five years, they carried a one-year lock-in, and the swaps with RBI could not be cancelled. The window drew strong demand and RBI cut it short in August.\n\nOne gap was what a bank should do if the depositor died during the lock-in. RBI's circular of 15 December 2026, addressed to all AD Category-I banks, settles this. It clarifies paragraph 3(j) of the June circular: if a depositor dies before the one-year lock-in ends, the bank may settle the claim on the FCNR(B) deposit held in that person's name.\n\nThe catch is on the bank's side. The swap the bank entered into with RBI against that deposit will not be cancelled. It continues on its original terms, even though the deposit behind it has been paid out. The bank's treasury will carry that position until the swap matures.\n\nBecause deposits under the scheme could only be raised between 8 June and 31 August 2026, their lock-ins end between June and August 2027. Any death claim on such a deposit before then is covered by this clarification.",
+      "forBankers": "Branches with NRI customers should flag FCNR(B) deposits opened under the 2026 swap scheme in the system, so that a death claim is not refused on lock-in grounds. Normal nominee and legal-heir checks still apply; the circular changes only the lock-in point. Each early settlement leaves the bank with a swap that no longer has a deposit behind it, so the branch must tell treasury and the NRI desk at once. Treasury will need to fund or manage the dollar leg until the swap's original maturity.",
+      "forCustomers": "If a family member held an FCNR(B) deposit opened between June and August 2026 and has died, the bank can now pay out the deposit to the nominee or legal heirs without waiting for the one-year lock-in to end. Usual claim papers are still needed.",
+      "actionPoints": [
+        "Tag FCNR(B) deposits raised under the June 2026 swap scheme so staff can identify them.",
+        "Update the deceased-claims process note to allow settlement within the lock-in for these deposits.",
+        "Set a rule that every such settlement is reported to treasury the same day.",
+        "Brief NRI desk staff on the 15 December clarification."
+      ],
+      "timeMachine": {
+        "today": "RBI has filled a practical gap in its 2026 FCNR(B) swap scheme, putting the depositor's family ahead of the lock-in while keeping its own swap book intact.",
+        "pastEvents": [
+          {
+            "period": "September 2013",
+            "headline": "First FCNR(B) swap window",
+            "detail": "After the taper tantrum, RBI announced a concessional FCNR(B) swap window that pulled in around $34 billion within weeks, according to market estimates."
+          },
+          {
+            "period": "June 2026",
+            "headline": "New swap window opens",
+            "detail": "RBI's 8 June 2026 circular let AD banks swap fresh FCNR(B) deposits of three to five years with RBI, with a one-year lock-in on the deposits."
+          },
+          {
+            "period": "August 2026",
+            "headline": "Window cut short",
+            "detail": "On 14 August 2026 RBI limited the facility to deposits raised by 31 August, after FCNR(B) inflows reached $52.3 billion by 13 August."
+          },
+          {
+            "period": "December 2026",
+            "headline": "Death-claim clarification",
+            "detail": "On 15 December 2026 RBI allowed early settlement of these deposits on the depositor's death, without cancelling the bank's swap."
+          }
+        ],
+        "future": "Lock-ins on scheme deposits end between June and August 2027. The separate swap route for ECB and OFCB borrowings stays open until 31 December 2026."
+      },
+      "sources": [
+        {
+          "name": "TaxGuru: RBI allows FCNR(B) deposit settlement before lock-in on depositor's death",
+          "url": "https://taxguru.in/rbi/rbi-fcnr-deposit-settlement-lock-depositors-death.html",
+          "primary": false
+        },
+        {
+          "name": "CAclubindia: RBI notification RBI/2026-27/331 text",
+          "url": "https://www.caclubindia.com/notice_circulars/rbi-notification-no-rbi-2026-27-331-fcnr-b-swap-deposits-settlement-on-depositor-s-death-clarified-11799.asp",
+          "primary": false
+        },
+        {
+          "name": "RBI circular, 8 June 2026: Swap Facility for FCNR(B) Deposits",
+          "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13468&Mode=0",
+          "primary": true
+        },
+        {
+          "name": "Business Today: RBI limits FCNR(B) swap facility after $52.3 bn inflows",
+          "url": "https://www.businesstoday.in/latest/economy/story/rbi-limits-fcnrb-forex-swap-facility-after-52-3-bn-inflows-ecb-ofcb-window-stays-open-549331-2026-08-14",
+          "primary": false
+        }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "rbi-board-kyc-aml-dea-fund-external-review-20261220",
+      "date": "2026-12-20",
+      "kind": "Compliance",
+      "headline": "RBI board sends KYC/AML, DEA Fund and customer service rules for outside review",
+      "dek": "Three rulebooks that shape daily branch work will be examined by an independent committee. Nothing changes yet, but this is where the next round of revisions will come from.",
+      "issuedBy": "RBI",
+      "effectiveDate": "No immediate change",
+      "appliesTo": [
+        "All regulated entities"
+      ],
+      "atAGlance": [
+        "RBI's Central Board met in Shillong on 18 December, chaired by Governor Sanjay Malhotra.",
+        "It approved sending KYC/AML rules, the DEA Fund Scheme and customer service norms to the Independent Thematic Review Committee.",
+        "No change to current rules was announced; the review comes first."
+      ],
+      "keyNumbers": [
+        {
+          "value": "626th",
+          "label": "Central Board meeting, Shillong"
+        },
+        {
+          "value": "3",
+          "label": "Rulebooks sent for external review"
+        },
+        {
+          "value": "10 years",
+          "label": "Inactivity after which deposits move to the DEA Fund"
+        }
+      ],
+      "whatChanged": "RBI's Central Board held its 626th meeting in Shillong on 18 December 2026, with Governor Sanjay Malhotra in the chair. Deputy Governors Swaminathan J, Poonam Gupta, Shirish Chandra Murmu and Rohit Jain attended, along with board directors including Janmejaya Kumar Sinha, Syed Akbaruddin and Annie George Mathew.\n\nThe board reviewed the economy and the work of some central office departments, and discussed the draft Report on Trend and Progress of Banking in India for 2025-26. The decision that matters most for bank staff is that it approved three sets of rules for an independent external review: the KYC and anti-money laundering regulations, the Depositor Education and Awareness (DEA) Fund Scheme, and customer service norms.\n\nThe review will be done by the Independent Thematic Review Committee, a panel RBI set up earlier to look at its regulations from outside. Its members include Debasish Panda, former IRDAI chairman and former financial services secretary; T T Ram Mohan of IIM Ahmedabad; former RBI executive director Saurav Sinha; Shanti Ekambaram, formerly of Kotak Mahindra Bank; and Satish Marathe, a former RBI board director.\n\nNo change to the existing rules was announced. But these three areas cover much of what a branch does every day: customer due diligence and re-KYC, the transfer of unclaimed deposits, and how complaints and service standards are handled.",
+      "forBankers": "Treat this as an early signal, not a new rule. Current KYC, re-KYC, unclaimed deposit and customer service instructions all stay in force. Where your branch sees real friction, such as repeated re-KYC for low-risk customers, the process for reclaiming money from the DEA Fund, or overlapping service rules, note specific cases now. Industry bodies and banks are often asked for feedback in such reviews, and concrete examples from branches carry weight. Expect draft changes, possibly for public comment, once the committee reports.",
+      "forCustomers": "Nothing changes for you yet. If you have an old account you have not used in years, the money is not lost even if it has moved to the RBI's DEA Fund; your bank can still repay it with interest where applicable.",
+      "actionPoints": [
+        "Keep following existing KYC and re-KYC instructions; no relaxation has been announced.",
+        "Collect concrete examples of KYC, DEA Fund claim or customer service problems to feed into any consultation.",
+        "Keep working down unclaimed deposit lists before accounts reach the 10-year mark."
+      ],
+      "timeMachine": {
+        "today": "RBI is putting three of its most branch-facing rulebooks under an outside lens, part of a broader push to review every regulation on a fixed cycle.",
+        "pastEvents": [
+          {
+            "period": "May 2014",
+            "headline": "DEA Fund Scheme starts",
+            "detail": "The DEA Fund Scheme, made under Section 26A of the Banking Regulation Act, took effect on 24 May 2014; deposits unclaimed for 10 years or more move into it."
+          },
+          {
+            "period": "September 2025",
+            "headline": "Regulatory review cell set up",
+            "detail": "On 17 September 2025 RBI announced a Regulatory Review Cell to review all its regulations every five to seven years, with an external advisory group for industry feedback."
+          },
+          {
+            "period": "October 2025",
+            "headline": "Review cell starts work",
+            "detail": "The Regulatory Review Cell began work in RBI's Department of Regulation from 1 October 2025."
+          },
+          {
+            "period": "December 2026",
+            "headline": "Three rulebooks referred",
+            "detail": "On 18 December 2026 the Central Board sent KYC/AML rules, the DEA Fund Scheme and customer service norms to the Independent Thematic Review Committee."
+          }
+        ],
+        "future": "No timeline for the committee's report has been announced. RBI's Report on Trend and Progress of Banking in India 2025-26, discussed at the same meeting, is due for publication."
+      },
+      "sources": [
+        {
+          "name": "RBI press release: 626th Meeting of Central Board",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+          "primary": true
+        },
+        {
+          "name": "Business Standard: RBI board approves KYC, AML and customer service norms for external review",
+          "url": "https://www.business-standard.com/finance/news/rbi-board-approves-kyc-aml-and-customer-service-norms-for-external-review-126121801498_1.html",
+          "primary": false
+        },
+        {
+          "name": "Free Press Journal: RBI board approves independent review of KYC, AML regulations",
+          "url": "https://www.freepressjournal.in/business/rbi-board-approves-independent-review-of-kyc-anti-money-laundering-regulations",
+          "primary": false
+        },
+        {
+          "name": "RBI FAQ: Depositor Education and Awareness Fund",
+          "url": "https://www.rbi.org.in/SCRIPTs/FAQView.aspx?Id=165",
+          "primary": true
+        },
+        {
+          "name": "Business Standard: RBI constitutes Regulatory Review Cell (Sept 2025)",
+          "url": "https://www.business-standard.com/markets/capital-market-news/rbi-constitutes-regulatory-review-cell-125091700978_1.html",
+          "primary": false
+        }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "rbi-1-lakh-crore-28-day-vrr-liquidity-deficit-20261220",
+      "date": "2026-12-20",
+      "kind": "Rates & markets",
+      "headline": "RBI to offer ₹1 lakh crore 28-day repo as cash deficit tops ₹3 lakh crore",
+      "dek": "Banking system liquidity is at its tightest in close to two years after tax outflows. RBI's four-week repo auction on Monday aims to ease funding pressure into January.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Auction on 21 December 2026",
+      "appliesTo": [
+        "Banks eligible for LAF operations"
+      ],
+      "atAGlance": [
+        "RBI will hold a ₹1 lakh crore, 28-day variable rate repo (VRR) auction on Monday, 21 December.",
+        "The system liquidity deficit reached ₹3.06 lakh crore on 17 December, after advance tax and ahead of GST payments.",
+        "The overnight call rate has been trading just above the 6% repo rate."
+      ],
+      "keyNumbers": [
+        {
+          "value": "₹1 lakh crore",
+          "label": "28-day VRR auction on 21 December"
+        },
+        {
+          "value": "₹3.06 lakh crore",
+          "label": "Liquidity deficit on 17 December"
+        },
+        {
+          "value": "6.03%",
+          "label": "Weighted average call rate on 18 December"
+        },
+        {
+          "value": "82.9%",
+          "label": "Credit-deposit ratio"
+        }
+      ],
+      "whatChanged": "Banks are short of cash. The net liquidity deficit in the banking system widened to ₹2.85 lakh crore on 16 December, which Business Standard reported as the highest since late January 2025. It deepened to ₹3.06 lakh crore the next day, according to RBI data.\n\nThe main cause is seasonal. Companies paid their third advance tax instalment in mid-December, moving money from bank accounts to the government's account with RBI. GST payments due this week add to the drain. Two longer-running pressures sit underneath: currency in circulation was up 14.7% from a year earlier at about ₹44.36 lakh crore at the end of November, and loans are growing faster than deposits, at 20.3% against 16.8%, pushing the credit-deposit ratio to 82.9%.\n\nRBI's answer, announced on 18 December, is a ₹1 lakh crore variable rate repo auction for 28 days, to be held on Monday, 21 December. Banks bid for funds against government securities, and the money stays with them for four weeks, into mid-January. Earlier in the week RBI ran a 14-day VRR auction for ₹75,000 crore, which drew bids of ₹76,777 crore at a cut-off of 6.01%.\n\nThe weighted average call rate, the overnight interbank rate, was 6.03% on Friday against a repo rate of 6%, down from 6.11% on Wednesday. Market participants expect money to flow back as the government spends its large cash balance, and some expect dollar-rupee swaps in early January.",
+      "forBankers": "For treasury and ALM teams, the 28-day auction offers term money at close to the policy rate through the year-end, but bids should reflect expected inflows when government spending picks up. For branches, tight liquidity usually shows up as pressure to raise bulk and retail deposits and as firmer pricing on new loans. With loan growth well ahead of deposit growth, expect deposit campaigns to continue into the quarter end. Watch for any change in card rates for term deposits.",
+      "forCustomers": "Banks are competing harder for deposits, so term deposit rates are unlikely to fall soon and some banks may offer special rates. Borrowers on loans linked to the repo rate have already seen the effect of the December hike. If you have a large deposit maturing soon, compare rates across banks before renewing.",
+      "actionPoints": [
+        "Treasury: decide bid size for the 21 December auction against expected government spending inflows.",
+        "Branches: keep a watch on large deposit maturities around the quarter end and plan renewals early.",
+        "Track any revision in the bank's term deposit card rates."
+      ],
+      "timeMachine": {
+        "today": "Year-end tax outflows and fast loan growth have pushed the banking system into its deepest cash deficit in close to two years, and RBI is stepping in with four-week money.",
+        "pastEvents": [
+          {
+            "period": "January 2025",
+            "headline": "Last comparable squeeze",
+            "detail": "The deficit seen on 16 December 2026 was the deepest since 27 January 2025, according to Business Standard."
+          },
+          {
+            "period": "December 2025",
+            "headline": "Repo cut to 5.25%",
+            "detail": "In December 2025 the MPC cut the repo rate by 25 basis points to 5.25%, during an easing phase."
+          },
+          {
+            "period": "4 December 2026",
+            "headline": "Repo raised to 6%",
+            "detail": "The MPC raised the repo rate by 50 basis points to 6% as inflation crossed the 6% upper limit."
+          },
+          {
+            "period": "16–17 December 2026",
+            "headline": "Deficit crosses ₹3 lakh crore",
+            "detail": "The liquidity deficit widened to ₹2.85 lakh crore on 16 December and ₹3.06 lakh crore on 17 December after advance tax payments."
+          }
+        ],
+        "future": "The 28-day VRR auction is on 21 December 2026, with funds returning to RBI in mid-January 2027. The next MPC meeting is on 3–5 February 2027."
+      },
+      "sources": [
+        {
+          "name": "RBI press release: 28-day VRR auction on December 21, 2026",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+          "primary": true
+        },
+        {
+          "name": "Business Standard: RBI to conduct ₹1 trillion 28-day VRR auction amid liquidity gap",
+          "url": "https://www.business-standard.com/finance/news/rbi-to-conduct-1-trillion-28-day-vrr-auction-on-monday-amid-liquidity-gap-126121801239_1.html",
+          "primary": false
+        },
+        {
+          "name": "Business Standard: Banking system liquidity deficit hits near 2-year high on tax outflows",
+          "url": "https://www.business-standard.com/finance/news/banking-system-liquidity-deficit-hits-near-2-year-high-on-tax-outflows-126121701214_1.html",
+          "primary": false
+        },
+        {
+          "name": "Squawk News: RBI announces ₹1 lakh crore 28-day VRR auction",
+          "url": "https://squawknews.com/news/1104673-rbi-announces-rs-1-lakh-crore-28-day-vrr-auction-as-liquidity-deficit-hits-highest-sin",
+          "primary": false
+        }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "mpc-minutes-dec-2026-repo-hike-6-percent-20261220",
+      "date": "2026-12-20",
+      "kind": "Rates & markets",
+      "headline": "MPC minutes: five of six backed the 50 bps hike to 6% on inflation",
+      "dek": "Minutes of the December policy meeting show most members saw inflation as broad and sticky. One wanted a smaller hike, and one wanted to drop the tightening stance.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Repo at 6% since 4 December 2026",
+      "appliesTo": [
+        "All banks",
+        "Repo-linked borrowers"
+      ],
+      "atAGlance": [
+        "RBI released the minutes of the 2–4 December MPC meeting on 18 December.",
+        "Five members voted for a 50 basis point hike to 6%; Nagesh Kumar preferred 25 basis points.",
+        "Ram Singh backed the hike but voted for a neutral stance; the next meeting is on 3–5 February 2027."
+      ],
+      "keyNumbers": [
+        {
+          "value": "6.00%",
+          "label": "Repo rate after the December hike"
+        },
+        {
+          "value": "6.1%",
+          "label": "CPI inflation in October 2026"
+        },
+        {
+          "value": "5–1",
+          "label": "Vote for the 50 bps hike"
+        },
+        {
+          "value": "5.3%",
+          "label": "RBI's CPI forecast for 2026-27"
+        }
+      ],
+      "whatChanged": "On 4 December the Monetary Policy Committee raised the repo rate by 50 basis points to 6% and kept its stance of calibrated tightening. The standing deposit facility moved to 5.75%, and the marginal standing facility and Bank Rate to 6.25%. The minutes, released on 18 December, show how the six members got there.\n\nThe trigger was inflation. Headline CPI rose from 5.5% in September to 6.1% in October 2026, above the 6% upper tolerance limit for the first time in two years, led by cereals and pulses. Core inflation also rose. RBI projects CPI inflation of 5.3% for 2026-27, with the third quarter at 6.3%. Growth is strong: real GDP grew 7.9% in the July–September quarter, and RBI expects 7.5% for the year.\n\nFive members, Governor Sanjay Malhotra, Poonam Gupta, Saugata Bhattacharya, Indranil Bhattacharyya and Ram Singh, voted for 50 basis points. According to reports on the minutes, their reasons included broad and persistent price pressure, the need to anchor inflation expectations, and stopping inflation from becoming entrenched. The Governor stressed that future moves will depend on data.\n\nNagesh Kumar voted for a 25 basis point hike, preferring a gradual approach so as not to hurt the recovery in private investment. Ram Singh supported the rate move but voted for a neutral stance, wary of tightening too far. The stance vote was also 5–1.",
+      "forBankers": "The minutes suggest the tightening cycle is not over, but two dissenting voices mean the bar for another large hike is higher. Loans linked to the external benchmark will already reflect the 6% repo; MCLR-linked loans will move as banks reset their rates. Expect customers to ask about rising EMIs and to compare fixed and floating options. On the deposit side, higher rates and tight liquidity support term deposit growth. Watch the January CPI print before the February meeting.",
+      "forCustomers": "If your home or car loan is linked to the repo rate, your rate has likely gone up by 0.50 percentage points, which means a higher EMI or a longer tenure. Ask your bank which option it has applied. Fixed deposit rates are also rising, which helps savers.",
+      "actionPoints": [
+        "Check that all repo-linked loans have been reset to the new rate and customers informed.",
+        "Prepare simple EMI-versus-tenure illustrations for borrowers asking about the hike.",
+        "Review MCLR reset dates for the loan book in your branch."
+      ],
+      "timeMachine": {
+        "today": "The minutes confirm a committee focused on bringing inflation back below 6%, with growth strong enough to bear higher rates.",
+        "pastEvents": [
+          {
+            "period": "December 2025",
+            "headline": "Rate cut to 5.25%",
+            "detail": "A year earlier the MPC unanimously cut the repo rate by 25 basis points to 5.25%, keeping a neutral stance."
+          },
+          {
+            "period": "October 2026",
+            "headline": "Inflation crosses 6%",
+            "detail": "CPI inflation rose to 6.1% in October 2026 from 5.5% in September, breaching the upper tolerance limit for the first time in two years."
+          },
+          {
+            "period": "4 December 2026",
+            "headline": "Repo raised to 6%",
+            "detail": "The MPC raised the repo rate by 50 basis points from 5.50% to 6% by a 5–1 vote, keeping a calibrated tightening stance."
+          },
+          {
+            "period": "18 December 2026",
+            "headline": "Minutes released",
+            "detail": "RBI published the minutes, showing Nagesh Kumar's preference for a 25 bps hike and Ram Singh's vote for a neutral stance."
+          }
+        ],
+        "future": "The next MPC meeting is on 3–5 February 2027, with November and December inflation data in hand."
+      },
+      "sources": [
+        {
+          "name": "RBI press release: Minutes of the MPC Meeting, December 2 to 4, 2026",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+          "primary": true
+        },
+        {
+          "name": "Business Standard: Key takeaways from RBI MPC meet (4 December 2026)",
+          "url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+          "primary": false
+        },
+        {
+          "name": "HelloBanker: Minutes of RBI MPC meeting, December 2026",
+          "url": "https://hellobanker.in/minutes-of-rbi-monetary-policy-committee-meeting-december-2026/",
+          "primary": false
+        },
+        {
+          "name": "RBI press release: Minutes of the MPC Meeting, December 3 to 5, 2025",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61856",
+          "primary": true
+        }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "kotak-rbi-nod-9-99-stake-indusind-bank-20261220",
+      "date": "2026-12-20",
+      "kind": "PSB news",
+      "headline": "RBI allows Kotak Mahindra Bank to buy up to 9.99% of IndusInd Bank",
+      "dek": "A large private bank can now build a near-10% stake in a rival still recovering from its 2025 accounting crisis. The approval is valid for one year.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Valid for one year from 18 December 2026",
+      "appliesTo": [
+        "Kotak Mahindra Bank",
+        "IndusInd Bank"
+      ],
+      "atAGlance": [
+        "RBI's letter of 18 December lets Kotak Mahindra Bank hold up to 9.99% of IndusInd Bank's capital or voting rights.",
+        "The approval lapses if Kotak does not build the stake within one year.",
+        "IndusInd shares rose 3.56% to ₹1,015.90 on 18 December after the disclosure."
+      ],
+      "keyNumbers": [
+        {
+          "value": "9.99%",
+          "label": "Maximum Kotak holding in IndusInd"
+        },
+        {
+          "value": "1 year",
+          "label": "Validity of RBI approval"
+        },
+        {
+          "value": "5%",
+          "label": "Holding below which fresh approval is needed to go back up"
+        },
+        {
+          "value": "₹2,329 crore",
+          "label": "IndusInd's Q4 FY25 loss after accounting lapses"
+        }
+      ],
+      "whatChanged": "IndusInd Bank told the stock exchanges that RBI, by a letter dated 18 December 2026, has approved Kotak Mahindra Bank acquiring a shareholding of up to 9.99% of IndusInd's paid-up capital or voting rights. Kotak's total holding must stay within that limit at all times.\n\nThe approval comes with conditions. It is valid for one year, and it lapses if Kotak does not acquire the shareholding within that period. If Kotak's holding later falls below 5%, it will need RBI's approval again to go back to 5% or more. Kotak must also follow banking, foreign exchange and securities market rules.\n\nAny person or entity wanting to hold 5% or more of an Indian bank needs RBI's prior approval, which is why such letters are disclosed. Kotak has used this route before: in May 2026 RBI cleared it to hold up to 9.99% each in AU Small Finance Bank, Federal Bank and Jammu and Kashmir Bank.\n\nIndusInd is still dealing with the fallout of its 2025 derivatives accounting lapses. Its chief executive resigned in April 2025, the bank posted its worst-ever quarterly loss for January–March 2025, and in November 2026 its board terminated the former CEO and invoked clawback of his pay. HDFC Bank's group entities received RBI approval in December 2025 to hold up to 9.5% of IndusInd, valid until 14 December 2026. IndusInd's shares closed 3.56% higher at ₹1,015.90 on 18 December.",
+      "forBankers": "For staff at IndusInd and Kotak, this is a shareholding approval, not a merger, and no change in management or operations has been announced. A 9.99% stake is below the level that would give Kotak control. Still, a rival bank holding close to a tenth of IndusInd is a development to watch, especially if it is followed by a larger move. Bankers elsewhere should note the pattern: large banks are taking financial stakes across several mid-sized lenders.",
+      "forCustomers": "Nothing changes for IndusInd Bank or Kotak Mahindra Bank customers. Accounts, deposits and loans continue as before, and deposits remain insured by DICGC up to ₹5 lakh per depositor per bank. Shareholders of either bank may see price swings as the stake is built, but this has no effect on banking services.",
+      "timeMachine": {
+        "today": "RBI has cleared Kotak to take a near-10% stake in IndusInd Bank, a year after HDFC Bank's group got a similar nod.",
+        "pastEvents": [
+          {
+            "period": "April 2025",
+            "headline": "IndusInd CEO resigns",
+            "detail": "Sumant Kathpalia stepped down as IndusInd's MD and CEO on 29 April 2025 over derivatives accounting lapses."
+          },
+          {
+            "period": "May 2025",
+            "headline": "Record quarterly loss",
+            "detail": "IndusInd reported a net loss of ₹2,329 crore for January–March 2025, after writing off about ₹1,960 crore of notional derivatives profit."
+          },
+          {
+            "period": "December 2025",
+            "headline": "HDFC group cleared for 9.5%",
+            "detail": "RBI approved HDFC Bank's group entities holding up to 9.5% of IndusInd, valid until 14 December 2026."
+          },
+          {
+            "period": "May 2026",
+            "headline": "Kotak's other stake approvals",
+            "detail": "RBI approved Kotak holding up to 9.99% each in AU Small Finance Bank, Federal Bank and J&K Bank, by letters dated 6 May 2026."
+          },
+          {
+            "period": "November 2026",
+            "headline": "Former CEO terminated",
+            "detail": "On 20 November 2026 IndusInd's board terminated Kathpalia's employment and invoked malus and clawback provisions."
+          }
+        ],
+        "future": "Kotak has until December 2027 to build the stake. Any purchase taking it past disclosure thresholds will show up in stock exchange filings."
+      },
+      "sources": [
+        {
+          "name": "Business Standard: Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+          "url": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+          "primary": false
+        },
+        {
+          "name": "TradingView (Moody's): Kotak Mahindra Bank gets RBI nod for up to 9.99% IndusInd stake",
+          "url": "https://www.tradingview.com/news/moodys:60a3763163638:0-kotak-mahindra-bank-gets-rbi-nod-for-up-to-9-99-indusind-bank-stake-acquisition/",
+          "primary": false
+        },
+        {
+          "name": "Business Standard: HDFC Bank gets RBI nod to hold up to 9.50% in IndusInd (Dec 2025)",
+          "url": "https://www.business-standard.com/amp/markets/capital-market-news/hdfc-bank-gets-rbi-nod-to-hold-upto-9-50-stake-in-indusind-bank-125121600222_1.html",
+          "primary": false
+        },
+        {
+          "name": "Business Today: IndusInd sacks former CEO, invokes clawback",
+          "url": "https://www.businesstoday.in/latest/corporate/story/indusind-bank-sacks-former-ceo-sumant-kathpalia-invokes-clawback-clause-over-rs1960-crore-accounting-lapses-568906-2026-11-21",
+          "primary": false
+        },
+        {
+          "name": "Entrepreneur India: Kotak gets RBI nod for J&K Bank, AU SFB, Federal Bank stakes",
+          "url": "https://india.entrepreneur.com/business-news/following-au-sfb-federal-bank-kotak-gets-rbi-nod-for-jk-bank-stake",
+          "primary": false
+        }
+      ],
+      "readMinutes": 3
+    }
+  ]
+}
