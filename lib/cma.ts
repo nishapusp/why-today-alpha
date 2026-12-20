@@ -51,8 +51,99 @@ export interface CmaJob {
   facility: string; // e.g. "CC enhancement 650 lakh", "TL 300 lakh + CC 200"
   notes: string; // assumptions / instructions
   files: CmaFile[];
+  proposal?: CmaProposal; // structured answers from the officer (2026-12-20)
   resultName?: string;
   message?: string; // note from the preparer (Claude), shown to the officer
+}
+
+// ── Structured proposal (officer's answers) ───────────────────────────
+// All amounts in Rs lakh; rates in % p.a.; tenors in months.
+export const DEFAULT_ROI = 10;
+export interface CmaWcFacility {
+  name: string; // "CC", "OD", "WCDL"…
+  existing: number; // existing limit with our bank (0 if new)
+  proposed: number; // limit requested
+  roi: number;
+}
+export interface CmaTermLoan {
+  purpose: string;
+  amount: number; // TL requested
+  roi: number;
+  tenorMonths: number; // total tenor including moratorium
+  moratoriumMonths: number;
+  repayment: "emi" | "fixed"; // fixed = fixed principal + actual interest
+  startMonth: string; // "YYYY-MM" expected first disbursement
+  land: number; // cost of land in the project (no depreciation)
+  building: number;
+  plant: number; // plant, machinery and other assets
+}
+export interface CmaExistingLoan {
+  lender: "our" | "other"; // our bank, or other bank/NBFC
+  kind: "secured" | "unsecured";
+  amount: number; // sanctioned
+  outstanding: number;
+  openMonth: string; // "YYYY-MM"
+  tenorMonths: number;
+  repayment: "emi" | "fixed";
+  roi: number;
+}
+export interface CmaProposal {
+  type: "wc" | "wc_tl" | "tl";
+  wc: CmaWcFacility[];
+  tl: CmaTermLoan[];
+  existing: CmaExistingLoan[];
+  stockMargin: number; // % for drawing power
+  debtorMargin: number; // %
+}
+
+const num = (v: unknown, lo = 0, hi = 1e6) => {
+  const n = typeof v === "number" ? v : parseFloat(String(v ?? ""));
+  return Number.isFinite(n) ? Math.min(hi, Math.max(lo, Math.round(n * 100) / 100)) : 0;
+};
+const txt = (v: unknown, n: number) => (typeof v === "string" ? v.trim().slice(0, n) : "");
+const month = (v: unknown) => (typeof v === "string" && /^\d{4}-(0[1-9]|1[0-2])$/.test(v) ? v : "");
+const arr = (v: unknown, max: number) => (Array.isArray(v) ? v.slice(0, max) : []);
+type Obj = Record<string, unknown>;
+
+/** Clean the officer's structured answers (anything missing gets a safe default). */
+export function cleanProposal(v: unknown): CmaProposal | undefined {
+  if (!v || typeof v !== "object") return undefined;
+  const p = v as Obj;
+  const type = p.type === "tl" || p.type === "wc_tl" ? p.type : "wc";
+  const roi = (x: unknown) => num(x, 0, 40) || DEFAULT_ROI;
+  return {
+    type,
+    wc: type === "tl" ? [] : arr(p.wc, 5).map((w) => {
+      const o = (w || {}) as Obj;
+      return { name: txt(o.name, 20) || "CC", existing: num(o.existing), proposed: num(o.proposed), roi: roi(o.roi) };
+    }),
+    tl: type === "wc" ? [] : arr(p.tl, 6).map((t) => {
+      const o = (t || {}) as Obj;
+      return {
+        purpose: txt(o.purpose, 80), amount: num(o.amount), roi: roi(o.roi),
+        tenorMonths: num(o.tenorMonths, 0, 360) || 84, moratoriumMonths: num(o.moratoriumMonths, 0, 60),
+        repayment: o.repayment === "emi" ? "emi" : "fixed", startMonth: month(o.startMonth),
+        land: num(o.land), building: num(o.building), plant: num(o.plant),
+      };
+    }),
+    existing: arr(p.existing, 10).map((e) => {
+      const o = (e || {}) as Obj;
+      return {
+        lender: o.lender === "our" ? "our" : "other", kind: o.kind === "secured" ? "secured" : "unsecured",
+        amount: num(o.amount), outstanding: num(o.outstanding), openMonth: month(o.openMonth),
+        tenorMonths: num(o.tenorMonths, 0, 360) || 60, repayment: o.repayment === "fixed" ? "fixed" : "emi", roi: roi(o.roi),
+      };
+    }),
+    stockMargin: num(p.stockMargin, 0, 100) || 25,
+    debtorMargin: num(p.debtorMargin, 0, 100) || 25,
+  };
+}
+
+/** One-line summary, e.g. "CC 150 → 250; TL 100 (84 m)". */
+export function proposalSummary(p: CmaProposal): string {
+  const wc = p.wc.filter((w) => w.proposed > 0).map((w) => `${w.name} ${w.existing ? `${w.existing} → ` : ""}${w.proposed}`);
+  const tl = p.tl.filter((t) => t.amount > 0).map((t) => `TL ${t.amount} (${t.tenorMonths} m)`);
+  return [...wc, ...tl].join("; ");
 }
 
 export const store = () => getStore("why-today-cma");

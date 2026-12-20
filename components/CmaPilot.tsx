@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { SignInButton, useUser } from "@clerk/nextjs";
+import CmaProposalForm, { emptyProposal, type Proposal } from "@/components/CmaProposalForm";
 
 type Job = {
   id: string;
@@ -44,6 +45,7 @@ export default function CmaPilot() {
   const [busy, setBusy] = useState("");
   const [err, setErr] = useState("");
   const [form, setForm] = useState({ pseudoName: "", facility: "", format: "bank", notes: "" });
+  const [proposal, setProposal] = useState<Proposal>(emptyProposal);
   const [files, setFiles] = useState<File[]>([]);
   const [allow, setAllow] = useState("");
 
@@ -73,14 +75,21 @@ export default function CmaPilot() {
   async function submit() {
     if (me?.access !== "ok") return;
     setErr("");
-    if (!form.pseudoName.trim() || !form.facility.trim()) return setErr("Enter a pseudonym and the facility.");
+    if (!form.pseudoName.trim()) return setErr("Enter a pseudonym for the borrower.");
+    const pos = (v: string) => parseFloat(v) > 0;
+    if (proposal.type !== "tl" && !proposal.wc.some((w) => pos(w.proposed))) return setErr("Enter the working capital limit requested.");
+    if (proposal.type !== "wc" && !proposal.tl.some((t) => pos(t.amount))) return setErr("Enter the term loan amount requested.");
     if (files.length === 0) return setErr("Add at least one file.");
     if (files.length > me.limits.maxFiles) return setErr(`Up to ${me.limits.maxFiles} files.`);
     const big = files.find((f) => f.size > me.limits.maxFileMb * 1048576);
     if (big) return setErr(`${big.name} is over ${me.limits.maxFileMb} MB. Split or compress it.`);
     try {
       setBusy("Creating request…");
-      let r = await fetch("/api/cma/jobs", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(form) });
+      let r = await fetch("/api/cma/jobs", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...form, proposal }),
+      });
       let d = await r.json();
       if (!r.ok) throw new Error(d.error || "Could not create the request.");
       const id = d.id as string;
@@ -99,6 +108,7 @@ export default function CmaPilot() {
       d = await r.json();
       if (!r.ok) throw new Error(d.error || "Could not submit.");
       setForm({ pseudoName: "", facility: "", format: "bank", notes: "" });
+      setProposal(emptyProposal());
       setFiles([]);
       await load();
     } catch (e) {
@@ -165,13 +175,12 @@ export default function CmaPilot() {
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Borrower pseudonym</label>
         <input className={input} placeholder="e.g. Unit A-17" value={form.pseudoName} onChange={(e) => setForm({ ...form, pseudoName: e.target.value })} />
 
-        <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Facility</label>
-        <input className={input} placeholder="e.g. CC enhancement 200 to 650 lakh" value={form.facility} onChange={(e) => setForm({ ...form, facility: e.target.value })} />
+        <CmaProposalForm value={proposal} onChange={setProposal} />
 
-        <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-4 mb-1.5">Assumptions and instructions</label>
+        <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mt-5 mb-1.5">Other assumptions and instructions (optional)</label>
         <textarea
-          className={`${input} min-h-[120px]`}
-          placeholder="Projection years, expected sales growth, interest rates, new term loans and repayment, anything the CA's figures get wrong…"
+          className={`${input} min-h-[100px]`}
+          placeholder="Expected sales growth, constitution (firm / company / proprietorship), anything the CA's figures get wrong…"
           value={form.notes}
           onChange={(e) => setForm({ ...form, notes: e.target.value })}
         />

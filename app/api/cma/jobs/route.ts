@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { cmaUser, newJobId, saveJob, userJobIds, setUserJobIds, getJob, DAILY_JOB_LIMIT, type CmaJob } from "@/lib/cma";
+import { cmaUser, newJobId, saveJob, userJobIds, setUserJobIds, getJob, DAILY_JOB_LIMIT, cleanProposal, proposalSummary, type CmaJob } from "@/lib/cma";
 
 export const dynamic = "force-dynamic";
 
@@ -16,7 +16,14 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Bad request." }, { status: 400 });
   }
   const pseudoName = clip(b.pseudoName, 60);
-  const facility = clip(b.facility, 200);
+  const proposal = cleanProposal(b.proposal);
+  if (proposal) {
+    if (proposal.type !== "tl" && !proposal.wc.some((w) => w.proposed > 0))
+      return NextResponse.json({ error: "Enter the working capital limit requested." }, { status: 400 });
+    if (proposal.type !== "wc" && !proposal.tl.some((t) => t.amount > 0))
+      return NextResponse.json({ error: "Enter the term loan amount requested." }, { status: 400 });
+  }
+  const facility = clip(b.facility, 200) || (proposal ? proposalSummary(proposal) : "");
   if (!pseudoName || !facility) return NextResponse.json({ error: "Pseudonym and facility are required." }, { status: 400 });
 
   const ids = await userJobIds(u.userId);
@@ -43,6 +50,7 @@ export async function POST(req: NextRequest) {
     facility,
     notes: clip(b.notes, 3000),
     files: [],
+    ...(proposal ? { proposal } : {}),
   };
   await saveJob(job);
   await setUserJobIds(u.userId, [job.id, ...ids]);
