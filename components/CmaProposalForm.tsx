@@ -3,6 +3,9 @@
 // Structured questions for a CMA request (2026-12-20). Mirrors CmaProposal in lib/cma.ts
 // (kept separate because lib/cma.ts is server-only). Amounts in Rs lakh.
 
+import { useState, type ChangeEvent } from "react";
+import { prepareFiles } from "@/lib/cmaImage";
+
 export type Wc = { name: string; existing: string; proposed: string; roi: string };
 export type Tl = {
   purpose: string; amount: string; roi: string; tenorMonths: string; moratoriumMonths: string;
@@ -49,14 +52,30 @@ function F({ label, children, className = "" }: { label: string; children: React
 export default function CmaProposalForm({
   value: p,
   onChange,
-  loansFile,
-  onLoansFile,
+  loansFiles,
+  onLoansFiles,
+  takenNames = [],
 }: {
   value: Proposal;
   onChange: (p: Proposal) => void;
-  loansFile: File | null;
-  onLoansFile: (f: File | null) => void;
+  loansFiles: File[];
+  onLoansFiles: (f: File[]) => void;
+  takenNames?: string[];
 }) {
+  const [preparing, setPreparing] = useState(false);
+  // Loans table: Excel/CSV, or photos of a repayment schedule / CIBIL loan list.
+  async function addLoans(e: ChangeEvent<HTMLInputElement>, fromCamera = false) {
+    const list = e.target.files ? Array.from(e.target.files) : [];
+    e.target.value = "";
+    if (list.length === 0) return;
+    setPreparing(true);
+    try {
+      const out = await prepareFiles(list, [...takenNames, ...loansFiles.map((f) => f.name)], fromCamera);
+      onLoansFiles([...loansFiles, ...out]);
+    } finally {
+      setPreparing(false);
+    }
+  }
   const set = (patch: Partial<Proposal>) => onChange({ ...p, ...patch });
   const setType = (type: Proposal["type"]) =>
     set({
@@ -146,26 +165,31 @@ export default function CmaProposalForm({
         <div className={sub}>
           <span className="block text-[13.5px] font-semibold text-[var(--text-primary)]">Upload a table instead</span>
           <p className="text-[12px] text-[var(--text-secondary)] mt-1">
-            Excel or CSV with one loan per row: lender type, secured/unsecured, sanctioned, outstanding, month opened, tenor, EMI or fixed,
+            Excel or CSV with one loan per row, or a photo / screenshot of a loan schedule or CIBIL loan list (one page per photo): lender type, secured/unsecured, sanctioned, outstanding, month opened, tenor, EMI or fixed,
             rate.{" "}
             <a href="/cma-existing-loans-template.csv" download className="font-semibold underline">
               Download the template
             </a>
           </p>
-          <input
-            type="file"
-            accept=".xlsx,.xls,.csv"
-            onChange={(e) => onLoansFile(e.target.files?.[0] ?? null)}
-            className="mt-2 block w-full text-[13.5px] text-[var(--text-secondary)] file:mr-3 file:rounded-xl file:border-0 file:px-3.5 file:py-2 file:font-semibold file:text-white file:bg-[var(--navy)]"
-          />
-          {loansFile && (
-            <p className="text-[12.5px] text-[var(--text-secondary)] mt-1.5">
-              {`${loansFile.name} · ${(loansFile.size / 1024).toFixed(0)} KB `}
-              <button type="button" className={rmBtn} onClick={() => onLoansFile(null)}>
+          <div className="mt-2 flex gap-2">
+            <label className="flex-1 cursor-pointer rounded-xl py-2 text-center text-[13.5px] font-semibold text-white" style={{ background: "var(--navy)" }}>
+              Choose file
+              <input type="file" multiple accept=".xlsx,.xls,.csv,.pdf,.jpg,.jpeg,.png,.webp,.heic,.heif,image/*" className="hidden" onChange={(e) => addLoans(e)} />
+            </label>
+            <label className="flex-1 cursor-pointer rounded-xl border border-[var(--navy)] py-2 text-center text-[13.5px] font-semibold text-[var(--navy)]">
+              Take photo
+              <input type="file" accept="image/*" capture="environment" className="hidden" onChange={(e) => addLoans(e, true)} />
+            </label>
+          </div>
+          {preparing && <p className="text-[12.5px] text-[var(--text-secondary)] mt-1.5">Preparing photo…</p>}
+          {loansFiles.map((f, i) => (
+            <p key={`${f.name}-${i}`} className="text-[12.5px] text-[var(--text-secondary)] mt-1.5">
+              {`${f.name} · ${(f.size / 1024).toFixed(0)} KB `}
+              <button type="button" className={rmBtn} onClick={() => onLoansFiles(loansFiles.filter((_, k) => k !== i))}>
                 Remove
               </button>
             </p>
-          )}
+          ))}
         </div>
         {p.existing.map((x, i) => (
           <div key={`ex${i}`} className={sub}>
