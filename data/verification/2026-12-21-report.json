@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T02:35:39.435Z",
+  "generatedAt": "2026-12-21T17:57:07.770Z",
   "results": [
     {
       "slug": "psu-disinvestment-eight-year-high-idbi-bank-2026",
@@ -389,6 +389,62 @@
       ],
       "notes": "The core financial figures (20% market share, 1.8 lakh EV sales, ₹4,000 crore investment) are correctly sourced. However, the story includes technical claims about the Avinya platform's architecture and range that are not present in the provided source text.",
       "digestHash": "bef64a7a8a8eaccb"
+    },
+    {
+      "slug": "india-supplementary-spending-fy27",
+      "headline": "Why Is India Seeking an Extra ₹1.10 Lakh Crore Spending?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "With core sector growth having slowed from 11.6% in October to just 4.5% in November",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any data regarding core sector growth rates for October or November 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "industrial slowdown observed in the cement and fertilizer production sectors",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention an industrial slowdown in the cement or fertilizer production sectors.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "November core sector growth (%) = 4.5 (previous: 11.6 — October growth)",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any data regarding core sector growth rates for October or November 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly reports the supplementary demand figures and the context of the West Asia crisis as described in the sources. However, it includes specific economic growth statistics (core sector growth) that are not present in the provided source material.",
+      "digestHash": "06ba9f479e42c6ad"
+    },
+    {
+      "slug": "bank-of-maharashtra-cyber-fraud-recovery",
+      "headline": "Why Is a Massive Cyber Fraud Forcing Bank of Maharashtra to Recoup Funds?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "With UPI frauds alone hitting ₹1,701 crore in the first eight months of FY27, there is a mounting fear that public infrastructure—and the banks that guard it—is not keeping pace with the evolving capabilities of cybercriminals.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any information regarding UPI fraud statistics or the figure of ₹1,701 crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the Bank of Maharashtra cyber fraud details and the market impact as described in the provided sources. However, it includes a specific statistic regarding UPI fraud that is not supported by the source texts.",
+      "digestHash": "4a8999d4de39a9ca"
     }
   ]
 }
