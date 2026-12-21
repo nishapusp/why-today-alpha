@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T20:59:08.283Z",
+  "generatedAt": "2026-12-21T00:10:17.299Z",
   "results": [
     {
       "slug": "psu-disinvestment-eight-year-high-idbi-bank-2026",
@@ -287,6 +287,25 @@
         }
       ],
       "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "india-eu-fta-apple-import-safeguards",
+      "headline": "Why Did India Cap European Apple Imports Under New Trade Deal?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Which domestic regions stand to benefit most from the apple import safeguards? — stated correct answer: \"Jammu & Kashmir and Himachal Pradesh\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions domestic apple production and the need to protect domestic growers, but it does not explicitly name Jammu & Kashmir or Himachal Pradesh as the regions benefiting from these specific safeguards.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the figures and terms of the India-EU FTA as reported in the source. The only issue is the inclusion of a quiz claim regarding specific states that are not mentioned in the provided source text.",
+      "digestHash": "e257b5ac1530facf"
     }
   ]
 }
