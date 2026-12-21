@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-21T22:17:34.687Z",
+  "results": [
+    {
+      "slug": "carlsberg-india-ipo",
+      "headline": "Carlsberg India IPO Oversubscribed 65 Times on Final Bidding Day",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the Carlsberg India IPO subscription figures, anchor investor amounts, issue size, and listing dates are consistent with the provided source text. The headline rounding of 64.76x to 65x is acceptable as a standard journalistic practice.",
+      "digestHash": "88ede5204480b658"
+    },
+    {
+      "slug": "core-sector-growth-slowdown",
+      "headline": "India's Core Sector Growth Slows Sharply to 4.5% in November",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The core sector index tracks nine infrastructure industries, including coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity and iron ore.",
+          "status": "WRONG",
+          "detail": "The source text explicitly states there are eight core infrastructure industries (coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity). While it mentions iron ore production growth, it does not include it in the list of the eight core industries that make up the index.",
+          "correction": "The core sector index tracks eight infrastructure industries.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the core sector growth figures and the performance of individual sectors. However, it incorrectly identifies the core sector index as tracking nine industries instead of the eight defined in the source text.",
+      "digestHash": "ada28bbcffc95315"
+    },
+    {
+      "slug": "mcx-bullion-index-futures",
+      "headline": "MCX Revives Bullion Index Futures for Gold and Silver Exposure",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the MCX bullion index revival, the 75% margin reduction, and the cash-settlement mechanism are supported by the provided source text.",
+      "digestHash": "3b85fa1d62acd56e"
+    },
+    {
+      "slug": "govt-extra-spending-nod",
+      "headline": "India Asks Parliament for ₹1.10 Lakh Crore Extra Spending",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the supplementary demands for grants, the amount of ₹1.10 trillion, the trigger event date of February 28, 2026, and the context of the Winter Session are supported by the provided source text.",
+      "digestHash": "393680fd7226d740"
+    },
+    {
+      "slug": "nabfid-raises-300-million-brics-bank-borrowings-top-3-billion",
+      "headline": "Why Is a BRICS-Backed Bank Funding India’s Infrastructure Push?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "NaBFID plans to issue its next tranche of domestic rupee infrastructure bonds early next quarter to raise an additional ₹10,000 crore from domestic pension funds.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a plan to issue ₹10,000 crore in bonds next quarter or any specific target for domestic pension funds.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "15-20 years: Average loan tenor provided for supported infrastructure projects.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not specify the average loan tenor for projects supported by NaBFID.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Why was NaBFID created by the Indian government in 2021? — stated correct answer: \"To provide specialized long-term financing for infrastructure projects\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the creation of NaBFID in 2021 or its founding purpose.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What financial risk do commercial banks face when funding long-term infrastructure? — stated correct answer: \"Asset-liability mismatch\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not discuss asset-liability mismatch or risks faced by commercial banks in this context.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core reporting regarding the $300 million NDB loan and the $3.27 billion total foreign-currency borrowing is verified. However, the story includes several claims regarding future bond issuance, project loan tenors, and the historical purpose of NaBFID that are not supported by the provided source text.",
+      "digestHash": "e39cf65eaa92fd93"
+    }
+  ]
+}
