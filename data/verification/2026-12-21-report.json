@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:10:17.299Z",
+  "generatedAt": "2026-12-21T02:35:39.435Z",
   "results": [
     {
       "slug": "psu-disinvestment-eight-year-high-idbi-bank-2026",
@@ -306,6 +306,89 @@
       ],
       "notes": "The story accurately reflects the figures and terms of the India-EU FTA as reported in the source. The only issue is the inclusion of a quiz claim regarding specific states that are not mentioned in the provided source text.",
       "digestHash": "e257b5ac1530facf"
+    },
+    {
+      "slug": "pernod-ricard-confidential-ipo-filing-sebi",
+      "headline": "Why Is Pernod Ricard Secretly Filing for an Indian Listing?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The company holds approximately 25% of India's commercial spirits market share by volume",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any market share percentage for Pernod Ricard.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "18 months: Maximum validity window granted by SEBI after issuing final observations on confidential filings.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention an 18-month validity window for SEBI observations.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "₹60,000 crore plus valuations are routinely discussed by market analysts for premium spirits operations in India",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this valuation figure or analyst discussions regarding it.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "25%: Pernod Ricard's estimated share of India's premium commercial spirits market.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this market share figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The central event (Pernod Ricard's confidential IPO filing) is verified by the source. However, the story includes several specific figures (market share, SEBI validity window, and valuation estimates) that are not present in the provided source text.",
+      "digestHash": "aac98c53562dbea6"
+    },
+    {
+      "slug": "tata-motors-avinya-ev-expansion-sanand-plant",
+      "headline": "Why Is Tata Motors Betting Big on Next-Gen Electric Platforms?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The Avinya platform is a ground-up electric architecture offering larger cabin space and superior battery efficiency. Compared to earlier EV generations like the Nexon EV that adapted existing internal combustion engine chassis, the Avinya platform is a ground-up electric architecture offering larger cabin space and superior battery efficiency.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the Avinya platform and its positioning, but it does not contain the technical comparison regarding 'ground-up' architecture versus 'adapted ICE chassis' or the specific claims about cabin space and battery efficiency.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The Avinya platform represents Tata's push into premium electric segments, enabling vehicle ranges exceeding 500 kilometers per charge.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text discusses the Avinya brand and its positioning between mainstream and luxury, but it does not mention a 500-kilometer range specification.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What is the main structural advantage of a dedicated EV platform like Avinya compared to converted ICE platforms? — stated correct answer: \"It optimizes battery layout, cabin space, and energy efficiency from the ground up\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide this technical comparison or definition of the platform's advantages.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core financial figures (20% market share, 1.8 lakh EV sales, ₹4,000 crore investment) are correctly sourced. However, the story includes technical claims about the Avinya platform's architecture and range that are not present in the provided source text.",
+      "digestHash": "bef64a7a8a8eaccb"
     }
   ]
 }
