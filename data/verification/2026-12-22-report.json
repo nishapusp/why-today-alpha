@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:11:30.145Z",
+  "generatedAt": "2026-12-22T04:11:49.753Z",
   "results": [
     {
       "slug": "carlsberg-india-ipo",
@@ -130,6 +130,52 @@
       "issues": [],
       "notes": "All factual claims regarding the UIDAI email update statistics, the deadline, and the historical cost of the service are supported by the provided source text.",
       "digestHash": "f4d33422af813756"
+    },
+    {
+      "slug": "upi-frauds-reach-1701-crore-in-fy27",
+      "headline": "Why Did Digital Payment Frauds Surge to ₹1,701 Crore This Year?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "100% : Target coverage for automated banking fraud detection filters.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that NPCI provides a fraud monitoring solution to banks to generate alerts, but it does not mention a '100% target coverage' goal or mandate.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "previous: ₹1,240 crore — Full FY26 Total",
+          "status": "WRONG",
+          "detail": "The source text explicitly states the UPI fraud amount for 2025-26 (FY26) was ₹1,300.43 crore, not ₹1,240 crore.",
+          "correction": "₹1,300.43 crore",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Fraudsters utilized social engineering techniques, misleading investment schemes, and deceptive remote access applications to target account holders.",
+          "status": "UNVERIFIABLE",
+          "detail": "While these are common methods for cyber fraud, the provided source text does not list these specific techniques as the cause for the reported UPI fraud figures.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What does a zero-liability framework generally protect? — stated correct answer: Bank customers against unauthorized electronic transaction losses",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention or define a 'zero-liability framework'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly reports the primary government data regarding UPI fraud for the first eight months of FY27. However, it includes unverified claims regarding specific fraud techniques and policy targets, and contains a factual error regarding the FY26 fraud total.",
+      "digestHash": "20b0c28258220582"
     }
   ]
 }
