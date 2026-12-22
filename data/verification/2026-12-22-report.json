@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T04:11:49.753Z",
+  "generatedAt": "2026-12-22T15:58:23.206Z",
   "results": [
     {
       "slug": "carlsberg-india-ipo",
@@ -176,6 +176,89 @@
       ],
       "notes": "The story correctly reports the primary government data regarding UPI fraud for the first eight months of FY27. However, it includes unverified claims regarding specific fraud techniques and policy targets, and contains a factual error regarding the FY26 fraud total.",
       "digestHash": "20b0c28258220582"
+    },
+    {
+      "slug": "rbi-consolidates-bank-control-functions-compliance-rules",
+      "headline": "Why Is RBI Stopping Banks From Rewarding Risk Managers For Profits?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The central bank also established a clear compliance runway, extending the implementation deadline for All-India Financial Institutions like NABARD and SIDBI to July 2027 to ensure smooth operational alignment.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text (RBI Press Release dated Dec 22, 2026) lists the titles of the Amendment Directions issued but does not contain the text of the directions themselves, nor does it mention any specific implementation deadlines or extensions for All-India Financial Institutions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Specialized institutions like SIDBI and NABARD granted a compliance runway until July 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention SIDBI, NABARD, or a July 2027 deadline.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Which entities were granted an extended compliance deadline of July 2027? — stated correct answer: All-India Financial Institutions like SIDBI and NABARD",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain information regarding compliance deadlines or specific entities granted extensions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the issuance of the Amendment Directions as per the RBI press release. However, the specific details regarding the July 2027 deadline for All-India Financial Institutions are not present in the provided source text.",
+      "digestHash": "d7b799ce685ca984"
+    },
+    {
+      "slug": "acko-files-drhp-for-3000-crore-ipo",
+      "headline": "Why Is Digital Insurer Acko Asking Stock Markets For ₹3,000 Crore?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the IPO size, fresh issue component, participating shareholders, and the nature of the business are supported by the provided source text.",
+      "digestHash": "f8fc2058cde2fdd1"
+    },
+    {
+      "slug": "rbi-bank-control-functions",
+      "headline": "RBI Unifies Bank Risk, Audit, and Compliance Under One Rulebook",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "the requirement that a bank's Chief Risk Officer (CRO) and Chief Compliance Officer (CCO) be given direct, unhindered access to the Board of Directors",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text (RBI Press Release) announces the issuance of Amendment Directions but does not contain the specific content or mandates of those directions, such as reporting lines or compensation restrictions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "the RBI has strictly forbidden banks from pegging the remuneration of these compliance personnel to the profit performance of the business verticals they monitor",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text (RBI Press Release) announces the issuance of Amendment Directions but does not contain the specific content or mandates of those directions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The RBI is expected to perform thematic reviews in early 2027 to see if banks have actually separated these functions from profit-related incentives.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text (RBI Press Release) does not mention thematic reviews or any specific timeline for regulatory oversight of these new directions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the issuance of the RBI Amendment Directions on December 22, 2026, and the date of the draft proposal. However, the specific details regarding reporting mandates, compensation restrictions, and future thematic reviews are not present in the provided source text.",
+      "digestHash": "83ee27d0e6785590"
     }
   ]
 }
