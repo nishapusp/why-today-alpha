@@ -4,10 +4,17 @@ import { useState } from "react";
 
 // Native share sheet on phones (WhatsApp, Telegram, groups); WhatsApp link
 // otherwise. The link preview shows the story's own share card.
-export default function BankersShare({ title, path }: { title: string; path: string }) {
+type Props = { title: string; path: string; intro?: string; label?: string };
+
+export default function BankersShare({
+  title,
+  path,
+  intro = "Explained on Why Today's Bankers' Desk:",
+  label = "Share with your branch group",
+}: Props) {
   const [copied, setCopied] = useState(false);
   const url = typeof window !== "undefined" ? `${window.location.origin}${path}` : `https://whytoday.in${path}`;
-  const text = `${title}\n\nExplained on Why Today's Bankers' Desk:`;
+  const text = `${title}\n\n${intro}`;
 
   async function share() {
     if (navigator.share) {
@@ -33,7 +40,7 @@ export default function BankersShare({ title, path }: { title: string; path: str
       className="w-full rounded-2xl py-3.5 text-[14.5px] font-semibold text-white"
       style={{ background: "var(--navy)" }}
     >
-      {copied ? "Link copied" : "Share with your branch group"}
+      {copied ? "Link copied" : label}
     </button>
   );
 }
