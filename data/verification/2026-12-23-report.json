@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T22:44:47.299Z",
+  "generatedAt": "2026-12-23T02:59:31.544Z",
   "results": [
     {
       "slug": "indians-russian-army-recruitment-update-2026",
@@ -175,61 +175,6 @@
       "digestHash": "a1a6acde0c48023b"
     },
     {
-      "slug": "great-nicobar-port-project-cost-doubles",
-      "headline": "Why Did India's Strategic Island Port Project Cost Surge Past ₹1 Trillion?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "The revised outlay encompasses the Galathea Bay deep-water container transhipment port, dual-use airport infrastructure, power generation units, and environmental mitigation zones.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the container transhipment terminal and mentions power generation/environmental mitigation in other contexts, but does not explicitly state that the ₹1.06 trillion figure encompasses a 'dual-use airport infrastructure' or these specific combined components.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "40 nautical miles distance from the Malacca Strait international shipping lane.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the distance of 40 nautical miles from the Malacca Strait.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "save Indian exporters an estimated $200 million annually in foreign exchange logistics costs.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any estimated annual savings of $200 million for Indian exporters.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "This ambitious project connects directly to the 2020 commissioning of the Chennai-Andaman submarine fiber optic cable",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the Chennai-Andaman submarine fiber optic cable or its connection to this project.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": true,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "The project parallels international island hub developments like China's Hainan free-trade port expansion.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention China's Hainan free-trade port or any international parallels.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": true,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The core financial figure and project timelines are verified against the source. However, the story includes several specific details regarding project scope, distance, economic impact, and historical comparisons that are not present in the provided source text.",
-      "digestHash": "dfaa12fadabc34b0"
-    },
-    {
       "slug": "rbi-governance-overhaul",
       "headline": "RBI Tightens Bank Controls: Audit and Risk Functions Go In-House",
       "verdict": "WARN",
@@ -292,6 +237,153 @@
       "issues": [],
       "notes": "The story accurately reflects the details provided in the source text regarding the IPO size, the fresh issue amount, the participation of existing shareholders like Amazon, and the regulatory context.",
       "digestHash": "d3496505f3e5c0a7"
+    },
+    {
+      "slug": "india-banking-system-liquidity-deficit-vrr-rbi-2026",
+      "headline": "Why Is India's Banking System Facing a 17-Year Cash Deficit?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "This marks the largest cash shortfall commercial banks have recorded since March 2009.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text only contains information regarding the December 23, 2026, VRR auction and does not contain historical liquidity data or comparisons to 2009.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to November 2026, when the banking system maintained a manageable cash deficit of ₹85,000 crore, the current cash drain is four times larger.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data regarding November 2026 liquidity levels.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to December 2025, when system liquidity was in a surplus of ₹45,000 crore, banks today are competing intensely for scarce short-term funds.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data regarding December 2025 liquidity levels.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Bank credit growth has consistently expanded at 13.5% annually, while deposit growth has lagged behind at 10.8% annually",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data regarding bank credit or deposit growth rates.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to early 2024: System liquidity then enjoyed a surplus of over ₹1.5 lakh crore",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data regarding early 2024 liquidity levels.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the RBI's announcement of a 14-day VRR auction on December 23, 2026, as per the source. However, it includes numerous historical and comparative liquidity figures that are not present in the provided source text.",
+      "digestHash": "1673df1150f7c8e0"
+    },
+    {
+      "slug": "sbi-psu-banks-infrastructure-bonds-liquidity-push-2026",
+      "headline": "Why Are Public Banks Raising ₹25,000 Crore Through Long-Term Bonds?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Compared to November 2026, when bank bond issuances totaled under ₹8,000 crore, December's planned issuances represent a threefold acceleration in public bank debt fundraising.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide data on total bank bond issuances for November 2026, nor does it confirm a 'threefold acceleration'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Traditional deposit growth has lagged behind credit demand for five consecutive quarters",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention deposit growth or credit demand trends over the last five quarters.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to FY25: Public bank infrastructure bond issuances totaled ₹42,000 crore for the entire fiscal year",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain information regarding total infrastructure bond issuances for FY25.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core claims regarding the specific bond issuance amounts for SBI, PNB, and Indian Bank are verified by the source. However, the story includes several comparative statistics regarding historical bond issuance totals and deposit growth trends that are not supported by the provided source text.",
+      "digestHash": "43f04ee6a25620d3"
+    },
+    {
+      "slug": "india-antidumping-duty-chinese-refrigerant-r125-imports-2026",
+      "headline": "Why Did India Impose High Duties on Chinese Cooling Chemicals?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Chinese R-125 import volumes surged over null within two years at dumped prices.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide a specific percentage or volume figure for the surge in imports, only noting a 'significant increase'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "the new import duty increases the landed price of imported Chinese refrigerant gas by over null",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide a percentage increase for the landed price.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Import volumes of dumped Chinese refrigerants had grown null over two years.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide a specific figure for this growth.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Indian chemical producers then held null of local refrigerant supply, but persistent Chinese dumping eroded domestic market share to under null by early 2026",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain these market share percentages.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Import Volume Increase = 35% (previous: Baseline — Two Years Prior)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 35% increase in import volumes.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The central event regarding the imposition of anti-dumping duties is correctly reported. However, the story contains several 'null' placeholders and an unsubstantiated 35% figure in the 'Key Number Card' section that are not supported by the provided source text.",
+      "digestHash": "20fa1d48005bc3a9"
     }
   ]
 }
