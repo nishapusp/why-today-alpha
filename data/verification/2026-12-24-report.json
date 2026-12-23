@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T22:04:40.723Z",
+  "results": [
+    {
+      "slug": "india-eases-fdi-disclosure-norms-land-border-investors",
+      "headline": "Why Is India Making It Easier for Chinese Funds to Invest?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "this procedural trim reduces documentation volume by 32%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the reduction from 25 to 17 items, but does not calculate or mention a 32% reduction in documentation volume.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "the streamlined process aims to process valid proposals within 60 to 90 days",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any specific target timeline for processing proposals.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The Commerce Ministry will deploy an online single-window portal within 30 days to process the revised 17-point filing structure.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the deployment of an online single-window portal.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Foreign funds with pending clearance applications will be allowed to update their filings under the simplified format by late January 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any provision for updating pending applications by late January 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Clearance timeline target shortened to 60-90 days from over 14 months",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention these specific timeline targets or the 14-month figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the reduction in disclosure items from 25 to 17 as per the source. However, it includes several specific claims regarding processing timelines (60-90 days), the 14-month historical delay, and the launch of a single-window portal that are not supported by the provided source text.",
+      "digestHash": "80f289774bbfff64"
+    },
+    {
+      "slug": "nabfid-raises-1-billion-loan-citi-clean-energy",
+      "headline": "Why Did Global Banks Lend $1 Billion to India's Green Infrastructure?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The proceed allocation is strictly earmarked for renewable energy, grid modernization, and clean-tech infrastructure projects across India.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text specifies the funds will support 2.4 GW of solar power and 2.0 GWh of battery energy storage; it does not mention 'grid modernization' or 'clean-tech infrastructure' as specific earmarks.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The proceeds will fund green hydrogen production plants, high-voltage transmission corridors, and pumped-hydro storage installations",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text only mentions solar power generation and battery energy storage capacity.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "NaBFID plans to disburse the first tranche of the $1 billion facility by late January 2027, focusing on utility-scale solar projects and battery storage tenders.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a disbursement timeline or specific focus on tenders.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "TIME MACHINE (pastEvents): [object Object],[object Object],[object Object]",
+          "status": "UNVERIFIABLE",
+          "detail": "The content provided for past events is malformed and does not contain factual data.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core facts regarding the $1 billion loan, the lead arranger (Citi), and the MIGA guarantee are verified. However, the story includes several specific details about project allocation (grid modernization, green hydrogen, etc.) and disbursement timelines that are not present in the provided source text.",
+      "digestHash": "bca2baba6606b0be"
+    },
+    {
+      "slug": "india-ai-mission-launches-indigenous-varya-video-model",
+      "headline": "Can India’s New AI Tool Make High-Quality Videos at Low Cost?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "atomgrid-raises-20-crore-funding-aavishkaar-capital",
+      "headline": "Why Are Investors Betting ₹20 Crore on Specialty Chemical Sourcing?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "knowledge-marine-shares-rise-paradip-port-dredging-contract",
+      "headline": "Why Did Port Contracts Push Knowledge Marine’s Orders to ₹802 Crore?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Knowledge Marine will mobilize its heavy dredging vessel fleet to Paradip Port by late January 2027. Initial seabed excavation work is scheduled to begin in February 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the contract duration and vessel deployment days, but it does not provide specific dates for mobilization (late January 2027) or the commencement of excavation (February 2027).",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Total Dredging Order Book = ₹802 crore (previous: ₹359 crore — Prior Order Backlog)",
+          "status": "UNVERIFIABLE",
+          "detail": "While the source confirms the current dredging order book is ₹802 crore, it does not state the previous backlog was ₹359 crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the contract value and the current dredging order book as stated in the source. However, it includes specific future dates for project mobilization and a historical figure for the order backlog that are not present in the provided source text.",
+      "digestHash": "23357dc102f1161e"
+    },
+    {
+      "slug": "vedanta-aluminium-buyback",
+      "headline": "VEDANTA ALUMINIUM Announces ₹3,400 Crore Share Buyback",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the Vedanta Aluminium buyback, including the total value, price per share, percentage of equity, and record date, are supported by the provided source text.",
+      "digestHash": "80688f816e7d407b"
+    },
+    {
+      "slug": "bel-bags-440-crore-indian-navy-shakti-ew-contract",
+      "headline": "Why Is the Navy Spending ₹440 Crore on Defense Shielding Tech?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Designed by DRDO's Defence Electronics Research Laboratory",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the systems were 'indigenously designed, developed and manufactured by BEL' but does not mention DRDO or the Defence Electronics Research Laboratory.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "BEL announced on Wednesday that it secured a fresh order",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the contract was signed on December 22 (a Tuesday) and does not mention a Wednesday announcement.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Installation and sea trials of the Shakti EW suites scheduled to commence on warships by late 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text explicitly states that the Defence Ministry's announcement does not provide a delivery schedule or execution timeline.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core facts regarding the contract value, number of systems, MSME participation, and employment generation are verified. However, the story includes specific details about the design origin (DRDO) and project timelines that are not present in the provided source text.",
+      "digestHash": "0f60cf91d56ce5f2"
+    },
+    {
+      "slug": "upi-mdr-rollout-deferred-finance-ministry-parliament",
+      "headline": "Why Is the Government Keeping Digital Payments Free for Shopkeepers?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The Finance Ministry officially informed Parliament on Wednesday",
+          "status": "WRONG",
+          "detail": "The source states the Ministry of Finance informed Parliament in a written reply on December 22, 2026, which was a Tuesday, not a Wednesday.",
+          "correction": "The Finance Ministry informed Parliament on Tuesday, December 22, 2026.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to last year's budget allocations, the Centre has maintained direct financial subsidies to compensate acquiring banks for maintaining zero-fee infrastructure.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention budget allocations or the maintenance of direct financial subsidies to compensate banks.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The Ministry of Finance will continue disbursing its annual financial incentive scheme in the upcoming FY28 Union Budget to offset bank costs for processing zero-MDR digital transactions.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention an annual financial incentive scheme or the FY28 Union Budget in relation to offsetting bank costs.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Approximate annual government budgetary subsidy allocated to compensate banks for zero-MDR digital payments.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text contains no information regarding the existence or amount of an annual government budgetary subsidy.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to traditional credit card networks like Visa and Mastercard, which charge merchants null per transaction",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide specific MDR percentages for Visa or Mastercard.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The government bridges this gap by providing direct annual budget subsidies to acquiring banks",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention government budget subsidies for acquiring banks.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "How does the government help banks cover the costs of processing free UPI payments? — stated correct answer: \"By disbursing direct annual budgetary subsidy payments\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention budgetary subsidies as a mechanism for covering bank costs.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the deferral of the UPI MDR rollout based on the Finance Ministry's parliamentary reply. However, it includes several claims regarding government subsidies and budget allocations that are not supported by the provided source text.",
+      "digestHash": "40ad240db7f1dc35"
+    },
+    {
+      "slug": "anthropic-deploys-synthetic-ai-agent-shadow-workforce",
+      "headline": "Why Is an AI Company Running a 10x Hidden Synthetic Workforce?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Anthropic plans to publish updated safety evaluation frameworks in early 2027 to address potential safety vulnerabilities in multi-agent autonomous networks.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that Anthropic is working to improve monitoring of internal agent traffic, but it does not mention a specific plan or timeline to publish updated safety evaluation frameworks in early 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Enterprise software providers like Microsoft, Salesforce, and Google are set to launch commercial multi-agent management platforms in Q1 2027",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention Microsoft, Salesforce, or Google launching commercial multi-agent management platforms in Q1 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "International AI safety institutes will monitor agent oversight standards closely throughout 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention international AI safety institutes or their monitoring plans for 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core claim regarding the 'shadow company' of AI agents at Anthropic is supported by the source text. However, the story includes several forward-looking claims about specific corporate product launches and regulatory monitoring that are not present in the provided source.",
+      "digestHash": "b0b6a0cbde8a343d"
+    },
+    {
+      "slug": "indias-fta-exports-reach-123-billion",
+      "headline": "Why Did India's Trade Deal Exports Explode to $123 Billion?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Industry body reports project that newly negotiated trade pacts could unlock an extra $6.6 billion in export value across five key manufacturing sectors by FY2031",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any mention of a $6.6 billion projection or any specific export value forecasts for FY2031.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to FY2017, when trade agreements accounted for a smaller slice of national outbound cargo, current pacts cover nearly a quarter of total non-petroleum exports.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the 'quarter of total non-petroleum exports' statistic.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the core figures regarding FTA exports, EU shipments, and SAFTA growth as provided in the source. However, it includes specific projections and trade coverage statistics that are not present in the provided source text.",
+      "digestHash": "5041e4309e6cbd18"
+    },
+    {
+      "slug": "cdsl-crosses-20-crore-demat-accounts",
+      "headline": "How Did One Indian Depository Just Cross 20 Crore Accounts?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "finland-shoots-down-airspace-target",
+      "headline": "Why Did Finland Shoot Down an Airborne Target After Eight Decades?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Military spokespersons stated that search teams are currently retrieving debris across forested border terrain to determine the object's payload and origin.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that the border guard has opened a preliminary investigation and plans to provide an update on Thursday, but it does not mention military spokespersons or search teams currently retrieving debris.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "NATO air command will review radar logs early next week to assess whether regional air patrol deployments need additional reinforcement.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention NATO air command or a review of radar logs.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Debris recovery operations are underway along Finland's 1,340-kilometer eastern border.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention debris recovery operations.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Nordic defense forces activated elevated military readiness protocols across Baltic air corridors.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the activation of elevated military readiness protocols.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "NATO air defense units will complete an extraordinary review of Baltic airspace patrol protocols early next month.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention NATO air defense units or a review of patrol protocols.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the central event (the interception of an unmanned object) and the key figures (1,340 km border, first time since the 1940s). However, it includes several specific details regarding debris recovery, NATO's involvement, and military readiness protocols that are not supported by the provided source text.",
+      "digestHash": "e1c378e4b4f3653b"
+    },
+    {
+      "slug": "court-declares-ed-arrest-illegal",
+      "headline": "Court Declares ED's Arrest of Reliance Telecom Ex-Director Illegal",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
+}
