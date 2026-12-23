@@ -1,0 +1,34 @@
+name: Careers desk sync
+
+# Publishes openings.json from this data-only branch to Netlify Blobs.
+# No Netlify build or deploy happens (see netlify.toml: ignore).
+on:
+  push:
+    branches: [careers-data]
+    paths: ["openings.json"]
+  workflow_dispatch:
+
+concurrency:
+  group: careers-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --no-save --no-audit --no-fund @netlify/blobs@10
+      - name: Validate and sync
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          node validate.js
+          node sync.js

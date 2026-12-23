@@ -1,0 +1,4 @@
+# Data-only branch: never build or deploy it. "exit 0" tells Netlify to
+# skip the build, so pushes here cost no credits.
+[build]
+  ignore = "exit 0"
