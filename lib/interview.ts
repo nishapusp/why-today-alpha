@@ -9,7 +9,7 @@ import changesFile from "@/data/interview/changes.json";
  * Content lives in data/interview/*.json. Validate every edit with
  * `node scripts/validate-interview.js`. See data/interview/README.md.
  */
-export type InterviewTopic = "credit" | "ecl" | "capital" | "risk" | "performance" | "developments" | "compliance" | "leadership";
+export type InterviewTopic = "credit" | "ecl" | "capital" | "risk" | "performance" | "developments" | "compliance" | "digital" | "forex" | "schemes" | "treasury" | "vigilance" | "leadership";
 
 export type InterviewQuestion = {
   id: string;
@@ -56,6 +56,11 @@ export const TOPICS: { id: InterviewTopic; name: string }[] = [
   { id: "performance", name: "Bank performance" },
   { id: "developments", name: "Last 12 months" },
   { id: "compliance", name: "KYC and compliance" },
+  { id: "digital", name: "Digital and cyber security" },
+  { id: "forex", name: "Foreign exchange and trade" },
+  { id: "schemes", name: "Farm loans and schemes" },
+  { id: "treasury", name: "Treasury and economy" },
+  { id: "vigilance", name: "Vigilance and staff matters" },
   { id: "leadership", name: "Situations and leadership" },
 ];
 

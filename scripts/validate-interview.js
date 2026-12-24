@@ -7,7 +7,7 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
 const { questions } = read("questions.json");
 const { banks } = read("banks.json");
 const errs = [];
-const TOPICS = ["credit", "ecl", "capital", "risk", "performance", "developments", "compliance", "leadership"];
+const TOPICS = ["credit", "ecl", "capital", "risk", "performance", "developments", "compliance", "digital", "forex", "schemes", "treasury", "vigilance", "leadership"];
 const https = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
 const ids = new Set();
 for (const q of questions) {
