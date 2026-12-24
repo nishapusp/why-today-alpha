@@ -3,12 +3,13 @@
 import { useCallback, useEffect, useState } from "react";
 import { SignInButton, useUser } from "@clerk/nextjs";
 import CmaProposalForm, { emptyProposal, LOANS_TABLE_PREFIX, type Proposal } from "@/components/CmaProposalForm";
-import { prepareFiles } from "@/lib/cmaImage";
+import { prepareFiles, isImage } from "@/lib/cmaImage";
+import CmaQuestions, { type Question } from "@/components/CmaQuestions";
 
 type Job = {
   id: string;
   createdAt: string;
-  status: "draft" | "pending" | "processing" | "done" | "failed";
+  status: "draft" | "pending" | "processing" | "needs_info" | "done" | "failed";
   pseudoName: string;
   format: "bank" | "general";
   facility: string;
@@ -16,6 +17,7 @@ type Job = {
   files: { n: number; name: string; size: number }[];
   resultName?: string;
   message?: string;
+  questions?: Question[];
 };
 type Me =
   | { access: "signin" | "not-approved"; email: string | null }
@@ -32,6 +34,7 @@ const STATUS: Record<Job["status"], { label: string; color: string }> = {
   draft: { label: "Not submitted", color: "#64748b" },
   pending: { label: "In queue", color: "#d97706" },
   processing: { label: "Being prepared", color: "#3767c9" },
+  needs_info: { label: "Questions for you", color: "#7c3aed" },
   done: { label: "Ready", color: "#0e9d6e" },
   failed: { label: "Needs attention", color: "#c93b3b" },
 };
@@ -50,6 +53,7 @@ export default function CmaPilot() {
   const [loansFiles, setLoansFiles] = useState<File[]>([]);
   const [files, setFiles] = useState<File[]>([]);
   const [allow, setAllow] = useState("");
+  const [confirmMissing, setConfirmMissing] = useState(false);
 
   const load = useCallback(async () => {
     const r = await fetch("/api/cma/me", { cache: "no-store" });
@@ -96,6 +100,12 @@ export default function CmaPilot() {
     if (proposal.type !== "tl" && !proposal.wc.some((w) => pos(w.proposed))) return setErr("Enter the working capital limit requested.");
     if (proposal.type !== "wc" && !proposal.tl.some((t) => pos(t.amount))) return setErr("Enter the term loan amount requested.");
     if (files.length === 0) return setErr("Add at least one file.");
+    const mentions = /\b(photo|picture|image|screenshot|attached|cibil|table)\b/i.test(form.notes);
+    const hasExtra = files.some((f) => isImage(f) || /\.(xlsx|xls|csv)$/i.test(f.name)) || loansFiles.length > 0;
+    if (mentions && !hasExtra && !confirmMissing) {
+      setConfirmMissing(true);
+      return setErr("Your notes mention a photo, table or CIBIL screen, but only PDFs are attached. Add it, or press Submit again to go ahead without it.");
+    }
     const all = [...files, ...loansFiles.map((f) => new File([f], `${LOANS_TABLE_PREFIX}${f.name}`, { type: f.type }))];
     if (all.length > me.limits.maxFiles) return setErr(`Up to ${me.limits.maxFiles} files in all, including the loans table.`);
     const big = all.find((f) => f.size > me.limits.maxFileMb * 1048576);
@@ -128,6 +138,7 @@ export default function CmaPilot() {
       setProposal(emptyProposal());
       setLoansFiles([]);
       setFiles([]);
+      setConfirmMissing(false);
       await load();
     } catch (e) {
       setErr(e instanceof Error ? e.message : "Something went wrong.");
@@ -251,6 +262,11 @@ export default function CmaPilot() {
         </p>
         <p className="text-[12px] text-[var(--text-secondary)] mt-2">{`PDF, Excel, CSV or photos (resized automatically) · up to ${ok.limits.maxFiles} files, ${ok.limits.maxFileMb} MB each · ${ok.limits.daily} requests a day`}</p>
 
+        {(files.length > 0 || loansFiles.length > 0) && (
+          <p className="text-[12.5px] text-[var(--text-primary)] mt-3">
+            {`Will upload: ${files.length} document${files.length === 1 ? "" : "s"}${files.filter(isImage).length ? ` (${files.filter(isImage).length} photo${files.filter(isImage).length === 1 ? "" : "s"})` : ""}${loansFiles.length ? ` + existing-loans table` : ""}`}
+          </p>
+        )}
         {err && <p className="text-[13.5px] text-[#c93b3b] mt-3">{err}</p>}
         <button
           onClick={submit}
@@ -261,7 +277,8 @@ export default function CmaPilot() {
           {busy || "Submit for preparation"}
         </button>
         <p className="text-[12px] leading-relaxed text-[var(--text-secondary)] mt-2.5">
-          Requests are picked up four times a day (about 10 AM, 1 PM, 4 PM and 7 PM). Always check the prepared CMA before using it.
+          Requests are picked up four times a day (about 11:30 AM, 1:30 PM, 4:30 PM and 7:30 PM). If something is missing, you&apos;ll see questions under
+          &quot;My requests&quot;; answer them and the CMA is prepared in the next run. Always check the prepared CMA before using it.
         </p>
       </section>
 
@@ -281,6 +298,9 @@ export default function CmaPilot() {
                 {`${j.facility} · ${j.format === "bank" ? "Bank format" : "General format"} · ${new Date(j.createdAt).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })}`}
               </p>
               {j.message && <p className="text-[13.5px] leading-relaxed text-[var(--text-primary)] mt-2 whitespace-pre-line">{j.message}</p>}
+              {j.status === "needs_info" && j.questions && j.questions.length > 0 && (
+                <CmaQuestions jobId={j.id} questions={j.questions} takenNames={j.files.map((f) => f.name)} maxFileMb={ok.limits.maxFileMb} onDone={load} />
+              )}
               <div className="flex gap-2 mt-3">
                 {j.status === "done" && (
                   <a href={`/api/cma/jobs/${j.id}/result`} className="flex-1 rounded-xl py-2.5 text-center text-[14px] font-semibold text-white" style={{ background: "#0e9d6e" }}>

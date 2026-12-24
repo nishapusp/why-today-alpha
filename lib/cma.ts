@@ -20,6 +20,7 @@ import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
  */
 export const RETENTION_DAYS = 7;
 export const MAX_FILES = 15; // room for several photographed pages
+export const MAX_ANSWER_FILES = 8; // extra files an officer may add when answering questions
 export const MAX_FILE_BYTES = 5 * 1024 * 1024; // Netlify function body limit is ~6 MB
 export const DAILY_JOB_LIMIT = 3; // per officer, pilot cap on Claude usage
 export const ALLOWED_TYPES: Record<string, string> = {
@@ -35,7 +36,53 @@ export const ALLOWED_TYPES: Record<string, string> = {
   heif: "image/heif",
 };
 
-export type CmaStatus = "draft" | "pending" | "processing" | "done" | "failed";
+export type CmaStatus = "draft" | "pending" | "processing" | "needs_info" | "done" | "failed";
+
+// ── Questions from the preparer (2026-12-25) ──────────────────────────
+// When a document or detail is missing, the scheduled run sets the job to
+// "needs_info" with a short list of questions instead of failing it. The
+// officer answers on /cma (text, numbers, yes/no, choices, file or photo
+// uploads); the job goes back to "pending" with the answers attached and the
+// next run prepares the CMA.
+export type CmaQuestionKind = "text" | "number" | "yesno" | "choice" | "file";
+export interface CmaQuestion {
+  id: string; // q1, q2…
+  text: string;
+  kind: CmaQuestionKind;
+  options?: string[]; // for "choice"
+  unit?: string; // e.g. "Rs lakh", "%", "days"
+  hint?: string;
+  required: boolean; // false = optional, improves the CMA
+}
+export interface CmaAnswer {
+  id: string;
+  answer: string; // "" if skipped; for "file" questions, the uploaded file names
+}
+export const MAX_QUESTIONS = 12;
+
+/** Clean the worker's questions (drops anything malformed). */
+export function cleanQuestions(v: unknown): CmaQuestion[] {
+  const kinds: CmaQuestionKind[] = ["text", "number", "yesno", "choice", "file"];
+  const out: CmaQuestion[] = [];
+  for (const [i, q] of arr(v, MAX_QUESTIONS).entries()) {
+    const o = (q || {}) as Obj;
+    const text = txt(o.text, 400);
+    if (!text) continue;
+    const kind = kinds.includes(o.kind as CmaQuestionKind) ? (o.kind as CmaQuestionKind) : "text";
+    const options = kind === "choice" ? arr(o.options, 8).map((x) => txt(x, 80)).filter(Boolean) : undefined;
+    if (kind === "choice" && (!options || options.length < 2)) continue;
+    out.push({
+      id: txt(o.id, 12).replace(/[^\w-]/g, "") || `q${i + 1}`,
+      text,
+      kind,
+      ...(options ? { options } : {}),
+      ...(txt(o.unit, 20) ? { unit: txt(o.unit, 20) } : {}),
+      ...(txt(o.hint, 300) ? { hint: txt(o.hint, 300) } : {}),
+      required: o.required !== false,
+    });
+  }
+  return out;
+}
 export interface CmaFile {
   n: number;
   name: string;
@@ -57,6 +104,9 @@ export interface CmaJob {
   proposal?: CmaProposal; // structured answers from the officer (2026-12-20)
   resultName?: string;
   message?: string; // note from the preparer (Claude), shown to the officer
+  questions?: CmaQuestion[]; // open questions while status is "needs_info"
+  answers?: CmaAnswer[]; // officer's latest answers (kept for the next run)
+  qa?: { questions: CmaQuestion[]; answers: CmaAnswer[]; at: string }[]; // earlier rounds
 }
 
 // ── Structured proposal (officer's answers) ───────────────────────────
