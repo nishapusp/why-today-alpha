@@ -3,6 +3,7 @@
 import fs from "fs";
 import path from "path";
 import type { MetadataRoute } from "next";
+import { BANKS, QUESTIONS } from "@/lib/interview";
 
 const BASE = "https://whytoday.in";
 
@@ -21,6 +22,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/glossary`, changeFrequency: "daily", priority: 0.5 },
     { url: `${BASE}/bankers-desk`, changeFrequency: "daily", priority: 0.8 },
     { url: `${BASE}/promotion-quiz`, changeFrequency: "weekly", priority: 0.6 },
+    { url: `${BASE}/interview-prep`, changeFrequency: "weekly", priority: 0.7 },
+    { url: `${BASE}/interview-prep/banks`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${BASE}/interview-prep/changes`, changeFrequency: "monthly", priority: 0.6 },
+    ...BANKS.map((b) => ({ url: `${BASE}/interview-prep/banks/${b.id}`, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...QUESTIONS.map((q) => ({ url: `${BASE}/interview-prep/${q.id}`, changeFrequency: "monthly" as const, priority: 0.5 })),
   ];
 
   // Today's stories
