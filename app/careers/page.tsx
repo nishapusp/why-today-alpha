@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BankersShare from "@/components/BankersShare";
 import CareersList, { type CareerCard } from "@/components/CareersList";
 import { daysLeft, daysLeftLabel, formatCareerDate, getOpenCareers } from "@/lib/careers";
 
@@ -13,8 +14,15 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Careers desk: banking and finance openings",
     description: "Eligibility in plain English, documents to keep ready, and official apply links.",
+    url: "/careers",
     type: "website",
     images: [{ url: "/api/careers/card", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Careers desk: banking and finance openings",
+    description: "Eligibility in plain English, documents to keep ready, and official apply links.",
+    images: ["/api/careers/card"],
   },
 };
 
@@ -29,9 +37,18 @@ export default async function CareersPage() {
 
   return (
     <main className="mx-auto max-w-2xl px-5 pt-5 pb-10" style={{ color: "var(--navy)" }}>
-      <Link href="/bankers-desk" className="inline-flex min-h-11 items-center text-[13.5px] font-semibold">
-        ← Bankers&apos; Desk
-      </Link>
+      <div className="flex items-center justify-between gap-3">
+        <Link href="/bankers-desk" className="inline-flex min-h-11 items-center text-[13.5px] font-semibold">
+          ← Bankers&apos; Desk
+        </Link>
+        <BankersShare
+          compact="light"
+          label="Share"
+          title="Banking and finance openings on Why Today"
+          intro="Checked daily, with eligibility in plain English and official apply links:"
+          path="/careers"
+        />
+      </div>
       <h1 className="font-display text-[34px] leading-[1.1] mt-1">Careers desk</h1>
       <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] mt-2">
         Banking and finance openings, sorted by last date. Every apply link goes to the employer&apos;s own site.

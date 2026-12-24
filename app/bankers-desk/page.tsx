@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getLatestBankersDay, formatDeskDate } from "@/lib/bankersDesk";
 import { kindColor } from "@/lib/bankersDeskStyle";
 import { BANKER_TOOLS } from "@/lib/bankersTools";
+import BankersShare from "@/components/BankersShare";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +11,19 @@ export const metadata: Metadata = {
   title: "Bankers' Desk — Why Today",
   description: "Daily banking news for bankers: RBI circulars, compliance, pay and pension, PSB news and careers, explained with the history behind them.",
   alternates: { canonical: "/bankers-desk" },
+  openGraph: {
+    title: "Bankers' Desk: banking news that matters at work",
+    description: "RBI circulars, compliance, pay and pension, and PSB news, explained daily with what to do.",
+    url: "/bankers-desk",
+    type: "website",
+    images: [{ url: "/api/bankers-desk/card", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bankers' Desk: banking news that matters at work",
+    description: "RBI circulars, compliance, pay and pension, and PSB news, explained daily with what to do.",
+    images: ["/api/bankers-desk/card"],
+  },
 };
 
 export default async function BankersDeskPage() {
@@ -20,9 +34,18 @@ export default async function BankersDeskPage() {
     <main className="mx-auto max-w-2xl pb-16">
       <header className="relative overflow-hidden px-5 pt-6 pb-7" style={{ background: "linear-gradient(165deg, var(--navy) 0%, var(--navy-deep) 100%)" }}>
         <div className="absolute -top-12 -right-12 w-48 h-48 rounded-full opacity-25" style={{ background: "var(--gold)", filter: "blur(50px)" }} />
-        <Link href="/" className="relative text-[12.5px] font-semibold" style={{ color: "var(--gold-light)" }}>
-          ← Home
-        </Link>
+        <div className="relative flex items-center justify-between gap-3">
+          <Link href="/" className="inline-flex min-h-11 items-center text-[12.5px] font-semibold" style={{ color: "var(--gold-light)" }}>
+            ← Home
+          </Link>
+          <BankersShare
+            compact="dark"
+            label="Share"
+            title="Bankers' Desk on Why Today"
+            intro="Daily banking news explained for bankers, with work and promotion tools:"
+            path="/bankers-desk"
+          />
+        </div>
         <p className="relative font-mono text-[11px] tracking-[0.18em] uppercase mt-4" style={{ color: "var(--gold-light)" }}>
           {day ? formatDeskDate(day.date) : "For bankers"}
         </p>
