@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T02:12:31.132Z",
+  "generatedAt": "2026-12-24T03:40:07.798Z",
   "results": [
     {
       "slug": "india-eases-fdi-disclosure-norms-land-border-investors",
@@ -433,6 +433,71 @@
         }
       ],
       "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "banking-liquidity-crunch",
+      "headline": "Why Is India's Banking System Running Short of Cash?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The RBI's recent rejection of 182-day and 364-day Treasury Bill (T-bill) bids on December 23, 2026",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text (RBI Money Market Operations Press Release) contains no mention of the RBI rejecting T-bill bids.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "major public sector lenders like Indian Bank and Canara Bank have mobilized a combined ₹9,000 crore through long-term infrastructure and Tier-II bonds",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of Indian Bank or Canara Bank mobilizing funds through bonds.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Market analysts at Axis MF have suggested that the RBI might need to inject between ₹3 lakh crore and ₹5 lakh crore into the system in 2027",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of Axis MF or any analyst projections regarding liquidity injection requirements.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "the recent cyber fraud incident at the Bank of Maharashtra which has prompted the RBI to issue a directive for all banks to audit and fortify their software infrastructure",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of a cyber fraud incident at the Bank of Maharashtra or any related RBI directive.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly reports the net liquidity position from the RBI press release, but includes several significant claims regarding T-bill rejections, bank bond issuances, analyst projections, and cyber fraud incidents that are entirely absent from the provided source text.",
+      "digestHash": "5d4f7014386bda31"
+    },
+    {
+      "slug": "india-defence-exports",
+      "headline": "Why Is India's Defence Export Power Exploding in 2026?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "domestic firms like S-Tech and other private players reported strong order books and a surge in market share",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions private manufacturers like Tata Advanced Systems, Larsen & Toubro, Bharat Forge, and Mahindra Defence, but it does not mention a company named 'S-Tech' or report on their specific order books or market share.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the data provided in the source text regarding export figures and the general shift in India's defence industry. However, it includes a reference to a company ('S-Tech') that is not mentioned in the provided source material.",
+      "digestHash": "fc974b39d07a77f4"
     }
   ]
 }
