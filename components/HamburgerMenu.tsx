@@ -185,6 +185,15 @@ export default function HamburgerMenu() {
             Careers desk
           </Link>
           <Link
+            href="/interview-prep"
+            onClick={() => setOpen(false)}
+            className="flex items-center gap-3 px-3 py-3 rounded-lg text-[14.5px] font-medium hover:bg-[var(--surface)] transition-colors"
+            style={{ color: "var(--text-primary)" }}
+          >
+            <QuizIcon />
+            Interview preparation
+          </Link>
+          <Link
             href="/promotion-quiz"
             onClick={() => setOpen(false)}
             className="flex items-center gap-3 px-3 py-3 rounded-lg text-[14.5px] font-medium hover:bg-[var(--surface)] transition-colors"
