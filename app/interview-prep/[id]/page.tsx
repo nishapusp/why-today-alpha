@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import BankersShare from "@/components/BankersShare";
 import InterviewAnswer from "@/components/InterviewAnswer";
+import InterviewSpeak from "@/components/InterviewSpeak";
 import { QUESTIONS, getQuestion, scaleRange, topicName } from "@/lib/interview";
 
 type Props = { params: Promise<{ id: string }> };
@@ -44,6 +45,7 @@ export default async function InterviewQuestionPage({ params }: Props) {
         {topicName(q.topic)} · {scaleRange(q.scales)}
       </p>
       <h1 className="font-display text-[27px] leading-[1.2] mt-1.5 text-balance">{q.q}</h1>
+      <InterviewSpeak key={`speak-${q.id}`} id={q.id} />
       <InterviewAnswer key={q.id} question={q} upcoming={upcoming} />
       <div className="mt-8">
         <BankersShare title={q.q} path={`/interview-prep/${q.id}`} intro="Bank promotion interview question, explained on Why Today:" label="Share this question" />

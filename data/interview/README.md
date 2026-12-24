@@ -15,3 +15,8 @@ When to refresh:
 - Monetary policy: after each MPC meeting (next: 3 to 5 February 2027).
 - Dated rules to re-check: fraud compensation (1 January 2027), ECL, Basel weights and control heads (1 April 2027),
   the governance Bill, UPI merchant charge, five-day week.
+
+Spoken answers (`/api/interview-prep/answer`):
+- Needs `GEMINI_API_KEY`. Signed-in users only. Limits: `INTERVIEW_DAILY_PER_USER` (default 5) and
+  `INTERVIEW_DAILY_TOTAL` (default 200). Only daily counts are stored, never recordings or answers.
+- Feedback is judged against `questions.json` and `banks.json`, so keeping those correct keeps the feedback correct.
