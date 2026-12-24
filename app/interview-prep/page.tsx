@@ -22,8 +22,8 @@ export default function InterviewPrepPage() {
   return (
     <main className="mx-auto max-w-2xl px-5 pt-5 pb-16" style={{ color: "var(--navy)" }}>
       <div className="flex items-center justify-between gap-3">
-        <Link href="/bankers-desk" className="inline-flex min-h-11 items-center text-[13.5px] font-semibold">
-          ← Bankers&apos; Desk
+        <Link href="/careers" className="inline-flex min-h-11 items-center text-[13.5px] font-semibold">
+          ← Careers desk
         </Link>
         <BankersShare
           compact="light"

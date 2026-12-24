@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import BankersShare from "@/components/BankersShare";
 import CareersList, { type CareerCard } from "@/components/CareersList";
+import { BANKS, QUESTIONS } from "@/lib/interview";
 import { daysLeft, daysLeftLabel, formatCareerDate, getOpenCareers } from "@/lib/careers";
 
 export const dynamic = "force-dynamic";
@@ -54,6 +55,13 @@ export default async function CareersPage() {
         Banking and finance openings, sorted by last date. Every apply link goes to the employer&apos;s own site.
       </p>
       {date && <p className="text-[13px] text-[var(--text-secondary)] mt-1.5">Updated {formatCareerDate(date)}</p>}
+
+      <Link href="/interview-prep" className="mt-5 block rounded-2xl p-5" style={{ background: "#f6efdf" }}>
+        <span className="block font-display text-[21px] leading-tight">Prepare for your interview</span>
+        <span className="mt-1.5 block text-[14.5px] leading-relaxed">
+          {QUESTIONS.length} questions for Scale I to V explained in detail, and the results of {BANKS.length} banks compared. →
+        </span>
+      </Link>
 
       {top ? (
         <>
