@@ -4458,6 +4458,1224 @@
      "url": "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about"
     }
    ]
+  },
+  {
+   "id": "cyber-incident-6h",
+   "topic": "digital",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "At 10 am your team finds that customer data may have leaked. What are your first steps, and by when must RBI know?",
+   "options": [
+    {
+     "t": "Restart all the systems at the branch and watch for a day to see if it happens again",
+     "why": "A restart may destroy evidence and does not stop the leak.",
+     "ok": false
+    },
+    {
+     "t": "Investigate fully for two or three days, find the exact number of customers affected, and then send RBI one complete report",
+     "why": "Waiting for full facts breaks the time limit. Report first, then update.",
+     "ok": false
+    },
+    {
+     "t": "Contain it and alert the security team at once; the bank must report to RBI within 6 hours of detection",
+     "why": "Correct. The clock starts at detection, not when the investigation is over.",
+     "ok": true
+    },
+    {
+     "t": "Inform the affected customers on social media first, so that the bank is seen as open and honest",
+     "why": "Customers must be told properly, but an unverified public post can help the attacker and cause panic.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "RBI's cyber security directions for commercial banks, issued on 31 July 2026, need incidents to be reported within 6 hours of detection through its DAKSH portal. The older wording of '2 to 6 hours' comes from the 2016 circular. CERT-In, the national agency, has its own 6-hour rule for listed incidents.",
+    "At a branch or office, you do not file these reports yourself. Your job is speed: note the time, disconnect the affected machine without wiping it, preserve logs, and call the information security team and the controlling office.",
+    "The Digital Personal Data Protection Act adds a duty to inform affected people and the Data Protection Board. Rules were notified in November 2025, with the main duties phased in over 18 months. Penalties can reach ₹250 crore for weak security safeguards."
+   ],
+   "say": "First, contain and preserve: isolate the system, do not delete anything, note the time. Second, inform our security team and controlling office in minutes, because the bank has only 6 hours from detection to report to RBI. Third, keep one spokesperson and prepare a clear message for customers.",
+   "followUps": [
+    {
+     "q": "Who should the CISO report to?",
+     "a": "To the executive in charge of risk, and not to the head of IT, so that security is independent."
+    },
+    {
+     "q": "What if it turns out to be a false alarm?",
+     "a": "Then we close it with a note. A false alarm costs little; a late report costs a lot."
+    }
+   ],
+   "sources": [
+    {
+     "name": "DSCI brief on RBI's cyber security directions, 2026",
+     "url": "https://www.dsci.in/files/content/knowledge-centre/2026/dsci-brief-on-rbi-cybersecurity-commercial-banks-directions-2026.pdf"
+    },
+    {
+     "name": "PIB: Digital Personal Data Protection Rules, 2025",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+    }
+   ]
+  },
+  {
+   "id": "account-aggregator",
+   "topic": "digital",
+   "scales": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "q": "What is an Account Aggregator, and how does it help you as a lender?",
+   "options": [
+    {
+     "t": "A central RBI database in which every customer's statements are stored for use by all lenders",
+     "why": "No central store exists. Data flows directly, in encrypted form.",
+     "ok": false
+    },
+    {
+     "t": "A payment app that lets a customer see and move money from all bank accounts in one place without separate approvals",
+     "why": "It moves data, not money.",
+     "ok": false
+    },
+    {
+     "t": "A credit bureau that scores a customer from data collected from banks, without needing consent each time",
+     "why": "Bureaus work under a different law. An aggregator needs consent and gives no score.",
+     "ok": false
+    },
+    {
+     "t": "A licensed company that moves a customer's financial data, with consent, from one institution to another",
+     "why": "Correct. It carries data only, and cannot read or store it.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Three parties are involved: the provider of information, such as the bank holding the account; the user, such as a lender; and the aggregator in the middle. The customer approves a request that states the purpose, the data, the period and how long it can be kept. Consent can be withdrawn.",
+    "For a lender, it replaces PDF statements, which can be altered, with data straight from the source. A small trader without audited accounts can be assessed on real cash flow in minutes.",
+    "By December 2026 the industry body reported 17 working aggregators and over 197 crore consent requests raised since launch."
+   ],
+   "say": "It is a consent manager for financial data. With the customer's approval, we get bank statements straight from the source, so they cannot be edited. For a small trader without a balance sheet, I can assess real cash flow the same day. The aggregator itself cannot read the data.",
+   "followUps": [
+    {
+     "q": "How is ULI different?",
+     "a": "The Unified Lending Interface is a wider pipe for lenders. It brings land records, GST, milk supply and other data, through one connection. At March 2026, 117 lenders were on it."
+    },
+    {
+     "q": "What if the customer refuses consent?",
+     "a": "He can. We then use the normal documents. Consent must be free."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sahamati: Account Aggregator figures",
+     "url": "https://sahamati.org.in/"
+    },
+    {
+     "name": "RBI Annual Report 2025-26, Chapter VI",
+     "url": "https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1466"
+    }
+   ]
+  },
+  {
+   "id": "digital-rupee",
+   "topic": "digital",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "How is the digital rupee different from UPI?",
+   "options": [
+    {
+     "t": "The digital rupee is money itself, issued by RBI; UPI is a way to move money lying in a bank account",
+     "why": "Correct. One is currency, the other a payment system.",
+     "ok": true
+    },
+    {
+     "t": "The digital rupee earns interest like a savings account, while UPI does not",
+     "why": "It earns no interest, like cash.",
+     "ok": false
+    },
+    {
+     "t": "Both are the same; the digital rupee is only the new name that RBI has given to UPI Lite wallets",
+     "why": "UPI Lite is a small-value feature on top of bank money.",
+     "ok": false
+    },
+    {
+     "t": "The digital rupee is a cryptocurrency whose price changes every day depending on demand in the market",
+     "why": "It has the same value as a rupee note and is backed by RBI.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "A digital rupee is a direct claim on RBI, just like a currency note. When you pay by UPI, a balance moves from one bank to another. When you pay in digital rupees, the currency itself moves from one wallet to another.",
+    "Its special use is programmability: money that can be spent only for a purpose or a period, such as a food subsidy or a farm input. RBI is also testing offline payments, and plans a cross-border pilot.",
+    "Be honest on progress. Retail digital rupee in circulation was ₹771.66 crore at the end of March 2026, down 24% from ₹1,016.46 crore a year earlier. UPI already serves everyday payments well, so the case has to be made on special uses."
+   ],
+   "say": "UPI moves money that is in a bank account. The digital rupee is itself currency, a digital form of the note, issued by RBI. For daily payments people are happy with UPI, so its real promise is in special uses such as programmed subsidies, offline payments and cross-border transfers.",
+   "followUps": [
+    {
+     "q": "Is it a threat to bank deposits?",
+     "a": "It could be if people held large amounts. No interest and holding limits reduce that risk."
+    },
+    {
+     "q": "What does programmable mean?",
+     "a": "Rules are attached to the money, for example that it can be used only for fertiliser until a given date."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI Annual Report 2025-26, Chapter VI",
+     "url": "https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1466"
+    },
+    {
+     "name": "Report on digital rupee in circulation, quoting RBI's Annual Report",
+     "url": "https://www.inkl.com/news/retail-central-bank-digital-currency-in-circulation-falls-by-24-in-fy26"
+    }
+   ]
+  },
+  {
+   "id": "digital-channel-consent",
+   "topic": "digital",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "A branch gives every new customer mobile banking with a debit card, without asking. Is that all right?",
+   "options": [
+    {
+     "t": "No, because mobile banking can be given only after six months of satisfactory conduct of the account",
+     "why": "There is no such waiting period.",
+     "ok": false
+    },
+    {
+     "t": "No; explicit consent is needed, and a card cannot be tied to accepting digital banking",
+     "why": "Correct. RBI's directions in force since 1 January 2026 say so.",
+     "ok": true
+    },
+    {
+     "t": "Yes, because digital banking is free and helps the customer, and it also improves the branch's score",
+     "why": "A benefit for the customer does not replace consent.",
+     "ok": false
+    },
+    {
+     "t": "Yes, provided that the customer has signed the account opening form, which covers all products of the bank",
+     "why": "A general signature is not explicit consent for digital services.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Under the Digital Banking Channels Authorisation Directions, a customer must give explicit, recorded consent to be registered, and must be able to deregister. A bank cannot make digital banking a condition for another facility such as a debit card.",
+    "Banks need RBI's approval for facilities that move money. View-only services need only a report to RBI. Alerts, transaction limits and monitoring are also required.",
+    "The practical point is safety. A pensioner who never asked for mobile banking may not notice when someone else activates it. Unwanted activation is a gift to fraudsters."
+   ],
+   "say": "No. We must ask, record the consent and let the customer say no. We also cannot say that the card comes only with mobile banking. I would rather activate it for those who want it, and spend five minutes showing them how to use it safely.",
+   "followUps": [
+    {
+     "q": "How will you still meet the digital target?",
+     "a": "By teaching at the counter. A customer who learns will use it; a forced one becomes a complaint."
+    },
+    {
+     "q": "What is Positive Pay?",
+     "a": "The customer confirms details of a high-value cheque in advance. Banks offer it from ₹50,000 and may make it compulsory from ₹5 lakh."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Digital Banking Channels Authorisation Directions, 2025",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13163"
+    }
+   ]
+  },
+  {
+   "id": "ai-guidance",
+   "topic": "digital",
+   "scales": [
+    4,
+    5
+   ],
+   "q": "RBI issued guidance on responsible use of AI in December 2026. What should a bank's Board do about it?",
+   "options": [
+    {
+     "t": "Ban AI in the bank until all the risks are fully understood by the Board and the regulator",
+     "why": "Risk-based use is encouraged. Staff may also start using unapproved tools.",
+     "ok": false
+    },
+    {
+     "t": "Hand over responsibility to the technology vendor through a strong contract with penalties",
+     "why": "The bank stays fully accountable, even for a vendor's AI.",
+     "ok": false
+    },
+    {
+     "t": "Wait until it becomes compulsory, since voluntary guidance creates no expectation from the supervisor",
+     "why": "Supervisors ask about guidance during inspection. Early action is cheaper.",
+     "ok": false
+    },
+    {
+     "t": "Approve an AI policy, list every AI system in use, grade them by risk and keep a human able to stop them",
+     "why": "Correct. The guidance is voluntary, but it shows what RBI expects.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "RBI's committee on responsible AI, known as FREE-AI, reported in August 2025. On 10 December 2026 RBI followed with guidance for regulated entities. It is voluntary and in proportion to size and risk.",
+    "The main elements are a Board-approved strategy and policy, an inventory of AI systems, low, medium and high risk tiers, human oversight, a way to switch a system off, and testing by trying to break it. Extra care is advised for generative AI and for agents that act on their own.",
+    "In a zone, begin with the inventory. Ask every department which tools they use today. The answer usually surprises the management."
+   ],
+   "say": "Start with an inventory, because you cannot govern what you do not know. Then a Board-approved policy, risk tiers and a named owner for each system, with a person who can stop it. Even where a vendor runs it, the bank answers to the customer and to RBI.",
+   "followUps": [
+    {
+     "q": "Which AI use is high risk?",
+     "a": "One that decides credit, blocks an account or affects many customers at once."
+    },
+    {
+     "q": "What is bias in a credit model?",
+     "a": "It rejects people for features linked to region or gender and not to repayment. Test outcomes by group and correct them."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: guidance on responsible AI adoption, December 2026",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782"
+    }
+   ]
+  },
+  {
+   "id": "it-outsourcing",
+   "topic": "digital",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "A vendor's system fails and customers cannot use the app for a day. The vendor is at fault. Who answers?",
+   "options": [
+    {
+     "t": "Nobody, because technical failure is treated as an event beyond the control of both the parties",
+     "why": "Failure of a system is a foreseeable risk and needs a tested backup.",
+     "ok": false
+    },
+    {
+     "t": "RBI, because it approves all the vendors that banks use for their digital services",
+     "why": "Banks choose and manage their own vendors.",
+     "ok": false
+    },
+    {
+     "t": "The bank; it can outsource the work but not the responsibility",
+     "why": "Correct. The customer's contract is with the bank.",
+     "ok": true
+    },
+    {
+     "t": "The vendor, because the contract makes it responsible for all losses and for replies to customers",
+     "why": "The bank may recover costs from the vendor, but it answers first.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "RBI's rules on outsourcing IT services keep responsibility with the bank. It needs a Board-approved policy, due diligence, audit rights for itself and RBI, an exit plan and a watch on depending too much on one vendor.",
+    "In the first hour: tell customers through SMS, the website and branches, open alternative channels, and give staff one clear message. Then keep updating at fixed times, even when there is nothing new.",
+    "In the following week: find the cause, claim penalties, test the backup site and ask the question that matters most, which is why the switch to backup did not happen."
+   ],
+   "say": "The bank answers. We can hand over the work, not the responsibility. On the day, I would keep customers informed every two hours and extend counter hours. Afterwards I would ask why our backup did not take over, and only then talk about the vendor's penalty.",
+   "followUps": [
+    {
+     "q": "What is concentration risk in IT?",
+     "a": "Many critical services, or many banks, depending on one provider. One failure then stops everything."
+    },
+    {
+     "q": "What would you want in the exit clause?",
+     "a": "Return of data in usable form, help during transition and a realistic time to move."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: guidance on responsible AI adoption, December 2026",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782"
+    }
+   ]
+  },
+  {
+   "id": "lrs-question",
+   "topic": "forex",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "A customer wants to send USD 40,000 to his daughter studying abroad. What will you check?",
+   "options": [
+    {
+     "t": "Limit of USD 250,000 a year, purpose, PAN, source of funds and tax collected at source",
+     "why": "Correct. Within the limit, no RBI permission is needed.",
+     "ok": true
+    },
+    {
+     "t": "RBI's prior approval, because every remittance of more than USD 10,000 needs a separate permission from its regional office",
+     "why": "Up to USD 250,000 in a financial year is allowed under the scheme without approval.",
+     "ok": false
+    },
+    {
+     "t": "Nothing at all, because education is exempt from every rule on foreign exchange",
+     "why": "The purpose is allowed, but limits, documents and tax rules apply.",
+     "ok": false
+    },
+    {
+     "t": "Whether the daughter has an NRE account, since money can be sent only to such an account",
+     "why": "He can pay the university or her overseas account directly.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Under the Liberalised Remittance Scheme, a resident individual, including a minor, can send up to USD 250,000 in a financial year for permitted current and capital purposes. It is not open to companies, and it cannot be used for lottery or margin trading. For education, a higher amount is possible on the institution's estimate.",
+    "Check the declaration, the PAN and that the money is his own and has come through a proper route. Large cash deposits or fresh loans just before a remittance need questions.",
+    "Tax is collected at source above ₹10 lakh in a year. From April 2026 the rate for education and medical purposes is reported as 2%. It can be adjusted against income tax. Confirm the current rate before quoting it."
+   ],
+   "say": "This is within the limit of USD 250,000 a year, so no approval is needed. I would take the declaration, PAN and proof of admission, check the source of funds, and explain the tax collected at source so that he is not surprised. He can adjust it when filing his return.",
+   "followUps": [
+    {
+     "q": "Can the parents pool their limits?",
+     "a": "Yes. Each resident individual has a separate limit, subject to each one's own declaration and funds."
+    },
+    {
+     "q": "What is a red flag?",
+     "a": "Several unrelated people sending money to the same overseas account."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI Annual Report 2025-26, foreign exchange chapter",
+     "url": "https://www.rbi.org.in/ScriptS/AnnualReportPublications.aspx?Id=1465"
+    },
+    {
+     "name": "Business Today on tax collected at source, April 2026",
+     "url": "https://www.businesstoday.in/personal-finance/tax/story/tcs-reduced-to-2-on-travel-education-remittances-what-changes-for-students-travellers-523852-2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "nri-accounts",
+   "topic": "forex",
+   "scales": [
+    1,
+    2
+   ],
+   "q": "An NRI has rent from a flat in Pune and salary in Dubai. Which accounts would you suggest?",
+   "options": [
+    {
+     "t": "NRO for the rent, and NRE or FCNR(B) for the money from Dubai",
+     "why": "Correct. The source of money decides the account.",
+     "ok": true
+    },
+    {
+     "t": "FCNR(B) for the rent, so that he is protected from changes in the exchange rate",
+     "why": "FCNR(B) is a term deposit in foreign currency, funded from abroad.",
+     "ok": false
+    },
+    {
+     "t": "An ordinary savings account for both, since he holds an Indian passport and owns property here",
+     "why": "Once he is an NRI, resident accounts must be converted.",
+     "ok": false
+    },
+    {
+     "t": "NRE for both, because interest in it is tax-free and the full balance can be sent abroad at any time",
+     "why": "Local income such as rent cannot normally go straight into an NRE account.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "NRO is a rupee account for income earned in India: rent, dividend, pension. Interest is taxable. Balances up to USD 1 million in a financial year can be sent abroad after tax.",
+    "NRE is a rupee account funded from abroad. Interest is exempt from tax in India, and the money can go back freely, but the depositor bears the exchange risk. FCNR(B) is a term deposit of one to five years in foreign currency, so the bank carries that risk.",
+    "From June to September 2026 RBI gave special relief for fresh FCNR(B) deposits of 3 to 5 years, with a swap facility and exemption from CRR and SLR. The window has closed. It explains the jump in such deposits at private banks."
+   ],
+   "say": "The rent goes to an NRO account, because it is income in India. His Dubai savings go to NRE if he wants rupees, or FCNR(B) if he wants to avoid exchange risk. I would also check that his old resident savings account has been converted.",
+   "followUps": [
+    {
+     "q": "Can money move from NRO to NRE?",
+     "a": "Yes, within the USD 1 million limit and after tax compliance."
+    },
+    {
+     "q": "He returns to India for good. What next?",
+     "a": "Accounts are redesignated as resident. Foreign currency can be kept in an RFC account."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: FCNR(B) swap facility, June 2026",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13468"
+    }
+   ]
+  },
+  {
+   "id": "export-realisation",
+   "topic": "forex",
+   "scales": [
+    2,
+    3,
+    4
+   ],
+   "q": "An exporter shipped goods on 1 November 2026 and invoiced in dollars. By when must the money come?",
+   "options": [
+    {
+     "t": "Within 15 months, which is the longer period that RBI allowed exporters in November 2025",
+     "why": "That relief was withdrawn by the amendment of September 2026.",
+     "ok": false
+    },
+    {
+     "t": "There is no time limit as long as the exporter keeps paying interest on the packing credit",
+     "why": "The duty to bring in export proceeds is separate from the loan.",
+     "ok": false
+    },
+    {
+     "t": "Within 180 days, after which the exporter is automatically placed on the caution list",
+     "why": "There is no such automatic step at 180 days.",
+     "ok": false
+    },
+    {
+     "t": "Within 9 months, though the bank can extend the time for good reasons",
+     "why": "Correct. Nine months applies from 1 October 2026.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "The new export and import regulations under FEMA started on 1 October 2026. The period was 9 months, then 15 from November 2025, and an amendment of 22 September 2026 brought it back to 9 months. For exports invoiced in rupees it is 12 months.",
+    "The bank tracks each shipping bill in the EDPMS system. Entries up to ₹10 lakh per bill can be closed on the exporter's declaration. If money is unrealised for more than a year after the due date, further exports are allowed only against full advance or an irrevocable letter of credit.",
+    "For a credit officer this is also an early warning. An exporter whose bills keep getting extended has a buyer problem, and the packing credit will be the next to suffer."
+   ],
+   "say": "Nine months from shipment, so by the end of July 2027. If the buyer delays for a real reason, we can extend. I would watch the pattern: repeated extensions for the same buyer tell me that the next packing credit is at risk.",
+   "followUps": [
+    {
+     "q": "What if the invoice is in rupees?",
+     "a": "The period is 12 months."
+    },
+    {
+     "q": "What is a special rupee vostro account?",
+     "a": "A rupee account of a foreign bank with an Indian bank, used to settle trade in rupees. Banks of 35 partner countries had them by May 2026."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Export and Import of Goods and Services Regulations, 2026",
+     "url": "https://rbi.org.in/scriptS/BS_FemaNotifications.aspx?Id=13277"
+    },
+    {
+     "name": "RBI: amendment of September 2026",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13714&Mode=0"
+    }
+   ]
+  },
+  {
+   "id": "lc-discrepancy",
+   "topic": "forex",
+   "scales": [
+    2,
+    3,
+    4
+   ],
+   "q": "Documents under a letter of credit show a shipment date two days late, but the buyer's goods are perfect. Will the bank pay?",
+   "options": [
+    {
+     "t": "It must send an inspector to the port before deciding whether to accept the documents",
+     "why": "Banks do not inspect goods.",
+     "ok": false
+    },
+    {
+     "t": "It must pay 90% and hold the balance until the buyer confirms that the goods are of proper quality",
+     "why": "There is no part payment rule of this kind.",
+     "ok": false
+    },
+    {
+     "t": "It can refuse, because banks deal in documents and not in goods; the buyer may still agree to waive it",
+     "why": "Correct. Late shipment is a discrepancy, whatever the quality of the goods.",
+     "ok": true
+    },
+    {
+     "t": "It must pay, because the goods are in perfect condition and the buyer has suffered no loss at all",
+     "why": "The condition of goods is a matter between the buyer and the seller.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Under UCP 600, a letter of credit is separate from the sale contract. The bank looks only at the documents. If they comply, it must pay even if the buyer is unhappy. If they do not, it can refuse even if the goods are fine.",
+    "The bank has up to five banking days after presentation to examine. If it refuses, it must send one notice that lists all the discrepancies. If it misses the time or the list, it loses the right to refuse.",
+    "In practice, most discrepancies are waived by the buyer. For your exporter customers, the best service is a check before shipment: dates, amounts, names and descriptions."
+   ],
+   "say": "The bank can refuse, because it pays against documents, not goods. It would list the discrepancy in one notice within five banking days and ask the buyer if he will accept. For my exporter, I would check the documents before shipment, so that this does not arise.",
+   "followUps": [
+    {
+     "q": "When can a bank refuse to pay on complying documents?",
+     "a": "Broadly, in clear fraud or when a court orders it."
+    },
+    {
+     "q": "CIF: who bears the risk at sea?",
+     "a": "The buyer, once the goods are on board, although the seller pays freight and insurance."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "rupee-depreciation",
+   "topic": "forex",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "The rupee weakens by 5%. Which of your borrowers would you call first?",
+   "options": [
+    {
+     "t": "Those with foreign currency loans or imports, no dollar income and no hedge",
+     "why": "Correct. Their dues rise in rupees while their income does not.",
+     "ok": true
+    },
+    {
+     "t": "Retail home loan customers, because their instalments are linked to the value of the rupee",
+     "why": "Home loans are in rupees. They depend on the repo rate.",
+     "ok": false
+    },
+    {
+     "t": "No one, because exchange rate changes are the concern of the treasury alone",
+     "why": "The credit risk sits with the borrower, and so with your branch.",
+     "ok": false
+    },
+    {
+     "t": "Exporters, because a weak rupee reduces the value of all their orders in the international market",
+     "why": "Exporters usually gain, unless they depend heavily on imported inputs or sold dollars forward.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Take a company with a USD 10 million loan. If the dollar goes from ₹90 to ₹94.50, its debt rises from ₹90 crore to ₹94.50 crore, without a rupee of extra income.",
+    "RBI requires banks to collect data on unhedged foreign currency exposure and to keep more capital if the likely loss is large compared with the borrower's earnings. Under the new capital rules it can add 25 percentage points to the risk weight.",
+    "RBI also acts on the banks' own positions. In March 2026 it capped net open rupee positions at USD 100 million at the end of each day. New prudential rules on open positions start on 1 April 2027."
+   ],
+   "say": "I would call importers and companies with dollar loans but rupee income, and ask for their hedge position today. A 5% fall adds 5% to their debt overnight. Exporters come next, to see if they have sold forward too much or depend on imported inputs.",
+   "followUps": [
+    {
+     "q": "What is natural hedge?",
+     "a": "Income and dues in the same currency, such as an exporter with a dollar loan."
+    },
+    {
+     "q": "Should every exposure be hedged?",
+     "a": "Not fully. The Board of the company should set a policy on how much risk it can bear."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: net open position directions, June 2026",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63007"
+    },
+    {
+     "name": "RBI: Capital Charge for Credit Risk (Standardised Approach) Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13399"
+    }
+   ]
+  },
+  {
+   "id": "kcc-interest",
+   "topic": "schemes",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "A farmer has a KCC limit of ₹3 lakh. When does he pay only 4%?",
+   "options": [
+    {
+     "t": "Only when his crop fails and the district is declared as affected by drought",
+     "why": "Relief in a calamity follows different rules.",
+     "ok": false
+    },
+    {
+     "t": "Always, because the Government has fixed 4% for all crop loans of up to ₹3 lakh",
+     "why": "4% is the effective rate after the incentive for repaying on time.",
+     "ok": false
+    },
+    {
+     "t": "When he buys crop insurance through the same branch and keeps ₹10,000 in the account",
+     "why": "These are not conditions for the interest benefit.",
+     "ok": false
+    },
+    {
+     "t": "When he repays on time: 7% normal rate less 3% prompt repayment incentive",
+     "why": "Correct. That incentive is lost if he is late.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Under the modified interest subvention scheme, short-term crop loans up to ₹3 lakh are given at 7%. The lender gets 1.5% from the Government. A farmer who repays on time gets a further 3%, so the effective rate is 4%. For animal husbandry and fisheries alone, the sub-limit is ₹2 lakh.",
+    "The last circular we found covers 2025-26, so check the one for the current year. A higher limit of ₹5 lakh was announced in the Budget of 2025, but we found no operating circular for it.",
+    "New KCC rules are on the way. For regional rural banks and rural cooperative banks, they apply to loans from 1 January 2027, with a six-year tenure and standard crop seasons of 12 and 18 months. For commercial banks we found only a draft."
+   ],
+   "say": "When he repays within the due date. The base rate under the scheme is 7%, and prompt payers get 3% back, so it works out to 4%. On ₹3 lakh for a year that is ₹9,000 saved. I would remind farmers before the due date, because one missed date costs them a lot.",
+   "followUps": [
+    {
+     "q": "Is security needed?",
+     "a": "Farm loans up to ₹2 lakh are free of collateral and margin."
+    },
+    {
+     "q": "Why are some KCC accounts stressed?",
+     "a": "Diversion, crop loss, renewal by book entry without fresh assessment and hopes of a waiver."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: interest subvention for crop loans, 2025-26",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13270"
+    },
+    {
+     "name": "RBI: new KCC directions for regional rural banks, June 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13524"
+    }
+   ]
+  },
+  {
+   "id": "mudra-tarun-plus",
+   "topic": "schemes",
+   "scales": [
+    1,
+    2
+   ],
+   "q": "A tailor repaid her ₹8 lakh Mudra loan and now wants ₹15 lakh. Is it possible under Mudra?",
+   "options": [
+    {
+     "t": "Yes; Tarun Plus allows above ₹10 lakh and up to ₹20 lakh for those who repaid a Tarun loan",
+     "why": "Correct. It started in October 2024.",
+     "ok": true
+    },
+    {
+     "t": "No; ₹10 lakh is the maximum under Mudra, and beyond this she must bring property as security",
+     "why": "That was the limit before Tarun Plus.",
+     "ok": false
+    },
+    {
+     "t": "Yes, but only if she forms a company and registers it for GST before the loan is sanctioned",
+     "why": "Mudra is for small non-corporate, non-farm units.",
+     "ok": false
+    },
+    {
+     "t": "No; a person can take a Mudra loan only once in a lifetime",
+     "why": "A good repayment record helps in getting the next loan.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Mudra has four categories: Shishu up to ₹50,000, Kishor up to ₹5 lakh, Tarun up to ₹10 lakh and Tarun Plus up to ₹20 lakh for those who have repaid a Tarun loan. No collateral is taken.",
+    "By 26 June 2026, 59.14 crore loans of ₹41.71 lakh crore had been sanctioned since the start.",
+    "Do not sanction on eligibility alone. Look at her orders, her bank credits and whether ₹15 lakh will really raise income. A right-sized loan protects her as much as the bank."
+   ],
+   "say": "Yes, under Tarun Plus, since she has repaid a Tarun loan. I would look at her orders and bank credits to see whether she needs all ₹15 lakh now. If two machines are enough this year, I would start with that and enhance later.",
+   "followUps": [
+    {
+     "q": "Your Mudra NPAs are high. Why?",
+     "a": "Usually poor selection, no visit after disbursement and target-driven sanctions in March."
+    },
+    {
+     "q": "Which scheme suits a woman starting a new unit of ₹60 lakh?",
+     "a": "Stand-Up India: above ₹10 lakh and up to ₹1 crore. It has been continued to March 2031."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Department of Financial Services Annual Report 2025-26",
+     "url": "https://financialservices.gov.in/sites/default/files/2026-05/DFS-ANNUAL-REPORT-ENGLISH-2025-26.pdf"
+    },
+    {
+     "name": "PIB: scheme progress, 21 July 2026",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287200"
+    },
+    {
+     "name": "Cabinet decision on Stand-Up India, November 2026",
+     "url": "https://www.pmindia.gov.in/en/newsupdates/cabinet-approves-continuation-of-stand-up-india-scheme/"
+    }
+   ]
+  },
+  {
+   "id": "jan-suraksha",
+   "topic": "schemes",
+   "scales": [
+    1,
+    2
+   ],
+   "q": "A widow asks if any insurance is due. Her husband, 45, had a Jan Dhan account and died of illness. What do you check?",
+   "options": [
+    {
+     "t": "Whether he had a debit card, since the card gives ₹2 lakh for every type of death",
+     "why": "Card cover is for accidents and has conditions on use.",
+     "ok": false
+    },
+    {
+     "t": "Nothing, because insurance is not linked with a Jan Dhan account opened with zero balance",
+     "why": "These covers can be linked to any savings account.",
+     "ok": false
+    },
+    {
+     "t": "Whether ₹436 was debited for PMJJBY; if so, ₹2 lakh is payable for death from any cause",
+     "why": "Correct. The accident cover would not apply to illness.",
+     "ok": true
+    },
+    {
+     "t": "Whether ₹20 was debited for PMSBY; if so, ₹2 lakh is payable for death due to any illness",
+     "why": "PMSBY covers accidents only.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "PMJJBY is life cover: ₹2 lakh for death from any cause, a premium of ₹436 a year, for ages 18 to 50. PMSBY is accident cover: ₹2 lakh for death or full disability and ₹1 lakh for partial disability, a premium of ₹20, for ages 18 to 70. The card on a Jan Dhan account also gives accident cover.",
+    "Families often do not know. When a death is reported, check the statement for ₹436 and ₹20 debits without being asked. Help with the form, and note the claim period.",
+    "Prevention matters too. Many covers lapse because the balance was zero on the renewal date at the end of May. A reminder in the last week of May saves a family ₹2 lakh."
+   ],
+   "say": "I would open his statement and look for a debit of ₹436. If it is there, she is entitled to ₹2 lakh under PMJJBY, as it covers death from any cause. I would fill in the form with her the same day. If it had been an accident, I would check PMSBY and the card cover also.",
+   "followUps": [
+    {
+     "q": "What is Atal Pension Yojana?",
+     "a": "A pension of ₹1,000 to ₹5,000 a month after 60, depending on contribution."
+    },
+    {
+     "q": "How do you stop policies from lapsing?",
+     "a": "List accounts with a low balance in May, call them, and use correspondents to reach villages."
+    }
+   ],
+   "sources": [
+    {
+     "name": "PIB: insurance and pension schemes, 12 August 2026",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298306"
+    }
+   ]
+  },
+  {
+   "id": "financial-inclusion-next",
+   "topic": "schemes",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "Jan Dhan has over 58 crore accounts. What should financial inclusion mean now?",
+   "options": [
+    {
+     "t": "Moving from opening accounts to using them: savings, credit, insurance and pension",
+     "why": "Correct. Access is largely done. Use and quality are the gap.",
+     "ok": true
+    },
+    {
+     "t": "Closing all accounts with a low balance, since they cost the bank more than they earn",
+     "why": "It would undo the gain. Many receive benefits directly.",
+     "ok": false
+    },
+    {
+     "t": "Shifting this work to fintech companies, because public sector banks should now focus on profit",
+     "why": "Partners can help. The duty and the opportunity remain with banks.",
+     "ok": false
+    },
+    {
+     "t": "Opening more accounts until every person has at least two, since access is still the main gap",
+     "why": "More accounts for the same people add cost and risk.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "On 1 July 2026 there were 58.63 crore Jan Dhan accounts with ₹3.08 lakh crore of deposits. Women hold about 56%, and about 78% are in rural and semi-urban areas.",
+    "RBI's Financial Inclusion Index rose to 70 in March 2026 from 67 a year earlier. It gives 35% weight to access, 45% to usage and 20% to quality. So the score itself asks for more use, not more accounts.",
+    "At a district level, look at dormant accounts, small credit after a year of good conduct, renewal of insurance, and whether correspondents are present and honest. Fraud at a correspondent's point can undo years of trust."
+   ],
+   "say": "The account is only the door. The next step is use: a small overdraft after good conduct, insurance that does not lapse, a pension and safe digital payments. RBI's own index gives the highest weight to usage. In my district I would track active accounts, not opened accounts.",
+   "followUps": [
+    {
+     "q": "How will you control correspondents?",
+     "a": "Surprise visits, printed receipts, complaint numbers on the wall and a check on unusual transactions."
+    },
+    {
+     "q": "Is it profitable?",
+     "a": "Slowly. Average balances have grown, and credit to known customers has better margins and lower losses."
+    }
+   ],
+   "sources": [
+    {
+     "name": "PIB: scheme progress, 21 July 2026",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287200"
+    },
+    {
+     "name": "News On AIR: Financial Inclusion Index, July 2026",
+     "url": "https://newsonair.gov.in/countrys-improvised-financial-inclusion-index-shows-continued-progress-in-financial-services-rbi/"
+    }
+   ]
+  },
+  {
+   "id": "inflation-target-miss",
+   "topic": "treasury",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "Inflation was 6.17% in November 2026. Has RBI failed in its target?",
+   "options": [
+    {
+     "t": "Not yet; failure in law means average inflation outside 2% to 6% for three quarters in a row",
+     "why": "Correct. A month or two above 6% is a warning, not a failure.",
+     "ok": true
+    },
+    {
+     "t": "No, because the target applies only to wholesale prices and those are under control",
+     "why": "The target is for consumer prices.",
+     "ok": false
+    },
+    {
+     "t": "Yes, because the target is 4% and any reading above it is treated as a failure under the RBI Act",
+     "why": "4% is the target, with a band of 2% to 6% around it.",
+     "ok": false
+    },
+    {
+     "t": "Yes, because inflation crossed 6% in two months, October and November, and that is the limit in law",
+     "why": "The test uses quarterly averages, for three quarters in a row.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The target is 4%, with a tolerance band of 2 percentage points on either side. The Government has kept it for the five years up to March 2031. If RBI misses it for three quarters in a row, it must write to the Government with reasons, remedies and a time frame.",
+    "October was 6.09% and November 6.17%. Food inflation was 9.04% in November. RBI projects 6.3% for October to December and 6.1% for January to March. So the third quarter is what everyone will watch.",
+    "This explains the 50 basis point rise in December. For a banker the message is that rates may stay high for some time, which affects deposit pricing, bond values and stressed borrowers."
+   ],
+   "say": "Not in the legal sense. Failure means three quarters in a row outside 2 to 6%. But two months above 6%, with RBI itself projecting above 6% for two quarters, is close to the line. That is why it raised the repo rate by 50 basis points in December.",
+   "followUps": [
+    {
+     "q": "Can a rate hike bring down food prices?",
+     "a": "Not directly. It stops food inflation from spreading into wages and other prices."
+    },
+    {
+     "q": "What is core inflation?",
+     "a": "Inflation without food and fuel. It shows the underlying trend."
+    }
+   ],
+   "sources": [
+    {
+     "name": "PIB: consumer prices, November 2026",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349348"
+    },
+    {
+     "name": "RBI Monetary Policy Statement, 4 December 2026",
+     "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    }
+   ]
+  },
+  {
+   "id": "bond-yield-price",
+   "topic": "treasury",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "Why does a bond's price fall when interest rates rise?",
+   "options": [
+    {
+     "t": "Prices do not fall; a higher rate makes every bond more valuable to the holder",
+     "why": "It is the reverse for bonds already issued.",
+     "ok": false
+    },
+    {
+     "t": "New bonds pay more, so an old bond with a lower coupon must sell at a lower price to match",
+     "why": "Correct. Price and yield always move in opposite directions.",
+     "ok": true
+    },
+    {
+     "t": "Investors lose faith in the Government whenever interest rates in the economy go up",
+     "why": "A price fall due to rates is not a sign of default risk.",
+     "ok": false
+    },
+    {
+     "t": "The Government reduces the coupon on old bonds when the repo rate is raised by RBI",
+     "why": "The coupon is fixed. The market price changes.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Say you hold a bond of ₹100 paying 7%. New bonds now pay 8%. Nobody will give ₹100 for yours. If it has one year left, a buyer would pay about ₹99.07, because ₹107 a year later then gives him 8%.",
+    "The longer the life of the bond, the bigger the fall. This sensitivity is called duration. A bond with modified duration of 6 loses about 6% if yields rise by 1 percentage point.",
+    "Banks hold large amounts of government bonds for SLR and liquidity. So rate rises can hurt treasury income just when lending margins improve. That is why results must be read in both parts."
+   ],
+   "say": "Because the coupon is fixed but the market is not. If new bonds pay 8%, my 7% bond is attractive only at a lower price. The longer the maturity, the bigger the fall. So in a rising rate cycle, a treasury prefers shorter bonds.",
+   "followUps": [
+    {
+     "q": "What is yield to maturity?",
+     "a": "The total yearly return if you buy at today's price and hold to the end."
+    },
+    {
+     "q": "Who gains when rates fall?",
+     "a": "Holders of long bonds, since their prices rise the most."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "deposit-growth-household",
+   "topic": "treasury",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "Households are moving savings to mutual funds and equities. Is this a problem for banks?",
+   "options": [
+    {
+     "t": "Yes, and RBI should ban such investments until the deposit growth of banks recovers",
+     "why": "Savers are free to choose, and markets fund growth too.",
+     "ok": false
+    },
+    {
+     "t": "No, it has no effect of any kind, because banks sell mutual funds and earn commission on them",
+     "why": "Commission is small compared with the value of a stable deposit.",
+     "ok": false
+    },
+    {
+     "t": "It changes the kind of money: it often returns as bulk or corporate deposits, which cost more and stay less",
+     "why": "Correct. Total deposits may not vanish, but their quality changes.",
+     "ok": true
+    },
+    {
+     "t": "Yes, the money leaves the banking system for good and total deposits must fall by the same amount",
+     "why": "When someone buys a unit or share, the money moves to another bank account.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "When a customer moves ₹1 lakh from savings to a fund, the fund or the seller of shares now holds the deposit. It is still in the system, but it is larger, shorter and sensitive to rates. Under LCR it also needs more liquid assets behind it.",
+    "So the cost of funds rises and the bank depends more on a few large depositors. In the first half of 2026-27, public sector bank advances grew 18.8% and deposits 13.1%.",
+    "The answer is not to argue with the customer. Offer sweep deposits, goal-based recurring deposits, salary and family accounts, and honest advice. Keep the relationship and the transaction flow, even when some savings go to the market."
+   ],
+   "say": "The money does not leave the system, but it comes back as costly bulk deposits. So the volume looks fine and the quality falls. I would not fight mutual funds. I would hold the salary account, the family's transactions and the emergency fund, and offer sweep facilities for idle balances.",
+   "followUps": [
+    {
+     "q": "What can banks do for long-term funds?",
+     "a": "Raise bonds. RBI said in December 2026 that it will allow banks to raise general-purpose bonds in India, with conditions."
+    },
+    {
+     "q": "Should banks pay more on savings accounts?",
+     "a": "A small rise on the whole balance is costly. Targeted products work better."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Moneylife, quoting the Finance Ministry",
+     "url": "https://www.moneylife.in/article/psbs-cross-300-lakh-crore-business-mark-as-h1fy27-profit-jumps-169-percentage-to-record-110-lakh-crore/82216.html"
+    },
+    {
+     "name": "RBI Governor's statement, 4 December 2026",
+     "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+    }
+   ]
+  },
+  {
+   "id": "vigilance-angle",
+   "topic": "vigilance",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "A loan you sanctioned turned into an NPA. When does it become a vigilance case, and when is it only a business loss?",
+   "options": [
+    {
+     "t": "It is never a vigilance case if the loan was approved by a committee and not by one person",
+     "why": "A committee does not protect a member who hid facts or gained from it.",
+     "ok": false
+    },
+    {
+     "t": "Every NPA above ₹10 lakh is a vigilance case, since public money has been lost through the decision",
+     "why": "Loss alone is not misconduct. A threshold decides which accounts are examined.",
+     "ok": false
+    },
+    {
+     "t": "It becomes a vigilance case when the borrower or the press makes a written complaint",
+     "why": "A complaint starts an examination. Evidence decides the result.",
+     "ok": false
+    },
+    {
+     "t": "Vigilance needs dishonest motive or gross negligence; a loss in good faith with proper process is business risk",
+     "why": "Correct. The test is how the decision was taken, not how it ended.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Signs of a vigilance angle are bribery, false documents, wilful or gross negligence, reckless sanction, acting beyond authority and undue favour. The usual test is whether a person of common prudence, acting in good faith, would have taken the same decision on the facts available then.",
+    "In 2021 the Finance Ministry issued a common framework for public sector banks. It covers NPAs up to ₹50 crore other than fraud, lets Boards set a threshold of ₹10 lakh or ₹20 lakh, and expects the exercise to be finished in six months, giving weight to the officer's record.",
+    "Your protection is paper: a note that states the risk honestly, reasons for any deviation and proof of follow-up. Officers get into trouble more for silence than for a wrong forecast."
+   ],
+   "say": "The outcome does not decide it; the process does. If I assessed honestly, recorded the risks, stayed within my powers and followed up, it is a business loss. If I hid a fact, gained from it or ignored obvious warnings, it is vigilance. So I write my notes as if someone will read them after five years.",
+   "followUps": [
+    {
+     "q": "Does fear of vigilance slow down lending?",
+     "a": "It can. A clear framework, time limits and support for honest decisions are the remedy."
+    },
+    {
+     "q": "What is preventive vigilance?",
+     "a": "Fixing the system so that wrongdoing is difficult: rotation, surprise checks, maker-checker and quick reconciliation."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard on common staff accountability guidelines",
+     "url": "https://www.business-standard.com/article/finance/psbs-to-introduce-common-staff-accountability-guidelines-for-npas-121103100595_1.html"
+    }
+   ]
+  },
+  {
+   "id": "job-rotation",
+   "topic": "vigilance",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "Your best cash officer has not taken leave for two years and refuses rotation. Are you pleased or worried?",
+   "options": [
+    {
+     "t": "Neither; leave is a personal matter, and a manager should not interfere with it at all",
+     "why": "In sensitive seats, leave is a control and not only a benefit.",
+     "ok": false
+    },
+    {
+     "t": "Pleased; such dedication should be rewarded, and rotation would only disturb a branch that runs well",
+     "why": "Dedication may be real, but control cannot depend on trust alone.",
+     "ok": false
+    },
+    {
+     "t": "Worried; I would report the officer to the police at once for possible fraud",
+     "why": "Suspicion without evidence is unfair and may be wrong.",
+     "ok": false
+    },
+    {
+     "t": "Worried; I would send the officer on mandatory leave, rotate the seat and check the work quietly",
+     "why": "Correct. Many frauds come to light only when someone else sits at the desk.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Staff in sensitive posts are normally sent on compulsory leave of at least ten working days in one stretch each year, often without notice, and moved from the seat at intervals. Check your bank's policy for exact terms.",
+    "The reason is simple. A person hiding a shortage or false entries must be present every day to keep it hidden. A replacement notices what does not match.",
+    "Handle it with respect. Say that the rule is for everyone, yourself included. If the check finds nothing, the officer's name is clear, and you have trained a second person for the seat."
+   ],
+   "say": "I would be worried, without accusing anyone. I would apply the mandatory leave rule, put someone else in the seat and reconcile the balances. I would tell the officer that it applies to all of us, including me. If all is well, I would recommend a proper award.",
+   "followUps": [
+    {
+     "q": "Name other simple controls.",
+     "a": "Dual custody of keys, surprise cash checks, no sharing of passwords and daily check of vouchers."
+    },
+    {
+     "q": "What if you have only three staff?",
+     "a": "Rotate duties within the branch and ask the controlling office for a relief officer during leave."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "posh-complaint",
+   "topic": "vigilance",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "A woman colleague tells you, in private, that a senior officer is harassing her. She does not want 'any trouble'. What do you do?",
+   "options": [
+    {
+     "t": "Keep it to yourself, because she asked for no trouble and there is no written complaint",
+     "why": "Silence is not support. She should at least know the options.",
+     "ok": false
+    },
+    {
+     "t": "Talk to the senior officer informally and ask him to be careful, so that nobody's career is damaged",
+     "why": "It may put her at risk and warn him. It is not the lawful process.",
+     "ok": false
+    },
+    {
+     "t": "Advise her to take a transfer, because it is the quickest and least painful solution for all",
+     "why": "It punishes her and leaves the problem for the next person.",
+     "ok": false
+    },
+    {
+     "t": "Listen, ensure her safety, explain the Internal Committee and support a written complaint if she agrees",
+     "why": "Correct. She decides, but she must know her rights and be protected.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "The law of 2013 requires an Internal Committee at every office with ten or more workers. A senior woman presides, at least half the members are women, and one member comes from outside. A complaint is to be made within three months, which can be extended by three more.",
+    "The committee can recommend interim relief, such as a change of reporting or leave. The inquiry should finish in 90 days. Identity must be kept confidential.",
+    "As a manager, note the date and facts she shares, do not question her motives, and watch for retaliation. Your office must also display the names of committee members and train staff."
+   ],
+   "say": "I would listen without judging and thank her for telling me. I would make sure she is safe today, by changing seating or reporting if needed. Then I would explain the committee, the confidentiality and the time limit, and offer to help with the complaint. The decision is hers, but she will not face it alone.",
+   "followUps": [
+    {
+     "q": "What if the complaint turns out to be false?",
+     "a": "Only a proved malicious complaint invites action. Lack of proof is not the same as falsehood."
+    },
+    {
+     "q": "What if the accused is a high performer?",
+     "a": "It makes no difference to the process."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "whistle-senior",
+   "topic": "vigilance",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "You find that your immediate senior has approved false travel bills for himself. What is the right path?",
+   "options": [
+    {
+     "t": "Send an anonymous message to a journalist, since internal channels protect only senior people",
+     "why": "It breaches confidentiality and may harm an inquiry.",
+     "ok": false
+    },
+    {
+     "t": "Ignore it, because the amount is small compared with the bank's profit and he will retire soon",
+     "why": "The amount may be small, but the breach of trust is not.",
+     "ok": false
+    },
+    {
+     "t": "Confront him before the staff so that everyone knows that such conduct is not tolerated in the office",
+     "why": "It invites a quarrel and gives him time to destroy evidence.",
+     "ok": false
+    },
+    {
+     "t": "Preserve the facts and report through the bank's vigilance or whistle-blower channel, without publicity",
+     "why": "Correct. It protects the evidence, the bank and you.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Each bank has a whistle-blower policy, and the Chief Vigilance Officer. For public sector staff there is also the Government's 2004 resolution, under which the Central Vigilance Commission receives complaints and protects the identity of the person. Anonymous complaints are generally not acted on there.",
+    "State facts, not adjectives: dates, bill numbers, what the record shows. Do not collect papers by improper means or discuss it with colleagues.",
+    "The Commission's awareness week in 2026 had the theme 'Probity for Prosperity'. In an interview, link it to daily conduct: small claims, gifts and favours are where habits form."
+   ],
+   "say": "I would first be sure of the facts and keep copies that I am entitled to have. Then I would write to the vigilance department under the whistle-blower policy, with dates and bill numbers. I would not discuss it in the office. It is uncomfortable, but silence would make me part of it.",
+   "followUps": [
+    {
+     "q": "What if you face a hostile transfer after that?",
+     "a": "I would bring it to the same authority, since protection from victimisation is part of the policy."
+    },
+    {
+     "q": "A borrower sends a costly Diwali gift. What will you do?",
+     "a": "Return it politely, record it and tell my controlling office."
+    }
+   ],
+   "sources": [
+    {
+     "name": "CVC circular on Vigilance Awareness Week 2026",
+     "url": "https://www.staffnews.in/2026/09/observance-of-vigilance-awareness-week-2026.html"
+    }
+   ]
   }
  ]
 }

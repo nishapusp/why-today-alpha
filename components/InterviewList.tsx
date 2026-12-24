@@ -28,11 +28,6 @@ export default function InterviewList({ cards, topics, scales }: Props) {
   const shown = forScale.filter((c) => topic === "all" || c.topic === topic);
   const doneCount = forScale.filter((c) => done.includes(c.id)).length;
 
-  const chip = (on: boolean) =>
-    on
-      ? { background: "var(--navy)", borderColor: "var(--navy)", color: "#fff" }
-      : { borderColor: "#b9ae94", color: "var(--navy)" };
-
   return (
     <section className="mt-8" aria-labelledby="questions-title">
       <h2 id="questions-title" className="font-display text-[22px]">
@@ -58,20 +53,22 @@ export default function InterviewList({ cards, topics, scales }: Props) {
           ))}
         </select>
       </label>
-      <div className="flex flex-wrap gap-2 mt-4" role="group" aria-label="Topic">
-        {[{ id: "all", name: "All topics" }, ...topics].map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            aria-pressed={topic === t.id}
-            onClick={() => setTopic(t.id)}
-            className="min-h-11 rounded-full border px-4 text-[14px] font-semibold"
-            style={chip(topic === t.id)}
-          >
-            {t.name}
-          </button>
-        ))}
-      </div>
+      <label className="block mt-3 text-[13.5px] font-semibold">
+        Topic
+        <select
+          value={topic}
+          onChange={(e) => setTopic(e.target.value)}
+          className="mt-1.5 block w-full min-h-12 rounded-xl border bg-white px-3 text-[16px] font-normal"
+          style={{ borderColor: "#b9ae94" }}
+        >
+          <option value="all">All topics ({forScale.length})</option>
+          {topics.map((t) => (
+            <option key={t.id} value={t.id}>
+              {t.name} ({forScale.filter((c) => c.topic === t.id).length})
+            </option>
+          ))}
+        </select>
+      </label>
       <p className="text-[13.5px] text-[var(--text-secondary)] mt-4" aria-live="polite">
         {shown.length} {shown.length === 1 ? "question" : "questions"}
         {doneCount > 0 && ` · ${doneCount} of ${forScale.length} done on this device`}
