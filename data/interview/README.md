@@ -6,6 +6,8 @@ Feeds /interview-prep. After any edit run `node scripts/validate-interview.js`.
   Do not let the right option always be the longest one. Update `checkedOn` only after re-checking the facts.
 - `banks.json`: standalone results for one quarter and the same quarter a year earlier. `null` means not found; never
   estimate. Say in `notes` when a figure is worked out, from a news report only, or on a different basis.
+- `changes.json`: dated changes ahead, each linked to a question. Move an item out once it is in force, and never list a
+  draft or Bill as final.
 
 When to refresh:
 - Bank results: after each quarter (mid-January, April-May, mid-July, mid-October). Questions in the `performance`

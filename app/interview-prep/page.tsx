@@ -54,6 +54,13 @@ export default function InterviewPrepPage() {
         </Link>
       </section>
 
+      <Link href="/interview-prep/changes" className="mt-4 block rounded-2xl p-5" style={{ background: "#f6efdf" }}>
+        <span className="block font-display text-[21px] leading-tight">Changes ahead for banks</span>
+        <span className="mt-1.5 block text-[14.5px] leading-relaxed">
+          ECL, Basel capital rules, Ind AS and customer protection: what starts when, and how to prepare. →
+        </span>
+      </Link>
+
       <InterviewList cards={cards} topics={TOPICS} scales={SCALES} />
 
       <p className="text-[13px] leading-relaxed text-[var(--text-secondary)] mt-6">

@@ -40,7 +40,9 @@ export async function GET(req: NextRequest) {
       ? `${b.name}: know the numbers before your interview`
       : p.get("page") === "banks"
         ? `${BANKS.length} banks compared: ${BANKS_META.quarterEnded} quarter`
-        : "Bank promotion interview questions, explained in detail";
+        : p.get("page") === "changes"
+          ? "ECL, Basel and Ind AS: the changes ahead for banks"
+          : "Bank promotion interview questions, explained in detail";
   const nums = q
     ? [{ value: scaleRange(q.scales), label: "interview level" }]
     : b

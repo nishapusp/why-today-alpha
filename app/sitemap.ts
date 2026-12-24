@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/promotion-quiz`, changeFrequency: "weekly", priority: 0.6 },
     { url: `${BASE}/interview-prep`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${BASE}/interview-prep/banks`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${BASE}/interview-prep/changes`, changeFrequency: "monthly", priority: 0.6 },
     ...BANKS.map((b) => ({ url: `${BASE}/interview-prep/banks/${b.id}`, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...QUESTIONS.map((q) => ({ url: `${BASE}/interview-prep/${q.id}`, changeFrequency: "monthly" as const, priority: 0.5 })),
   ];

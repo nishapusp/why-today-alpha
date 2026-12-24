@@ -1,5 +1,6 @@
 import questionsFile from "@/data/interview/questions.json";
 import banksFile from "@/data/interview/banks.json";
+import changesFile from "@/data/interview/changes.json";
 
 /**
  * Interview prep (/interview-prep): promotion-interview questions with full
@@ -8,7 +9,7 @@ import banksFile from "@/data/interview/banks.json";
  * Content lives in data/interview/*.json. Validate every edit with
  * `node scripts/validate-interview.js`. See data/interview/README.md.
  */
-export type InterviewTopic = "credit" | "risk" | "performance" | "developments" | "compliance" | "leadership";
+export type InterviewTopic = "credit" | "ecl" | "capital" | "risk" | "performance" | "developments" | "compliance" | "leadership";
 
 export type InterviewQuestion = {
   id: string;
@@ -44,11 +45,14 @@ export const BANKS_META = {
   yearAgo: banksFile.yearAgo,
   nextUpdate: banksFile.nextUpdate,
 };
+export const CHANGES = changesFile.groups;
 export const CHECKED_ON = questionsFile.checkedOn;
 
 export const TOPICS: { id: InterviewTopic; name: string }[] = [
   { id: "credit", name: "Credit and recovery" },
-  { id: "risk", name: "Risk and capital" },
+  { id: "ecl", name: "ECL and Ind AS" },
+  { id: "capital", name: "Basel and capital" },
+  { id: "risk", name: "Risk and liquidity" },
   { id: "performance", name: "Bank performance" },
   { id: "developments", name: "Last 12 months" },
   { id: "compliance", name: "KYC and compliance" },

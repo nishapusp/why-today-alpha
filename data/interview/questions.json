@@ -629,7 +629,7 @@
   },
   {
    "id": "ecl-explained",
-   "topic": "risk",
+   "topic": "ecl",
    "scales": [
     1,
     2,
@@ -685,7 +685,7 @@
   },
   {
    "id": "ecl-preparation",
-   "topic": "risk",
+   "topic": "ecl",
    "scales": [
     4,
     5
@@ -746,7 +746,7 @@
   },
   {
    "id": "crar-cet1",
-   "topic": "risk",
+   "topic": "capital",
    "scales": [
     2,
     3,
@@ -796,7 +796,7 @@
   },
   {
    "id": "risk-weights-2027",
-   "topic": "risk",
+   "topic": "capital",
    "scales": [
     3,
     4,
@@ -2979,6 +2979,1485 @@
     }
    ],
    "sources": []
+  },
+  {
+   "id": "ecl-calculation",
+   "topic": "ecl",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "A ₹1 crore term loan has a 2% chance of default in a year and an expected loss of 65% if it defaults. What is the ECL?",
+   "options": [
+    {
+     "t": "₹65 lakh, because that is the amount we lose when the borrower defaults",
+     "why": "That is the loss if default is certain. ECL also counts how likely default is.",
+     "ok": false
+    },
+    {
+     "t": "₹2 lakh, because 2% of the loan is at risk of default in the next year",
+     "why": "This leaves out recovery. The bank expects to recover 35% even after default.",
+     "ok": false
+    },
+    {
+     "t": "₹40,000, because the regulator's floor replaces the bank's own model in Stage 1",
+     "why": "The floor is a minimum, not a replacement for the model.",
+     "ok": false
+    },
+    {
+     "t": "₹1.30 lakh, and this is what we provide, because it is above the 0.40% floor of ₹40,000",
+     "why": "Correct. 2% × 65% × ₹1 crore is ₹1.30 lakh. The floor applies only if the model gives less.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Expected credit loss is probability of default × loss given default × exposure at default. PD tells how likely, LGD how much is lost, and EAD how much is outstanding at that time. For Stage 1 the PD is for 12 months; for Stage 2 and 3 it is for the life of the loan.",
+    "Now move the same loan to Stage 2. If the lifetime PD is 10%, ECL becomes 10% × 65% × ₹1 crore, or ₹6.50 lakh. The loan has not become an NPA, yet the provision is five times higher.",
+    "RBI's directions add safeguards. The 12-month PD cannot be below 0.03%. A bank without reliable loss data must use an LGD of 65% for secured and 70% for unsecured exposure. The part backed by cash, gold or government securities can use 30%."
+   ],
+   "say": "I multiply three things: chance of default, loss if it defaults, and the amount outstanding. Two per cent of 65% of ₹1 crore is ₹1.30 lakh. That is above the regulatory floor of ₹40,000, so ₹1.30 lakh is provided. If the loan moves to Stage 2, lifetime default risk is used and the figure jumps.",
+   "followUps": [
+    {
+     "q": "What lowers LGD at a branch?",
+     "a": "Valid security, correct valuation, enforceable documents and quick recovery action."
+    },
+    {
+     "q": "What is the exposure for a cash credit account?",
+     "a": "The drawn balance plus a part of the undrawn limit, since borrowers often draw more before default."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ecl-sicr-rebut",
+   "topic": "ecl",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "A good corporate account is 35 days overdue because a government payment is late. Must it go to Stage 2?",
+   "options": [
+    {
+     "t": "No; Stage 2 starts only after 60 days, when the account becomes SMA-2 in the bank's system",
+     "why": "The presumption starts when an account is more than 30 days past due.",
+     "ok": false
+    },
+    {
+     "t": "Yes, always; 30 days is an absolute rule and no bank can ever take a different view",
+     "why": "The presumption is rebuttable. The directions say so.",
+     "ok": false
+    },
+    {
+     "t": "It is presumed to be Stage 2; the bank can rebut this with documented evidence, but not as a routine",
+     "why": "Correct. RBI allows rebuttal under a Board-approved policy, account by account.",
+     "ok": true
+    },
+    {
+     "t": "No, if the branch head certifies that the delay is temporary and the borrower is reputed",
+     "why": "A certificate is not evidence. The policy, the data and the approval level matter.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The test is whether credit risk has increased significantly since the loan was first given. More than 30 days past due is the backstop, not the only sign. A rating downgrade, a sector shock or a fall in cash flow can move an account to Stage 2 even with no overdue.",
+    "A rebuttal must rest on facts: the bill, the department's acknowledgement, past payment pattern and evidence of when the money will come. RBI's text says it must not be used in a routine or mechanical manner. It needs a policy approved by the Board or its committee, documentation and review.",
+    "For the borrower, the lesson is planning. A contractor who depends on government bills needs a limit structure that matches the payment cycle, so that the account does not cross 30 days every quarter."
+   ],
+   "say": "It is presumed to be Stage 2 because it has crossed 30 days. I can put up a case for rebuttal if I have proof that the delay is administrative and the money is certain. But if I need to do it every quarter, the real problem is the limit structure, and I should fix that.",
+   "followUps": [
+    {
+     "q": "Can an account with no overdue be in Stage 2?",
+     "a": "Yes. A sharp rating downgrade or a clear fall in repayment ability is enough."
+    },
+    {
+     "q": "Which exposures are not tested this way?",
+     "a": "Among others, SLR-eligible investments, direct claims on the Central Government and exposures it fully guarantees."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ecl-borrower-facility",
+   "topic": "ecl",
+   "scales": [
+    3,
+    4
+   ],
+   "q": "A borrower has a term loan and a cash credit limit. Only the term loan is 40 days overdue. How are the two staged under ECL?",
+   "options": [
+    {
+     "t": "Both stay in Stage 1 until one of them completes 90 days, since neither is an NPA yet",
+     "why": "Stage 2 exists to catch weakness before 90 days.",
+     "ok": false
+    },
+    {
+     "t": "The term loan is in Stage 2; the cash credit stays in its own stage unless its risk has also risen",
+     "why": "Correct. Stage 2 is applied facility by facility. Stage 3 is applied to the borrower.",
+     "ok": true
+    },
+    {
+     "t": "The cash credit moves first, because working capital is the riskier facility",
+     "why": "There is no such order. Each facility is tested on its own facts.",
+     "ok": false
+    },
+    {
+     "t": "Both go to Stage 2 at once, because staging always follows the borrower and never the facility",
+     "why": "That is the rule for Stage 3, not for Stage 2.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "RBI's directions draw a clear line. Stage 2 classification is at the facility level. Stage 3 classification is at the borrower level. So when the term loan crosses 90 days, every facility of that borrower moves to Stage 3.",
+    "This is close to what bankers know. SMA and NPA rules already work this way for NPA: one bad account makes the borrower an NPA. What is new is the cost of the middle stage.",
+    "In practice, a 40-day delay in one facility is information about the whole borrower. A careful bank will ask whether the cash credit has also become riskier, and document the answer."
+   ],
+   "say": "Stage 2 is by facility, so the term loan goes to Stage 2 and the cash credit is judged separately. But if the term loan becomes an NPA, the whole borrower goes to Stage 3. So I would treat day 40 as a warning on the full relationship.",
+   "followUps": [
+    {
+     "q": "When can it come back to Stage 1?",
+     "a": "Once the overdue is cleared and no significant increase in risk remains, a loan that was not restructured can go straight back to Stage 1."
+    },
+    {
+     "q": "And from Stage 3?",
+     "a": "All arrears of interest and principal must be paid, across all the borrower's facilities."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ecl-floors-products",
+   "topic": "ecl",
+   "scales": [
+    2,
+    3,
+    4
+   ],
+   "q": "Under the ECL floors, which slip into Stage 2 hurts more: a ₹50 lakh home loan or a ₹50 lakh unsecured personal loan?",
+   "options": [
+    {
+     "t": "Neither, because floors apply only from Stage 3 onwards",
+     "why": "There are floors in all three stages.",
+     "ok": false
+    },
+    {
+     "t": "The home loan, because its longer tenure means that the bank has to provide for twenty years of losses at once",
+     "why": "Lifetime loss matters in the model, but good security keeps the housing floor low.",
+     "ok": false
+    },
+    {
+     "t": "The personal loan: the minimum provision becomes ₹2.50 lakh, against ₹75,000 for the home loan",
+     "why": "Correct. The Stage 2 floor is 5% for unsecured retail and 1.5% for individual housing.",
+     "ok": true
+    },
+    {
+     "t": "Both are equal, because every loan in Stage 2 carries the same 5% floor under the directions",
+     "why": "5% applies to many categories, but housing, gold and some others have lower floors.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The floors reward security. In Stage 1 the minimum is 0.25% for individual housing, 0.40% for secured retail, corporate and gold loans, and 1% for unsecured retail. In Stage 2 it is 1.5% for individual housing and gold, and 5% for corporate, farm, MSE, secured retail and unsecured retail.",
+    "Loans covered by Central Government guarantee schemes, such as CGTMSE, have a floor of 0.25% in both Stage 1 and Stage 2. So a guarantee fee may pay for itself for a small unit whose payments are often late.",
+    "Use this for business planning. An unsecured book gives a high yield but costs four times as much as a home loan in Stage 1, and more than three times in Stage 2. It also carries a higher risk weight."
+   ],
+   "say": "The personal loan. Its minimum provision goes from 1% to 5%, that is ₹50,000 to ₹2.50 lakh. The home loan goes from ₹12,500 to ₹75,000. That is why pricing and early collection matter most in unsecured lending.",
+   "followUps": [
+    {
+     "q": "Will this kill unsecured lending?",
+     "a": "No, but it must be priced for risk and given to customers whose cash flow we can see, such as salary account holders."
+    },
+    {
+     "q": "What is the benefit of CGTMSE cover here?",
+     "a": "The Stage 2 floor stays at 0.25% instead of 5% on the covered exposure."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ecl-stage3-ageing",
+   "topic": "ecl",
+   "scales": [
+    3,
+    4
+   ],
+   "q": "A ₹1 crore corporate loan becomes an NPA with security worth ₹60 lakh. What is the minimum provision in the first and second years?",
+   "options": [
+    {
+     "t": "₹1 crore from the first day, since every NPA is fully provided under ECL",
+     "why": "Full provision at once is required for fraud. An ordinary secured NPA is provided in steps.",
+     "ok": false
+    },
+    {
+     "t": "₹25 lakh in the first year and ₹40 lakh in the second",
+     "why": "This treats the full loan as secured. The unsecured ₹40 lakh carries higher rates.",
+     "ok": false
+    },
+    {
+     "t": "₹31 lakh in the first year and ₹64 lakh in the second",
+     "why": "Correct. 25% of ₹60 lakh plus 40% of ₹40 lakh, then 40% of ₹60 lakh plus 100% of ₹40 lakh.",
+     "ok": true
+    },
+    {
+     "t": "₹15 lakh in both years, as is the practice for all sub-standard assets today",
+     "why": "The new floors are higher and rise with every year the loan stays an NPA.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "For corporate, farm, MSME and secured retail loans, the Stage 3 floor on the secured part is 25% in the first year, 40% in the second, 55% in the third, 75% in the fourth and 100% after that. The unsecured part is 40% in the first year and 100% from the second.",
+    "Housing and gold loans have a gentler schedule: 10% on the secured part in the first year, 20% in the second. Unsecured retail loans need 25% in the first year and 100% from the second.",
+    "The floor in Stage 3 is applied to each account, not to the portfolio. So a fast recovery in the first year has a clear money value. In this case, letting it drift into the second year costs another ₹33 lakh."
+   ],
+   "say": "First year: 25% of the secured ₹60 lakh is ₹15 lakh, and 40% of the unsecured ₹40 lakh is ₹16 lakh. Total ₹31 lakh. In the second year it becomes ₹24 lakh plus ₹40 lakh, so ₹64 lakh. That is why I would settle or enforce in the first twelve months.",
+   "followUps": [
+    {
+     "q": "What if the security value falls?",
+     "a": "A part moves from secured to unsecured, and the provision rises. That is why valuation dates matter."
+    },
+    {
+     "q": "Is a one-time settlement at ₹70 lakh attractive in year two?",
+     "a": "The bank already holds ₹64 lakh of provision, so receiving ₹70 lakh gives a write-back. I would compare it with realistic auction value and time."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ecl-transition",
+   "topic": "ecl",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "How will the one-time ECL shortfall on 1 April 2027 be treated in the books?",
+   "options": [
+    {
+     "t": "It is charged to the profit and loss account of the first quarter, so most banks will report a loss for that quarter",
+     "why": "The day-one difference goes to opening retained earnings, not to profit.",
+     "ok": false
+    },
+    {
+     "t": "It is spread equally over five years, and no bank needs to recognise the provision before then",
+     "why": "The provision is made on day one. The relief is only in the calculation of capital.",
+     "ok": false
+    },
+    {
+     "t": "It is adjusted against opening reserves, not the year's profit; CET1 can be cushioned in steps up to March 2031",
+     "why": "Correct. The provision is recognised in full; only the effect on capital is spread.",
+     "ok": true
+    },
+    {
+     "t": "It is paid by the Government as recapitalisation for public sector banks",
+     "why": "There is no such provision. Banks must meet it from their own reserves.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "On 1 April 2027 each bank compares the ECL required with the provisions held on 31 March 2027. The shortfall reduces opening retained earnings. Profit for the year is not hit by this adjustment, but net worth is.",
+    "To soften it, a bank may add back part of the amount, net of tax, to CET1: up to four-fifths in 2027-28, three-fifths in 2028-29, two-fifths in 2029-30 and one-fifth in 2030-31. The bank must disclose its ratios with and without this relief.",
+    "Example: if the shortfall net of tax is ₹1,000 crore, the bank can add back up to ₹800 crore in the first year. Reported CET1 falls by only ₹200 crore at first, then by ₹200 crore more each year."
+   ],
+   "say": "The shortfall goes straight to opening reserves, not through that year's profit. For capital, RBI allows a glide path: four-fifths can be added back in the first year, falling to one-fifth in 2030-31. A strong bank may choose to take the full effect earlier and show a clean ratio.",
+   "followUps": [
+    {
+     "q": "Why would a bank not use the relief?",
+     "a": "To signal strength. Analysts will look at the ratio without relief in any case."
+    },
+    {
+     "q": "Will profits fall later?",
+     "a": "Yearly provisions become more sensitive to early overdues, so profit may swing more in a downturn."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ecl-impact",
+   "topic": "ecl",
+   "scales": [
+    4,
+    5
+   ],
+   "q": "How big is the expected impact of ECL on Indian banks?",
+   "options": [
+    {
+     "t": "Exactly the same for every bank, since RBI's floors are common to all",
+     "why": "The mix of loans, early overdues and existing buffers differ widely.",
+     "ok": false
+    },
+    {
+     "t": "So large that most public sector banks will fall below the regulatory minimum and need a merger or fresh capital",
+     "why": "The estimates do not suggest this. CET1 is well above the minimum at these banks.",
+     "ok": false
+    },
+    {
+     "t": "Manageable: Crisil estimated up to about 170 basis points of CET1 before relief for most banks, and SBI has guided 40 to 50",
+     "why": "Correct. These are estimates made before the actual calculation in April 2027.",
+     "ok": true
+    },
+    {
+     "t": "Very small: it only changes the name of the provision and has no effect on capital",
+     "why": "It reduces reserves on day one and changes how much is provided after that.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Crisil said in May 2026 that the gross effect on CET1 could be up to 170 basis points for most banks, or about 120 net, spread over four years. ICRA put it below 150 basis points of core capital.",
+    "Bank estimates reported in November 2026: SBI about ₹19,500 crore net of tax, or 40 to 50 basis points; Canara Bank ₹12,000 to 15,000 crore; Bank of Baroda about ₹12,500 crore; PNB about ₹8,000 crore; Union Bank ₹5,500 crore. They are not all on the same basis, so do not rank banks on them.",
+    "The impact depends on four things: the share of loans 30 to 90 days overdue, the size of unsecured and undrawn exposure, data quality, and buffers already built. The last three can be improved before April."
+   ],
+   "say": "It is a one-time dent, not a crisis. Crisil's estimate was up to 170 basis points of CET1 before relief, spread over four years, against CET1 of around 14% for the system. My bank's figure is … and we have prepared by building buffers and cutting early overdues.",
+   "followUps": [
+    {
+     "q": "Why is the figure bigger for some banks?",
+     "a": "More loans in the 30 to 90 day bucket, more unsecured lending, or lower buffers."
+    },
+    {
+     "q": "What should the Board ask every month now?",
+     "a": "The parallel run: ECL against present provisions, stage-wise movement, and gaps in data."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    },
+    {
+     "name": "Business Standard on banks' ECL estimates, 3 November 2026",
+     "url": "https://www.business-standard.com/amp/finance/news/rbi-likely-to-meet-bank-ceos-to-review-their-preparedness-for-ecl-rollout-126110301751_1.html"
+    },
+    {
+     "name": "Outlook Business on Crisil's ECL estimate",
+     "url": "https://www.outlookbusiness.com/economy-and-policy/banks-face-capital-hit-higher-provisions-under-rbis-ecl-framework-crisil"
+    }
+   ]
+  },
+  {
+   "id": "ecl-capital-link",
+   "topic": "ecl",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "Do ECL provisions reduce capital completely, or does some part still count?",
+   "options": [
+    {
+     "t": "All ECL provisions count as CET1, because the money is still with the bank and no loss has actually taken place",
+     "why": "CET1 is equity and reserves. Provisions have already been deducted from profit.",
+     "ok": false
+    },
+    {
+     "t": "No provision of any kind can be counted in capital under Basel III, whatever its stage",
+     "why": "General provisions have long been allowed in Tier 2 within a limit.",
+     "ok": false
+    },
+    {
+     "t": "Only Stage 3 provisions count, because they are the largest",
+     "why": "Stage 3 provisions cover identified losses. They are not free to absorb new ones.",
+     "ok": false
+    },
+    {
+     "t": "Stage 1 and 2 provisions can count in Tier 2 within the set limit; Stage 3 provisions cannot",
+     "why": "Correct. The first two are treated as general provisions, the third as specific.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Capital is meant for unexpected losses. A provision against a loan already impaired is used up, so it is specific and does not count. A provision against performing loans is available for losses not yet identified, so it can count as Tier 2, up to the prescribed limit. That limit is 1.25% of credit risk-weighted assets under the standardised approach.",
+    "The total effect: a rise in Stage 1 and 2 provisions lowers CET1 through reserves, but part of it comes back in Tier 2. So CRAR falls less than CET1.",
+    "The transitional add-back is different. It goes to CET1, and the same amount cannot be counted in Tier 2 as well."
+   ],
+   "say": "Stage 3 provisions are specific, so they do not count. Stage 1 and 2 provisions are general in nature, so they can be included in Tier 2 within the limit. That is why the fall in CRAR should be smaller than the fall in CET1.",
+   "followUps": [
+    {
+     "q": "Expected or unexpected loss: which is covered by capital?",
+     "a": "Unexpected. Expected loss should be covered by pricing and provisions."
+    },
+    {
+     "q": "Which ratio should we watch in 2027?",
+     "a": "CET1 without the transitional relief. It is the most honest number."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    },
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    }
+   ]
+  },
+  {
+   "id": "eir-fees",
+   "topic": "ecl",
+   "scales": [
+    2,
+    3,
+    4
+   ],
+   "q": "What is the effective interest rate, and why will processing fees look different from April 2027?",
+   "options": [
+    {
+     "t": "Fees and direct costs become part of the loan's yield and are spread over its life, not booked on day one",
+     "why": "Correct. This applies to loans originated from 1 April 2027.",
+     "ok": true
+    },
+    {
+     "t": "The full fee will be booked in the month in which the loan is sanctioned, even if it is not disbursed",
+     "why": "It is the opposite of what the method does.",
+     "ok": false
+    },
+    {
+     "t": "It is the rate after adding GST and penal charges, and it will be shown to customers in place of the card rate",
+     "why": "That confuses it with a disclosure of cost to the customer. This is an accounting rate for the bank.",
+     "ok": false
+    },
+    {
+     "t": "Processing fees will be banned from April 2027",
+     "why": "There is no such ban in these directions. The timing of income changes.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The effective interest rate is the rate that discounts all expected cash flows of the loan, including fees received and direct costs paid, to the amount lent. Origination and commitment fees are included. The bank's own overheads are not.",
+    "Example: a five-year loan of ₹10 lakh with a fee of ₹20,000. Today the fee tends to support the quarter of sanction. Under EIR it is earned over five years, along with interest. A March push for fee income will no longer lift that year's profit in the same way.",
+    "Older loans get time. They must move to EIR by 31 March 2030, and until then the contractual rate can be used. Core banking systems need changes, which is why it is phased."
+   ],
+   "say": "It is the true yield on the loan, including fees and direct costs. From April 2027, for new loans, a processing fee is spread over the life of the loan. So we will have to earn from good long-lasting relationships and not from a year-end rush of sanctions.",
+   "followUps": [
+    {
+     "q": "What happens to unamortised fees if the loan is closed early?",
+     "a": "The balance is recognised at closure, as the loan no longer exists."
+    },
+    {
+     "q": "Does the customer pay anything different?",
+     "a": "No. It changes the bank's accounting, not the agreed charges."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ind-as-status",
+   "topic": "ecl",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "Have Indian banks moved to Ind AS?",
+   "options": [
+    {
+     "t": "No; it has been deferred since March 2019, but RBI is bringing in its key parts through its own directions",
+     "why": "Correct. Investments moved first, in April 2024, and ECL follows in April 2027.",
+     "ok": true
+    },
+    {
+     "t": "Yes, but only public sector banks, because private banks follow US standards",
+     "why": "All scheduled commercial banks prepare accounts in the RBI-prescribed format.",
+     "ok": false
+    },
+    {
+     "t": "No, and they never will, since the law permanently bars banks from using any international standard",
+     "why": "It is a deferral, not a permanent bar. Amendments to banking law were awaited.",
+     "ok": false
+    },
+    {
+     "t": "Yes; all scheduled commercial banks have prepared full Ind AS financial statements since 1 April 2018",
+     "why": "That was the original date. It was deferred by a year, and then until further notice.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "RBI told banks in February 2016 to adopt Ind AS from 1 April 2018. In April 2018 it was deferred by one year, pending changes to the Banking Regulation Act. In March 2019 it was deferred until further notice. We found no notice lifting that deferral up to December 2026.",
+    "The substance is arriving in parts. From 1 April 2024, investments are classified by business model and cash flows, close to Ind AS 109. From 1 April 2027 come three-stage ECL and the effective interest rate.",
+    "What stays outside is the full set: complete Ind AS financial statements and standards such as the one on leases. NBFCs already use Ind AS, and insurers started moving in April 2026 with a transition. So a banking group may still have to prepare numbers on two bases."
+   ],
+   "say": "Not formally. Ind AS for banks was deferred in March 2019 until further notice. But RBI has taken the important parts into its own rules: investment classification from April 2024, and ECL with effective interest rate from April 2027. So in substance we will be much closer, while the format remains RBI's.",
+   "followUps": [
+    {
+     "q": "Why was it deferred?",
+     "a": "The law needed amendment, and banks then had high NPAs and thin capital."
+    },
+    {
+     "q": "Which Ind AS matters most for a bank?",
+     "a": "Ind AS 109 on financial instruments. It covers classification, impairment and hedge accounting."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI circular deferring Ind AS, 22 March 2019",
+     "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11506&Mode=0"
+    },
+    {
+     "name": "RBI: Investment Portfolio Directions, 2023",
+     "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12534"
+    },
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "ind-as-109-vs-rbi",
+   "topic": "ecl",
+   "scales": [
+    4,
+    5
+   ],
+   "q": "How do RBI's ECL directions differ from pure Ind AS 109?",
+   "options": [
+    {
+     "t": "RBI uses only historical losses, while the accounting standard uses forward-looking information and several economic scenarios",
+     "why": "RBI also requires forward-looking information and multiple scenarios.",
+     "ok": false
+    },
+    {
+     "t": "RBI has removed Stage 2, so loans go directly from Stage 1 to Stage 3 at 90 days overdue",
+     "why": "Stage 2 is central to RBI's design.",
+     "ok": false
+    },
+    {
+     "t": "There is no difference; RBI has simply reproduced the accounting standard word for word",
+     "why": "The structure is similar, but there are important additions.",
+     "ok": false
+    },
+    {
+     "t": "RBI ties Stage 3 to the NPA rules, sets minimum floors and allows interest on bad loans only on cash basis",
+     "why": "Correct. The three-stage idea is common, but the safeguards are RBI's.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Common ground: three stages, 12-month and lifetime loss, the presumption at 30 days past due, forward-looking scenarios weighted by probability, and the effective interest rate.",
+    "Differences: default is tied to NPA classification, floors apply by product and stage, and fallback values are given for loss given default. On impaired loans, RBI does not allow accrual: interest is recognised only when received. The accounting standard accrues it on the net amount.",
+    "The reason is supervision. A model can be too optimistic, and floors stop banks with similar loans from holding very different provisions. The cost is some loss of precision."
+   ],
+   "say": "The skeleton is the same: three stages and forward-looking loss. RBI adds guard rails. Stage 3 follows our NPA rules, there are minimum floors, and interest on impaired loans is booked only on receipt. I would call it Ind AS thinking with a regulator's safety net.",
+   "followUps": [
+    {
+     "q": "Are floors good or bad?",
+     "a": "Good for comparability and prudence. The risk is that banks stop improving models and simply use the floor."
+    },
+    {
+     "q": "Who checks the model?",
+     "a": "An independent validation team, internal audit and the Board committee. The bank stays responsible even for a vendor's model."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "investment-afs-reserve",
+   "topic": "ecl",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "Bond yields rise sharply. Under the present investment rules, where do the losses go?",
+   "options": [
+    {
+     "t": "No loss is recorded anywhere unless the bond is actually sold in the market",
+     "why": "AFS and trading books are revalued even without a sale.",
+     "ok": false
+    },
+    {
+     "t": "All losses go to the profit and loss account, whatever the category of the investment",
+     "why": "Only fair value through profit and loss works that way.",
+     "ok": false
+    },
+    {
+     "t": "Losses are moved to HTM by shifting the bonds after yields have risen, so that the quarter's result is protected",
+     "why": "Reclassification needs approval of the Board and RBI. It cannot be used to hide losses.",
+     "ok": false
+    },
+    {
+     "t": "AFS losses go to a reserve that counts in CET1; trading losses go to profit; HTM is not marked to market",
+     "why": "Correct. So the category decides whether profit or capital is hit.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "RBI's directions of September 2023, in force since 1 April 2024, have three categories. Held to maturity: collect interest and principal. Available for sale: collect or sell. Fair value through profit and loss: everything else, including held for trading.",
+    "Changes in AFS value go to an AFS reserve, which is part of CET1 subject to conditions. So falling bond prices can lower capital without touching profit. Trading losses hit profit directly.",
+    "HTM has no size limit now, but sales are capped: beyond 5% of the opening value in a year, RBI's approval is needed. With the repo rate raised by 75 basis points in the last quarter of 2026, this is a live topic."
+   ],
+   "say": "It depends on the category. Trading book losses reduce profit. AFS losses go to a reserve and reduce CET1. HTM is carried at cost, so there is no mark-to-market. With yields rising, I would look at the AFS size and its duration first.",
+   "followUps": [
+    {
+     "q": "Then why not keep everything in HTM?",
+     "a": "You lose flexibility to sell for liquidity, and the intention to hold must be genuine."
+    },
+    {
+     "q": "How do you estimate the loss?",
+     "a": "Value × modified duration × change in yield. ₹1,000 crore × 4 × 0.50% is about ₹20 crore."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Investment Portfolio Directions, 2023",
+     "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12534"
+    },
+    {
+     "name": "RBI Monetary Policy Statement, 4 December 2026",
+     "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    }
+   ]
+  },
+  {
+   "id": "rwa-example",
+   "topic": "capital",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "You can give ₹50 lakh as a home loan at 75% LTV or as a personal loan. Which uses more capital from April 2027?",
+   "options": [
+    {
+     "t": "Both use ₹5.75 lakh, because the capital requirement is a flat 11.5% of any loan amount",
+     "why": "11.5% applies to the risk-weighted amount, not to the loan itself.",
+     "ok": false
+    },
+    {
+     "t": "The personal loan: about ₹7.19 lakh of capital, against about ₹1.73 lakh for the home loan",
+     "why": "Correct. The risk weights are 125% and 30%, multiplied by the 11.5% requirement.",
+     "ok": true
+    },
+    {
+     "t": "Neither, because retail loans do not need any capital",
+     "why": "Every loan carries a risk weight, except a few such as claims on the Central Government.",
+     "ok": false
+    },
+    {
+     "t": "The home loan, because it runs for twenty years and capital is needed for each of those years",
+     "why": "Tenure does not decide the weight. For home loans, loan-to-value does.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Capital needed is loan × risk weight × capital ratio. For the home loan: ₹50 lakh × 30% is ₹15 lakh, and 11.5% of that is about ₹1.73 lakh. For the personal loan: ₹50 lakh × 125% is ₹62.50 lakh, and 11.5% is about ₹7.19 lakh.",
+    "The 30% weight applies to the first two housing loans with LTV above 60% and up to 80%. Add 5 percentage points if the total is ₹3 crore or more. From the third housing loan, weights are higher.",
+    "So the personal loan needs four times the capital. It must earn enough extra to pay for that, along with a 1% minimum provision in Stage 1 against 0.25% for housing."
+   ],
+   "say": "The personal loan uses about four times more. Home loan: 30% weight, so ₹15 lakh of risk assets and about ₹1.73 lakh of capital. Personal loan: 125% weight, so ₹62.50 lakh and about ₹7.19 lakh. That is why the interest rates differ so much.",
+   "followUps": [
+    {
+     "q": "What does LTV mean?",
+     "a": "Loan amount divided by property value. A lower ratio means a bigger cushion for the bank."
+    },
+    {
+     "q": "What if the customer already has two home loans?",
+     "a": "The third onwards carries a higher weight: 45% instead of 30% in this LTV band."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Capital Charge for Credit Risk (Standardised Approach) Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13399"
+    },
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    }
+   ]
+  },
+  {
+   "id": "basel-pillars",
+   "topic": "capital",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "What are the three pillars of Basel III?",
+   "options": [
+    {
+     "t": "Minimum capital, supervisory review and market discipline",
+     "why": "Correct. Rules, supervisor's judgement and public disclosure support each other.",
+     "ok": true
+    },
+    {
+     "t": "Common equity, additional Tier 1 and Tier 2 capital",
+     "why": "These are layers of capital, not pillars.",
+     "ok": false
+    },
+    {
+     "t": "RBI, the Government and the statutory auditors, who together supervise a bank",
+     "why": "These are institutions. The pillars are parts of the framework.",
+     "ok": false
+    },
+    {
+     "t": "Credit risk, market risk and operational risk, for each of which a bank must hold capital every quarter",
+     "why": "These are the three main risks covered under Pillar 1. They are not the pillars.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Pillar 1 sets minimum capital for credit, market and operational risk. Pillar 2 is supervisory review: the bank assesses all its risks itself, through a process called ICAAP, and RBI reviews it. It covers risks that Pillar 1 misses, such as concentration and interest rate risk in the banking book.",
+    "Pillar 3 is disclosure. Banks publish their capital, risk assets and asset quality, so that investors and depositors can judge them.",
+    "Basel III was the answer to the 2008 crisis. It asked for more and better capital, added buffers, a leverage ratio and two liquidity ratios. India asks for more than the global minimum: 9% total capital against 8%, and 5.5% CET1 against 4.5%."
+   ],
+   "say": "Pillar 1 is minimum capital for credit, market and operational risk. Pillar 2 is review by the supervisor, based on the bank's own assessment. Pillar 3 is disclosure to the market. In simple words: keep enough, get checked and be open.",
+   "followUps": [
+    {
+     "q": "What is ICAAP?",
+     "a": "Internal Capital Adequacy Assessment Process. The bank estimates how much capital it needs for all its risks, including under stress."
+    },
+    {
+     "q": "Is Basel a law?",
+     "a": "No. It is an international standard. RBI makes it binding in India through directions."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    }
+   ]
+  },
+  {
+   "id": "capital-planning",
+   "topic": "capital",
+   "scales": [
+    4,
+    5
+   ],
+   "q": "Your bank's CRAR is 15% and it wants to grow risk assets by 20%. Profit retained will be 1.5% of present risk assets. Where will CRAR be?",
+   "options": [
+    {
+     "t": "12.5%, because dividing 15% by 1.2 gives the ratio after growth",
+     "why": "This gives the ratio with no profit retained. Add the 1.5 before dividing.",
+     "ok": false
+    },
+    {
+     "t": "About 13.75%, so growth is eating capital faster than profit is building it",
+     "why": "Correct. Capital rises to 16.5 while risk assets rise to 120 for every 100 today.",
+     "ok": true
+    },
+    {
+     "t": "16.5%, because retained profit of 1.5% is added to the present ratio of 15%",
+     "why": "This forgets that risk assets will also grow by 20%.",
+     "ok": false
+    },
+    {
+     "t": "15%, because the ratio does not change as long as the bank makes a profit",
+     "why": "The ratio holds only if capital grows as fast as risk assets.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Take risk-weighted assets of 100 and capital of 15. Retained profit of 1.5 makes capital 16.5. Risk assets become 120. The ratio is 16.5 ÷ 120, or 13.75%.",
+    "The self-funding rate is retained profit divided by present capital: 1.5 ÷ 15, or 10%. If risk assets grow faster than 10%, the ratio falls. Now add the day-one ECL effect and changes in risk weights in April 2027.",
+    "The choices are to raise equity, issue AT1 or Tier 2 bonds, grow in low-weight segments, sell down loans or accept a lower ratio within the Board's comfort level. A good answer uses more than one."
+   ],
+   "say": "For every 100 of risk assets we have 15 of capital. After retaining 1.5, it is 16.5 over 120, so 13.75%. It is above the minimum, but down 1.25 points in a year. I would first shift growth to low-weight loans, then plan a bond issue, and keep equity for the last.",
+   "followUps": [
+    {
+     "q": "At what growth would the ratio stay flat?",
+     "a": "10%, which is retained profit divided by present capital."
+    },
+    {
+     "q": "Can the bank count this year's profit before the year ends?",
+     "a": "Yes. RBI allows eligible quarterly profits, after a deduction for expected dividend, if the accounts are audited or reviewed."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    },
+    {
+     "name": "RBI: counting quarterly profits in capital, May 2026",
+     "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13446&Mode=0"
+    }
+   ]
+  },
+  {
+   "id": "ccb-dip",
+   "topic": "capital",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "What happens if a bank's CET1 is 7%: above the minimum, but inside the conservation buffer?",
+   "options": [
+    {
+     "t": "It can operate normally, but must limit dividends and other payouts until the buffer is rebuilt",
+     "why": "Correct. The buffer is meant to be used in stress, at a cost to shareholders.",
+     "ok": true
+    },
+    {
+     "t": "Its licence is cancelled, because every bank must hold at least 8% CET1 at all times without any exception",
+     "why": "5.5% is the hard minimum for CET1. The rest is a buffer.",
+     "ok": false
+    },
+    {
+     "t": "Nothing happens, because 7% is above the 5.5% minimum",
+     "why": "Business can go on, but distributions are restricted.",
+     "ok": false
+    },
+    {
+     "t": "RBI takes over the Board, and depositors can withdraw only a limited amount",
+     "why": "Such steps belong to a crisis. Using a buffer is not one.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The minimum CET1 is 5.5%. The capital conservation buffer of 2.5% sits above it, so the full requirement is 8%. A bank inside the buffer faces limits on dividends, buybacks and discretionary bonus, which get tighter as the ratio falls.",
+    "The idea is to save in good times and use it in bad ones without stopping loans. There is also a countercyclical buffer of 0 to 2.5%, which RBI can switch on when credit grows too fast. RBI's review in May 2026 did not activate it.",
+    "Weak banks also face RBI's prompt corrective action framework, which looks at capital, net NPA and leverage and can restrict branch growth and lending."
+   ],
+   "say": "The bank is above the hard minimum, so it can run its business. But it is inside the conservation buffer, so it must hold back dividends and rebuild capital. I see the buffer as a savings account for bad times: you may use it, but you must refill it.",
+   "followUps": [
+    {
+     "q": "Is the countercyclical buffer active in India?",
+     "a": "No. RBI decided in May 2026 not to activate it at that time."
+    },
+    {
+     "q": "Why do banks stay well above 8%?",
+     "a": "To allow for growth, ECL and shocks, and because investors and rating agencies expect a margin."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    },
+    {
+     "name": "RBI: countercyclical capital buffer review, May 2026",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62756"
+    }
+   ]
+  },
+  {
+   "id": "at1-tier2",
+   "topic": "capital",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "Your customer wants to buy an AT1 bond, calling it 'a safe fixed deposit with higher interest'. What do you say?",
+   "options": [
+    {
+     "t": "It is safer than Tier 2 bonds, because it stands above them in the order of repayment if the bank fails",
+     "why": "It is the other way round. AT1 absorbs losses before Tier 2.",
+     "ok": false
+    },
+    {
+     "t": "It is as safe as a deposit, because it is issued by a bank and is covered by deposit insurance",
+     "why": "Deposit insurance does not cover bonds.",
+     "ok": false
+    },
+    {
+     "t": "It is safe because the bank must buy it back after five years",
+     "why": "The bank may call it after at least five years, with RBI's approval. It has no duty to do so.",
+     "ok": false
+    },
+    {
+     "t": "It is not a deposit: it has no maturity, interest can be skipped and the principal can be written down",
+     "why": "Correct. It is a risk instrument meant to absorb losses.",
+     "ok": true
+    }
+   ],
+   "detail": [
+    "Additional Tier 1 bonds are perpetual. The bank can cancel the coupon, and this is not a default. If capital falls below a set trigger, or RBI considers the bank non-viable, the bond can be written down or converted to equity.",
+    "Tier 2 bonds have an original maturity of at least five years and stand ahead of AT1 when losses are shared. Their value as capital is reduced by 20% a year in the last five years. In the minimum ratio, AT1 counts up to 1.5% of risk-weighted assets and Tier 2 up to 2%.",
+    "Investors in Yes Bank's AT1 bonds learned this in 2020, when about ₹8,400 crore was written off. The matter went to court. Selling such a bond as a deposit is mis-selling."
+   ],
+   "say": "I would tell him plainly that it is not a deposit. The interest can be skipped, there is no maturity date, and in a crisis the principal can go to zero. It pays more because the risk is more. For his emergency fund or retirement money, I would not suggest it.",
+   "followUps": [
+    {
+     "q": "Why do banks issue AT1?",
+     "a": "It raises Tier 1 capital without diluting shareholders."
+    },
+    {
+     "q": "Which absorbs loss first?",
+     "a": "Equity, then AT1, then Tier 2, and only after that other creditors."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    }
+   ]
+  },
+  {
+   "id": "dsib-2026",
+   "topic": "capital",
+   "scales": [
+    2,
+    3,
+    4
+   ],
+   "q": "Which Indian banks are 'too big to fail', and what does it cost them?",
+   "options": [
+    {
+     "t": "All public sector banks; they are exempt from extra capital because the Government stands behind them",
+     "why": "There is no such exemption, and only one of the three is a public sector bank.",
+     "ok": false
+    },
+    {
+     "t": "No Indian bank is on such a list, which exists only for global banks",
+     "why": "RBI has published a domestic list since 2015.",
+     "ok": false
+    },
+    {
+     "t": "SBI, HDFC Bank and ICICI Bank; they hold extra CET1 of 0.80%, 0.40% and 0.20%",
+     "why": "Correct. This is from RBI's list of 23 November 2026.",
+     "ok": true
+    },
+    {
+     "t": "SBI, PNB and Bank of Baroda; they hold an extra 1% each because the Government is the largest shareholder",
+     "why": "Ownership is not the test. Size, links, complexity and lack of substitutes are.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "A domestic systemically important bank is one whose failure would hurt the whole economy. RBI scores banks on size, interconnection, complexity and how hard they are to replace, and places them in buckets.",
+    "With the 2.5% conservation buffer, the CET1 requirement works out to 8.80% for SBI, 8.40% for HDFC Bank and 8.20% for ICICI Bank. Their minimum leverage ratio is also higher: 4% against 3.5% for others.",
+    "The surcharge has two aims: to make failure less likely, and to offset the advantage such banks enjoy, because lenders assume that they will be rescued."
+   ],
+   "say": "RBI's list has three: SBI, HDFC Bank and ICICI Bank. SBI must hold 0.80% more CET1, HDFC Bank 0.40% and ICICI Bank 0.20%. The logic is simple: if your failure can shake the country, you must carry a thicker cushion.",
+   "followUps": [
+    {
+     "q": "Does the tag mean a Government guarantee?",
+     "a": "No. It means more capital and closer supervision."
+    },
+    {
+     "q": "How did HDFC Bank come to be in a higher bucket than ICICI Bank?",
+     "a": "It is larger and more connected, more so after its merger with HDFC Ltd in 2023."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: 2026 list of systemically important banks",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
+    }
+   ]
+  },
+  {
+   "id": "leverage-ratio",
+   "topic": "capital",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "If we already have CRAR, why do we need a leverage ratio?",
+   "options": [
+    {
+     "t": "Risk weights can be too low; leverage ratio is a simple check on total size against Tier 1 capital",
+     "why": "Correct. It is a backstop that does not depend on risk weights.",
+     "ok": true
+    },
+    {
+     "t": "It is another name for the credit-deposit ratio used in earlier years by RBI",
+     "why": "The credit-deposit ratio compares loans with deposits. Capital plays no part in it.",
+     "ok": false
+    },
+    {
+     "t": "It replaces CRAR for smaller banks that cannot calculate their risk-weighted assets every quarter",
+     "why": "Both apply. It is an addition, not a substitute.",
+     "ok": false
+    },
+    {
+     "t": "It measures how much the bank's borrowers have borrowed from all lenders in the system",
+     "why": "That is borrower leverage. This ratio is about the bank itself.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The leverage ratio is Tier 1 capital divided by total exposure, on and off the balance sheet, with no risk weights. The minimum is 4% for systemically important banks and 3.5% for others.",
+    "Before 2008, many global banks showed strong risk-based ratios because their assets carried very low weights. Then those assets fell in value. A simple size test would have warned earlier.",
+    "Suppose a bank holds large government bonds with zero risk weight. CRAR does not notice the growth, but the leverage ratio does. A bank with Tier 1 of ₹5,000 crore and exposure of ₹1,25,000 crore is at 4%."
+   ],
+   "say": "CRAR depends on risk weights, and those can be wrong. The leverage ratio ignores them and asks one blunt question: how large are you compared with your Tier 1 capital? So the first is a fine instrument and the second is a safety catch.",
+   "followUps": [
+    {
+     "q": "Which one binds first for a bank with many government bonds?",
+     "a": "The leverage ratio, since bonds carry no risk weight but count fully as exposure."
+    },
+    {
+     "q": "Does ECL relief help this ratio?",
+     "a": "The CET1 add-back flows into Tier 1, so it does. But the exposure figure cannot be reduced."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Prudential Norms on Capital Adequacy Directions, 2025",
+     "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+    }
+   ]
+  },
+  {
+   "id": "undrawn-limits",
+   "topic": "capital",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "Corporates often keep large unused limits. Why will this cost the bank more after April 2027?",
+   "options": [
+    {
+     "t": "Because the borrower will start paying interest on the undrawn part at the full contracted rate",
+     "why": "Interest is charged on what is drawn. A commitment fee is a separate matter.",
+     "ok": false
+    },
+    {
+     "t": "It will not, because a limit that is not drawn is not an exposure of the bank",
+     "why": "The borrower can draw at any time, often just when it is in trouble.",
+     "ok": false
+    },
+    {
+     "t": "Undrawn limits will need more capital in stages, and also a provision under ECL",
+     "why": "Correct. Even cancellable limits move from zero to 10% credit conversion in the end.",
+     "ok": true
+    },
+    {
+     "t": "Because RBI will ban unused limits, so that banks must cancel any limit not drawn within 90 days of sanction",
+     "why": "There is no such ban. The price of keeping them rises.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "A credit conversion factor turns an off-balance-sheet promise into a loan-like exposure. RBI's new directions raise these in two steps. Limits that the bank can cancel at any time go from 0 to 10%. Other commitments settle at 40%. For large borrowers with working capital limits of ₹150 crore or more, the undrawn cash credit portion carries 20%.",
+    "ECL adds to it. The floor for the related loan category applies to the undrawn amount after conversion.",
+    "So a ₹100 crore cancellable limit that is never used will finally count as ₹10 crore of exposure. The bank earns nothing on it unless it charges for commitment. Review limits at renewal, and match them to actual use."
+   ],
+   "say": "Because a promise to lend is also a risk. Unused cancellable limits, which need no capital today, will move in steps to a 10% conversion, and they will need ECL provision too. I would review low-use limits at renewal and either right-size them or charge a commitment fee.",
+   "followUps": [
+    {
+     "q": "What is the factor for a financial guarantee?",
+     "a": "100%. It is as good as a loan. A performance guarantee is 50%."
+    },
+    {
+     "q": "Will customers object?",
+     "a": "Some will. A clear explanation and a fair fee work better than a sudden cut."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Capital Charge for Credit Risk (Standardised Approach) Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13399"
+    },
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    }
+   ]
+  },
+  {
+   "id": "large-exposure",
+   "topic": "capital",
+   "scales": [
+    3,
+    4
+   ],
+   "q": "A strong corporate group wants more credit, but your bank is near its exposure limit. What is the limit, and what can you offer?",
+   "options": [
+    {
+     "t": "There is no limit for a group with the highest rating, as long as the Board of the bank approves the proposal",
+     "why": "A top rating lowers capital needed. It does not remove the exposure limit.",
+     "ok": false
+    },
+    {
+     "t": "20% of eligible capital for one borrower and 25% for a group; offer syndication, bonds or guarantees by others",
+     "why": "Correct. Good business can still be done without breaching the limit.",
+     "ok": true
+    },
+    {
+     "t": "15% of total deposits; ask the borrower to place a matching deposit to raise the ceiling",
+     "why": "The base is eligible capital, not deposits.",
+     "ok": false
+    },
+    {
+     "t": "40% for one borrower and 50% for a group; split the loan among subsidiaries of the group to stay within it",
+     "why": "The figures are wrong, and splitting does not help: connected companies are counted together.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "The large exposures framework limits a bank to 20% of its eligible capital base for a single counterparty. The Board may allow 5% more in exceptional cases. For a group of connected counterparties it is 25%. The base is effectively Tier 1 capital.",
+    "Connection is judged by control and by economic dependence. If one company's trouble would bring down another, they are counted together even without common ownership.",
+    "The bank can lead a syndicate, arrange a bond issue, sell part of its loan or use eligible credit protection. It keeps the relationship and the fee income without the concentration."
+   ],
+   "say": "The cap is 20% of eligible capital for one borrower and 25% for a connected group. I would not stretch it, however strong the group. I would offer to arrange a syndicate or a bond issue, keep the current account and fee business, and stay within the limit.",
+   "followUps": [
+    {
+     "q": "Why is concentration dangerous if the borrower is AAA?",
+     "a": "Ratings change. One large default can wipe out years of profit."
+    },
+    {
+     "q": "What is a large exposure?",
+     "a": "One that is 10% or more of the eligible capital base. It must be reported and watched."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: large exposures directions",
+     "url": "https://rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=13152"
+    }
+   ]
+  },
+  {
+   "id": "oprisk-2027",
+   "topic": "capital",
+   "scales": [
+    3,
+    4,
+    5
+   ],
+   "q": "How will operational risk capital change from April 2027, and why should a branch care?",
+   "options": [
+    {
+     "t": "It will be abolished, because better technology has removed most operational risk from banks",
+     "why": "Technology has changed the risk, not removed it. Cyber incidents are part of it.",
+     "ok": false
+    },
+    {
+     "t": "Each branch will have to keep its own capital account for frauds",
+     "why": "Capital is held by the bank as a whole.",
+     "ok": false
+    },
+    {
+     "t": "It will reflect the size of the business and, for larger banks, past losses, so frauds and errors can raise capital",
+     "why": "Correct. Loss history becomes part of the calculation.",
+     "ok": true
+    },
+    {
+     "t": "It will stay at 15% of gross income, with no change in method or in data that banks have to collect",
+     "why": "That describes the present basic indicator approach, which is being replaced.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Today most Indian banks use the basic indicator approach: 15% of average gross income. It punishes income and ignores control quality. The new standardised approach uses a business indicator built from interest, services and financial income. For larger banks it is adjusted by a loss multiplier.",
+    "RBI issued it in June 2023 without a date. An amendment in October 2026 set the date, reported as 1 April 2027. Banks need good loss data, ideally for ten years.",
+    "This is where branches come in. Losses must be reported fully, on time and with the cause. Unreported errors weaken the data. Repeated frauds raise the cost of capital for the entire bank."
+   ],
+   "say": "At present the capital is simply 15% of average gross income. The new method looks at the scale of business and, for bigger banks, at actual loss history. So every fraud, penalty or processing loss has a second cost. I would insist on honest loss reporting and fix the cause each time.",
+   "followUps": [
+    {
+     "q": "Give three examples of operational risk.",
+     "a": "A fraud by staff, a system outage and a wrong payment due to human error. Legal risk is included; reputation risk is not."
+    },
+    {
+     "q": "Would staff hide losses?",
+     "a": "They might, if reporting brings only blame. Treat early reporting as good conduct."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: operational risk directions, 2023",
+     "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12520"
+    },
+    {
+     "name": "TaxGuru on the October 2026 amendment",
+     "url": "https://taxguru.in/rbi/operational-risk-capital-rules-revised-april-2027-rbi.html"
+    }
+   ]
+  },
+  {
+   "id": "ecl-basel-together",
+   "topic": "capital",
+   "scales": [
+    4,
+    5
+   ],
+   "q": "ECL and the new risk weights both start on 1 April 2027. Do they add to each other or balance out?",
+   "options": [
+    {
+     "t": "They are unrelated, because one belongs to accounts and the other to treasury",
+     "why": "Both act on the same ratio: one on capital, the other on risk assets.",
+     "ok": false
+    },
+    {
+     "t": "Partly balance: ECL reduces capital, while lower weights for some loans reduce the need for it",
+     "why": "Correct. The net result depends on each bank's loan mix.",
+     "ok": true
+    },
+    {
+     "t": "They always cancel each other exactly, which is why RBI chose the same date for both of them",
+     "why": "Nothing guarantees this. Mix, overdues and ratings differ.",
+     "ok": false
+    },
+    {
+     "t": "They double the burden, because every risk weight goes up along with the provisions on each loan",
+     "why": "Several weights go down, for example for BBB corporates and many MSMEs.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "CRAR is capital divided by risk-weighted assets. ECL works on the top: more provisions, lower reserves. The new standardised approach works on the bottom. Weights fall for rated BBB corporates to 75%, for unrated MSMEs to 85%, and for low-LTV home loans to 20%. They rise for some others, and undrawn limits begin to count.",
+    "A bank with secured housing, rated corporates and MSMEs with good records may gain on the bottom what it loses on top. A bank with large unrated or undrawn exposure and many early overdues feels both.",
+    "New operational and market risk rules arrive the same day. The right answer for a senior officer is a combined view: one plan for provisions, ratings, limits and pricing."
+   ],
+   "say": "One changes the numerator and the other the denominator. ECL lowers capital; the new weights lower risk assets for rated corporates, MSMEs and well-secured home loans. In my bank, I expect the net effect to depend on how many large borrowers are rated and how many accounts cross 30 days. Both are things we can work on now.",
+   "followUps": [
+    {
+     "q": "Name one action that helps both.",
+     "a": "Getting complete, current data on security and borrower turnover. It affects LGD, LTV and risk weight."
+    },
+    {
+     "q": "What else starts that day?",
+     "a": "Revised operational and market risk capital, and new rules for heads of risk, compliance and audit."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    },
+    {
+     "name": "RBI: Capital Charge for Credit Risk (Standardised Approach) Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13399"
+    },
+    {
+     "name": "RBI: market risk directions, September 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63636"
+    }
+   ]
+  },
+  {
+   "id": "npa-risk-weight",
+   "topic": "capital",
+   "scales": [
+    3,
+    4
+   ],
+   "q": "A bank says, 'We have made a provision, so this NPA needs no more capital.' Is that right?",
+   "options": [
+    {
+     "t": "No; the net amount still carries a risk weight, and a higher provision only brings the weight down",
+     "why": "Correct. For the unsecured part, the weight is 150%, 100% or 50%, depending on the provision.",
+     "ok": true
+    },
+    {
+     "t": "Yes; once any provision is made, the remaining amount is treated as risk-free until the account is closed or upgraded",
+     "why": "The part not provided for is still at risk.",
+     "ok": false
+    },
+    {
+     "t": "Yes, provided that the security has been valued in the last three years by an approved valuer",
+     "why": "Valuation supports the secured part. It does not remove the need for capital.",
+     "ok": false
+    },
+    {
+     "t": "No; every NPA carries a flat 1250% weight whatever the provision made",
+     "why": "1250% is used for certain deductions, not for ordinary NPAs.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "Under the directions effective April 2027, the unsecured part of an NPA, net of specific provisions, is weighted at 150% if provisions are below 20% of the outstanding, 100% if they are at least 20% and 50% if at least 50%.",
+    "So provisions help twice. They reduce the exposure, and they reduce the weight on what remains. NPAs secured by residential mortgage carry 100% on the net amount.",
+    "It explains why banks with strong capital provide early. Once provisions pass 50%, the loan has already hurt profit, and any recovery becomes a gain in both profit and capital."
+   ],
+   "say": "No. The balance after provision still needs capital. If we have provided less than 20%, the unsecured balance carries 150%. At 50% provision, it falls to 50%. So early provisioning hurts profit once but releases capital, and later recoveries come back as profit.",
+   "followUps": [
+    {
+     "q": "What is a write-back?",
+     "a": "A provision reversed to profit when the account is recovered or upgraded."
+    },
+    {
+     "q": "Does a sale to an ARC free capital?",
+     "a": "Mostly, if it is a genuine sale. Security receipts received in return carry their own weight of 150%."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Capital Charge for Credit Risk (Standardised Approach) Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13399"
+    }
+   ]
+  },
+  {
+   "id": "changes-calendar",
+   "topic": "developments",
+   "scales": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "q": "Which regulatory changes should your bank be ready for in 2027?",
+   "options": [
+    {
+     "t": "Fraud compensation from January; ECL and new capital rules for credit, market and operational risk from April",
+     "why": "Correct. Add the new rules for control heads and for recovery agents.",
+     "ok": true
+    },
+    {
+     "t": "None; RBI has promised a pause on all new rules until 2030 to allow banks to grow",
+     "why": "There is no such promise.",
+     "ok": false
+    },
+    {
+     "t": "Full Ind AS accounts from January, and the merger of public sector banks into four large banks from April",
+     "why": "Ind AS stays deferred, and the Government says that no merger proposal is under consideration.",
+     "ok": false
+    },
+    {
+     "t": "Only the change in cheque design and branch timings, since all capital rules were completed in 2019",
+     "why": "Major capital and provisioning changes begin in April 2027.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "1 January 2027: compensation and liability rules for small digital frauds, and conduct rules for recovery and recovery agents. 1 April 2027: ECL provisioning, the revised standardised approach for credit risk, new market and operational risk rules, and independence rules for the heads of risk, compliance and audit.",
+    "Still without a date: capital for interest rate risk in the banking book, the Banking Corporate Governance Reforms Bill, and full Ind AS. Watch these, but do not present them as decided.",
+    "Pick the two that touch your present role and say what you have done. For a branch: complaint handling and early overdues. For a credit officer: ratings, security data and limits. For a region: all of these in one tracker. See the list of changes ahead in this section."
+   ],
+   "say": "I keep them in two groups. From January: fraud compensation and stricter recovery conduct, which touch customers directly. From April: ECL and the new capital rules, which touch every loan. In my branch we have begun with daily follow-up of accounts at 15 days and a clean-up of security data.",
+   "followUps": [
+    {
+     "q": "Which will be the hardest?",
+     "a": "ECL, because it needs data, systems and a change in habits at the same time."
+    },
+    {
+     "q": "How will you train your staff?",
+     "a": "One change a week, one page, with one real case from our own branch."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: Responsible Business Conduct Third Amendment Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13543"
+    },
+    {
+     "name": "RBI: conduct in recovery of loans, August 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63305"
+    },
+    {
+     "name": "RBI: Asset Classification, Provisioning and Income Recognition Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13400"
+    },
+    {
+     "name": "RBI: Capital Charge for Credit Risk (Standardised Approach) Directions, 2026",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13399"
+    },
+    {
+     "name": "RBI: operational risk directions, 2023",
+     "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12520"
+    },
+    {
+     "name": "TaxGuru on the October 2026 amendment",
+     "url": "https://taxguru.in/rbi/operational-risk-capital-rules-revised-april-2027-rbi.html"
+    },
+    {
+     "name": "RBI: market risk directions, September 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63636"
+    }
+   ]
+  },
+  {
+   "id": "recovery-conduct",
+   "topic": "developments",
+   "scales": [
+    1,
+    2,
+    3
+   ],
+   "q": "What will change in the way we recover loans from January 2027?",
+   "options": [
+    {
+     "t": "Fair-treatment rules tighten: trained agents, a code of conduct and limits on how borrowers are contacted",
+     "why": "Correct. RBI issued the final directions in August 2026.",
+     "ok": true
+    },
+    {
+     "t": "Recovery calls can be made at any time, provided that they are recorded and the agent carries an identity card",
+     "why": "Contact is restricted to decent hours, reported as 8 am to 7 pm.",
+     "ok": false
+    },
+    {
+     "t": "Borrowers in default can no longer be contacted at all until a court gives permission for it",
+     "why": "Banks can contact borrowers, in a fair manner.",
+     "ok": false
+    },
+    {
+     "t": "Banks will no longer be allowed to use recovery agents, and only bank staff can meet a borrower",
+     "why": "Agents are allowed, with due diligence, training and control.",
+     "ok": false
+    }
+   ],
+   "detail": [
+    "RBI's directions of 6 August 2026 take effect on 1 January 2027. They cover fair treatment, due diligence on agencies, training, a code of conduct and limits on locking phones bought on loan. Press reports mention contact only between 8 am and 7 pm, and notice before the first visit.",
+    "The bank is answerable for its agents. Harassment by an agent is treated as the bank's own failure, and brings complaints, compensation and damage to its name.",
+    "Good conduct also recovers more. A borrower who is treated with respect keeps answering the phone. That matters even more under ECL, where the first 30 days are the most valuable."
+   ],
+   "say": "The bank will be fully answerable for how its agents behave. They must be trained, follow a code and contact people only at proper hours. I would personally meet the agents working for my branch, call a few borrowers each month to check, and stop any agent who threatens people.",
+   "followUps": [
+    {
+     "q": "An agent visits a borrower's office and shames him. What will you do?",
+     "a": "Stop the agent at once, apologise, record the facts, report to the controlling office and follow the contract for action."
+    },
+    {
+     "q": "Is firm recovery still possible?",
+     "a": "Yes. Be polite in manner and firm on the amount and the date."
+    }
+   ],
+   "sources": [
+    {
+     "name": "RBI: conduct in recovery of loans, August 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63305"
+    },
+    {
+     "name": "Outlook Money: changes from January 2027",
+     "url": "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about"
+    }
+   ]
   }
  ]
 }

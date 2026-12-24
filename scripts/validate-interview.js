@@ -7,7 +7,7 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
 const { questions } = read("questions.json");
 const { banks } = read("banks.json");
 const errs = [];
-const TOPICS = ["credit", "risk", "performance", "developments", "compliance", "leadership"];
+const TOPICS = ["credit", "ecl", "capital", "risk", "performance", "developments", "compliance", "leadership"];
 const https = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
 const ids = new Set();
 for (const q of questions) {
@@ -22,6 +22,16 @@ for (const q of questions) {
   if (q.detail.length < 2 || !q.say || q.followUps.length < 2) e("needs detail, a spoken answer and 2 follow-ups");
   if (q.sources.some((s) => !https(s.url))) e("source links must be https");
 }
+const longest = questions.filter((q) => {
+  const right = q.options.find((o) => o.ok);
+  return right && q.options.every((o) => o.t.length <= right.t.length);
+}).length;
+if (longest > questions.length / 2) errs.push(`the right option is the longest in ${longest} of ${questions.length} questions, which gives it away`);
+for (const g of read("changes.json").groups)
+  for (const c of g.items) {
+    if (!ids.has(c.question)) errs.push(`changes: "${c.title}" links to a missing question`);
+    if (!https(c.source.url)) errs.push(`changes: "${c.title}" needs an https source`);
+  }
 for (const b of banks) {
   const m = b.metrics;
   const e = (t) => errs.push(`${b.id}: ${t}`);
