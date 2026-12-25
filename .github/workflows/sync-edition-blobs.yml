@@ -1,0 +1,31 @@
+name: Sync edition to Blobs
+# Manual re-publish of edition, glossary, archive and share cards to Netlify
+# Blobs (the site reads them at request time; see lib/editionStore.ts).
+# Normally the edition / roll-date / regenerate workflows do this themselves.
+on:
+  workflow_dispatch:
+    inputs:
+      all_archive:
+        description: "Upload every archive day (not just the newest 7)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: sync-edition-blobs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: npm install --omit=dev --no-audit --no-fund
+      - name: Publish to Blobs
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: node scripts/sync-edition-blobs.js --cards ${{ inputs.all_archive && '--all' || '' }}

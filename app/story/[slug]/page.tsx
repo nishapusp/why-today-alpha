@@ -79,7 +79,7 @@ export default async function StoryPage({
       backLabel="Back to today"
       prev={prevStory && { href: `/story/${prevStory.slug}`, headline: prevStory.headline }}
       next={nextStory && { href: `/story/${nextStory.slug}`, headline: nextStory.headline }}
-      terms={getTermDefinitions(story.knowledgeChain)}
+      terms={await getTermDefinitions(story.knowledgeChain)}
       position={idx >= 0 ? { index: idx + 1, total: edition.stories.length } : undefined}
     />
   );

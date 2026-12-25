@@ -86,6 +86,11 @@ jobs:
       - name: Commit verification report and push everything
         if: always()
         continue-on-error: true
+        env:
+          # Publish to Netlify Blobs first; the push is then marked [skip netlify]
+          # so it does not trigger a 15-credit production deploy (2026-12-25).
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
         run: |
           git config user.name "why-today-bot"
           git config user.email "actions@github.com"
@@ -95,6 +100,7 @@ jobs:
           else
             git commit -m "chore(verify): fact-check regenerated story ($(date -u +%F))"
           fi
+          node scripts/sync-edition-blobs.js --cards --mark-skip
           for i in 1 2 3; do
             git push && break
             git pull --rebase && sleep 3

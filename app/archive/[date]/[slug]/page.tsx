@@ -42,7 +42,7 @@ export default async function ArchivedStoryPage({
       backLabel={`Back to ${date}`}
       prev={prevStory && { href: `/archive/${date}/${prevStory.slug}`, headline: prevStory.headline }}
       next={nextStory && { href: `/archive/${date}/${nextStory.slug}`, headline: nextStory.headline }}
-      terms={getTermDefinitions(story.knowledgeChain)}
+      terms={await getTermDefinitions(story.knowledgeChain)}
       position={edition && idx >= 0 ? { index: idx + 1, total: edition.stories.length } : undefined}
       linkBase={`/archive/${date}`}
     />

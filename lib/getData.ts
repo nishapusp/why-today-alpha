@@ -1,7 +1,5 @@
 import { Category, Edition, Sentiment, Story, Trend } from "./types";
-import editionDataRaw from "@/data/edition.json";
-import fs from "fs";
-import path from "path";
+import { getEditionRaw, getArchiveIndexRaw, getArchiveDayRaw } from "./editionStore";
 
 const VALID_TRENDS: Trend[] = ["up", "down", "flat"];
 const VALID_SENTIMENTS: Sentiment[] = ["positive", "caution", "critical", "neutral"];
@@ -87,14 +85,12 @@ function normalizeEdition(raw: Record<string, unknown>): Edition {
 }
 
 /**
- * Reads today's edition directly from data/edition.json, which lives in
- * this repo. You (or later, an automated job) update that file daily and
- * push it to GitHub — Netlify redeploys automatically on every push.
- *
- * No external service, no API keys, no auth required.
+ * Today's edition. Since 2026-12-25 the bots publish it to Netlify Blobs
+ * (no deploy); lib/editionStore.ts falls back to the bundled
+ * data/edition.json when Blobs is older or unreachable.
  */
 export async function getLatestEdition(): Promise<Edition> {
-  return normalizeEdition(editionDataRaw as Record<string, unknown>);
+  return normalizeEdition(await getEditionRaw());
 }
 
 export async function getStoryBySlug(slug: string): Promise<Story | undefined> {
@@ -137,10 +133,8 @@ export async function getHomeStories(): Promise<Story[]> {
 
 // --- Archive -----------------------------------------------------------
 // data/archive/index.json + data/archive/YYYY-MM-DD.json are written by
-// scripts/roll-date.js at midnight IST (see that script for details). All
-// reads here run at BUILD time (generateStaticParams / page render during
-// `next build`), which has full filesystem access — the resulting pages
-// are then fully static, so none of this runs at request time.
+// scripts/roll-date.js at midnight IST (see that script for details) and
+// synced to Blobs; read through lib/editionStore.ts (Blobs, else bundled).
 
 export interface ArchiveIndexEntry {
   date: string; // YYYY-MM-DD
@@ -150,28 +144,16 @@ export interface ArchiveIndexEntry {
   storyCount: number;
 }
 
-const ARCHIVE_DIR = path.join(process.cwd(), "data", "archive");
-const ARCHIVE_INDEX_PATH = path.join(ARCHIVE_DIR, "index.json");
-
 export async function getArchiveIndex(): Promise<ArchiveIndexEntry[]> {
-  try {
-    const raw = fs.readFileSync(ARCHIVE_INDEX_PATH, "utf8");
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as ArchiveIndexEntry[]) : [];
-  } catch {
-    return []; // no archive yet — fine, e.g. brand-new deployment
-  }
+  const parsed = await getArchiveIndexRaw();
+  return Array.isArray(parsed) ? (parsed as ArchiveIndexEntry[]) : []; // no archive yet is fine
 }
 
 export async function getArchivedEdition(date: string): Promise<Edition | null> {
   // Guard against path traversal — date must be a plain YYYY-MM-DD.
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
-  try {
-    const raw = fs.readFileSync(path.join(ARCHIVE_DIR, `${date}.json`), "utf8");
-    return normalizeEdition(JSON.parse(raw) as Record<string, unknown>);
-  } catch {
-    return null;
-  }
+  const raw = await getArchiveDayRaw(date);
+  return raw && typeof raw === "object" ? normalizeEdition(raw as Record<string, unknown>) : null;
 }
 
 export async function getArchivedStoryBySlug(date: string, slug: string): Promise<Story | undefined> {

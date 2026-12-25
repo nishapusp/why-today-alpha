@@ -1,5 +1,4 @@
-import fs from "fs";
-import path from "path";
+import { getGlossaryRaw } from "@/lib/editionStore";
 
 export interface GlossaryEntry {
   term: string;
@@ -15,15 +14,9 @@ export interface GlossaryEntry {
  * same term shows all day (no flicker on refresh) and the pick is
  * reproducible without needing to store any "last shown" state.
  */
-export function getTermOfTheDay(): GlossaryEntry | null {
-  let glossary: GlossaryEntry[];
-  try {
-    glossary = JSON.parse(
-      fs.readFileSync(path.join(process.cwd(), "data", "glossary.json"), "utf8")
-    );
-  } catch {
-    return null;
-  }
+export async function getTermOfTheDay(): Promise<GlossaryEntry | null> {
+  const raw = await getGlossaryRaw();
+  const glossary = Array.isArray(raw) ? (raw as GlossaryEntry[]) : [];
   if (!glossary.length) return null;
 
   const todayISO = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });

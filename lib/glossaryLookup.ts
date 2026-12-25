@@ -1,12 +1,9 @@
-import fs from "fs";
-import path from "path";
+import { getGlossaryRaw } from "@/lib/editionStore";
 
 export interface TermDefinition {
   term: string;
   definition: string;
 }
-
-let cache: { term: string; definition: string; key: string }[] | null = null;
 
 function normalize(s: string): string {
   return s
@@ -16,17 +13,12 @@ function normalize(s: string): string {
     .trim();
 }
 
-function loadGlossary() {
-  if (cache) return cache;
-  try {
-    const raw = JSON.parse(
-      fs.readFileSync(path.join(process.cwd(), "data", "glossary.json"), "utf8")
-    ) as { term: string; definition: string }[];
-    cache = raw.map((e) => ({ ...e, key: normalize(e.term) }));
-  } catch {
-    cache = [];
-  }
-  return cache;
+async function loadGlossary() {
+  const raw = await getGlossaryRaw(); // Blobs (fresh) or bundled data/glossary.json; cached per instance
+  if (!Array.isArray(raw)) return [];
+  return (raw as { term: string; definition: string }[])
+    .filter((e) => e && typeof e.term === "string")
+    .map((e) => ({ ...e, key: normalize(e.term) }));
 }
 
 /**
@@ -35,8 +27,8 @@ function loadGlossary() {
  * still returned (with an empty definition) so the strip stays complete —
  * the client renders those as plain chips without an expandable panel.
  */
-export function getTermDefinitions(terms: string[]): TermDefinition[] {
-  const glossary = loadGlossary();
+export async function getTermDefinitions(terms: string[]): Promise<TermDefinition[]> {
+  const glossary = await loadGlossary();
   return terms.map((term) => {
     const key = normalize(term);
     const hit =

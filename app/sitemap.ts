@@ -1,21 +1,15 @@
-// app/sitemap.ts — generated at build time from the edition + archive data.
-// Next.js serves this at https://whytoday.in/sitemap.xml
-import fs from "fs";
-import path from "path";
+// app/sitemap.ts — from the edition + archive data (Blobs, else bundled files;
+// see lib/editionStore.ts). Next.js serves this at https://whytoday.in/sitemap.xml
 import type { MetadataRoute } from "next";
 import { BANKS, QUESTIONS } from "@/lib/interview";
+import { getEditionRaw, getArchiveIndexRaw, getArchiveDayRaw } from "@/lib/editionStore";
 
 const BASE = "https://whytoday.in";
+export const revalidate = 3600; // editions now arrive without a deploy
 
-function readJson(p: string): any | null {
-  try {
-    return JSON.parse(fs.readFileSync(p, "utf8"));
-  } catch {
-    return null;
-  }
-}
+type DayLike = { stories?: { slug?: string }[] } | null;
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [
     { url: BASE, changeFrequency: "daily", priority: 1 },
     { url: `${BASE}/archive`, changeFrequency: "daily", priority: 0.7 },
@@ -30,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // Today's stories
-  const edition = readJson(path.join(process.cwd(), "data", "edition.json"));
+  const edition = (await getEditionRaw()) as DayLike;
   for (const s of edition?.stories ?? []) {
     if (s?.slug) {
       entries.push({
@@ -42,23 +36,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   // Archived editions and their stories
-  const archiveDir = path.join(process.cwd(), "data", "archive");
-  let dates: string[] = [];
-  try {
-    dates = fs
-      .readdirSync(archiveDir)
-      .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
-      .map((f) => f.replace(".json", ""));
-  } catch {
-    /* no archive yet */
-  }
+  const index = await getArchiveIndexRaw();
+  const dates: string[] = (Array.isArray(index) ? index : [])
+    .map((e: { date?: string }) => e?.date || "")
+    .filter((d: string) => /^\d{4}-\d{2}-\d{2}$/.test(d));
   for (const date of dates) {
     entries.push({
       url: `${BASE}/archive/${date}`,
       changeFrequency: "monthly",
       priority: 0.6,
     });
-    const day = readJson(path.join(archiveDir, `${date}.json`));
+    const day = (await getArchiveDayRaw(date)) as DayLike;
     for (const s of day?.stories ?? []) {
       if (s?.slug) {
         entries.push({

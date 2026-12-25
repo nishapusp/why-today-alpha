@@ -1,5 +1,4 @@
-import fs from "fs";
-import path from "path";
+import { getGlossaryRaw } from "@/lib/editionStore";
 import Link from "next/link";
 import { GlossaryEntry } from "@/lib/types";
 
@@ -11,19 +10,14 @@ export const metadata = {
     "Every banking, finance, and policy term Why Today has explained — a growing plain-language glossary for anyone following India's economy and markets.",
 };
 
-function loadGlossary(): GlossaryEntry[] {
-  try {
-    const raw = fs.readFileSync(path.join(process.cwd(), "data", "glossary.json"), "utf8");
-    const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter((g) => g && g.term && g.definition);
-  } catch {
-    return [];
-  }
+async function loadGlossary(): Promise<GlossaryEntry[]> {
+  const parsed = await getGlossaryRaw();
+  if (!Array.isArray(parsed)) return [];
+  return (parsed as GlossaryEntry[]).filter((g) => g && g.term && g.definition);
 }
 
-export default function GlossaryPage() {
-  const glossary = loadGlossary().sort((a, b) =>
+export default async function GlossaryPage() {
+  const glossary = (await loadGlossary()).sort((a, b) =>
     a.term.localeCompare(b.term, "en", { sensitivity: "base" })
   );
 

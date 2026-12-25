@@ -58,8 +58,11 @@ function main() {
     const cwd = path.join(__dirname, "..");
     execSync(`git add data/edition.json${archived ? " data/archive" : ""}`, { stdio: "inherit", cwd });
     execSync(`git commit -m "Roll edition date to ${today} (midnight IST)${archived ? " + archive previous day" : ""}"`, { stdio: "inherit", cwd });
+    // Publish to Netlify Blobs and mark the commit [skip netlify] (no deploy).
+    // If the sync fails, the commit stays unmarked and the push deploys as before.
+    execSync("node scripts/sync-edition-blobs.js --cards --mark-skip", { stdio: "inherit", cwd });
     execSync("git push", { stdio: "inherit", cwd });
-    console.log("Pushed — Netlify will redeploy with today's date. Fresh stories arrive at the next scheduled generation run.");
+    console.log("Pushed. The site shows today's date via Blobs (or a deploy if the sync failed). Fresh stories arrive at the next scheduled generation run.");
   } catch (err) {
     console.error("Git commit/push failed — file is written locally; commit and push manually if not running in CI.");
     console.error(err.message);
