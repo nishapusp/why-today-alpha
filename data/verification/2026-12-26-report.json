@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T21:21:01.080Z",
+  "results": [
+    {
+      "slug": "bangladesh-border-turmoil-halts-indian-freight-trains",
+      "headline": "Why Did Stranded Freight Trains Force India to Stop Border Trade?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "iran-irgc-threatens-us-ai-data-centers-middle-east",
+      "headline": "Why Is Iran Threatening to Target Middle East AI Centers?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "$50 billion plus invested in Middle East AI and cloud infrastructure by global tech firms",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any specific dollar amount invested in Middle East AI or cloud infrastructure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "80% share of crude oil imported by India, with heavy reliance on Gulf suppliers",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain any data regarding India's crude oil import percentages.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "20% of global oil supply passes through the strategic Strait of Hormuz",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain any data regarding the percentage of global oil supply passing through the Strait of Hormuz.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "72 hours monitoring window established by global energy traders following the threat",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any monitoring window established by energy traders.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Gulf nations supply nearly half of India's crude oil imports",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain any data regarding India's crude oil import sources or percentages.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Gulf AI Infrastructure Value = $50 billion",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this valuation.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "India Crude Import Share = 80%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Strait Oil Transit Share = 20%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "While the central event (the IRGC threat) is supported by the source, the story includes several specific quantitative claims regarding infrastructure investment, oil transit percentages, and India's import dependencies that are not present in the provided source text.",
+      "digestHash": "6bb42f74eaea2a07"
+    },
+    {
+      "slug": "michael-burry-buys-broadcom-ai-chip-hardware-shift",
+      "headline": "Why Is Big Short's Michael Burry Buying Broadcom Stock Now?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Disclosure filings released on Friday revealed that Michael Burry's investment firm has accumulated shares in Broadcom",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states Burry revealed his purchase in a Substack post on Thursday, not through regulatory disclosure filings released on Friday.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Custom ASIC Market Projection = $100 billion",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Hyperscaler Cost Savings = 30%",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies Michael Burry's investment in Broadcom as reported in the source, but includes specific data points (market projections and cost savings) that are not present in the provided text. Additionally, the story incorrectly attributes the news to regulatory filings released on Friday, whereas the source specifies a Substack post on Thursday.",
+      "digestHash": "9ec635765a4521bf"
+    },
+    {
+      "slug": "quest-global-files-drhp-10766-crore-ipo",
+      "headline": "Why Is Carlyle-Backed Quest Global Launching a ₹10,766 Crore IPO?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Founded in 1997",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the company's founding year.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core facts regarding the IPO size and the nature of the filing are verified by the source. The founding year claim is not present in the provided source text.",
+      "digestHash": "d3fb653326a5870d"
+    },
+    {
+      "slug": "bangladesh-locks-indian-border-hasina-return",
+      "headline": "Why Is Bangladesh Locking Its Indian Border Right Now?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "This move directly affects bilateral trade corridors that handle over $12 billion in annual trade",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention any specific annual trade volume figures, including the $12 billion claim.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to 2024: When routine trade flowed through six land ports, current security operations have effectively isolated key commercial nodes",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that rallies are covering six land ports, but it does not provide a comparison to 2024 trade flows or state that trade flowed through exactly six land ports in 2024.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "It disrupts vital trade corridors that handle over $12 billion in annual bilateral commerce.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the DGFI report's warnings regarding Sheikh Hasina's return and the resulting security measures. However, it includes specific economic trade figures ($12 billion) that are not present in the provided source text.",
+      "digestHash": "4a25923aebb7cea0"
+    },
+    {
+      "slug": "straive-files-drhp-3000-crore-ipo-sebi",
+      "headline": "Why is tech content services firm Straive knocking on stock market doors?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Q1 2026 = 1200",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data points for IPO filings in Q1 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Q3 2026 = 2400",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data points for IPO filings in Q3 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Q4 2026 = 3000",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain data points for IPO filings in Q4 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The central event regarding Straive's IPO filing is verified by the source. However, the chart data points provided in the story are not supported by the source text.",
+      "digestHash": "8898471b1753ae7a"
+    },
+    {
+      "slug": "domestic-institutional-investment-real-estate-3-billion",
+      "headline": "Why did local big money flood Indian real estate with $3 billion?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Compared to 2021 when foreign investors accounted for over 80% of institutional property capital, today's market exhibits a far more balanced capital base backed by domestic savings.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text provides data for 2025 and 2026, but contains no information regarding the year 2021 or the specific claim that foreign investors accounted for over 80% of institutional property capital in that year.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the 2026 investment figures and market shares as provided in the source text. However, it includes a historical comparison to 2021 that is not supported by the provided source material.",
+      "digestHash": "f86223c24036e10f"
+    },
+    {
+      "slug": "gujarat-lpg-to-png-switch-subsidy-policy",
+      "headline": "Why is Gujarat paying families ₹6,000 to drop cooking gas cylinders?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "80%+ reduction in upfront connection barrier costs for domestic piped gas setup.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the financial assistance amounts (Rs 6,000 and Rs 3,000) but does not provide any data regarding the total upfront cost of a PNG connection or the percentage reduction this subsidy represents.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "State municipal gas distributors open online benefit application portals, targeting 500,000 household conversions over the next fiscal year.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the launch of a dedicated single-window online portal for approvals, but it does not mention a target of 500,000 household conversions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core facts regarding the policy launch and the subsidy amounts are verified. However, the story includes specific figures (80% cost reduction and a 500,000 household target) that are not present in the provided source text.",
+      "digestHash": "606717c75e412957"
+    }
+  ]
+}
