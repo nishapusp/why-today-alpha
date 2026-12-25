@@ -8,12 +8,16 @@ import type { CmaJob } from "@/lib/cma";
  * on a domain verified in Resend). Without a verified domain Resend only
  * delivers to the account owner's own address.
  *
+ * Replies go to CMA_MAIL_REPLY_TO (default whytoday.in@gmail.com).
+ *
  * Privacy: the email carries only the borrower pseudonym and a link to
  * whytoday.in/cma. No figures, files or the officer's notes.
  */
 export type CmaMailKind = "needs_info" | "done" | "failed";
 
 const SITE = process.env.CMA_SITE_URL || "https://whytoday.in";
+// whytoday.in has no mailbox, so officers' replies go to the team's Gmail.
+const REPLY_TO = process.env.CMA_MAIL_REPLY_TO || "whytoday.in@gmail.com";
 
 function esc(s: string): string {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] as string);
@@ -67,7 +71,7 @@ export async function sendCmaMail(job: CmaJob, kind: CmaMailKind): Promise<"sent
     const r = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from, to: job.email, subject: c.subject, html, text }),
+      body: JSON.stringify({ from, to: job.email, reply_to: REPLY_TO, subject: c.subject, html, text }),
       signal: ctl.signal,
     });
     clearTimeout(t);
