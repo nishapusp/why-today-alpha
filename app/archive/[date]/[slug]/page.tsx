@@ -2,6 +2,18 @@ import { notFound } from "next/navigation";
 import { getArchiveIndex, getArchivedEdition, getArchivedStoryBySlug } from "@/lib/getData";
 import StoryDetailView from "@/components/StoryDetailView";
 import { getTermDefinitions } from "@/lib/glossaryLookup";
+import { storyMetadata, newsArticleJsonLd, jsonLd } from "@/lib/seo";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ date: string; slug: string }>;
+}) {
+  const { date, slug } = await params;
+  const story = await getArchivedStoryBySlug(date, slug);
+  if (!story) return {};
+  return storyMetadata(story, `/archive/${date}/${slug}`, { editionDate: date });
+}
 
 export async function generateStaticParams() {
   const index = await getArchiveIndex();
@@ -36,6 +48,11 @@ export default async function ArchivedStoryPage({
       : undefined;
 
   return (
+    <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={jsonLd(newsArticleJsonLd(story, `/archive/${date}/${slug}`, date))}
+    />
     <StoryDetailView
       story={story}
       backHref={`/archive/${date}`}
@@ -46,5 +63,6 @@ export default async function ArchivedStoryPage({
       position={edition && idx >= 0 ? { index: idx + 1, total: edition.stories.length } : undefined}
       linkBase={`/archive/${date}`}
     />
+    </>
   );
 }

@@ -8,7 +8,7 @@ const BASE = "https://whytoday.in";
 // Slugs are encoded: one archive slug ("l&t-…") contained "&", which made the whole XML invalid.
 export const revalidate = 3600; // editions now arrive without a deploy
 
-type DayLike = { stories?: { slug?: string }[] } | null;
+type DayLike = { date?: string; stories?: { slug?: string }[] } | null;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [
@@ -30,6 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (s?.slug) {
       entries.push({
         url: `${BASE}/story/${encodeURIComponent(s.slug)}`,
+        ...(edition?.date ? { lastModified: edition.date } : {}),
         changeFrequency: "daily",
         priority: 0.9,
       });
@@ -44,6 +45,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const date of dates) {
     entries.push({
       url: `${BASE}/archive/${date}`,
+      lastModified: date,
       changeFrequency: "monthly",
       priority: 0.6,
     });
@@ -52,6 +54,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       if (s?.slug) {
         entries.push({
           url: `${BASE}/archive/${date}/${encodeURIComponent(s.slug)}`,
+          lastModified: date,
           changeFrequency: "monthly",
           priority: 0.5,
         });

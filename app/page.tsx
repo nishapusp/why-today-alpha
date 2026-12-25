@@ -11,6 +11,10 @@ import ShareWebsiteButton from "@/components/ShareWebsiteButton";
 import QuickReadsFill from "@/components/QuickReadsFill";
 import BankersDeskSection from "@/components/BankersDeskSection";
 
+import { siteJsonLd, jsonLd } from "@/lib/seo";
+
+export const metadata = { alternates: { canonical: "/" } };
+
 export const revalidate = 300; // re-check Airtable at most every 5 minutes
 
 function greeting(): string {
@@ -58,6 +62,7 @@ export default async function Home() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(siteJsonLd())} />
       <main className="max-w-2xl mx-auto px-4 py-6 space-y-4 overflow-x-hidden">
         <div
           className="relative overflow-hidden rounded-2xl px-5 py-5 -mx-1"

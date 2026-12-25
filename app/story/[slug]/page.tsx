@@ -2,6 +2,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { getLatestEdition, getStoryBySlug, getArchiveIndex, getArchivedEdition } from "@/lib/getData";
 import StoryDetailView from "@/components/StoryDetailView";
 import { getTermDefinitions } from "@/lib/glossaryLookup";
+import { storyMetadata, newsArticleJsonLd, jsonLd } from "@/lib/seo";
 
 export const revalidate = 300;
 
@@ -13,24 +14,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const story = await getStoryBySlug(slug);
   if (!story) return {};
-  return {
-    title: story.headline,
-    description: story.summary,
-    openGraph: {
-      title: story.headline,
-      description: story.summary,
-      type: "article",
-      // Pre-rendered 1080x1350 share card (scripts/generate-share-cards.js).
-      // WhatsApp/Telegram/Twitter link previews all pick this up.
-      images: [{ url: `/cards/${slug}.png`, width: 1080, height: 1350 }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: story.headline,
-      description: story.summary,
-      images: [`/cards/${slug}.png`],
-    },
-  };
+  const edition = await getLatestEdition();
+  return storyMetadata(story, `/story/${slug}`, { card: `/cards/${slug}.png`, editionDate: edition.date });
 }
 
 export async function generateStaticParams() {
@@ -73,6 +58,11 @@ export default async function StoryPage({
     idx >= 0 && idx < edition.stories.length - 1 ? edition.stories[idx + 1] : undefined;
 
   return (
+    <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={jsonLd(newsArticleJsonLd(story, `/story/${slug}`, edition.date, `/cards/${slug}.png`))}
+    />
     <StoryDetailView
       story={story}
       backHref="/"
@@ -82,5 +72,6 @@ export default async function StoryPage({
       terms={await getTermDefinitions(story.knowledgeChain)}
       position={idx >= 0 ? { index: idx + 1, total: edition.stories.length } : undefined}
     />
+    </>
   );
 }

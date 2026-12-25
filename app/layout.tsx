@@ -63,6 +63,11 @@ export const metadata: Metadata = {
     description: "Banking, economy & markets — verified, explained, in 1 minute a day.",
     images: ["/cards/site-share.png"],
   },
+  // Google Search Console ownership tag (Netlify env GOOGLE_SITE_VERIFICATION,
+  // the content="..." value from Search Console's "HTML tag" method).
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
