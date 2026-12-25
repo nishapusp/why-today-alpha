@@ -5,6 +5,7 @@ import { BANKS, QUESTIONS } from "@/lib/interview";
 import { getEditionRaw, getArchiveIndexRaw, getArchiveDayRaw } from "@/lib/editionStore";
 
 const BASE = "https://whytoday.in";
+// Slugs are encoded: one archive slug ("l&t-…") contained "&", which made the whole XML invalid.
 export const revalidate = 3600; // editions now arrive without a deploy
 
 type DayLike = { stories?: { slug?: string }[] } | null;
@@ -28,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const s of edition?.stories ?? []) {
     if (s?.slug) {
       entries.push({
-        url: `${BASE}/story/${s.slug}`,
+        url: `${BASE}/story/${encodeURIComponent(s.slug)}`,
         changeFrequency: "daily",
         priority: 0.9,
       });
@@ -50,7 +51,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const s of day?.stories ?? []) {
       if (s?.slug) {
         entries.push({
-          url: `${BASE}/archive/${date}/${s.slug}`,
+          url: `${BASE}/archive/${date}/${encodeURIComponent(s.slug)}`,
           changeFrequency: "monthly",
           priority: 0.5,
         });
