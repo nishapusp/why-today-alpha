@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T03:30:00+05:30",
+  "stories": [
+    {
+      "slug": "rbi-digital-payments-customer-protection-100-per-day-20261225",
+      "date": "2026-12-25",
+      "kind": "RBI circular",
+      "headline": "RBI makes ₹100-a-day payout automatic when failed digital payments are not reversed on time",
+      "dek": "New customer protection directions, effective immediately, pull failed-transaction timelines, automatic compensation and online dispute handling into one rulebook for banks and payment companies.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Immediately (24 December 2026)",
+      "appliesTo": [
+        "All banks",
+        "Authorised non-bank payment system operators and participants",
+        "Third-party UPI apps"
+      ],
+      "atAGlance": [
+        "The Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 took effect on 24 December.",
+        "If a failed UPI, IMPS, ATM or card transaction is not reversed within the set time, the customer gets ₹100 for each day of delay without having to complain.",
+        "Every payment operator must run a rule-based online dispute system, and unresolved disputes can go to the RBI Ombudsman after one month."
+      ],
+      "keyNumbers": [
+        {
+          "value": "₹100",
+          "label": "Automatic compensation per day of delay"
+        },
+        {
+          "value": "T+1",
+          "label": "Reversal deadline for a failed UPI or IMPS fund transfer"
+        },
+        {
+          "value": "T+5",
+          "label": "Deadline for failed UPI merchant payments and ATM cash not dispensed"
+        },
+        {
+          "value": "4",
+          "label": "Older circulars (2015 to 2020) repealed"
+        }
+      ],
+      "whatChanged": "On Thursday, 24 December, the RBI issued the Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026. They apply at once to every payment system provider and participant, banks and non-banks alike, for domestic transactions. The directions repeal four circulars issued between 2015 and 2020, while keeping earlier approvals and actions valid.\n\nThe core rule is about failed transactions. Where a customer's account is debited but the money does not reach the beneficiary, or an ATM debits without giving cash, the bank or operator must reverse it within a fixed turnaround time. For a failed UPI fund transfer or IMPS, the beneficiary bank must reverse by the next day (T+1). For a UPI merchant payment that the merchant has not confirmed, the limit is five days (T+5). ATM and micro-ATM failures also get T+5. Card-to-card transfers are T+1, and PoS and online card payments are T+5, according to Elets BFSI's reading of the directions. After the deadline, the customer earns ₹100 for every day of delay, paid suo motu, with no complaint or claim needed.\n\nThe directions also deal with how complaints are handled. Every payment system operator must provide an Online Dispute Resolution system that is rule-based and system-driven, with as little manual work as possible. Third-party UPI apps must let users raise a grievance inside the app and give each one a unique reference number. If the dispute is still open after one month, the customer can go to the RBI's Integrated Ombudsman. Branded products such as wallets and white-label ATMs must show the name of the RBI-authorised company behind them, and operators must run awareness campaigns on payment fraud in several languages.",
+      "forBankers": "The money rule is not new, but it is now part of one master set and is being watched closely. Failed-transaction reversals sit with operations and reconciliation teams, and every day of delay now costs ₹100 per customer without any complaint being filed. Check that your switch, UPI and ATM reconciliation jobs flag debits without credits on the same day. Make sure branch staff can tell customers the exact timeline for each channel. Complaint teams should expect more ombudsman cases from customers whose online disputes stay open beyond a month.",
+      "forCustomers": "If money leaves your account but the payment fails, your bank must return it quickly: by the next day for a UPI or IMPS transfer, and within five days for a failed ATM withdrawal or an unconfirmed UPI shop payment. If it is late, you should get ₹100 for each extra day without asking. You can raise a dispute inside your UPI app, and go to the RBI Ombudsman if it is not settled within a month.",
+      "actionPoints": [
+        "Ask your operations team for a daily report of failed UPI, IMPS and ATM debits still unreversed after the turnaround time.",
+        "Confirm that ₹100-a-day compensation is credited automatically by your system, not only after a complaint.",
+        "Brief branch staff on the T+1 and T+5 timelines so they can answer customers correctly.",
+        "Keep dispute reference numbers in complaint registers so cases can be traced if they reach the Ombudsman."
+      ],
+      "timeMachine": {
+        "today": "The RBI has folded its failed-transaction and dispute rules into a single customer protection direction, effective 24 December 2026.",
+        "pastEvents": [
+          {
+            "period": "September 2019",
+            "headline": "Turnaround times set",
+            "detail": "The RBI fixed auto-reversal timelines of one to five days across eight channels, including ATMs, cards, IMPS, UPI and prepaid cards, with most compensation set at ₹100 a day."
+          },
+          {
+            "period": "2021",
+            "headline": "Integrated ombudsman scheme",
+            "detail": "Customer complaints against RBI-regulated entities are now heard under the Reserve Bank – Integrated Ombudsman Scheme, 2021."
+          },
+          {
+            "period": "2025-26",
+            "headline": "Digital payments top complaints",
+            "detail": "An RBI Bulletin study found about 1.08 lakh ombudsman complaints were decided in favour of customers in 2025-26, with digital payments among four categories making up about 60%."
+          }
+        ],
+        "future": "Banks and payment operators must comply now. Watch for NPCI operating circulars that align UPI dispute flows with the new directions."
+      },
+      "sources": [
+        {
+          "name": "RBI: Digital Payments – Customer Protection Directions, 2026",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI): RBI mandates automatic compensation for delays in reversing failed transactions",
+          "url": "https://www.tribuneindia.com/news/automatic-refund-rs-100/rbi-consolidates-digital-payment-protection-norms-mandates-automatic-compensation-for-delays-in-reversing-failed-transactions",
+          "primary": false
+        },
+        {
+          "name": "Elets BFSI: RBI digital payments rules, ₹100 auto payout",
+          "url": "https://bfsi.eletsonline.com/rbi-digital-payments-customer-protection/",
+          "primary": false
+        },
+        {
+          "name": "Business Standard (2019): RBI sets turnaround time for failed transactions",
+          "url": "https://www.business-standard.com/article/finance/rbi-tightens-norms-for-banks-up-penalties-for-failed-atm-transactions-119092001334_1.html",
+          "primary": false
+        }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "rbi-payment-systems-miscellaneous-directions-10-circulars-20261225",
+      "date": "2026-12-25",
+      "kind": "RBI circular",
+      "headline": "RBI merges 10 payment circulars into one rulebook, bars new proprietary QR codes",
+      "dek": "The new Payment Systems – Miscellaneous Directions cover offline and UPI Lite limits, fraud reporting, FASTag, QR codes and inward remittances, and take effect immediately.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Immediately (24 December 2026)",
+      "appliesTo": [
+        "All banks",
+        "Authorised payment system operators",
+        "Non-bank payment participants",
+        "AePS operators"
+      ],
+      "atAGlance": [
+        "The RBI issued the Payment Systems – Miscellaneous Directions, 2026 on 24 December, replacing 10 earlier circulars and guidelines.",
+        "No payment operator may launch a new proprietary QR code; UPI QR and Bharat QR remain the interoperable standards.",
+        "All payment frauds, including attempts and whatever their value, must be reported within seven calendar days."
+      ],
+      "keyNumbers": [
+        {
+          "value": "10",
+          "label": "Circulars and guidelines folded into one direction"
+        },
+        {
+          "value": "₹500 / ₹2,000",
+          "label": "Offline payment limit per transaction / per instrument"
+        },
+        {
+          "value": "₹1,000 / ₹5,000",
+          "label": "UPI Lite limit per transaction / overall"
+        },
+        {
+          "value": "7 days",
+          "label": "Deadline to report any payment fraud or attempt"
+        }
+      ],
+      "whatChanged": "The RBI on Thursday, 24 December, issued the Payment Systems – Miscellaneous Directions, 2026. They bring together 10 earlier circulars and guidelines on digital payments and apply immediately to banks, authorised payment system operators and other participants. Reports did not list the 10 circulars by name.\n\nMuch of the text restates limits banks already follow. An offline payment can be up to ₹500, and the total offline balance on one instrument can be up to ₹2,000 at any time. UPI Lite stays at ₹1,000 per transaction and ₹5,000 overall. Individuals can pay through UPI from pre-sanctioned credit lines of eligible scheduled commercial banks, with their prior consent; banks set limits, tenure and interest under board-approved policies. Every payment fraud, including an attempted one and regardless of amount, must be reported within seven calendar days of detection or of the customer's report.\n\nSome provisions read as fresh rules. No payment system operator may launch a new proprietary QR code for any payment; existing interoperable UPI QR and Bharat QR codes continue. UPI, cards and non-bank prepaid instruments can be linked to FASTag for toll and parking. According to Elets BFSI, overseas money transfer companies can no longer sign exclusivity agreements with RBI-regulated Indian agents, because such clauses hurt competition and pricing.\n\nOn inward cross-border payments, banks must alert the customer as soon as a payment message arrives and try to credit funds received during forex market hours on the same business day, which folds in the RBI's April 2026 guidelines. For Aadhaar-enabled payment operators, banks must do due diligence and periodic KYC updates, and fresh KYC is needed before reactivating an operator who has been inactive for three months. Payment providers are also asked to review systems and devices so persons with disabilities can use them safely.",
+      "forBankers": "Compliance teams should map the 10 old circulars in their policy library to the new direction and update references. The seven-day fraud reporting rule covers attempts as well as completed frauds, so make sure branch-level attempts reach the reporting team. Forex and remittance desks should check that inward payment alerts go out immediately and that same-day credit during market hours is the norm. If your bank sponsors AePS operators, check inactivity reports: an operator idle for three months needs fresh KYC before going live again.",
+      "forCustomers": "Small offline payments and UPI Lite limits stay as they are. Money sent to you from abroad should trigger an alert as soon as your bank receives the message, and banks should try to credit it the same working day. You can link UPI or a card to your FASTag for tolls and parking.",
+      "actionPoints": [
+        "Update internal circular references to the Payment Systems – Miscellaneous Directions, 2026.",
+        "Check that attempted payment frauds are captured and reported within seven calendar days.",
+        "Review inward remittance alerts and same-day credit performance.",
+        "Run fresh KYC before reactivating any AePS operator inactive for three months."
+      ],
+      "timeMachine": {
+        "today": "The RBI has consolidated 10 digital payment circulars into one direction, effective 24 December 2026.",
+        "pastEvents": [
+          {
+            "period": "September 2022",
+            "headline": "UPI Lite launched",
+            "detail": "UPI Lite was introduced for small, PIN-free payments."
+          },
+          {
+            "period": "August 2023",
+            "headline": "Offline limit raised",
+            "detail": "From 24 August 2023 the offline payment limit went up from ₹200 to ₹500 per transaction, with the total kept at ₹2,000."
+          },
+          {
+            "period": "December 2024",
+            "headline": "UPI Lite limits raised",
+            "detail": "On 4 December 2024 the RBI raised UPI Lite limits to ₹1,000 per transaction and ₹5,000 for the wallet."
+          },
+          {
+            "period": "April 2026",
+            "headline": "Faster inward remittances",
+            "detail": "The RBI issued guidelines asking banks to speed up credit of cross-border inward payments; these are now part of the new direction."
+          }
+        ],
+        "future": "Banks should expect NPCI and card networks to issue circulars aligning their rules with the consolidated direction."
+      },
+      "sources": [
+        {
+          "name": "RBI: Payment Systems – Miscellaneous Directions, 2026",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13808",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI): RBI consolidates 10 digital payment circulars",
+          "url": "https://www.tribuneindia.com/news/business/rbi-consolidates-10-digital-payment-circulars-into-single-regulatory-framework-covers-fastag-upi-and-qr-codes",
+          "primary": false
+        },
+        {
+          "name": "Elets BFSI: RBI payment systems rules on FASTag, UPI and remittances",
+          "url": "https://bfsi.eletsonline.com/rbi-payment-systems-rules-fastag-upi/",
+          "primary": false
+        },
+        {
+          "name": "Business Standard (2024): RBI raises UPI Lite limits",
+          "url": "https://www.business-standard.com/finance/news/rbi-enhances-upi-lite-wallet-limits-updates-offline-payments-framework-124120401144_1.html",
+          "primary": false
+        }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "digital-fraud-compensation-85-percent-starts-jan-1-20261225",
+      "date": "2026-12-25",
+      "kind": "Compliance",
+      "headline": "From 1 January, fraud victims can get 85% of losses back, up to ₹25,000",
+      "dek": "RBI's digital fraud compensation framework starts in a week. Banks carry the burden of proof, part-fund payouts, and must decide complaints within 45 days.",
+      "issuedBy": "RBI",
+      "effectiveDate": "1 January 2027",
+      "appliesTo": [
+        "All commercial banks",
+        "Individual customers, including sole proprietors"
+      ],
+      "atAGlance": [
+        "For electronic banking frauds from 1 January 2027, eligible customers get 85% of the net loss or ₹25,000, whichever is lower, once in a lifetime.",
+        "It covers losses up to ₹50,000, and the fraud must be reported to the bank and to the cyber crime portal or helpline 1930 within five calendar days.",
+        "The RBI pays 65% of the compensation, and the customer's bank and the beneficiary bank pay 10% each in domestic cases."
+      ],
+      "keyNumbers": [
+        {
+          "value": "85%",
+          "label": "Share of net loss compensated"
+        },
+        {
+          "value": "₹25,000",
+          "label": "Maximum payout, once in a lifetime"
+        },
+        {
+          "value": "5 days",
+          "label": "Window to report to the bank and 1930 or the cyber crime portal"
+        },
+        {
+          "value": "45 days",
+          "label": "Time for banks to decide a domestic complaint (60 days cross-border)"
+        }
+      ],
+      "whatChanged": "The RBI finalised amendments to its framework on limiting customer liability in digital transactions on 24 June 2026, and deferred the start by six months to 1 January 2027. The rules apply to electronic banking transactions on or after that date, and the compensation covers frauds occurring within one year of the start.\n\nAn eligible customer, an individual including a sole proprietor, gets 85% of the net loss after recoveries, or ₹25,000, whichever is lower. This is allowed once in a lifetime and covers losses up to ₹50,000. Frauds above that follow existing procedures. To qualify, the customer must report the fraud to the bank and to the National Cyber Crime Reporting Portal or helpline 1930 within five calendar days.\n\nThe money comes from three places. In a domestic case where the payout is 85%, the RBI pays 65% of the loss and the customer's bank and the beneficiary bank pay 10% each. When the loss is between ₹29,412 and ₹50,000, so the payout hits the ₹25,000 cap, the RBI pays ₹19,118 and each bank ₹2,941. In cross-border cases the customer's bank pays the share that would have come from the beneficiary bank.\n\nThe framework also tightens banks' duties. The burden of proving customer liability lies with the bank. Banks must offer round-the-clock channels to report fraud and lost cards, send instant SMS alerts for all electronic transactions above ₹500, and decide complaints within 45 calendar days for domestic and 60 for cross-border cases. Disputed credit card amounts must be shadow-reversed within five days without extra interest. Customers bear no loss where the bank's negligence caused the fraud, or where a third-party breach is reported within five days.",
+      "forBankers": "This starts in seven days. Your bank pays 10% of each eligible domestic fraud as the customer's bank, and another 10% when the fraudster's account is with you. That puts a price on weak mule-account monitoring. Branch staff must tell customers to report to both the bank and 1930 within five days, since missing either can cost them the payout. Check that SMS alerts fire above ₹500, that 24x7 reporting works, and that complaint teams can close cases inside 45 days. Keep records: the bank must prove any customer liability.",
+      "forCustomers": "If you lose money to a digital fraud from 1 January, report it to your bank and on 1930 or cybercrime.gov.in within five days. If the loss is up to ₹50,000, you can get 85% of it back, up to ₹25,000, once in your life. Your bank must decide your complaint within 45 days.",
+      "actionPoints": [
+        "Put up branch notices on the five-day rule and the 1930 helpline before 1 January.",
+        "Test that SMS alerts go out for every electronic transaction above ₹500 and email alerts where registered.",
+        "Set up a tracker so every fraud complaint is decided within 45 days (60 for cross-border).",
+        "Review mule-account monitoring, since your bank also pays when it holds the beneficiary account.",
+        "Train staff to log the date the customer reported, as evidence for eligibility."
+      ],
+      "timeMachine": {
+        "today": "The RBI's digital fraud compensation framework takes effect on 1 January 2027.",
+        "pastEvents": [
+          {
+            "period": "July 2017",
+            "headline": "Customer liability capped",
+            "detail": "The RBI gave zero liability for third-party frauds reported within three days and capped liability at ₹5,000 to ₹25,000 for reports in four to seven working days, with credit due within 10 working days."
+          },
+          {
+            "period": "March 2026",
+            "headline": "Draft framework issued",
+            "detail": "The RBI released draft amendments for comments until 6 April 2026, proposing a start date of 1 July 2026 and a 30-day complaint deadline."
+          },
+          {
+            "period": "June 2026",
+            "headline": "Final rules, later start",
+            "detail": "The final framework on 24 June 2026 set the 85% or ₹25,000 payout, moved the start to 1 January 2027, and set 45 and 60 days for complaints."
+          }
+        ],
+        "future": "Compensation applies to frauds from 1 January 2027 to the end of that year. Watch for RBI operational guidance on how banks claim the RBI's 65% share."
+      },
+      "sources": [
+        {
+          "name": "Business Standard: RBI caps compensation for digital fraud victims at ₹25,000",
+          "url": "https://www.business-standard.com/industry/banking/rbi-finalises-fraud-compensation-framework-for-victims-of-digital-fraud-126062401240_1.html",
+          "primary": false
+        },
+        {
+          "name": "Business Standard: RBI issues Amendment Directions on limiting customer liability",
+          "url": "https://www.business-standard.com/markets/capital-market-news/rbi-issues-amendment-directions-on-review-of-framework-of-limiting-customer-liability-in-digital-transactions-126062500400_1.html",
+          "primary": false
+        },
+        {
+          "name": "Upstox: RBI's digital fraud compensation rules explained",
+          "url": "https://upstox.com/news/personal-finance/latest-updates/rbi-s-digital-fraud-compensation-rules-2026-how-will-bank-customers-get-25-000-or-more-explained/article-195942/",
+          "primary": false
+        },
+        {
+          "name": "MediaNama: RBI's draft amendments explained (March 2026)",
+          "url": "https://www.medianama.com/2026/03/223-rbi-amendments-bank-policies-customer-protection-digital-transactions/",
+          "primary": false
+        }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "bank-of-india-suspends-online-transfers-cyber-incident-20261225",
+      "date": "2026-12-25",
+      "kind": "PSB news",
+      "headline": "Bank of India halts online fund transfers and QR payments after suspected cyber attack",
+      "dek": "The bank says a few customers' login credentials may be compromised. It is the latest in a run of incidents that has prompted urgent RBI advisories to all banks.",
+      "issuedBy": "Bank of India",
+      "effectiveDate": "From 24 December 2026, until further notice",
+      "appliesTo": [
+        "Bank of India customers",
+        "All banks (RBI advisories)"
+      ],
+      "atAGlance": [
+        "Bank of India told the stock exchanges on 24 December that an attempted cyber incident was detected in the transaction flow of its Universal Application.",
+        "Fund transfers and new payee additions are suspended on retail and corporate internet banking and the mobile app, and QR payments are also off.",
+        "The bank says initial findings show no material impact on domestic operations; it has given no date for restoring services."
+      ],
+      "keyNumbers": [
+        {
+          "value": "3",
+          "label": "Bank of India cyber disclosures in six days (Kenya, Uganda, India)"
+        },
+        {
+          "value": "22",
+          "label": "Exploited software flaws RBI asked banks to patch"
+        }
+      ],
+      "whatChanged": "Bank of India disclosed on Thursday, 24 December, that an attempted cyber incident had been detected in the transaction flow of its Universal Application, and that the credentials of a few customers are suspected to be compromised. As a precaution, it suspended fund transfers and the addition of new beneficiaries across retail internet banking, mobile banking and corporate internet banking. A customer notice, as quoted in reports, also listed QR payments as suspended and the Omni Neo app as view-only. The bank said a detailed technical assessment is under way and that, on initial findings, there is no material impact on its domestic operations, financial performance or business continuity. It has not said how many customers are affected, whether any money was lost, or when services will return.\n\nThis is the bank's third disclosure in a week. On 19 December it reported unauthorised access attempts on its Kenya mobile app, suspended the app and put core banking at its Kenya centre on hold. On 21 December it reported an attempt on the app of Bank of India (Uganda) Limited and suspended the Uganda mobile banking network zone.\n\nThe wider sector is on alert. Bank of Maharashtra reported a ₹92.54 crore fraud earlier this month, and Indian Bank restored internet banking on 23 December after a long outage linked to bot traffic. According to Elets BFSI, the RBI sent banks confidential advisories on 20 and 22 December. The first asked them to patch 22 actively exploited software flaws at once, starting with internet-facing systems, and to check for past break-ins. The second asked for tighter internet banking authentication, limited admin access and end-to-end tracking of fund transfers.",
+      "forBankers": "If you work at Bank of India, expect branch footfall from customers who cannot transfer money online. Have NEFT and RTGS forms ready and check identity carefully, since stolen credentials may be used for social engineering at the counter too. Staff at every bank should treat this as a warning: watch for unusual beneficiary additions, password resets and logins from new devices. IT teams should confirm the RBI's 20 December patch list is closed and that past-exploitation checks have been run.",
+      "forCustomers": "If you bank with Bank of India, online transfers and QR payments are paused for now; you can still view your account in the app and use the branch for transfers. Change your internet banking password once services return, and never share OTPs or passwords with callers claiming to be from the bank.",
+      "actionPoints": [
+        "Bank of India branches: keep counter options ready for customers who need urgent transfers.",
+        "All banks: review new-beneficiary additions and high-value transfers from new devices over the past week.",
+        "Confirm with IT that all 22 flaws in the RBI's 20 December advisory are patched or isolated.",
+        "Remind customers through SMS that the bank never asks for OTPs or passwords."
+      ],
+      "timeMachine": {
+        "today": "Bank of India has suspended online fund transfers and QR payments after a suspected credential compromise disclosed on 24 December 2026.",
+        "pastEvents": [
+          {
+            "period": "19 December 2026",
+            "headline": "Kenya app attacked",
+            "detail": "Bank of India suspended its Kenya mobile app after unauthorised access attempts and put core banking at its Kenya centre on hold."
+          },
+          {
+            "period": "20 December 2026",
+            "headline": "RBI patch alert",
+            "detail": "The RBI told banks to patch 22 actively exploited software flaws immediately and check for earlier break-ins."
+          },
+          {
+            "period": "21 December 2026",
+            "headline": "Uganda zone suspended",
+            "detail": "Bank of India reported an access attempt on its Uganda unit's app and suspended the mobile banking network zone there."
+          },
+          {
+            "period": "22 December 2026",
+            "headline": "Internet banking advisory",
+            "detail": "A second RBI advisory asked banks to tighten internet banking authentication and track fund transfers end to end."
+          }
+        ],
+        "future": "Watch for Bank of India's update on restoring services and on how many customers were affected. The RBI may follow up its advisories with inspections."
+      },
+      "sources": [
+        {
+          "name": "CyberSIXT: Bank of India cyber attack, online fund transfers suspended (quotes exchange filing)",
+          "url": "https://cybersixt.com/originals/bank-of-india-cyber-attack",
+          "primary": false
+        },
+        {
+          "name": "Business Today: Bank of India flags another security incident, suspends Uganda mobile banking",
+          "url": "https://www.businesstoday.in/industry/banks/story/bank-of-india-flags-another-security-incident-suspends-uganda-mobile-banking-dmz-574842-2026-12-21",
+          "primary": false
+        },
+        {
+          "name": "Elets BFSI: RBI flags 22 exploited flaws in bank cybersecurity advisory",
+          "url": "https://bfsi.eletsonline.com/rbi-bank-cybersecurity-22-vulnerabilities/",
+          "primary": false
+        },
+        {
+          "name": "Business Standard: Spate of cyber incidents puts spotlight on PSU banks",
+          "url": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html",
+          "primary": false
+        }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "rbi-bulletin-inflation-entrenched-credit-deposit-gap-20261225",
+      "date": "2026-12-25",
+      "kind": "Rates & markets",
+      "headline": "RBI Bulletin: inflation becoming entrenched as credit runs ahead of deposits",
+      "dek": "RBI staff see inflation above 6% through March while bank credit grows 20.3% against deposits at 16.8%, keeping pressure on deposit rates and funding.",
+      "issuedBy": "RBI",
+      "appliesTo": [
+        "All commercial banks"
+      ],
+      "atAGlance": [
+        "The December RBI Bulletin's State of the Economy article says price pressures are becoming more entrenched and broad-based, with November CPI inflation at 6.17%.",
+        "Bank credit grew 20.3% year on year in November while deposits grew 16.8%.",
+        "A separate article found that four complaint types, including digital payments and credit cards, make up about 60% of ombudsman complaints."
+      ],
+      "keyNumbers": [
+        {
+          "value": "6.17%",
+          "label": "CPI inflation, November 2026 (6.09% in October)"
+        },
+        {
+          "value": "20.3% vs 16.8%",
+          "label": "Bank credit vs deposit growth, November"
+        },
+        {
+          "value": "$702 billion",
+          "label": "Forex reserves as of 11 December"
+        },
+        {
+          "value": "6%",
+          "label": "Repo rate after 75 bps of hikes since October"
+        }
+      ],
+      "whatChanged": "The RBI released its December Bulletin on 24 December. Its State of the Economy article, written by RBI staff, says inflation pressures are becoming more entrenched and broad-based. Retail inflation rose to 6.17% in November from 6.09% in October, above the upper tolerance level for a second month. Prices of cereals, pulses, milk, eggs, sugar, oils and spices picked up, and kharif foodgrain output is estimated to have fallen for the first time after ten years of record harvests. The RBI's projection has inflation above 6% in the October–December and January–March quarters, easing to 5.8% in April–June 2027. The authors note that softer global commodity prices may offer some relief.\n\nGrowth remains strong. The article says GDP growth has stayed above 7% for five straight quarters and that early indicators for the current quarter show continued momentum.\n\nFor banks, the key line is funding. Bank credit grew 20.3% year on year in November while deposits grew 16.8%, and the incremental credit-deposit ratio rose. Liquidity moved from a moderate surplus in November into deficit around mid-December, driven by high government cash balances and growth in currency. Short-term money market rates and corporate bond yields went up. On the external side, the rupee gained nearly 3% in November, foreign portfolio inflows were $17.8 billion, and forex reserves stood at $702 billion on 11 December.\n\nAnother Bulletin article used AI tools to study complaints under the Integrated Ombudsman Scheme. About 1.08 lakh complaints were decided in favour of customers in 2025-26, and four categories, digital payments, credit reporting, loan servicing and credit card servicing, accounted for about 60%. The RBI says views in Bulletin articles are the authors' own.",
+      "forBankers": "A 3.5 percentage point gap between credit and deposit growth means competition for deposits will stay intense, and FD rates may keep rising even after the hikes already made. Treasury and ALM teams should plan for tight liquidity into the March quarter. With inflation entrenched, more rate hikes cannot be ruled out, so repo-linked loan EMIs may rise at the next reset. The complaints study is a reminder: digital payments, credit reports, loan servicing and cards drive most ombudsman cases.",
+      "forCustomers": "Prices are rising faster than the RBI's comfort level, so loan rates linked to the repo may go up further. On the other side, banks are competing hard for deposits, which is good news for fixed deposit savers. Compare rates before renewing a deposit.",
+      "actionPoints": [
+        "Review deposit pricing against competitors, as the credit-deposit gap keeps funding tight.",
+        "Warn repo-linked borrowers that EMIs may change at the next reset.",
+        "Check branch complaint logs for digital payment, credit report, loan servicing and card issues, which drive most ombudsman cases."
+      ],
+      "timeMachine": {
+        "today": "The RBI's December Bulletin warns that inflation is becoming entrenched while bank credit outpaces deposits.",
+        "pastEvents": [
+          {
+            "period": "November 2025",
+            "headline": "Slower growth a year ago",
+            "detail": "A year earlier, bank credit was growing at 11.5% and deposits at 10.2%."
+          },
+          {
+            "period": "October 2026",
+            "headline": "Rate hikes begin",
+            "detail": "The RBI began raising the repo rate; cumulative hikes reached 75 basis points by December."
+          },
+          {
+            "period": "4 December 2026",
+            "headline": "Repo at 6%",
+            "detail": "The MPC raised the repo rate by 50 basis points to 6%."
+          },
+          {
+            "period": "Mid-December 2026",
+            "headline": "Liquidity turns to deficit",
+            "detail": "System liquidity swung from surplus to deficit as advance tax and GST outflows and high government cash balances drained funds."
+          }
+        ],
+        "future": "Economists quoted by Business Standard expect a further 25 to 50 basis points of hikes, taking the repo to 6.25-6.50%. Axis Bank's markets head expects the next move in February."
+      },
+      "sources": [
+        {
+          "name": "Business Standard: Inflationary pressures becoming entrenched and broad-based, says RBI Bulletin",
+          "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html",
+          "primary": false
+        },
+        {
+          "name": "Indian Masterminds: RBI Bulletin flags persistent inflation and global liquidity risks",
+          "url": "https://indianmasterminds.com/news/rbi-bulletin-december-2026-inflation-global-liquidity-indian-economy-261193/",
+          "primary": false
+        },
+        {
+          "name": "Policy Circle: Liquidity deficit exposes a deeper funding problem for banks",
+          "url": "https://www.policycircle.org/economy/banking-liquidity-deficit-rbi/",
+          "primary": false
+        }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "bharatpe-rbi-final-nod-online-offline-payment-aggregator-20261225",
+      "date": "2026-12-25",
+      "kind": "Payments",
+      "headline": "BharatPe gets RBI's final approval for both in-store and online payment aggregation",
+      "dek": "The QR and POS player now holds full aggregator authorisation for physical and online merchants, after merging the subsidiary that held its online licence.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Approval announced 21 December 2026",
+      "appliesTo": [
+        "Payment aggregators",
+        "Merchant acquiring banks"
+      ],
+      "atAGlance": [
+        "BharatPe's parent, Resilient Innovations, received the RBI's final authorisation as a payment aggregator for offline merchants using QR codes and POS terminals.",
+        "Its online aggregator authorisation now sits with the parent after it merged the wholly owned subsidiary that held that licence.",
+        "BharatPe says it serves more than two crore merchants in over 450 cities."
+      ],
+      "keyNumbers": [
+        {
+          "value": "2 crore+",
+          "label": "Merchants on BharatPe's network"
+        },
+        {
+          "value": "1.25 lakh+",
+          "label": "POS terminals (Inc42)"
+        },
+        {
+          "value": "45 crore+",
+          "label": "UPI transactions a month (Inc42)"
+        }
+      ],
+      "whatChanged": "BharatPe said on Monday, 21 December, that the RBI had given its parent company, Resilient Innovations Private Limited, final authorisation to operate as a payment aggregator for physical, in-store merchants through QR codes and POS terminals. The company also now holds online payment aggregator authorisation directly, after merging a wholly owned subsidiary that had held that approval.\n\nWith both approvals, BharatPe can process payments for merchants whether customers pay at a counter or online. The company says it serves more than two crore merchants across over 450 cities. Inc42 reported that it handles over 45 crore UPI transactions a month and runs more than 1.25 lakh POS terminals. BharatPe also has an NBFC arm, BharatPe Capital, and a stake in Unity Small Finance Bank.\n\nFor banks, the news matters mainly on the acquiring side. Payment aggregators sit between merchants and banks, collecting card and UPI payments and settling them to shops. Banks that hold escrow accounts for aggregators, or act as their acquiring or sponsor banks, deal with them every day, and a fully authorised aggregator is a simpler counterparty than one still awaiting approval. BharatPe's earlier history also shows how long the process can take: its online licence moved from in-principle approval to final approval over more than two years, according to Inc42.",
+      "forBankers": "Banks that keep escrow accounts or act as acquiring or sponsor banks for payment aggregators should check each aggregator's authorisation status for both online and offline business before onboarding or renewing the relationship. Merchant-side KYC and settlement monitoring remain the bank's concern too, especially now that every payment fraud, including attempts, must be reported within seven days under the RBI's new consolidated payment directions.",
+      "forCustomers": "Nothing changes when you pay at a shop using a BharatPe QR code or card machine. The approval means the company is now fully regulated by the RBI for both in-store and online payments. Payments and settlements continue as before.",
+      "timeMachine": {
+        "today": "BharatPe now holds full RBI authorisation for offline and online payment aggregation.",
+        "pastEvents": [
+          {
+            "period": "January 2023",
+            "headline": "In-principle online nod",
+            "detail": "BharatPe's subsidiary received the RBI's in-principle approval as an online payment aggregator, according to Inc42."
+          },
+          {
+            "period": "April 2025",
+            "headline": "Final online approval",
+            "detail": "The subsidiary got final online aggregator approval and planned a launch under the BharatPeX brand, according to Inc42."
+          }
+        ],
+        "future": "BharatPe can now offer combined in-store and online acceptance to merchants from a single regulated entity."
+      },
+      "sources": [
+        {
+          "name": "YourStory: BharatPe gets RBI nod for online, offline payment aggregation",
+          "url": "https://yourstory.com/2026/12/bharatpe-gets-rbi-nod-for-online-offline-payment-aggregation",
+          "primary": false
+        },
+        {
+          "name": "Inc42: BharatPe secures RBI approval for in-store and online payment aggregation",
+          "url": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/",
+          "primary": false
+        }
+      ],
+      "readMinutes": 2
+    }
+  ]
+}
