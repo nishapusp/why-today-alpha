@@ -1,0 +1,61 @@
+name: Edition review apply
+
+# Applies a Claude review (review/edition.json on this data-only branch) to today's edition:
+# validates it, checks that main's edition has not changed since the review began, commits it to
+# main with [skip netlify] (no deploy) and publishes it to Netlify Blobs with fresh share cards.
+on:
+  push:
+    branches: [edition-review-data]
+    paths: ["review/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: generate-edition   # same group as the edition run, so the two never write at once
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the review branch
+        uses: actions/checkout@v4
+        with:
+          path: rev
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate against main's edition
+        run: |
+          node rev/validate.js rev/review/edition.json site/data/edition.json
+          want=$(node -e "console.log(require('./rev/review/meta.json').baseSha256)")
+          have=$(sha256sum site/data/edition.json | cut -d' ' -f1)
+          if [ "$want" != "$have" ]; then
+            echo "::error::main's edition changed after the review began (new batch?). Not applied; the next review run will start again."
+            exit 1
+          fi
+      - name: Install site dependencies
+        working-directory: site
+        run: npm install --omit=dev --no-audit --no-fund
+      - name: Commit to main and publish to Blobs
+        working-directory: site
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          git config user.name "why-today-review"
+          git config user.email "actions@github.com"
+          node -e "const fs=require('fs');fs.writeFileSync('data/edition.json',JSON.stringify(JSON.parse(fs.readFileSync('../rev/review/edition.json','utf8')),null,2)+'\n')"
+          git add data/edition.json
+          if git diff --cached --quiet; then echo "Review changed nothing."; exit 0; fi
+          git commit -m "review: Claude fact-check of the $(node -e "console.log(require('./data/edition.json').date)") edition [skip netlify]"
+          node scripts/sync-edition-blobs.js --cards
+          for i in 1 2 3; do git push && break; git pull --rebase && sleep 3; done
