@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { workerAuthorized, getJob, saveJob, store, safeFileName } from "@/lib/cma";
+import { sendCmaMail } from "@/lib/cmaMail";
 
 export const dynamic = "force-dynamic";
 
@@ -15,6 +16,7 @@ export async function POST(req: NextRequest) {
   job.status = "done";
   job.resultName = safeFileName(decodeURIComponent(req.headers.get("x-result-name") || `CMA ${job.pseudoName}.xlsx`));
   job.message = decodeURIComponent(req.headers.get("x-message") || "").slice(0, 3000) || undefined;
+  const mail = await sendCmaMail(job, "done");
   await saveJob(job);
-  return NextResponse.json({ ok: true });
+  return NextResponse.json({ ok: true, mail });
 }

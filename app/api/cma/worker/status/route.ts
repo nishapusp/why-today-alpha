@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { workerAuthorized, getJob, saveJob, cleanQuestions, type CmaStatus } from "@/lib/cma";
+import { sendCmaMail } from "@/lib/cmaMail";
 
 export const dynamic = "force-dynamic";
 
@@ -25,6 +26,8 @@ export async function POST(req: NextRequest) {
   }
   job.status = b.status as CmaStatus;
   if (typeof b.message === "string") job.message = b.message.slice(0, 3000);
+  // Email the officer for states that need them (questions to answer, or a failed request).
+  const mail = job.status === "needs_info" || job.status === "failed" ? await sendCmaMail(job, job.status) : "skipped";
   await saveJob(job);
-  return NextResponse.json({ ok: true, questions: job.questions?.length ?? 0 });
+  return NextResponse.json({ ok: true, questions: job.questions?.length ?? 0, mail });
 }

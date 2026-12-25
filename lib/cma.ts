@@ -107,6 +107,7 @@ export interface CmaJob {
   questions?: CmaQuestion[]; // open questions while status is "needs_info"
   answers?: CmaAnswer[]; // officer's latest answers (kept for the next run)
   qa?: { questions: CmaQuestion[]; answers: CmaAnswer[]; at: string }[]; // earlier rounds
+  mailed?: string; // last status email sent to the officer (lib/cmaMail.ts), to avoid repeats
 }
 
 // ── Structured proposal (officer's answers) ───────────────────────────
