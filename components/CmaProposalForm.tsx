@@ -17,6 +17,8 @@ export type Ex = {
 };
 export type Proposal = {
   type: "wc" | "wc_tl" | "tl"; wc: Wc[]; tl: Tl[]; existing: Ex[]; stockMargin: string; debtorMargin: string;
+  // Sales figures that decide the projections (2026-12-25): applicant's estimate and current-year sales till date.
+  salesEstCurrent: string; salesEstNext: string; salesTillDate: string; salesTillMonth: string;
 };
 
 export const newWc = (): Wc => ({ name: "CC", existing: "", proposed: "", roi: "10" });
@@ -29,7 +31,9 @@ export const newEx = (): Ex => ({
 });
 // Uploaded table of existing loans goes with the documents under this file-name prefix.
 export const LOANS_TABLE_PREFIX = "existing-loans-table_";
-export const emptyProposal = (): Proposal => ({ type: "wc", wc: [newWc()], tl: [], existing: [], stockMargin: "25", debtorMargin: "25" });
+export const emptyProposal = (): Proposal => ({ type: "wc", wc: [newWc()], tl: [], existing: [], stockMargin: "25", debtorMargin: "25",
+  salesEstCurrent: "", salesEstNext: "", salesTillDate: "", salesTillMonth: "",
+});
 
 const input =
   "w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-[14.5px] text-[var(--text-primary)] outline-none focus:border-[var(--gold)]";
@@ -155,6 +159,19 @@ export default function CmaProposalForm({
           <button type="button" className={addBtn} onClick={() => set({ tl: [...p.tl, newTl()] })}>+ Another term loan</button>
         </>
       )}
+
+      <div className={sub}>
+        <span className="block text-[13.5px] font-semibold text-[var(--text-primary)]">Sales (optional, saves a question round)</span>
+        <p className="text-[12px] text-[var(--text-secondary)] mt-1">
+          The applicant&apos;s own estimate and the current year&apos;s sales so far decide the projections. GST returns (GSTR-1/3B) or a provisional P&amp;L can go with the documents.
+        </p>
+        <div className="grid grid-cols-2 gap-2.5 mt-2.5">
+          <F label="Applicant's estimate, current year (lakh)"><input className={input} inputMode="decimal" value={p.salesEstCurrent} onChange={(e) => set({ salesEstCurrent: e.target.value })} /></F>
+          <F label="Applicant's estimate, next year (lakh)"><input className={input} inputMode="decimal" value={p.salesEstNext} onChange={(e) => set({ salesEstNext: e.target.value })} /></F>
+          <F label="Sales this year till date (lakh)"><input className={input} inputMode="decimal" value={p.salesTillDate} onChange={(e) => set({ salesTillDate: e.target.value })} /></F>
+          <F label="Till the end of (month)"><input className={input} type="month" value={p.salesTillMonth} onChange={(e) => set({ salesTillMonth: e.target.value })} /></F>
+        </div>
+      </div>
 
       <div className="mt-5">
         <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mb-1">Existing term loans / unsecured business loans (optional)</label>
