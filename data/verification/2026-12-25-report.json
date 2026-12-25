@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T03:31:15.778Z",
+  "generatedAt": "2026-12-25T09:32:35.641Z",
   "results": [
     {
       "slug": "lok-sabha-passes-gst-amendment-bills-arrest-powers",
@@ -217,6 +217,71 @@
       "issues": [],
       "notes": "The story accurately reflects the details provided in the source text regarding the passage of the three GST bills, the specific thresholds for prosecution and dispute settlement, and the future role of the committee regarding input tax credits.",
       "digestHash": "08b60ff4cff2f3fd"
+    },
+    {
+      "slug": "cgtmse-average-loan-size-jumps-fy26",
+      "headline": "Why Are Micro Loans Getting 44% Larger Under Government Guarantees?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Compared to FY21, when average guaranteed loan amounts lingered below ₹8 lakh due to conservative risk limits during pandemic disruptions",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any data regarding FY21 or average loan sizes for that period.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The Ministry of MSME and RBI will review guarantee fee structures and claim settlement turnaround times in early 2027",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention any planned review by the Ministry of MSME or RBI in early 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core financial figures regarding FY26 and FY25 are verified against the source. However, the story includes specific claims about FY21 and future regulatory reviews in 2027 that are not supported by the provided source text.",
+      "digestHash": "5885f354adeddb26"
+    },
+    {
+      "slug": "centre-weighs-inflation-linked-payouts-apy",
+      "headline": "Why Is India Planning Inflation Protection for Small Pension Holders?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "6.8 crore: Approximate subscriber base of unorganized sector workers enrolled in the scheme.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the subscriber count for the Atal Pension Yojana.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Total Subscriber Base = 6.8 crore",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the subscriber count for the Atal Pension Yojana.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "100%: Target coverage improvement in real purchasing power protection under proposed indexation.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention a 100% target for coverage improvement.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the central event (PFRDA/Centre evaluating inflation-linked payouts for APY) as reported in the source. However, it includes specific figures regarding the subscriber base and coverage targets that are not present in the provided source text.",
+      "digestHash": "f3749c09e24c072c"
     }
   ]
 }
