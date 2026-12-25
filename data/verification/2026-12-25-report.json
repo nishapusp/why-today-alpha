@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T21:38:59.599Z",
+  "generatedAt": "2026-12-25T01:45:26.841Z",
   "results": [
     {
       "slug": "lok-sabha-passes-gst-amendment-bills-arrest-powers",
@@ -152,6 +152,62 @@
       ],
       "notes": "The story accurately reports the primary RBI data points regarding LRS remittances. However, it incorrectly characterizes the significant decline in education outflows as a 'modest single-digit adjustment' and includes an unsourced projection for full-year outflows.",
       "digestHash": "a201cc5b56904209"
+    },
+    {
+      "slug": "rbi-net-sold-dollars-october-forex-defense",
+      "headline": "Why Did the Reserve Bank Sell $48.79 Billion in October?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "As systemic cash shortfalls widen past ₹1.5 lakh crore",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention any specific figure regarding systemic cash shortfalls or interbank liquidity deficits.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the RBI's foreign exchange intervention data as stated in the source. However, it includes a specific figure regarding systemic cash shortfalls (₹1.5 lakh crore) that is not supported by the provided source texts.",
+      "digestHash": "39fcc3a6d5f9e6d7"
+    },
+    {
+      "slug": "trump-coal-tariffs",
+      "headline": "Trump Imposes 100% Tariff on Anthracite Coal Imports",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The executive order was signed Thursday by President Trump.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states Trump signed 'documents' imposing the tariff, but does not mention an 'executive order'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Effective date = December 24, 2026",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the announcement was made on Thursday, December 25, 2026, but does not specify an effective date of December 24, 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Analysts will be monitoring how global anthracite exporters in countries like Australia or Vietnam respond to the sudden loss of the American market",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text identifies Peru, China, and the United Kingdom as major suppliers, but does not mention Australia or Vietnam.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the tariff rate and the primary motivation as stated in the source. However, it introduces specific details (executive order, effective date, and specific countries like Australia/Vietnam) that are not present in the provided source text.",
+      "digestHash": "ff0608c6076f6eea"
     }
   ]
 }
