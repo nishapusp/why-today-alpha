@@ -5,7 +5,7 @@ const fs = require("fs");
 const CATS = ["Banking", "Economy", "Technology", "World", "Policy", "Corporate", "IPO", "Startups", "AI"];
 const SENT = ["positive", "caution", "critical", "neutral"];
 const REQ = ["headline", "slug", "category", "summary", "quickRead", "whatHappened", "whyToday", "whyCare", "whatNext",
-  "deepDiveRead", "keyNumbers", "knowledgeChain", "ifYoureWondering", "officialSources", "readMinutes", "sentiment", "review"];
+  "deepDiveRead", "knowledgeChain", "ifYoureWondering", "officialSources", "readMinutes", "sentiment", "review"];
 const errs = [];
 const bad = (m) => errs.push(m);
 const ed = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
@@ -24,7 +24,8 @@ for (const [i, s] of (ed.stories || []).entries()) {
   slugs.add(s.slug);
   if (!CATS.includes(s.category)) bad(`${at}: category ${s.category} not one of ${CATS.join(", ")}`);
   if (!SENT.includes(s.sentiment)) bad(`${at}: sentiment ${s.sentiment}`);
-  if (!Array.isArray(s.keyNumbers) || !s.keyNumbers.every((n) => n.label && n.value)) bad(`${at}: keyNumbers need label and value`);
+  if (!Array.isArray(s.keyNumbers || []) || !(s.keyNumbers || []).every((n) => n.label && n.value)) bad(`${at}: keyNumbers need label and value`);
+  if (s.review && s.review.status === "added" && !(s.keyNumbers || []).length) bad(`${at}: an added story needs keyNumbers`);
   if (!Array.isArray(s.officialSources) || s.officialSources.length < 1) bad(`${at}: at least one source`);
   for (const o of s.officialSources || []) if (!/^https:\/\//.test(o.url || "") || !o.label) bad(`${at}: source needs a label and an https url`);
   for (const q of s.quiz || []) if (!Array.isArray(q.options) || q.options.length < 2 || !(q.answerIndex >= 0 && q.answerIndex < q.options.length)) bad(`${at}: quiz question malformed`);

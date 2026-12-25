@@ -38,6 +38,8 @@ For each story, in this order of importance: `keyNumbers`, `headline`, `summary`
    - **corrected**: fix every wrong or unsupported detail everywhere it appears in the story
      (all text fields, keyNumbers, timeMachine, quiz answers and explanations). Remove claims you
      cannot support rather than guessing. If the headline's main claim was wrong, rewrite it.
+   - **duplicate**: two or more stories cover the same event (e.g. three GST-bill stories): keep
+     the best one, merge any extra confirmed facts into it, and remove the others.
    - **remove**: the event did not happen, is not news (older than 3 days with nothing new), is
      a rumour, or its central claim cannot be confirmed from any reliable source.
 4. Replace or add `officialSources` with the primary / reputable pages you used (label + https url;
@@ -85,5 +87,5 @@ git push origin edition-review-data
   review run will pick it up.
 
 ## 6. Message to the user (short)
-Stories checked / verified / corrected (one line each: what was wrong) / removed (why) / added
+Stories checked / verified / corrected / merged duplicates (one line each: what was wrong) / removed (why) / added
 (headline), sources that could not be reached, and whether the apply run succeeded.
