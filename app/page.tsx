@@ -24,7 +24,7 @@ function greeting(): string {
 export default async function Home() {
   const edition = await getLatestEdition();
   const homeStories = await getHomeStories();
-  const termOfDay = getTermOfTheDay();
+  const termOfDay = await getTermOfTheDay();
   const categoryArchive = await getCategoryArchiveHighlights(
     new Set(homeStories.map((s) => s.slug))
   );

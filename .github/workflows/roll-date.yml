@@ -29,5 +29,14 @@ jobs:
           git config user.name "Why Today Bot"
           git config user.email "actions@github.com"
 
+      # Needed for the Blobs sync (@netlify/blobs) and the share cards.
+      - name: Install dependencies
+        run: npm install --omit=dev --no-audit --no-fund
+
       - name: Roll edition date to today
+        env:
+          # Publish to Netlify Blobs first; the push is then marked [skip netlify]
+          # so it does not trigger a 15-credit production deploy (2026-12-25).
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
         run: node scripts/roll-date.js

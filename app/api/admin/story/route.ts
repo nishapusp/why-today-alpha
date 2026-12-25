@@ -1,6 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/adminAuth";
 import { readRepoFile, writeRepoFile } from "@/lib/githubAdmin";
+import { publishEditionBlob } from "@/lib/editionStore";
+
+// Publish to Blobs first (shows within minutes, no deploy); if that worked, the
+// commit carries "[skip netlify]" so it does not trigger a 15-credit deploy.
+const skipTag = async (json: string) => ((await publishEditionBlob(json)) ? " [skip netlify]" : "");
 
 const EDITION_PATH = "data/edition.json";
 
@@ -43,11 +48,13 @@ export async function DELETE(req: NextRequest) {
     if (removedCount === 0) {
       return NextResponse.json({ error: `None of the given slug(s) were found in today's edition.` }, { status: 404 });
     }
+    const json = JSON.stringify(edition, null, 2);
+    const tag = await skipTag(json);
     await writeRepoFile(
       EDITION_PATH,
-      JSON.stringify(edition, null, 2),
+      json,
       sha,
-      slugs.length === 1 ? `admin: remove story "${slugs[0]}"` : `admin: remove ${removedCount} stories (${slugs.join(", ")})`
+      (slugs.length === 1 ? `admin: remove story "${slugs[0]}"` : `admin: remove ${removedCount} stories (${slugs.join(", ")})`) + tag
     );
     return NextResponse.json({ ok: true, removed: slugs, removedCount, remaining: edition.stories.length });
   } catch (err) {
@@ -89,12 +96,9 @@ export async function PATCH(req: NextRequest) {
       return NextResponse.json({ error: `No story with slug "${slug}" found in today's edition.` }, { status: 404 });
     }
     Object.assign(story, fields);
-    await writeRepoFile(
-      EDITION_PATH,
-      JSON.stringify(edition, null, 2),
-      sha,
-      `admin: edit story "${slug}" (${Object.keys(fields).join(", ")})`
-    );
+    const json = JSON.stringify(edition, null, 2);
+    const tag = await skipTag(json);
+    await writeRepoFile(EDITION_PATH, json, sha, `admin: edit story "${slug}" (${Object.keys(fields).join(", ")})${tag}`);
     return NextResponse.json({ ok: true, slug, updatedFields: Object.keys(fields) });
   } catch (err) {
     return NextResponse.json({ error: err instanceof Error ? err.message : "Unknown error" }, { status: 500 });

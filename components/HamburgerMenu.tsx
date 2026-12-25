@@ -5,7 +5,6 @@ import { createPortal } from "react-dom";
 import Link from "next/link";
 import { useUser, SignOutButton } from "@clerk/nextjs";
 import JourneyStrip from "@/components/JourneyStrip";
-import editionData from "@/data/edition.json";
 
 function HomeIcon() {
   return (
@@ -93,11 +92,26 @@ function SearchIcon() {
 export default function HamburgerMenu() {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [meta, setMeta] = useState<{ numberValue: string; themeTitle: string } | null>(null);
   const { isSignedIn } = useUser();
 
   useEffect(() => {
     setMounted(true);
   }, []);
+
+  // Today's number and theme, fetched when the menu first opens (editions now
+  // publish without a deploy, so this can't be bundled at build time).
+  useEffect(() => {
+    if (!open || meta) return;
+    let alive = true;
+    fetch("/api/edition-meta")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => alive && d && setMeta({ numberValue: d.numberValue || "", themeTitle: d.themeTitle || "" }))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [open, meta]);
 
   const drawer = open && (
     <div className="fixed inset-0 z-[100]" role="dialog" aria-modal="true">
@@ -123,11 +137,13 @@ export default function HamburgerMenu() {
             billing). JourneyStrip's own internal max-w-2xl just means it
             won't exceed that width; it shrinks to fit the drawer fine. */}
         <JourneyStrip />
-        <div className="px-4 py-2.5 border-b" style={{ borderColor: "var(--border)" }}>
-          <p className="text-[12px] font-mono" style={{ color: "var(--text-secondary)" }}>
-            {editionData.numberValue} · {editionData.themeTitle}
-          </p>
-        </div>
+        {meta && (meta.numberValue || meta.themeTitle) && (
+          <div className="px-4 py-2.5 border-b" style={{ borderColor: "var(--border)" }}>
+            <p className="text-[12px] font-mono" style={{ color: "var(--text-secondary)" }}>
+              {[meta.numberValue, meta.themeTitle].filter(Boolean).join(" · ")}
+            </p>
+          </div>
+        )}
 
         <nav className="flex-1 px-2 py-2">
           <Link
