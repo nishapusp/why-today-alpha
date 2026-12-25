@@ -1,287 +1,242 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T09:32:35.641Z",
+  "generatedAt": "2026-12-25T15:52:19.830Z",
   "results": [
     {
-      "slug": "lok-sabha-passes-gst-amendment-bills-arrest-powers",
-      "headline": "Why did Parliament just clip the wings of GST tax inspectors?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "fdi-psu-banks",
-      "headline": "India Tables Landmark Bill Raising FDI Cap in PSU Banks",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "tourism-slump",
-      "headline": "India's Tourism Slump: Arrivals and Earnings Both Fall in 2025",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "gst-amendments-2026",
-      "headline": "Lok Sabha Clears GST Reforms Curbing Arbitrary Tax Official Powers",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "The government is moving to limit the previously broad arrest powers granted to tax inspectors",
-          "status": "UNVERIFIABLE",
-          "detail": "The source texts state that the amendments remove arrest powers for specified GST offences, not merely 'limit' them.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "They are now protected from immediate criminal prosecution",
-          "status": "UNVERIFIABLE",
-          "detail": "The source texts state the threshold for criminal prosecution is raised to Rs 5 crore, but do not use the term 'protected from immediate criminal prosecution' for amounts below that threshold.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the passage of the bills and the key figures. The issues identified are minor nuances in terminology rather than factual errors regarding the legislation's content.",
-      "digestHash": "2777c6b4a1f426af"
-    },
-    {
-      "slug": "carlsberg-india-listing",
-      "headline": "Carlsberg India Debuts on Stock Market at Nearly 20% Premium",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Sensex and Nifty... suffering nearly 1.8% in losses over the last five sessions.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the performance of the Sensex or Nifty over the last five sessions or any specific percentage loss for the broader market.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the IPO details, listing price, and closing price as per the source. However, it includes a claim about the broader market's 1.8% loss over five sessions which is not supported by the provided source text.",
-      "digestHash": "66d67b1d08e0f9fa"
-    },
-    {
-      "slug": "india-ai-regulation-proposals",
-      "headline": "India Proposes Stricter Rules for AI Models Before They Launch",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Which group does the government identify as particularly vulnerable to AI-related job disruption? — stated correct answer: \"Entry-level IT engineers and customer support staff.\"",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention entry-level IT engineers or customer support staff as groups identified by the government as vulnerable to AI-related job disruption.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the release of the consultation paper and the deadline for comments. However, the quiz claim regarding specific job categories vulnerable to AI disruption is not supported by the provided source text.",
-      "digestHash": "4ac23630a1654908"
-    },
-    {
-      "slug": "lrs-outward-remittances-india-overseas-investments-surge",
-      "headline": "Why Did Indian Investments in Foreign Stocks Spike by 71%?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Outflows for foreign education and family maintenance stabilized, showing modest single-digit adjustments",
-          "status": "WRONG",
-          "detail": "The source text states that remittances for studies abroad fell by 38.05% and remittances for the maintenance of close relatives slipped by 1.97%. A 38% decline is not a 'modest single-digit adjustment'.",
-          "correction": "Outflows for foreign education saw a significant decline of 38.05%, while maintenance of close relatives saw a minor decline of 1.97%.",
-          "source": "SOURCE 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Full-year LRS outflows are projected to approach $30 billion by the end of FY27 if current equity allocation trends continue.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text provides data for April-October FY27 but does not contain any projections or forecasts for the full-year total.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Full-year LRS remittance volume expected to approach $30 billion by the conclusion of FY27.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text provides data for April-October FY27 but does not contain any projections or forecasts for the full-year total.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the primary RBI data points regarding LRS remittances. However, it incorrectly characterizes the significant decline in education outflows as a 'modest single-digit adjustment' and includes an unsourced projection for full-year outflows.",
-      "digestHash": "a201cc5b56904209"
-    },
-    {
       "slug": "rbi-net-sold-dollars-october-forex-defense",
-      "headline": "Why Did the Reserve Bank Sell $48.79 Billion in October?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "As systemic cash shortfalls widen past ₹1.5 lakh crore",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source texts do not mention any specific figure regarding systemic cash shortfalls or interbank liquidity deficits.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the RBI's foreign exchange intervention data as stated in the source. However, it includes a specific figure regarding systemic cash shortfalls (₹1.5 lakh crore) that is not supported by the provided source texts.",
-      "digestHash": "39fcc3a6d5f9e6d7"
-    },
-    {
-      "slug": "trump-coal-tariffs",
-      "headline": "Trump Imposes 100% Tariff on Anthracite Coal Imports",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "The executive order was signed Thursday by President Trump.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text states Trump signed 'documents' imposing the tariff, but does not mention an 'executive order'.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Effective date = December 24, 2026",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the announcement was made on Thursday, December 25, 2026, but does not specify an effective date of December 24, 2026.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Analysts will be monitoring how global anthracite exporters in countries like Australia or Vietnam respond to the sudden loss of the American market",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text identifies Peru, China, and the United Kingdom as major suppliers, but does not mention Australia or Vietnam.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the tariff rate and the primary motivation as stated in the source. However, it introduces specific details (executive order, effective date, and specific countries like Australia/Vietnam) that are not present in the provided source text.",
-      "digestHash": "ff0608c6076f6eea"
-    },
-    {
-      "slug": "gst-reform-protection",
-      "headline": "Why Is India Overhauling Rules to Protect Taxpayers?",
+      "headline": "Why did the RBI sell a record $23.8 billion net in October?",
       "verdict": "PASS",
       "centralEventConfirmed": true,
       "issues": [],
-      "notes": "The story accurately reflects the details provided in the source text regarding the passage of the three GST bills, the specific thresholds for prosecution and dispute settlement, and the future role of the committee regarding input tax credits.",
-      "digestHash": "08b60ff4cff2f3fd"
+      "notes": "All factual claims, including the record-breaking dollar sales, forward book positions, and historical comparisons, are accurately supported by the provided Business Standard source text.",
+      "digestHash": "0fa7b285cb029e6c"
+    },
+    {
+      "slug": "lok-sabha-passes-gst-amendment-bills-arrest-powers",
+      "headline": "Why did Parliament just take away GST officers' power to arrest?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "The story accurately reflects the details provided in the source texts regarding the passage of the GST amendment bills, the specific thresholds, and the implementation timelines.",
+      "digestHash": "e353acde3f262baa"
+    },
+    {
+      "slug": "trump-memo-offshoring-white-collar-jobs-gcc",
+      "headline": "Why has Trump ordered a review of US firms moving white-collar jobs to overseas GCCs?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All claims in the story are accurately supported by the provided White House memorandum. The story correctly distinguishes between the current directive for reviews and the potential for future executive action.",
+      "digestHash": "1fd5b841283908a3"
+    },
+    {
+      "slug": "lrs-outward-remittances-india-overseas-investments-surge",
+      "headline": "Why did Indians' remittances for foreign stocks and bonds jump 71%?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All claims in the story were cross-referenced against the provided source text and found to be accurate, including the specific figures for the April-October FY27 period and the October 2026 monthly data.",
+      "digestHash": "6bb1e4ae1f2723fc"
     },
     {
       "slug": "cgtmse-average-loan-size-jumps-fy26",
-      "headline": "Why Are Micro Loans Getting 44% Larger Under Government Guarantees?",
-      "verdict": "WARN",
+      "headline": "Why are loans backed by the government's MSME guarantee 44% bigger?",
+      "verdict": "PASS",
       "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Compared to FY21, when average guaranteed loan amounts lingered below ₹8 lakh due to conservative risk limits during pandemic disruptions",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain any data regarding FY21 or average loan sizes for that period.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "The Ministry of MSME and RBI will review guarantee fee structures and claim settlement turnaround times in early 2027",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention any planned review by the Ministry of MSME or RBI in early 2027.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The core financial figures regarding FY26 and FY25 are verified against the source. However, the story includes specific claims about FY21 and future regulatory reviews in 2027 that are not supported by the provided source text.",
-      "digestHash": "5885f354adeddb26"
+      "issues": [],
+      "notes": "All factual claims regarding CGTMSE performance metrics, financial figures, and regulatory changes are fully supported by the provided source text.",
+      "digestHash": "a5cdcb934e4f0d15"
     },
     {
       "slug": "centre-weighs-inflation-linked-payouts-apy",
-      "headline": "Why Is India Planning Inflation Protection for Small Pension Holders?",
+      "headline": "Why is India looking at inflation-proofing Atal Pension Yojana payouts?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims, including the recent milestone of 10 crore enrolments, the inflation-proofing proposal, and the historical background data, are supported by the provided source texts.",
+      "digestHash": "a0aafc164ac9d7fc"
+    },
+    {
+      "slug": "carlsberg-india-listing",
+      "headline": "Why did Carlsberg India list nearly 20% above its IPO price?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims, including subscription data, pricing, market capitalization, and analyst targets, are fully supported by the provided source text.",
+      "digestHash": "8111fcc79a2d2a75"
+    },
+    {
+      "slug": "straive-files-drhp-sebi-indian-ipo",
+      "headline": "Why Is a Global Private Equity Tech Giant Listing in India?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "rbi-gold-loan-nbfc-regulatory-relief-iifl",
+      "headline": "Why Is RBI Step-In Needed as Gold Loan Default Risks Rise?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "6.8 crore: Approximate subscriber base of unorganized sector workers enrolled in the scheme.",
+          "claim": "Specialized shadow lenders submitted formal petitions requesting a temporary extension of the standard 90-day NPA recognition window",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention the subscriber count for the Atal Pension Yojana.",
+          "detail": "The source states lenders suggested 'a temporary relaxation in non-performing asset (NPA) classification norms', but it does not mention a 'formal petition' or specifically an 'extension of the 90-day window'.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Total Subscriber Base = 6.8 crore",
+          "claim": "The Reserve Bank of India is expected to issue formal guidance on gold loan NPA classification standards and loan-to-value monitoring by mid-January 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention the subscriber count for the Atal Pension Yojana.",
+          "detail": "The source states the RBI has 'not given any commitment on these measures so far' and does not mention any expected timeline for guidance, let alone 'mid-January 2027'.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "100%: Target coverage improvement in real purchasing power protection under proposed indexation.",
+          "claim": "Shadow lenders like IIFL Finance and Muthoot Finance will maintain temporary pauses on aggressive collateral auctions",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention a 100% target for coverage improvement.",
+          "detail": "The source mentions IIFL Finance has suspended auctions, but it contains no information regarding Muthoot Finance's auction status or future plans.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story correctly identifies the central event (PFRDA/Centre evaluating inflation-linked payouts for APY) as reported in the source. However, it includes specific figures regarding the subscriber base and coverage targets that are not present in the provided source text.",
-      "digestHash": "f3749c09e24c072c"
+      "notes": "The story accurately captures the core event of the RBI consulting with NBFCs and IIFL Finance suspending auctions. However, it includes specific details regarding formal petitions, future regulatory timelines, and the actions of other lenders (Muthoot Finance) that are not supported by the provided source text.",
+      "digestHash": "ed723c50ec8e60ee"
+    },
+    {
+      "slug": "india-adds-record-52-gw-renewable-energy-2026",
+      "headline": "How Did India Add 52 Gigawatts of Clean Power in 2026?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "44.15 GW — 2025 Additions",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states India added 44 GW in the previous calendar year (2025), but does not provide the specific figure of 44.15 GW.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the primary figures from the source text. The only issue is a minor discrepancy in the 'KEY NUMBER CARD' where the story cites 44.15 GW for 2025, while the source text only mentions 44 GW.",
+      "digestHash": "b92baaf490d4d5dc"
+    },
+    {
+      "slug": "cdsl-nsdl-consolidated-account-statement-bank-fixed-deposits",
+      "headline": "Why Will Your Stock Statement Now Show Your Bank Fixed Deposits?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "20 crore: Total number of demat accounts crossed across Indian depositories in late 2026.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the total number of demat accounts or the figure of 20 crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "₹35,000+ crore: Estimated volume of unclaimed bank deposits and market assets in India.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention this specific figure regarding unclaimed assets.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to 2016 when consolidated statements only covered basic demat holdings",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain information regarding the scope of consolidated statements in 2016.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Depositories plan to integrate insurance policies, National Pension Scheme balances, and sovereign gold bonds to the statement framework by mid-2027",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention plans to integrate insurance, NPS, or sovereign gold bonds by mid-2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the launch of the expanded CAS by CDSL and NSDL as reported in the source. However, it includes several specific statistics (demat account counts, unclaimed asset values, and future roadmap plans) that are not present in the provided source text.",
+      "digestHash": "4cdaa3d82e99429a"
+    },
+    {
+      "slug": "india-digital-safety-framework",
+      "headline": "India Plans Sweeping Digital Rules for WhatsApp, VPNs and AI",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The IT Minister, Ashwini Vaishnaw, explicitly stated that social media giants, VPN providers, and AI developers must adhere to strict new frameworks.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the Minister discussing online platforms and AI frameworks generally, but it does not contain any specific mention of 'VPN providers' or an explicit statement that they must adhere to these new frameworks.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This initiative follows a wave of digital threats in 2026, including sophisticated cyberattacks on banks and rising ransomware extortion cases.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention cyberattacks on banks or ransomware extortion cases in 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The decision to broadcast these plans on December 25 follows a chaotic year where Indian banking systems, including Bank of India, faced temporary service suspensions due to cybersecurity threats.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention Bank of India or service suspensions due to cybersecurity threats.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Furthermore, as international scrutiny on offshore data practices intensifies—highlighted by recent US-led reviews—India is moving to establish a clear, domestic regulatory line.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention international scrutiny, offshore data practices, or US-led reviews.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Companies like WhatsApp and major social platforms thrived by offering minimal moderation",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention WhatsApp or the moderation practices of major social platforms.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the Minister's stance on safe harbor and the consultation process, but it includes significant amounts of external information regarding VPNs, specific banking cyberattacks, and international reviews that are not present in the provided source text.",
+      "digestHash": "2b88a00ba6624823"
     }
   ]
 }
