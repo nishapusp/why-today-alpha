@@ -86,7 +86,12 @@ jobs:
           # (5 batches x 1 call), comfortably inside the free tier. If quota
           # errors come back on a NORMAL run (not every batch instantly
           # failing), drop this back to 9 or enable billing.
-          STORY_TARGET: "15"
+          # 2026-12-26: 10 (was 15). A scheduled Claude desk run (branch
+          # edition-desk-data, about 5:25 AM IST) now writes the 10-story
+          # flagship edition and replaces this run's stories. Gemini's 10
+          # are the fallback if the desk run fails; at 10 the 1:45 PM run
+          # finds the edition full and does nothing.
+          STORY_TARGET: "10"
           # 2026-07-17: reduced from 8 — a real run hit "Unexpected end of
           # JSON input" on ALL 3 retry attempts (same failure every time,
           # not random bad luck), right after switching from a retired
