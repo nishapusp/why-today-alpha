@@ -1,142 +1,7 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:26:14.922Z",
+  "generatedAt": "2026-12-26T03:28:09.250Z",
   "results": [
-    {
-      "slug": "bangladesh-border-turmoil-halts-indian-freight-trains",
-      "headline": "Why Did Stranded Freight Trains Force India to Stop Border Trade?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "iran-irgc-threatens-us-ai-data-centers-middle-east",
-      "headline": "Why Is Iran Threatening to Target Middle East AI Centers?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "$50 billion plus invested in Middle East AI and cloud infrastructure by global tech firms",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any specific dollar amount invested in Middle East AI or cloud infrastructure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "80% share of crude oil imported by India, with heavy reliance on Gulf suppliers",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain any data regarding India's crude oil import percentages.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "20% of global oil supply passes through the strategic Strait of Hormuz",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain any data regarding the percentage of global oil supply passing through the Strait of Hormuz.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "72 hours monitoring window established by global energy traders following the threat",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any monitoring window established by energy traders.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Gulf nations supply nearly half of India's crude oil imports",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain any data regarding India's crude oil import sources or percentages.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Gulf AI Infrastructure Value = $50 billion",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this valuation.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "India Crude Import Share = 80%",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Strait Oil Transit Share = 20%",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "While the central event (the IRGC threat) is supported by the source, the story includes several specific quantitative claims regarding infrastructure investment, oil transit percentages, and India's import dependencies that are not present in the provided source text.",
-      "digestHash": "6bb42f74eaea2a07"
-    },
-    {
-      "slug": "michael-burry-buys-broadcom-ai-chip-hardware-shift",
-      "headline": "Why Is Big Short's Michael Burry Buying Broadcom Stock Now?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Disclosure filings released on Friday revealed that Michael Burry's investment firm has accumulated shares in Broadcom",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text states Burry revealed his purchase in a Substack post on Thursday, not through regulatory disclosure filings released on Friday.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Custom ASIC Market Projection = $100 billion",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Hyperscaler Cost Savings = 30%",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies Michael Burry's investment in Broadcom as reported in the source, but includes specific data points (market projections and cost savings) that are not present in the provided text. Additionally, the story incorrectly attributes the news to regulatory filings released on Friday, whereas the source specifies a Substack post on Thursday.",
-      "digestHash": "9ec635765a4521bf"
-    },
     {
       "slug": "quest-global-files-drhp-10766-crore-ipo",
       "headline": "Why Is Carlyle-Backed Quest Global Launching a ₹10,766 Crore IPO?",
@@ -144,54 +9,35 @@
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "Founded in 1997",
+          "claim": "Carlyle-backed Quest Global has been preparing an Indian listing for two years; Bloomberg reported in December 2024 that Carlyle was considering a roughly $1 billion Mumbai IPO, and the CEO told Reuters in February 2026 that the company planned to list in India.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention the company's founding year.",
+          "detail": "The provided source texts do not contain information regarding Bloomberg reports from December 2024 or Reuters reports from February 2026.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core facts regarding the IPO size and the nature of the filing are verified by the source. The founding year claim is not present in the provided source text.",
-      "digestHash": "d3fb653326a5870d"
+      "notes": "The core financial figures and the event of the DRHP filing are fully supported by the provided source texts. The 'Background' section contains specific historical claims about past media reports that are not present in the provided source material.",
+      "digestHash": "4455fce2ee3cda52"
     },
     {
-      "slug": "bangladesh-locks-indian-border-hasina-return",
-      "headline": "Why Is Bangladesh Locking Its Indian Border Right Now?",
-      "verdict": "WARN",
+      "slug": "gujarat-lpg-to-png-switch-subsidy-policy",
+      "headline": "Why is Gujarat paying families up to ₹6,000 to drop cooking gas cylinders?",
+      "verdict": "PASS",
       "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "This move directly affects bilateral trade corridors that handle over $12 billion in annual trade",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention any specific annual trade volume figures, including the $12 billion claim.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Compared to 2024: When routine trade flowed through six land ports, current security operations have effectively isolated key commercial nodes",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions that rallies are covering six land ports, but it does not provide a comparison to 2024 trade flows or state that trade flowed through exactly six land ports in 2024.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "It disrupts vital trade corridors that handle over $12 billion in annual bilateral commerce.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reflects the DGFI report's warnings regarding Sheikh Hasina's return and the resulting security measures. However, it includes specific economic trade figures ($12 billion) that are not present in the provided source text.",
-      "digestHash": "4a25923aebb7cea0"
+      "issues": [],
+      "notes": "All factual claims regarding the Gujarat City Gas Distribution (Expansion and Promotion) Policy 2026, the incentive amounts, the transport subsidies, and the historical context of the March 2026 LPG surrender directive are supported by the provided source texts.",
+      "digestHash": "6003c578e18df7c7"
+    },
+    {
+      "slug": "tamil-nadu-cabinet-clears-97060-crore-industrial-projects",
+      "headline": "Why Did Tamil Nadu Clear ₹97,060 Crore of Industrial Projects in One Meeting?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims, including investment figures, job creation numbers, incentive amounts, and historical context regarding the October 29 cabinet meeting, are fully supported by the provided source texts.",
+      "digestHash": "449862624bfe0bcf"
     },
     {
       "slug": "straive-files-drhp-3000-crore-ipo-sebi",
@@ -202,7 +48,7 @@
         {
           "claim": "Q1 2026 = 1200",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain data points for IPO filings in Q1 2026.",
+          "detail": "The provided source texts do not contain data points for Q1 2026 IPO filings or valuations.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
@@ -211,7 +57,7 @@
         {
           "claim": "Q3 2026 = 2400",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain data points for IPO filings in Q3 2026.",
+          "detail": "The provided source texts do not contain data points for Q3 2026 IPO filings or valuations.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
@@ -220,199 +66,146 @@
         {
           "claim": "Q4 2026 = 3000",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain data points for IPO filings in Q4 2026.",
+          "detail": "The provided source texts do not contain data points for Q4 2026 IPO filings or valuations.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The central event regarding Straive's IPO filing is verified by the source. However, the chart data points provided in the story are not supported by the source text.",
-      "digestHash": "8898471b1753ae7a"
+      "notes": "The story accurately reports the details of the Straive IPO filing. However, the chart data points provided in the story are not supported by the source texts, rendering them unverifiable.",
+      "digestHash": "5e4e8a62be85ba11"
     },
     {
-      "slug": "domestic-institutional-investment-real-estate-3-billion",
-      "headline": "Why did local big money flood Indian real estate with $3 billion?",
+      "slug": "iran-irgc-threatens-us-ai-data-centers-middle-east",
+      "headline": "Why Is Iran Threatening US AI Infrastructure in the Gulf?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "The story accurately reflects the details provided in the source texts, including the specific dates, names, and figures regarding the IRGC threats and the status of data center infrastructure in the Gulf.",
+      "digestHash": "209a64c97bc5d3d3"
+    },
+    {
+      "slug": "michael-burry-buys-broadcom-ai-chip-hardware-shift",
+      "headline": "Why Is Big Short's Michael Burry Buying Broadcom Stock Now?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "Compared to 2021 when foreign investors accounted for over 80% of institutional property capital, today's market exhibits a far more balanced capital base backed by domestic savings.",
+          "claim": "Watch Broadcom's next quarterly results, where it guided to about $38.7 billion in revenue including $26 billion from AI chips",
           "status": "UNVERIFIABLE",
-          "detail": "The source text provides data for 2025 and 2026, but contains no information regarding the year 2021 or the specific claim that foreign investors accounted for over 80% of institutional property capital in that year.",
+          "detail": "The source text confirms the $38.7 billion total revenue guidance for fiscal Q1 2027, but it does not mention a $26 billion figure for AI chips.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story accurately reports the 2026 investment figures and market shares as provided in the source text. However, it includes a historical comparison to 2021 that is not supported by the provided source material.",
-      "digestHash": "f86223c24036e10f"
+      "notes": "The story is largely accurate based on the provided source, but it includes a specific figure for AI chip guidance ($26 billion) that is not present in the source text.",
+      "digestHash": "b299baf67f23c5c7"
     },
     {
-      "slug": "gujarat-lpg-to-png-switch-subsidy-policy",
-      "headline": "Why is Gujarat paying families ₹6,000 to drop cooking gas cylinders?",
+      "slug": "why-mumbai-firm-cloud-bill-surged-llmjacking-ai",
+      "headline": "Why did one Mumbai firm's cloud bill surge to ₹3.15 crore?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "80%+ reduction in upfront connection barrier costs for domestic piped gas setup.",
+          "claim": "Security audits released this week indicate that over four hundred Indian digital firms are currently running unencrypted API connections",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the financial assistance amounts (Rs 6,000 and Rs 3,000) but does not provide any data regarding the total upfront cost of a PNG connection or the percentage reduction this subsidy represents.",
+          "detail": "The source text mentions the Mumbai firm's case but does not contain any information regarding security audits or a figure of four hundred Indian digital firms.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "State municipal gas distributors open online benefit application portals, targeting 500,000 household conversions over the next fiscal year.",
+          "claim": "Cloud vendors will mandate automated daily spending hard-caps on all enterprise AI model developer keys by Q2 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the launch of a dedicated single-window online portal for approvals, but it does not mention a target of 500,000 household conversions.",
+          "detail": "The source text does not mention any upcoming mandate or policy change by cloud vendors regarding daily spending hard-caps.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core facts regarding the policy launch and the subsidy amounts are verified. However, the story includes specific figures (80% cost reduction and a 500,000 household target) that are not present in the provided source text.",
-      "digestHash": "606717c75e412957"
+      "notes": "The story accurately reports the Mumbai firm's cloud bill incident as described in the source. However, it includes specific claims about security audits, the number of vulnerable firms, and future cloud vendor mandates that are not supported by the provided source text.",
+      "digestHash": "3754fd6476fddaf6"
     },
     {
-      "slug": "sterlite-tech-bags-906-crore-hyperscaler-order",
-      "headline": "Why did tech giants just order ₹906 crore of fiber from one Indian company?",
+      "slug": "why-smaller-indian-it-firms-outgrow-tech-giants",
+      "headline": "Why are smaller Indian IT firms growing faster than tech giants?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "This single commercial win equals nearly half of the company's typical quarterly revenue",
+          "claim": "Mid-tier IT providers are projected to capture 20.5% of total Indian IT sector revenue by late 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not provide the company's quarterly revenue figures, making it impossible to verify this comparison.",
+          "detail": "The source text does not contain any projection or forecast regarding a 20.5% revenue share for late 2027.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Over the past twelve months, major cloud platforms have increased their annual capital expenditure budgets by over 40%",
+          "claim": "In contrast, major IT conglomerates growing at mid-single-digit rates suffer from delayed decision-making on long-term IT outsourcing contracts.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention specific percentage increases in global cloud platform capital expenditure budgets.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Q1 FY26 = 620",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain historical quarterly order inflow data for FY26 or FY27.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Q2 FY26 = 680",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain historical quarterly order inflow data for FY26 or FY27.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Q3 FY26 = 750",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain historical quarterly order inflow data for FY26 or FY27.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Q4 FY26 = 810",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain historical quarterly order inflow data for FY26 or FY27.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "previous: ₹620 crore — Q1 FY26 Order Average",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a Q1 FY26 order average of ₹620 crore.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "previous: 12% — 3-Year Trailing Average",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a 12% 3-year trailing average for stock returns.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "previous: Dec 2026 — Standard Order Timeline",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not define a standard order timeline of December 2026.",
+          "detail": "The source text states the top five companies grew revenue by 11.2% (double-digit growth), which contradicts the claim of mid-single-digit growth.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core news regarding the $108 million (₹906 crore) order and the 456% one-year stock return is verified by the source. However, the story includes several specific historical data points and comparative metrics in the 'Key Number Cards' and 'Chart' sections that are not present in the provided source text.",
-      "digestHash": "bbbbb164361660c4"
+      "notes": "The story accurately reports the core metrics (19.6% share, 17.7% growth, 21 quarters) found in the source. However, it includes an unverifiable future projection and incorrectly characterizes the growth rate of top-tier firms as 'mid-single-digit' when the source explicitly identifies it as 11.2%.",
+      "digestHash": "84d55e81e78d61e5"
     },
     {
-      "slug": "primary-market-inflows-cushion-fpi-stock-exchange-selloff",
-      "headline": "How did primary markets cushion a massive ₹2 trillion sell-off?",
+      "slug": "why-corporate-bond-push-faces-demand-deficit",
+      "headline": "Why could India's ₹11.5 lakh crore corporate bond push hit a wall?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "Compared to 2023, when secondary markets saw net foreign inflows of over ₹1.7 lakh crore",
+          "claim": "7.90%",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain data regarding 2023 secondary market net foreign inflows.",
+          "detail": "The source text does not mention any specific bank fixed deposit interest rates, including 7.90%.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Compared to 2024, when primary market foreign absorption accounted for less than 20% of total foreign activity",
+          "claim": "Corporate bond yield spreads over government debt are projected to widen by 15-20 basis points by Q2 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain data regarding 2024 primary market foreign absorption percentages.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Domestic institutional investors, particularly mutual funds receiving steady monthly systematic investment plans, absorbed the remaining net secondary liquidity.",
-          "status": "UNVERIFIABLE",
-          "detail": "While the story mentions domestic institutional investors and mutual funds, the source text does not explicitly state that they absorbed the 'remaining net secondary liquidity' resulting from the FPI sell-off.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "What role did domestic retail investors play during the foreign sell-off? — stated correct answer: \"They supported stock prices by pouring money into mutual funds via systematic investment plans\"",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the role of retail investors or their SIP contributions in relation to the 2026 foreign sell-off.",
+          "detail": "The source text does not contain any projections regarding the widening of bond yield spreads by a specific basis point range or timeline.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core figures regarding the 2026 FPI sell-off and primary market inflows are verified against the source. However, the story includes several claims regarding 2023/2024 historical data and the specific role of domestic retail investors that are not supported by the provided source text.",
-      "digestHash": "3985b790c359a986"
+      "notes": "The core figures regarding the ₹11.5 lakh crore issuance and the 15% growth rate are verified against the source. However, the story includes specific interest rate data and yield spread projections that are not present in the provided source text.",
+      "digestHash": "a166e8ff4dcc6992"
+    },
+    {
+      "slug": "why-retail-investors-abandoned-cash-market-november",
+      "headline": "Why did 2.2 million retail investors abandon stock buying in November?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "What key risk do financial regulators highlight regarding retail options trading? — stated correct answer: \"Over 90% of individual retail options traders incur net financial losses\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention any statistics or regulatory statements regarding the percentage of retail options traders who incur financial losses.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the participation figures and market trends found in the source text. However, it includes a specific claim about retail options trading losses in the quiz section that is not supported by the provided source material.",
+      "digestHash": "0ce6d58dddbef766"
     }
   ]
 }
