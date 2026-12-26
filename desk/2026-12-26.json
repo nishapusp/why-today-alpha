@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T09:30:00+05:30",
+  "stories": [
+    {
+      "slug": "rbi-payment-systems-operational-governance-directions-20261226",
+      "date": "2026-12-26",
+      "kind": "RBI circular",
+      "headline": "RBI puts payment data storage, outsourcing and dispute rules into one rulebook",
+      "dek": "The new Operational Governance Directions took effect on 24 December and replace five older circulars, so banks acting as payment system participants should check their data, vendor and dispute processes against one text.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Immediately (24 December 2026)",
+      "appliesTo": ["Payment system providers", "System participants, including banks"],
+      "atAGlance": [
+        "RBI issued the Payment Systems – Operational Governance Directions, 2026 (RBI/DPSS/2026-27/483) on 24 December with immediate effect.",
+        "They pull together five circulars from 2010 to 2022 on dispute resolution, settlement defaults, data storage, outsourcing and takeovers of non-bank operators.",
+        "Payment data must stay on systems in India, and compliance must be confirmed by a system audit from a CERT-In empanelled auditor."
+      ],
+      "keyNumbers": [
+        { "value": "5", "label": "Older circulars replaced" },
+        { "value": "15 working days", "label": "Time for dispute panels to decide" },
+        { "value": "15 calendar days", "label": "To tell RBI of management or director changes" }
+      ],
+      "whatChanged": "On 24 December RBI issued three sets of payment directions together. Two of them, on miscellaneous payment rules and on customer protection in digital payments, were covered here yesterday. The third, the Payment Systems – Operational Governance Directions, 2026, deals with how payment systems are run behind the scenes. It was issued under the Payment and Settlement Systems Act, 2007, and applies to payment system providers and to system participants, which includes banks that take part in card, UPI and other networks.\n\nThe directions bring five older circulars into one text. These are two September 2010 circulars on dispute resolution and on settlement and default handling, the April 2018 circular on storing payment system data, the August 2021 circular on outsourcing by payment operators, and the July 2022 circular on prior approval for takeovers of non-bank operators. Existing authorisations continue.\n\nThe data rule stays strict. All data relating to payment systems, including end-to-end transaction details, must be stored only on systems in India. Compliance has to be backed by a System Audit Report from an auditor empanelled with CERT-In.\n\nOn outsourcing, non-bank operators cannot hand out core management functions such as risk management, internal audit, compliance and KYC decisions. Dispute panels and appellate authorities must decide cases within 15 working days. Non-bank operators need RBI's prior approval for a takeover, and must inform RBI within 15 calendar days of changes in management or directors, with fit-and-proper declarations.",
+      "forBankers": "For most branches nothing changes at the counter. The work sits with payments, IT and compliance teams. If your bank uses outside vendors for card, UPI or switch operations, check that every contract keeps payment data on servers in India and lets RBI and auditors inspect the vendor. Make sure the bank's dispute committees can close cases inside 15 working days. Compliance teams should update their circular trackers: references to the five old circulars now point to these directions.",
+      "forCustomers": "Customers see no direct change. The rules keep their payment records stored in India and set a firm time limit for settling disputes between payment operators, which can speed up the handling of failed or wrong transactions. Complaints still go to your own bank first.",
+      "actionPoints": [
+        "Update the compliance circular tracker to show the five repealed circulars and the new reference number.",
+        "Confirm with IT that the latest System Audit Report on data storage was done by a CERT-In empanelled auditor.",
+        "Review payment-related vendor contracts for India-only data storage and audit access.",
+        "Check that inter-bank dispute cases are tracked against the 15 working day limit."
+      ],
+      "timeMachine": {
+        "today": "RBI has replaced five scattered payment circulars with one set of operational rules, effective 24 December 2026.",
+        "pastEvents": [
+          { "period": "September 2010", "headline": "Dispute and default rules", "detail": "RBI issued two circulars, on 24 and 29 September 2010, setting out how payment disputes and settlement defaults should be handled." },
+          { "period": "April 2018", "headline": "Data must stay in India", "detail": "The circular of 6 April 2018 required payment system data to be stored only in India." },
+          { "period": "August 2021", "headline": "Outsourcing rules for operators", "detail": "A circular of 3 August 2021 set the framework for outsourcing by payment system operators." },
+          { "period": "July 2022", "headline": "Takeover approvals", "detail": "A circular of 4 July 2022 required prior RBI approval for takeovers of non-bank payment system operators." }
+        ],
+        "future": "The directions apply now. Banks and operators should expect RBI inspections to test vendor contracts and data storage against this single text."
+      },
+      "sources": [
+        { "name": "RBI Master Direction: Payment Systems – Operational Governance Directions, 2026", "url": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13806", "primary": true },
+        { "name": "TaxGuru: text of the RBI directions (RBI/DPSS/2026-27/483)", "url": "https://taxguru.in/rbi/reserve-bank-india-payment-systems-operational-governance-directions-2026-2.html", "primary": false },
+        { "name": "Elets BFSI: RBI operational governance rules for payments", "url": "https://bfsi.eletsonline.com/rbi-operational-governance-payment-rules/", "primary": false }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "csb-bank-cyber-incident-seven-lenders-december-20261226",
+      "date": "2026-12-26",
+      "kind": "Compliance",
+      "headline": "CSB Bank reports unauthorised transactions as cyber incidents hit seven lenders",
+      "dek": "CSB Bank and Bank of India both disclosed incidents on 24 December, and Bank of India's online transfers were still off on Christmas Day, so branches reopening on Monday should expect anxious customers.",
+      "issuedBy": "CSB Bank, Bank of India (exchange filings)",
+      "effectiveDate": "Branches reopen Monday 28 December",
+      "appliesTo": ["All banks", "CSB Bank and Bank of India customers"],
+      "atAGlance": [
+        "CSB Bank told the exchanges on 24 December that it found unauthorised transactions in some customer accounts, paused some digital services and has since restored them.",
+        "Bank of India's fund transfers and new payee additions on internet and mobile banking remained suspended as of 25 December, with no restart date.",
+        "Seven lenders have reported cyber incidents or data leaks since October, most of them in the last two weeks."
+      ],
+      "keyNumbers": [
+        { "value": "7", "label": "Lenders hit since October" },
+        { "value": "₹92.54 crore", "label": "Taken from Bank of Maharashtra in 1,113 transactions" },
+        { "value": "1930", "label": "National cyber crime helpline" }
+      ],
+      "whatChanged": "CSB Bank, the Kerala-based private lender, said in a stock exchange filing on 24 December that it had detected unauthorised transactions in certain customer accounts that it suspects came from a cyber incident. As a precaution it suspended some digital banking services, which it says have since been restored. It has not said how many accounts were hit, how much money moved or which services were paused, and it says there is no material impact on its operations or finances.\n\nThe same evening Bank of India disclosed that credentials of a few customers may have been compromised and suspended fund transfers and payee additions online. As of Christmas Day the bank had not given a restart date. SBI Life also filed on 24 December, saying it had blocked a burst of requests from a few IP addresses on one internet-facing application and that operations were normal.\n\nOutlook and Daily Jagran count seven lenders affected. SBI reported in October that 3,897 customer records had appeared on the dark web. Kotak Mahindra Bank paused net banking, mobile banking and UPI on 14 December after suspicious activity in its cloud. Bank of Maharashtra lost ₹92.54 crore through 1,113 unauthorised transfers. Punjab & Sind Bank found an attempted incident on 22 December with no loss, and Indian Bank restored internet banking on 23 December after bot attacks. Bank of India and CSB Bank complete the list. No common cause has been made public.",
+      "forBankers": "Expect a rush of worried customers when branches reopen on Monday. Staff should know whether their own bank has any service restriction in force and say so plainly. Watch for fraudsters posing as bank staff who offer to restore blocked services and ask for passwords or OTPs. Escalate any unrecognised debit at once and log it with the complaint number; from 1 January the new compensation rules give customers five calendar days to report. Senior staff should check that third-party and internet-facing access has been reviewed, as RBI's recent advisories have urged.",
+      "forCustomers": "Check your recent transactions now. If you see a debit you did not make, tell your bank immediately, keep the complaint number and report it on the 1930 helpline or the cyber crime portal. Never share a password or OTP with anyone who calls about unblocking your account.",
+      "actionPoints": [
+        "Brief counter staff before Monday on any restrictions in your bank's digital channels and the customer message to give.",
+        "Put up a notice that the bank never asks for OTPs or passwords to restore services.",
+        "Log every reported unauthorised debit with time and complaint number for the fraud cell.",
+        "Remind customers to register for SMS alerts and to report fraud on 1930 within five days."
+      ],
+      "timeMachine": {
+        "today": "CSB Bank and Bank of India disclosed cyber incidents on 24 December, taking the count of affected lenders to seven.",
+        "pastEvents": [
+          { "period": "October 2026", "headline": "SBI records on dark web", "detail": "SBI reported that 3,897 customer records with personal and loan details had appeared on the dark web." },
+          { "period": "14 December 2026", "headline": "Kotak pauses digital channels", "detail": "Kotak Mahindra Bank suspended net banking, mobile banking and UPI after suspicious activity in its cloud, later restoring them." },
+          { "period": "14–17 December 2026", "headline": "Bank of Maharashtra fraud", "detail": "Pune Police said ₹92.54 crore was moved out in 1,113 unauthorised transactions to accounts at 57 banks." },
+          { "period": "22–23 December 2026", "headline": "Punjab & Sind Bank, Indian Bank", "detail": "Punjab & Sind Bank reported an attempted incident with no loss, and Indian Bank restored internet banking after bot attacks." }
+        ],
+        "future": "Watch for Bank of India's restart date and any count of affected customers. The RBI's revised fraud compensation rules start on 1 January 2027."
+      },
+      "sources": [
+        { "name": "Outlook: BOI, CSB Bank suspend services, seven lenders hit", "url": "https://www.outlookindia.com/national/bank-cyberattacks-india-boi-csb-bank-services-suspended-seven-lenders", "primary": false },
+        { "name": "Daily Jagran: cyber threats in banking, seven lenders", "url": "https://www.thedailyjagran.com/business/news/indian-banking-sector-cyberattacks-boi-csb-bank-bom-among-7-reported-security-breach-10341282", "primary": false },
+        { "name": "Elets BFSI: CSB Bank cyber incident, services restored", "url": "https://bfsi.eletsonline.com/csb-bank-cyber-incident/", "primary": false },
+        { "name": "Digit: Bank of India and CSB Bank suspend some digital services", "url": "https://www.digit.in/news/general/bank-of-india-and-csb-bank-report-cyber-incidents-temporarily-suspend-some-digital-banking-services-check-details.html", "primary": false }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "upi-mdr-deferred-rajya-sabha-no-new-date-20261226",
+      "date": "2026-12-26",
+      "kind": "Payments",
+      "headline": "Government tells Rajya Sabha the UPI merchant fee is deferred, with no new date",
+      "dek": "The planned charge on larger UPI merchant payments, first due on 15 October, is on hold indefinitely, so UPI stays free for merchants and banks lose a revenue line they had been planning for.",
+      "issuedBy": "Ministry of Finance (citing NPCI)",
+      "effectiveDate": "No date set",
+      "appliesTo": ["Banks and payment apps in UPI", "Large merchants"],
+      "atAGlance": [
+        "Minister of State for Finance Pankaj Chaudhary said in a written Rajya Sabha reply this week that NPCI has deferred the merchant discount rate (MDR) on UPI.",
+        "The framework would have charged large merchants 0.4% on payments above ₹2,000, capped at ₹300, with a flat ₹5 for some sectors.",
+        "The 15 October start was first pushed to after Diwali; now no date is given at all."
+      ],
+      "keyNumbers": [
+        { "value": "0.4%", "label": "Proposed fee on large-merchant payments above ₹2,000" },
+        { "value": "₹300", "label": "Proposed cap per transaction" },
+        { "value": "₹2,000", "label": "Payments up to this stay free" }
+      ],
+      "whatChanged": "In a written reply in the Rajya Sabha, Minister of State for Finance Pankaj Chaudhary said NPCI had informed the government that the UPI & Services Steering Committee had decided the MDR framework, and that its implementation has been deferred. No revised date was given. Payment company shares fell on 24 December after the reply was reported: MobiKwik closed about 6% lower, and Paytm and Pine Labs about 3.5% lower each.\n\nThe framework was announced by NPCI in September 2026. It proposed a fee of 0.4% on payments above ₹2,000 at large merchants, capped at ₹300, and a flat ₹5 on payments above ₹2,000 in railways, telecom, insurance and fuel. Payments up to ₹2,000, person-to-person transfers and small merchants were to stay exempt, so over 95% of merchant transactions would not have been charged. Five per cent of the fees collected was to go to a fund that supports UPI acceptance at small merchants.\n\nThe fee was due on 15 October. Two days before, the Steering Committee pushed it to after Diwali. That window has passed, and the new reply confirms there is no fixed date. Last month there were reports that the fee could slip past the 2027 Assembly elections, amid opposition from traders' bodies.\n\nFor banks the fee mattered because UPI carries running costs for switches, fraud monitoring and complaint handling, while merchant payments earn them little. Brokerages had estimated a ₹5,000 to ₹10,000 crore revenue pool for the payments industry in 2027-28.",
+      "forBankers": "Nothing changes for now. Branches and merchant acquiring teams should keep telling merchants that UPI payments carry no MDR. Do not quote the 0.4% fee or the ₹5 charge as coming soon; there is no date. Acquiring and digital banking teams that built the fee into 2027-28 plans should revisit those numbers. Expect questions from current account holders running larger businesses who had heard the fee was starting.",
+      "forCustomers": "UPI payments stay free for both customers and merchants. Shops have no reason to add a surcharge on UPI payments, and none of the proposed charges is in force. If a shop asks for an extra fee for paying by UPI, you can raise it with your bank or the payment app.",
+      "actionPoints": [
+        "Tell merchant customers clearly that no MDR applies on UPI payments.",
+        "Withdraw any branch material that mentions the proposed fee as starting soon.",
+        "Ask the acquiring team whether 2027-28 revenue plans assumed UPI MDR income."
+      ],
+      "timeMachine": {
+        "today": "The government has confirmed that UPI MDR is deferred with no new date.",
+        "pastEvents": [
+          { "period": "September 2026", "headline": "NPCI announces framework", "detail": "NPCI set out a 0.4% fee on large-merchant payments above ₹2,000, capped at ₹300, keeping small payments free." },
+          { "period": "October 2026", "headline": "Deferred to after Diwali", "detail": "Two days before the planned 15 October start, the UPI Steering Committee pushed the fee to after Diwali." },
+          { "period": "November 2026", "headline": "Talk of a longer delay", "detail": "Reports said the fee could slip past the 2027 Assembly elections as traders' bodies opposed it." }
+        ],
+        "future": "Any new start date would come from NPCI and the UPI Steering Committee. None has been signalled."
+      },
+      "sources": [
+        { "name": "Business Standard: payment stocks fall as Centre confirms UPI MDR deferral", "url": "https://www.business-standard.com/markets/news/payment-stocks-fall-up-to-5-6-as-centre-confirms-upi-mdr-rollout-deferred-126122400155_1.html", "primary": false },
+        { "name": "Inc42: MobiKwik, Pine Labs, Paytm fall after UPI MDR update", "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/", "primary": false },
+        { "name": "Nation Press: UPI MDR rollout on hold, no new date", "url": "https://www.nationpress.com/national/centre-puts-upi-mdr-rollout-on-hold", "primary": false }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "bank-deposits-fall-2-86-lakh-crore-credit-19-5-dec-15-20261226",
+      "date": "2026-12-26",
+      "kind": "Rates & markets",
+      "headline": "Deposits fall ₹2.86 lakh crore in a fortnight; credit growth eases to 19.5%",
+      "dek": "RBI data for the fortnight to 15 December show deposits shrinking while loans still grow, and banks leaning harder on costlier certificates of deposit, keeping pressure on branch deposit targets.",
+      "issuedBy": "RBI (weekly statistical supplement)",
+      "effectiveDate": "Data for fortnight ended 15 December 2026",
+      "appliesTo": ["All scheduled commercial banks"],
+      "atAGlance": [
+        "Bank credit grew 19.5% from a year earlier, down from 20.3% in the previous fortnight, while deposit growth slowed to 16.2% from 16.8%.",
+        "Deposits fell by about ₹2.86 lakh crore in the fortnight, while loans still rose by ₹55,096 crore.",
+        "Banks raised ₹88,229 crore through certificates of deposit, at rates up to 8.32%."
+      ],
+      "keyNumbers": [
+        { "value": "19.5%", "label": "Bank credit growth, year on year" },
+        { "value": "16.2%", "label": "Deposit growth, year on year" },
+        { "value": "₹2.86 lakh crore", "label": "Fall in deposits in the fortnight" },
+        { "value": "8.32%", "label": "Top rate on certificates of deposit" }
+      ],
+      "whatChanged": "RBI's weekly data released on 25 December show that in the fortnight ended 15 December, outstanding bank credit stood at about ₹235.44 lakh crore and deposits at about ₹280.50 lakh crore. Credit growth slowed to 19.5% from 20.3%, and deposit growth to 16.2% from 16.8%. A year ago, both were far lower: credit was growing at 12% and deposits at 9.4%.\n\nThe fortnight itself was harsh on the liability side. Deposits fell by about ₹2.86 lakh crore, split between demand deposits (down about ₹1.36 lakh crore) and time deposits (down about ₹1.50 lakh crore). Loans still went up by ₹55,096 crore. Business Standard linked the movement to extremely tight liquidity in the banking system.\n\nTo fill the gap, banks borrowed through certificates of deposit, raising ₹88,229 crore, about 15% more than in the previous fortnight and about 47% more than a year ago. The top rate on these rose to 8.32% from 8.09%. That is money that costs more than most retail term deposits.\n\nThe same release showed foreign exchange reserves at $700.87 billion for the week ended 18 December, down $1.17 billion in the week.",
+      "forBankers": "Deposit mobilisation will stay the main pressure point into the March quarter. With wholesale money costing over 8%, a retail term deposit or a stable savings account is worth more to your bank than it was a few months ago. Expect deposit drives, special-tenure schemes and closer tracking of CASA at branches. Loan growth is slowing only slightly, so sanctions will continue, but treasury and ALM teams may tighten pricing on large corporate loans.",
+      "forCustomers": "Banks need deposits, which is why many have raised fixed deposit rates in December. Savers can compare offers across banks before locking in, and borrowers on floating rates should expect loan rates to stay firm for now. Check the reset date on your loan.",
+      "actionPoints": [
+        "Review branch deposit targets against the fortnight's fall and plan follow-ups with large depositors.",
+        "Contact customers with maturing term deposits before maturity to retain them.",
+        "Promote CASA accounts to salary and business customers."
+      ],
+      "timeMachine": {
+        "today": "Credit growth has eased to 19.5% and deposits fell sharply in the first half of December.",
+        "pastEvents": [
+          { "period": "15 December 2025", "headline": "A slower year ago", "detail": "RBI data showed credit growing 12.0% and deposits 9.4% from a year earlier." },
+          { "period": "30 November 2026", "headline": "Credit tops 20%", "detail": "Credit growth reached 20.3%, above 20% for the first time in 32 months, with deposits up 16.8% and a credit-deposit ratio of 82.9%." },
+          { "period": "11 December 2026", "headline": "Reserves above $702 billion", "detail": "Forex reserves stood at about $702.04 billion, before slipping by $1.17 billion in the week to 18 December." }
+        ],
+        "future": "The next fortnightly figures, for the period ending 31 December, are due in early January. Quarter-end flows will shape them."
+      },
+      "sources": [
+        { "name": "Business Standard: bank credit growth slows to 19.5% in Dec 15 fortnight", "url": "https://www.business-standard.com/industry/banking/bank-credit-growth-slows-to-19-5-in-dec-15-fortnight-deposits-rise-16-2-126122500712_1.html", "primary": false },
+        { "name": "RBI press release: Weekly Statistical Supplement extract, 25 December 2026", "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64256", "primary": true },
+        { "name": "Tulsian: RBI weekly data, reserves and credit", "url": "https://news.tulsian.ai/news/macro/rbi-weekly-data-reserves-700-869-mn-credit-19-5.html", "primary": false },
+        { "name": "Daijiworld: credit growth crosses 20% (fortnight to 30 November)", "url": "https://daijiworld.com/news/newsDisplay?newsID=1337857", "primary": false }
+      ],
+      "readMinutes": 2
+    }
+  ]
+}
