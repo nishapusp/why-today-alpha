@@ -54,3 +54,10 @@ jobs:
           git commit -m "desk: Claude edition for $(node -e "console.log(require('./data/edition.json').date)") [skip netlify]"
           node scripts/sync-edition-blobs.js --cards
           for i in 1 2 3; do git push && break; git pull --rebase && sleep 3; done
+      - name: Render and publish social carousels
+        working-directory: site
+        continue-on-error: true   # the edition is already live; cards are a bonus
+        env:
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: node scripts/generate-social-cards.js --upload

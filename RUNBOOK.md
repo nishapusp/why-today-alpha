@@ -97,6 +97,23 @@ and what to watch? If the story only restates the press release, it fails.
   (<= 7 words), `slug` (lower-case, hyphens, unique, not used in the last 7 days), `category`
   (Banking, Economy, Technology, World, Policy, Corporate, IPO, Startups, AI), `generatedAt`
   (ISO now).
+- `social`: the text for the story's social carousel (Instagram cards and a LinkedIn PDF are
+  rendered from it automatically). Short, punchy, and only facts already in the story:
+  ```json
+  "social": {
+    "heroKicker": "what the big number is (<= 40 chars), e.g. The RBI's forward dollar book",
+    "heroValue": "the one number (<= 12 chars), e.g. $231 bn, 8.32%, ₹2.86 lakh cr",
+    "heroLabel": "what it means in one line (<= 120 chars)",
+    "hook": "the insight as a statement, not a question (<= 90 chars)",
+    "chartTitle": "only if the story has a chart: its point, not its name (<= 60 chars)",
+    "chartTakeaway": "only with a chart: a second point the bars show (<= 160 chars)",
+    "chartSource": "only with a chart: where the series comes from (<= 90 chars)",
+    "insights": ["three 'so what' lines, each <= 120 chars"],
+    "watch": "the next dated thing to watch (<= 120 chars)"
+  }
+  ```
+  `heroValue` should be the most striking confirmed number, often not the headline figure. A
+  chart makes the carousel 4 cards instead of 3, so add one whenever a real series exists.
 - Add `"desk": {"writtenAt": "<ISO now>", "sources": <number of sources opened>}`.
   Do not add a `review` field: the separate review run fact-checks the desk's stories.
 - Plain, precise English. Indian conventions (lakh, crore, ₹), units always stated, % vs bps

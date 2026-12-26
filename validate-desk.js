@@ -6,7 +6,7 @@ const CATS = ["Banking", "Economy", "Technology", "World", "Policy", "Corporate"
 const SENT = ["positive", "caution", "critical", "neutral"];
 const REQ = ["headline", "whatsappHeadline", "notificationHeadline", "slug", "category", "summary", "quickRead",
   "whatHappened", "whyToday", "whyCare", "whatNext", "deepDiveRead", "keyNumbers", "knowledgeChain",
-  "ifYoureWondering", "officialSources", "quiz", "timeMachine", "readMinutes", "sentiment", "generatedAt", "desk"];
+  "ifYoureWondering", "officialSources", "quiz", "timeMachine", "readMinutes", "sentiment", "generatedAt", "desk", "social"];
 const SECTIONS = ["## Background", "## The numbers in context", "## What it means", "## What to watch"];
 const errs = [];
 const bad = (m) => errs.push(m);
@@ -60,6 +60,11 @@ for (const [i, s] of (ed.stories || []).entries()) {
     if (!c.title || !c.takeaway || !Array.isArray(c.labels) || !Array.isArray(c.values) || c.labels.length !== c.values.length
       || c.labels.length < 3 || c.labels.length > 6 || !c.values.every((v) => typeof v === "number" && isFinite(v))) bad(`${at}: chart malformed`);
   }
+  const so = s.social || {};
+  const len = (k, max) => { if (!so[k] || String(so[k]).length > max) bad(`${at}: social.${k} missing or over ${max} chars`); };
+  len("heroKicker", 40); len("heroValue", 12); len("heroLabel", 120); len("hook", 90); len("watch", 120);
+  if (!Array.isArray(so.insights) || so.insights.length !== 3 || !so.insights.every((t) => t && String(t).length <= 120)) bad(`${at}: social.insights needs 3 lines of <= 120 chars`);
+  if (s.chart) { len("chartTitle", 60); len("chartTakeaway", 160); len("chartSource", 90); }
   if (!Array.isArray(s.knowledgeChain) || s.knowledgeChain.length < 3) bad(`${at}: knowledgeChain needs 3-5 terms`);
   if (!Array.isArray(s.ifYoureWondering) || s.ifYoureWondering.length < 2 || !s.ifYoureWondering.every((q) => q.q && q.a)) bad(`${at}: ifYoureWondering needs 2-3 q/a`);
   if (!/^\d{4}-\d{2}-\d{2}T/.test(s.generatedAt || "")) bad(`${at}: generatedAt must be an ISO time`);
