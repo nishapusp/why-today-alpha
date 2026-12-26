@@ -39,6 +39,9 @@ export default async function AdminPage() {
       <p className="text-sm text-[var(--text-secondary)] mb-6">
         {edition.stories.length} stories today ({edition.date}) &middot; {quickReads.items.length} Quick Reads
       </p>
+      <a href="/social" className="inline-block mb-6 px-4 py-2 rounded-full bg-[#0E1A3A] text-white text-sm">
+        Social cards for today &rsaquo;
+      </a>
       <AdminDashboard stories={edition.stories} quickReads={quickReads.items} />
     </main>
   );
