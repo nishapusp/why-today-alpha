@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T03:28:09.250Z",
+  "generatedAt": "2026-12-26T14:57:16.025Z",
   "results": [
     {
       "slug": "quest-global-files-drhp-10766-crore-ipo",
@@ -107,105 +107,75 @@
     {
       "slug": "why-mumbai-firm-cloud-bill-surged-llmjacking-ai",
       "headline": "Why did one Mumbai firm's cloud bill surge to ₹3.15 crore?",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims, including the specific figures regarding the Mumbai firm's cloud bill, the $1 million incident costs, and the details of the LLM-jacking methodology, are supported by the provided source texts.",
+      "digestHash": "fff3245320c0caba"
+    },
+    {
+      "slug": "amaravati-quantum-valley",
+      "headline": "Andhra Pradesh Launches 'Quantum Valley' to Drive $1 Billion Investment",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "Security audits released this week indicate that over four hundred Indian digital firms are currently running unencrypted API connections",
+          "claim": "The state administration confirmed that three homegrown firms have already achieved commercial viability with their proprietary quantum hardware",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the Mumbai firm's case but does not contain any information regarding security audits or a figure of four hundred Indian digital firms.",
+          "detail": "The source states that three firms have entered global markets and are exporting technologies, but it does not explicitly state they have achieved 'commercial viability'.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Cloud vendors will mandate automated daily spending hard-caps on all enterprise AI model developer keys by Q2 2027.",
+          "claim": "The state government will begin rolling out specific incentive packages, including land allocations and tax holidays for startups joining the Quantum Valley cluster, over the next few months.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any upcoming mandate or policy change by cloud vendors regarding daily spending hard-caps.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the Mumbai firm's cloud bill incident as described in the source. However, it includes specific claims about security audits, the number of vulnerable firms, and future cloud vendor mandates that are not supported by the provided source text.",
-      "digestHash": "3754fd6476fddaf6"
-    },
-    {
-      "slug": "why-smaller-indian-it-firms-outgrow-tech-giants",
-      "headline": "Why are smaller Indian IT firms growing faster than tech giants?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Mid-tier IT providers are projected to capture 20.5% of total Indian IT sector revenue by late 2027.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain any projection or forecast regarding a 20.5% revenue share for late 2027.",
+          "detail": "The source mentions the Minister assured comprehensive support to startups, but it does not mention specific incentive packages like land allocations or tax holidays.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "In contrast, major IT conglomerates growing at mid-single-digit rates suffer from delayed decision-making on long-term IT outsourcing contracts.",
+          "claim": "Interested firms will likely start filing applications in early 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text states the top five companies grew revenue by 11.2% (double-digit growth), which contradicts the claim of mid-single-digit growth.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the core metrics (19.6% share, 17.7% growth, 21 quarters) found in the source. However, it includes an unverifiable future projection and incorrectly characterizes the growth rate of top-tier firms as 'mid-single-digit' when the source explicitly identifies it as 11.2%.",
-      "digestHash": "84d55e81e78d61e5"
-    },
-    {
-      "slug": "why-corporate-bond-push-faces-demand-deficit",
-      "headline": "Why could India's ₹11.5 lakh crore corporate bond push hit a wall?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "7.90%",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any specific bank fixed deposit interest rates, including 7.90%.",
+          "detail": "The source does not mention an application process or a timeline for firms to apply.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Corporate bond yield spreads over government debt are projected to widen by 15-20 basis points by Q2 2027.",
+          "claim": "Investors will watch for follow-up announcements on international partnerships and the participation of major global tech giants in these incubator programs by mid-2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain any projections regarding the widening of bond yield spreads by a specific basis point range or timeline.",
+          "detail": "The source does not mention investor expectations, international partnerships, or the participation of global tech giants.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The core figures regarding the ₹11.5 lakh crore issuance and the 15% growth rate are verified against the source. However, the story includes specific interest rate data and yield spread projections that are not present in the provided source text.",
-      "digestHash": "a166e8ff4dcc6992"
-    },
-    {
-      "slug": "why-retail-investors-abandoned-cash-market-november",
-      "headline": "Why did 2.2 million retail investors abandon stock buying in November?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
+        },
         {
-          "claim": "What key risk do financial regulators highlight regarding retail options trading? — stated correct answer: \"Over 90% of individual retail options traders incur net financial losses\"",
+          "claim": "Expect the first wave of 100 startups to begin operations within the valley by Q3 2027.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention any statistics or regulatory statements regarding the percentage of retail options traders who incur financial losses.",
+          "detail": "The source mentions a target of 100 startups but does not provide a timeline for when they will begin operations.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What is a 'Data Fiduciary' according to the vocabulary provided? — stated correct answer: 'An entity that processes data with legal liability to protect it'",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any vocabulary or definition regarding 'Data Fiduciary'.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story accurately reports the participation figures and market trends found in the source text. However, it includes a specific claim about retail options trading losses in the quiz section that is not supported by the provided source material.",
-      "digestHash": "0ce6d58dddbef766"
+      "notes": "The story correctly identifies the core targets ($1 billion investment, 100 startups) and the context of the Amaravati Quantum Valley initiative. However, it includes several specific operational details and future timelines that are not supported by the provided source text.",
+      "digestHash": "6da184898cfc3714"
     }
   ]
 }
