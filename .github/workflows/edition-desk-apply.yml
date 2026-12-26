@@ -1,0 +1,56 @@
+name: Edition desk apply
+
+# Publishes the Claude desk edition (desk-out/edition.json on this data-only branch) as today's
+# edition: validates it, replaces data/edition.json on main, adds Pexels photos, folds the
+# vocabulary into the glossary, commits to main with [skip netlify] (no deploy) and publishes to
+# Netlify Blobs with fresh share cards. The Claude review run fact-checks the stories afterwards.
+on:
+  push:
+    branches: [edition-desk-data]
+    paths: ["desk-out/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: generate-edition   # same group as the Gemini edition and the review, so none write at once
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the desk branch
+        uses: actions/checkout@v4
+        with:
+          path: desk
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate
+        run: node desk/validate-desk.js desk/desk-out/edition.json
+      - name: Install site dependencies
+        working-directory: site
+        run: npm install --omit=dev --no-audit --no-fund
+      - name: Apply, commit to main and publish to Blobs
+        working-directory: site
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          git config user.name "why-today-desk"
+          git config user.email "actions@github.com"
+          node ../desk/apply-desk.js ../desk/desk-out/edition.json
+          git add data/edition.json data/glossary.json data/photo-history.json
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "desk: Claude edition for $(node -e "console.log(require('./data/edition.json').date)") [skip netlify]"
+          node scripts/sync-edition-blobs.js --cards
+          for i in 1 2 3; do git push && break; git pull --rebase && sleep 3; done
