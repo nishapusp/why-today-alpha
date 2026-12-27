@@ -1,240 +1,322 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T22:46:45.082Z",
+  "generatedAt": "2026-12-27T02:49:17.341Z",
   "results": [
     {
-      "slug": "gurugram-cybercrime-crackdown",
-      "headline": "Gurugram Police Arrest 2,026 in Massive 2026 Cybercrime Crackdown",
-      "verdict": "PASS",
-      "centralEventConfirmed": true,
-      "issues": [],
-      "notes": "All factual claims regarding the 2026 Gurugram Police cybercrime statistics (arrests, cases, and recovered funds) are accurately supported by the provided source text.",
-      "digestHash": "db1db8796c14c977"
-    },
-    {
-      "slug": "rbi-digital-payment-compensation",
-      "headline": "RBI Mandates Compensation for Delayed Digital Payment Refunds",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "saudi-arabia-missile-debris-riyadh-indian-workers",
-      "headline": "Why Are Falling Missile Shards in Saudi Arabia Worrying India?",
+      "slug": "bank-deposits-fall-2-86-lakh-crore-dec-15-fortnight-cd-rates",
+      "headline": "Deposits fell ₹2.86 lakh crore in a fortnight, and banks are paying 8.32% to replace them",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "Over 2.6 million Indian nationals currently reside in Saudi Arabia.",
+          "claim": "RBI data released on December 25 show bank deposits fell ₹2.86 lakh crore in the fortnight to December 15 while credit still rose ₹55,096 crore.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain information regarding the total number of Indian nationals residing in Saudi Arabia.",
+          "detail": "The provided source texts do not contain any data regarding bank deposits or credit figures for the fortnight ending December 15, 2026.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "India is the world's top remittance recipient, drawing over $120 billion annually",
+          "claim": "Banks filled the gap with ₹88,229 crore of certificates of deposit, at rates of up to 8.32%.",
           "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain information regarding India's annual remittance inflows.",
+          "detail": "The provided source texts do not mention this specific figure for certificates of deposit issuance or the 8.32% rate.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Credit growth (19.5%) has outrun deposit growth (16.2%) all year",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts do not provide data for the full year 2026 to support the claim that these specific growth rates have persisted 'all year'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The RBI raised the repo rate by 50 basis points to 6% on December 4",
+          "status": "WRONG",
+          "detail": "Source 1 states the repo rate was increased on December 4, but does not specify the magnitude as 50 basis points or the new rate as 6%. Furthermore, the 'Known Reference Figures' provided in the prompt state the repo rate was 5.25% as of August 2026, and the prompt warns against reporting rate changes without clear confirmation.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "A year earlier they were 12% and 9.4%.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts do not provide year-on-year growth figures for December 2025.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story accurately reports the details of the missile debris incident as described in the source text. However, it includes specific demographic and economic statistics (diaspora size and remittance totals) that are not present in the provided source material.",
-      "digestHash": "8266937839712ec7"
+      "notes": "The story relies on specific fortnightly data (December 15) and CD issuance figures that are entirely absent from the provided source texts. While the sources confirm the liquidity deficit and general credit/deposit trends as of November 30, the specific figures for mid-December are not supported.",
+      "digestHash": "18525cc7f31b4955"
     },
     {
-      "slug": "messaging-interoperability-rules",
-      "headline": "India Proposes New Rules To Force Messaging App Interoperability",
-      "verdict": "WARN",
-      "neverVerified": true,
+      "slug": "rbi-digital-payments-customer-protection-directions-2026-failed-transactions",
+      "headline": "RBI's new payment rulebook keeps the ₹100-a-day penalty it set in 2019",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "(entire story)",
+          "claim": "The table in the directions sets no timeline for card-not-present e-commerce failures.",
+          "status": "WRONG",
+          "detail": "Table 1, item 2(c) of the source text explicitly lists 'Card Not Present (CNP) (e-commerce)' and specifies 'Account debited but confirmation not received at merchant’s system' with an 'Auto-reversal within T + 5 days' timeline.",
+          "correction": "The directions set a T+5 timeline for Card Not Present (e-commerce) failed transactions.",
+          "source": "Source 1, Table 1, Item 2(c)",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "T+1 for ... APBS, NACH and on-us wallet transactions",
           "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "detail": "The provided source text (Source 1) does not mention APBS, NACH, or on-us wallet transactions in the context of T+1 or any other timeline.",
           "correction": null,
-          "source": null
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
         }
       ],
-      "notes": "Re-run with --mode grounded once quota resets."
+      "notes": "The story contains a factual error regarding the inclusion of e-commerce transactions in the RBI's table, and it references specific payment systems (APBS, NACH, wallets) that are not mentioned in the provided source text.",
+      "digestHash": "4ab55ee5a821312a"
     },
     {
-      "slug": "bangladesh-purchases-chinese-j10c-fighter-jets",
-      "headline": "Why Is Bangladesh Buying 20 Chinese Fighter Jets Right Now?",
+      "slug": "rbi-digital-fraud-compensation-january-2027-rbi-share",
+      "headline": "From January 1, the RBI pays most of the bill for digital frauds up to ₹50,000",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Business Standard reported on December 26 that the rules take effect on January 1.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any mention of a Business Standard report from December 26.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "DeshGujarat reported on December 26 that the rules take effect on January 1.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any mention of a DeshGujarat report from December 26.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The RBI proposed a new approach in February 2026, released draft directions for consultation in March, and issued the final rules on June 24",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention a February proposal or a March draft release.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The draft had required complaints to be resolved in 30 days; the final rules allow 45 days for domestic and 60 days for cross-border cases.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention a 30-day draft requirement or a 60-day cross-border resolution window.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "While the core details regarding the compensation scheme (the ₹25,000 cap, the 85% payout, and the RBI's 65% share) are verified by the provided sources, the story includes several specific claims about the history of the policy (Business Standard/DeshGujarat reports, February/March timeline, and 60-day resolution window) that are not present in the source texts.",
+      "digestHash": "47806e710b1dc2e9"
+    },
+    {
+      "slug": "currency-in-circulation-44-lakh-crore-liquidity-drain",
+      "headline": "Cash in circulation is growing almost as fast as bank deposits, and it is draining liquidity",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "credit is growing 19.5%",
+          "status": "WRONG",
+          "detail": "The source text explicitly states that annual bank credit growth is 20.3%.",
+          "correction": "20.3%",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains a factual error regarding the annual bank credit growth rate, citing 19.5% instead of the 20.3% reported in the source text.",
+      "digestHash": "ca49654c1581c6fe"
+    },
+    {
+      "slug": "gold-loan-margin-calls-psu-banks-gold-price-fall-auctions",
+      "headline": "PSU banks sent 2.5 times more gold-loan margin calls in six months than in all of FY26",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "The contract includes pilot training packages, spare parts, and long-term maintenance support infrastructure delivered by Chinese defense technicians.",
+          "claim": "Lenders had sought a six-month reprieve from the RBI in early December, Reuters reported",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the deal was signed but does not provide details regarding the inclusion of pilot training packages, spare parts, or long-term maintenance support infrastructure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "100% reliance on Chinese technical teams for maintenance and operational setup.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the extent of reliance on Chinese technical teams, nor does it specify a percentage of reliance.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "The J-10C carries active electronically scanned array radar and long-range air-to-air missiles",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text discusses the J-10CE's cost-effectiveness and compatibility but does not detail the specific radar or missile capabilities of the aircraft.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Aircraft Generation = 4.5",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not classify the J-10C or J-10CE as a 4.5 generation aircraft.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "What key technology does the J-10C aircraft utilize for target detection? — stated correct answer: Active Electronically Scanned Array (AESA) radar",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention AESA radar technology in relation to the J-10C.",
+          "detail": "The provided source texts do not mention a Reuters report or a request for a six-month reprieve from the RBI.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story correctly identifies the core event (the deal for 20 J-10CE jets) as reported in the source. However, it includes several technical and contractual details regarding maintenance, radar technology, and generation classification that are not present in the provided source text.",
-      "digestHash": "0553f71d8b150d64"
+      "notes": "The story accurately reflects the data provided in the source texts regarding margin calls, auction notices, and gold price trends. The only issue is an unverifiable claim regarding a Reuters report that is not present in the provided source material.",
+      "digestHash": "d4b254a9ac30b4a9"
     },
     {
-      "slug": "russian-drone-crashes-in-poland-nato-airspace",
-      "headline": "Why did a Russian drone just crash inside NATO territory?",
+      "slug": "fiscal-deficit-4-3-target-ey-fertiliser-subsidy-overrun",
+      "headline": "EY says 4.3% is achievable, but the fertiliser bill used 77% of its budget in seven months",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "32 NATO member countries alerted following immediate radar verification.",
+          "claim": "EY's December Economy Watch... reported by IANS on December 25",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the incident and NATO's solidarity, but it does not state that all 32 NATO member countries were alerted or involved in an alert process.",
+          "detail": "The provided source texts do not mention an IANS report dated December 25.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Polish air defense forces deployed quick-reaction jets immediately after detecting the anomaly on radar.",
+          "claim": "EY... projected central government debt at 55.3% of GDP in FY27 from 57.4% in FY26, and 53.6% in FY28.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text states the drone was in airspace for 2 minutes and 30 seconds and crashed; it does not mention the deployment of quick-reaction jets for this specific incident.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Polish military authorities will complete their forensic evaluation of the drone wreckage within the next 48 hours",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a 48-hour timeline for forensic evaluation.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "NATO defense ministers plan an extraordinary briefing early next week to discuss enhanced radar coverage along the border.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention any planned extraordinary briefing by NATO defense ministers.",
+          "detail": "Source 1 (the EY report) does not contain these specific debt-to-GDP figures.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core event (a Russian drone crashing in Poland) is verified by the source. However, the story includes several specific procedural and timeline claims regarding NATO's response and military actions that are not supported by the provided text.",
-      "digestHash": "9f17ff9610ea6ae6"
+      "notes": "The story relies on external information (the IANS report and specific EY debt projections) that is not present in the provided source texts. The core fiscal data points regarding the deficit and fertiliser subsidies are correctly sourced.",
+      "digestHash": "13595d9075d36309"
     },
     {
-      "slug": "govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components",
-      "headline": "Why can’t Indian drone makers drop their reliance on Chinese parts?",
+      "slug": "almm-list-ii-solar-cell-mandate-net-metering-open-access-december-31",
+      "headline": "No blanket extension: rooftop and open-access solar must use Indian-made cells from January",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "MNRE's notice is titled 'ALMM List-II for Solar PV Cells: No blanket extension subject to limited window till 31.12.2026 for commissioning net metering and open access RE power projects'.",
+          "status": "UNVERIFIABLE",
+          "detail": "Source 1 mentions the MNRE decision but does not provide or confirm the specific title of the notice.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "ICRA expects about 100 GW by December 2027 [domestic cell capacity].",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any mention of ICRA or a 100 GW capacity projection for December 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "₹12-13 vs about ₹5 a watt: cost of domestic cells against imports, mid-2026 estimates.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts do not mention these specific cost figures for domestic cells versus imports.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "3-4 cents a watt: ICRA's estimate of the domestic-content module premium",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts do not mention ICRA or this specific estimate.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "List-III, covering ingots and wafers, is slated for June 2028.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention a List-III or a June 2028 deadline for ingots and wafers.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story includes several specific figures (ICRA projections, List-III details, and specific cost-per-watt estimates) that are not present in the provided source texts. While the core news regarding the MNRE deadline is verified by Source 1, the additional data points are unsupported.",
+      "digestHash": "67eff7b199257932"
+    },
+    {
+      "slug": "model-bit-4-0-cabinet-local-remedies-net-fdi",
+      "headline": "Net FDI fell to $6.95 billion. India's reply: a treaty that speeds up arbitration",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "70%+ estimated share of Chinese sub-components in Indian civilian drones.",
+          "claim": "The Union Cabinet approved a new model bilateral investment treaty on December 24 to replace the 2015 version, which few countries accepted. According to a government source quoted by Reuters, it cuts the five-year wait before foreign investors can go to international arbitration to one year and doubles post-termination protection to 10 years, while keeping tax disputes out.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text cites 80-90% for flight controllers and 90-95% for GNSS modules, but does not provide an aggregate 70% figure for all sub-components in civilian drones.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "₹120 crore allocated under federal Production Linked Incentives for drones.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the specific figure of ₹120 crore for the PLI scheme.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "0 domestic foundries currently producing high-performance drone microcontrollers.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text discusses the lack of domestic semiconductor foundries generally but does not explicitly state that there are zero foundries producing high-performance drone microcontrollers.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Foreign Component Share = 70% (previous: 70% — Sector Estimate)",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not provide a 70% figure for foreign component share.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "PLI Scheme Outlay = ₹120 Cr (previous: ₹120 Cr — Allocated Budget)",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the ₹120 crore figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "What percentage of sub-components in Indian drones are still estimated to come from Chinese suppliers? — stated correct answer: Over 70%",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not support the 70% figure; it cites 80-90% and 90-95% for specific components.",
+          "detail": "The provided source text (Swarajya, Sep 25, 2026) does not mention the December 24 Cabinet approval, the Reuters source, the specific reduction to one year for local remedies, or the increase to 10 years for post-termination protection.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story correctly identifies the high dependence on Chinese components for specific parts (flight controllers and GNSS modules) as per the source, but introduces several specific figures (70% share, ₹120 crore PLI outlay, 0 foundries) that are not present in the provided source text.",
-      "digestHash": "39f4c0beec110a02"
+      "notes": "The story contains specific details regarding a December 24, 2026, Cabinet decision and Reuters-sourced figures that are not present in the provided source text. While the background information (FDI figures, 2015 model details, and the list of countries) is verified by the source, the core news event and the new treaty terms are unverifiable based on the provided text.",
+      "digestHash": "1a8e8efa8df1e230"
+    },
+    {
+      "slug": "fpi-financial-services-1-07-lakh-crore-record-november-selling-week",
+      "headline": "Foreign investors put a record ₹1.56 lakh crore into Indian shares in November, more than half of it into financials",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "capital goods (₹6,751 crore) and metals and mining (₹4,179 crore) saw the largest outflows",
+          "status": "WRONG",
+          "detail": "The source states that the total net outflows for Capital Goods and Metals & Mining combined were Rs 10,930 crore, but it does not provide the specific breakdown of Rs 6,751 crore and Rs 4,179 crore for these sectors individually.",
+          "correction": null,
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "the Nifty 50 fell 245.60 points to 25,280.40 and the Sensex 786.13 points to 82,179.20; against their December 18 closes that is a weekly fall of about 1.74% and 1.76%",
+          "status": "WRONG",
+          "detail": "The source states the Nifty 50 closed at 25,728 on December 18. A fall of 245.60 points from 25,728 results in 25,482.40, not 25,280.40. Similarly, the Sensex closed at 83,654 on December 18; a fall of 786.13 points results in 82,867.87, not 82,179.20.",
+          "correction": null,
+          "source": "SOURCE 2, SOURCE 3",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains specific numerical claims regarding sector-wise outflows and index calculations that are not supported by or contradict the provided source texts.",
+      "digestHash": "3856fecf0a77a100"
+    },
+    {
+      "slug": "strait-of-hormuz-70-percent-brent-90-rupee-93",
+      "headline": "Brent jumped above $93 on Gulf attacks, then fell back on Trump's Iran remarks; the rupee slipped to 93",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "the RBI raised the repo rate by 50 basis points to 6% on December 4",
+          "status": "WRONG",
+          "detail": "The provided reference figures state the RBI repo rate was 5.25% as of August 3, 2026. There is no source text provided that confirms a rate hike to 6% on December 4, 2026. Furthermore, the claim contradicts the known reference figure.",
+          "correction": "The repo rate was 5.25% as of August 2026; no source confirms a hike to 6% in December.",
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains a factual error regarding the RBI repo rate, which contradicts the provided reference figures. All other market data points (Brent prices, rupee levels, and EIA flow statistics) are correctly sourced from the provided texts.",
+      "digestHash": "25f5701e88a38404"
     }
   ]
 }
