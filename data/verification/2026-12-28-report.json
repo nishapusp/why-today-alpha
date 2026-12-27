@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T20:11:57.782Z",
+  "generatedAt": "2026-12-27T23:39:19.467Z",
   "results": [
     {
       "slug": "quick-commerce-grocery-overtakes-smartphones-online-retail",
@@ -171,189 +171,23 @@
       "digestHash": "5940bd2529648a03"
     },
     {
-      "slug": "surat-diamond-industry-lab-grown-challenge",
-      "headline": "Why is China's lab-grown diamond surge crushing Surat's polishers?",
-      "verdict": "FAIL",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "natural diamond mining costs, which remain fixed above eighty dollars per carat",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention mining costs or any specific dollar amount per carat for extraction.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "synthetic gem prices plummeted 40% year-on-year",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions lab-grown diamonds sell at a 90-95% discount to natural stones, but does not report a 40% year-on-year price drop for synthetic gems.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "The Ministry of Commerce is reviewing trade data to consider quality standards and import duties on synthetic rough stones entering India.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the GJEPC is looking to leverage trade agreements, but does not state that the Ministry of Commerce is currently reviewing trade data for import duties on synthetic rough stones.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Over the next six months, Surat unit owners plan to seek dedicated credit lines to convert up to 40% of their cutting benches to lab-grown processing.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention plans by Surat unit owners to convert 40% of their cutting benches to lab-grown processing.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "40% drop in synthetic diamond wholesale prices driven by Chinese factory expansion.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "This mirrors the 2012 solar PV market disruption, when massive state-subsidized Chinese manufacturing capacity crashed global silicon module prices by seventy percent",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the 2012 solar PV market or any related price crashes.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": true,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Natural Diamond Export Fall = 15% (previous: 4% — FY25 Decline)",
-          "status": "WRONG",
-          "detail": "The source text states India's natural diamond exports declined 7.48% in value during January-November 2026.",
-          "correction": "Natural Diamond Export Fall = 7.48% (January-November 2026)",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Synthetic Price Drop YoY = 40% (previous: 18% — 2024 Drop)",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a 40% YoY synthetic price drop or an 18% 2024 drop.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Surat Global Processing Share = 90% (previous: 95% — 2020 Share)",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text confirms Surat handles 90% of production, but does not mention a 95% share in 2020.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story contains multiple fabricated figures and claims regarding market trends, price drops, and government actions that are not supported by the provided source text.",
-      "digestHash": "0ccf25f9a10ba9a0"
-    },
-    {
-      "slug": "smbc-yes-bank-majority-stake-acquisition",
-      "headline": "Why is a Japanese giant spending $8 billion on Yes Bank?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "indian-it-services-openai-anthropic-partnerships",
-      "headline": "Why are Indian IT giants embracing the AI firms that threatened them?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "pushp-spices-ipo-deferred-secondary-sale",
-      "headline": "Why did a major Indian spice brand suddenly freeze its IPO?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
       "slug": "bharat-forge-amca-stealth-fighter-consortium",
       "headline": "Why is a private company taking over India's stealth fighter project?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "KEY NUMBER CARD: AMCA Prototype Program Outlay = ₹15,000 crore (previous: ₹8,000 crore — Initial R&D Grant)",
+          "claim": "Consortium aerospace facilities will begin trial assembly runs over the next 18 months.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the ₹15,000 crore outlay but does not mention an ₹8,000 crore figure for an initial R&D grant.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "KEY NUMBER CARD: Private Consortium Share = 50% (previous: 15% — Component Supply)",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text confirms the 50% stake for Bharat Forge in the consortium, but does not mention a previous 15% figure for component supply.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "KEY NUMBER CARD: Target Indigenous Content = 70% (previous: 55% — Tejas Mk1A Level)",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention target indigenous content percentages or Tejas Mk1A levels.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "TIME MACHINE (future): Consortium aerospace facilities will begin trial assembly runs over the next 18 months.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text states the first prototype is expected to fly within 30 months, but does not mention trial assembly runs beginning in 18 months.",
+          "detail": "The source text states the first prototype is expected to fly within 30 months of the purchase order, but it contains no mention of a timeline for 'trial assembly runs' or an 18-month milestone.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The central event regarding the selection of the Bharat Forge-led consortium for the AMCA program is verified. However, the story includes several specific 'Key Number Card' and 'Time Machine' figures that are not supported by the provided source text.",
-      "digestHash": "e47611ebad7c5134"
+      "notes": "The story accurately reflects the core details of the AMCA consortium selection and the financial outlay. However, it includes a specific future timeline for 'trial assembly runs' that is not supported by the provided source text.",
+      "digestHash": "722cdfa873c24753"
     },
     {
       "slug": "smbc-yes-bank-acquisition",
@@ -395,6 +229,178 @@
     {
       "slug": "kirana-online-retail-growth",
       "headline": "Kirana Stores Are Winning the Battle Against Smartphones in Online Retail",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "pm-modi-states-fta-export-desks-trade-targets",
+      "headline": "Why Is India Forcing States to Build Export Desks for FTAs?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The government announced a nationwide outreach program beginning January 5, 2027, to educate local manufacturers on utilizing duty-free export quotas.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the PM calling for exporter support desks and district-level strategies, but it contains no mention of a nationwide outreach program or a specific launch date of January 5, 2027.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "750+ districts targeted for localized export facilitation desks across Indian states.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the PM calling for district-level strategies and support desks, but does not specify a target of 750+ districts.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "3 major states—Uttar Pradesh, Tamil Nadu, and Punjab—leading the initial industrial hub rollout.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any specific states leading an industrial hub rollout.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Indian MSMEs utilize less than 25% of available FTA concessions, compared to over 60% utilization by exporters in developed nations.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain these statistics regarding MSME FTA utilization rates.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "States like Tamil Nadu and Uttar Pradesh will establish dedicated trade corridors connecting manufacturing clusters directly to container ports.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the establishment of trade corridors in these specific states.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Commerce ministry teams will start holding regional exporter workshops across industrial clusters on January 5, 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention Commerce ministry workshops or this specific date.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "While the core event (PM Modi's call for district-level export strategies at the chief secretaries' conference) is verified, the story includes several specific dates, targets, and state-specific claims that are not present in the provided source text.",
+      "digestHash": "a4646bd509d02840"
+    },
+    {
+      "slug": "sheikh-hasina-bangladesh-return-petrapole-border",
+      "headline": "Why Hasina's Border Crossing Plan Has Put India on High Alert",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "In response, West Bengal Chief Minister Suvendu Adhikari stated that state security forces would escort Hasina up to the zero point along the international border to ensure her physical safety during movement within Indian territory.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text makes no mention of Suvendu Adhikari or any statement regarding a security escort for Sheikh Hasina.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The Petrapole-Benapole crossing is India's most critical land trade gateway to Bangladesh, handling over ₹30,000 crore in annual merchandise trade.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any financial data regarding the annual merchandise trade value of the Petrapole-Benapole crossing.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Bilateral Trade Value = $13 billion",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the total bilateral trade value between India and Bangladesh.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "In 1986, Benazir Bhutto returned to Pakistan from exile in London to lead massive democracy rallies against General Zia-ul-Haq's regime",
+          "status": "WRONG",
+          "detail": "Historical records indicate Benazir Bhutto returned to Pakistan from exile in April 1986, but the claim that this was the event that triggered the rallies against Zia-ul-Haq is contextually inaccurate; she had been active in politics prior, and the timeline of her return and the subsequent political movements is misrepresented.",
+          "correction": "Benazir Bhutto returned to Pakistan in April 1986, but the claim mischaracterizes the historical timeline of her return relative to the broader anti-Zia movement.",
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains several specific claims regarding financial figures and political statements that are not supported by the provided source text. Additionally, the historical reference to Benazir Bhutto is factually imprecise.",
+      "digestHash": "a93ca2d4b2c8a291"
+    },
+    {
+      "slug": "trump-attacks-fed-interest-rates-global-markets",
+      "headline": "Why Trump Called the Federal Reserve America's Most Dangerous Enemy",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "US Fed benchmark interest rate sits at 4.50%",
+          "status": "WRONG",
+          "detail": "The source text explicitly states the target range is 4.00%–4.25%.",
+          "correction": "4.00%–4.25%",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "US interest rates currently stand at 4.50%",
+          "status": "WRONG",
+          "detail": "The source text explicitly states the target range is 4.00%–4.25%.",
+          "correction": "4.00%–4.25%",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "KEY NUMBER CARD: US Fed Policy Rate = 4.50%",
+          "status": "WRONG",
+          "detail": "The source text explicitly states the target range is 4.00%–4.25%.",
+          "correction": "4.00%–4.25%",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        },
+        {
+          "claim": "India Oil Import Dependence = >80%",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no information regarding India's oil import dependence.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story incorrectly reports the US Federal Reserve's benchmark interest rate as 4.50%, contradicting its own cited source which specifies a range of 4.00%–4.25%. Additionally, the story includes a figure for India's oil import dependence that is not supported by the provided source text.",
+      "digestHash": "b4b4dc439f5f609f"
+    },
+    {
+      "slug": "hcl-co-founder-ajai-chowdhry-sovereign-ai-ecosystem",
+      "headline": "Why HCL's Co-Founder Says Copying Western AI Will Fail India",
       "verdict": "WARN",
       "neverVerified": true,
       "issues": [
