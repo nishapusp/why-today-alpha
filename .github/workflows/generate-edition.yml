@@ -118,44 +118,12 @@ jobs:
           SKIP_INTERNAL_PUSH: "1"
         run: node scripts/generate-edition.js
 
-      # 2026-07-21: added after a real report showed the actual gap in
-      # this whole system — verify-edition.js was sophisticated and
-      # genuinely catching problems (a real run found fabricated content
-      # in most of a day's stories), but was ONLY ever manually triggered
-      # and its findings never affected what was actually published.
-      # Runs in "source" mode specifically — fetches each story's own
-      # cited sources directly, ZERO grounding quota used, so this is
-      # safe to run automatically after every single generation without
-      # competing with the scarce grounding budget the generation step
-      # itself needs. --auto-remove pulls any FAIL/FABRICATED story, plus
-      # any WARN story with 3+ unverifiable claims (see verify-edition.js
-      # for the full reasoning on that threshold). continue-on-error:
-      # true because a verification hiccup (a source site down, a
-      # transient API error) should not block the edition that already
-      # published successfully — worst case, a bad story stays live
-      # until the next manual verify catches it, same as before this
-      # existed; that's a regression to the OLD behavior, not a new
-      # failure mode.
-      # 2026-07-27: if: success() -> if: always() — a real run made
-      # genuine progress (10/15 stories, 3 valid batches committed
-      # locally) but exited non-zero because it was PARTIAL (quota ran
-      # out), which is correct/by-design for the script itself. But
-      # success() treated that as "the previous step failed," skipping
-      # this step AND the push step below entirely — meaning all 10 real
-      # stories got generated, staged locally, and then discarded when
-      # the runner shut down, never reaching Netlify at all. always()
-      # runs regardless, so a partial run's real progress still gets
-      # checked and pushed rather than lost outright.
-      - name: Fact-check and remove any fabricated stories
-        # Hard stop (added 19 Dec 2026): a stalled step used to burn GitHub's
-        # full 6h job limit. Later steps run with if: always(), so whatever was
-        # generated before the cut-off still gets committed and pushed.
-        timeout-minutes: 45
-        if: always()
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/verify-edition.js --mode source --auto-remove
+      # 2026-12-27: the automatic fact-check step (verify-edition.js --auto-remove)
+      # was removed at the owner's request. Claude's scheduled edition review
+      # (edition-review-data branch) now checks every story against its sources;
+      # the auto-remover was pulling reviewed stories it could not match to its
+      # own fetched source text. verify-edition.js remains available manually
+      # via the Verify Edition Facts workflow.
 
       # 2026-07-26: renamed and fixed — this used to exit early ("No changes
       # from fact-check") whenever verification itself found nothing to
