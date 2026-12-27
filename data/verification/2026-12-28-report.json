@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T20:11:57.782Z",
+  "results": [
+    {
+      "slug": "quick-commerce-grocery-overtakes-smartphones-online-retail",
+      "headline": "Why did online grocery shopping just beat smartphone sales in India?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "mfin-sa-dhan-approach-rbi-maharashtra-microfinance-recovery-bill",
+      "headline": "Why are microfinance lenders pleading with RBI over state recovery rules?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "pramit-jhaveri-invests-in-akasa-air-funding",
+      "headline": "Why did an ex-banker just pour fresh capital into Akasa Air?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "This investment follows a similar equity round completed in November",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states this is the second capital infusion in two months, but it does not specify that the previous round was completed in November.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The airline plans to deploy the proceeds to fund fleet additions, expand pilot training infrastructure, and secure slots for newly launched international destinations.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the airline is pushing ahead with expansion plans and adding international destinations, but it does not explicitly state that the proceeds from this specific fundraising will be used for pilot training infrastructure or securing slots.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Financial analysts noted that securing high-profile institutional backing gives Akasa vital liquidity to navigate volatile aviation turbine fuel prices.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the tough operating environment marked by rising fuel prices, but it does not contain any commentary from financial analysts regarding this specific fundraising.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to established competitors like IndiGo and Air India, Akasa is establishing a strong capital buffer to scale its domestic market share.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention IndiGo, Air India, or a strategy to scale domestic market share using this capital buffer.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Regulatory filings and corporate announcements confirmed the completion of Akasa Air's latest equity round on Sunday",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions filings with the Ministry of Corporate Affairs but does not specify that the round was completed on a Sunday.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The deal comes at a pivotal moment as Indian carrier order books hit record highs while global aircraft deliveries face engine delivery delays.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention record-high order books for Indian carriers or global engine delivery delays.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "By finalizing ₹900 crore in equity capital before the fiscal year-end, Akasa ensures adequate working capital to absorb operational costs associated with international route additions.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not link the ₹900 crore to fiscal year-end goals or specifically to absorbing operational costs for international routes.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Financial markets responded positively to Jhaveri’s participation, treating the former Citibank chief's endorsement as validation of Akasa’s unit economics.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention financial market responses or validation of unit economics.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to earlier startup airlines that relied heavily on debt financing, Akasa’s preference-share fundraising strategy keeps leverage ratios low while providing patient private capital for fleet expansion.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not discuss debt financing of other airlines or Akasa's leverage ratios.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Management plans to expand international operations to additional Gulf and South Asian destinations, aiming to increase international revenue contribution to 20% of total sales.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the airline added new international destinations but does not specify Gulf/South Asian regions or a 20% revenue target.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Investors will closely monitor whether the airline can maintain high load factors while scaling its operational fleet.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention investor monitoring of load factors.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "4.5%: Current domestic market share targeted for expansion by Akasa Air.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 4.5% market share target.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Why did Akasa Air choose compulsorily convertible preference shares for its capital raise? — stated correct answer: \"To secure non-dilutive capital while maintaining founder control initially\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the use of compulsorily convertible preference shares but does not explain the strategic reasoning behind the choice.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Which strategic area will Akasa Air prioritize using its newly raised ₹900 crore? — stated correct answer: \"Expanding international flight routes and fleet deliveries\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not explicitly state that the ₹900 crore is being prioritized for international routes and fleet deliveries.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "While the core facts regarding the investment amount and the investor are verified, the story contains numerous claims about strategy, market comparisons, and analyst sentiment that are not supported by the provided source text.",
+      "digestHash": "5940bd2529648a03"
+    },
+    {
+      "slug": "surat-diamond-industry-lab-grown-challenge",
+      "headline": "Why is China's lab-grown diamond surge crushing Surat's polishers?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "natural diamond mining costs, which remain fixed above eighty dollars per carat",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention mining costs or any specific dollar amount per carat for extraction.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "synthetic gem prices plummeted 40% year-on-year",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions lab-grown diamonds sell at a 90-95% discount to natural stones, but does not report a 40% year-on-year price drop for synthetic gems.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The Ministry of Commerce is reviewing trade data to consider quality standards and import duties on synthetic rough stones entering India.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the GJEPC is looking to leverage trade agreements, but does not state that the Ministry of Commerce is currently reviewing trade data for import duties on synthetic rough stones.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Over the next six months, Surat unit owners plan to seek dedicated credit lines to convert up to 40% of their cutting benches to lab-grown processing.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention plans by Surat unit owners to convert 40% of their cutting benches to lab-grown processing.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "40% drop in synthetic diamond wholesale prices driven by Chinese factory expansion.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This mirrors the 2012 solar PV market disruption, when massive state-subsidized Chinese manufacturing capacity crashed global silicon module prices by seventy percent",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the 2012 solar PV market or any related price crashes.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Natural Diamond Export Fall = 15% (previous: 4% — FY25 Decline)",
+          "status": "WRONG",
+          "detail": "The source text states India's natural diamond exports declined 7.48% in value during January-November 2026.",
+          "correction": "Natural Diamond Export Fall = 7.48% (January-November 2026)",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Synthetic Price Drop YoY = 40% (previous: 18% — 2024 Drop)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 40% YoY synthetic price drop or an 18% 2024 drop.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Surat Global Processing Share = 90% (previous: 95% — 2020 Share)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text confirms Surat handles 90% of production, but does not mention a 95% share in 2020.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains multiple fabricated figures and claims regarding market trends, price drops, and government actions that are not supported by the provided source text.",
+      "digestHash": "0ccf25f9a10ba9a0"
+    },
+    {
+      "slug": "smbc-yes-bank-majority-stake-acquisition",
+      "headline": "Why is a Japanese giant spending $8 billion on Yes Bank?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "indian-it-services-openai-anthropic-partnerships",
+      "headline": "Why are Indian IT giants embracing the AI firms that threatened them?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "pushp-spices-ipo-deferred-secondary-sale",
+      "headline": "Why did a major Indian spice brand suddenly freeze its IPO?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "bharat-forge-amca-stealth-fighter-consortium",
+      "headline": "Why is a private company taking over India's stealth fighter project?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "KEY NUMBER CARD: AMCA Prototype Program Outlay = ₹15,000 crore (previous: ₹8,000 crore — Initial R&D Grant)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the ₹15,000 crore outlay but does not mention an ₹8,000 crore figure for an initial R&D grant.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        },
+        {
+          "claim": "KEY NUMBER CARD: Private Consortium Share = 50% (previous: 15% — Component Supply)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text confirms the 50% stake for Bharat Forge in the consortium, but does not mention a previous 15% figure for component supply.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        },
+        {
+          "claim": "KEY NUMBER CARD: Target Indigenous Content = 70% (previous: 55% — Tejas Mk1A Level)",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention target indigenous content percentages or Tejas Mk1A levels.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        },
+        {
+          "claim": "TIME MACHINE (future): Consortium aerospace facilities will begin trial assembly runs over the next 18 months.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the first prototype is expected to fly within 30 months, but does not mention trial assembly runs beginning in 18 months.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The central event regarding the selection of the Bharat Forge-led consortium for the AMCA program is verified. However, the story includes several specific 'Key Number Card' and 'Time Machine' figures that are not supported by the provided source text.",
+      "digestHash": "e47611ebad7c5134"
+    },
+    {
+      "slug": "smbc-yes-bank-acquisition",
+      "headline": "Why Japan’s SMBC Bank Wants to Control More Than Half of Yes Bank",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "$8.1 billion represents the valuation range currently being discussed.",
+          "status": "WRONG",
+          "detail": "The source text states that SMFG will spend more than $8.1 billion to purchase YBL, including its existing investment, not that this figure represents a 'valuation range' for the deal.",
+          "correction": "$8.1 billion is the reported total spend for the acquisition including existing investment.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What was the significance of 2020 for Yes Bank? — stated correct answer: 'It went through a government-led rescue plan'",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the bank's 'exit from the central bank’s reconstruction scheme' but does not explicitly state that 2020 was the year of the rescue plan.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Why does a major acquisition in the banking sector require board and regulatory approval? — stated correct answer: 'To protect the stability of the financial system'",
+          "status": "UNVERIFIABLE",
+          "detail": "While this is a standard regulatory principle, the provided source text does not contain this specific explanation or justification for the approval process.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reflects the core news regarding SMBC's potential stake increase in Yes Bank. However, it mischaracterizes the $8.1 billion figure as a 'valuation range' rather than a total investment spend, and includes quiz answers that are not supported by the provided source text.",
+      "digestHash": "90aea365a4e5434f"
+    },
+    {
+      "slug": "kirana-online-retail-growth",
+      "headline": "Kirana Stores Are Winning the Battle Against Smartphones in Online Retail",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
+}
