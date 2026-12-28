@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T19:26:53.105Z",
+  "generatedAt": "2026-12-28T21:52:28.385Z",
   "results": [
     {
       "slug": "industrial-production-nov-2026",
@@ -72,126 +72,261 @@
       "notes": "Re-run with --mode grounded once quota resets."
     },
     {
-      "slug": "dgft-msme-freight-reimbursement-lift-scheme",
-      "headline": "Why is the government paying 40% of small business shipping bills?",
-      "verdict": "FAIL",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "KEY NUMBER CARD: Micro/Small Freight Subsidy = 40% (previous: 25% — Prior Cap)",
-          "status": "WRONG",
-          "detail": "The source text explicitly states the previous reimbursement limit was 30 per cent, not 25 per cent.",
-          "correction": "Previous cap was 30 per cent.",
-          "source": "SOURCE 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "40%+ Export Share: Proportion of India's total merchandise exports originating from MSMEs.",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain any data regarding the percentage share of India's total merchandise exports originating from MSMEs.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "30-Day Target: Processing timeline for verifying and disbursing exporter freight claims.",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention a 30-day processing timeline for disbursements.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "In which year did India launch the RoDTEP scheme to refund embedded taxes to exporters? — stated correct answer: 2021",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text mentions RoDTEP but does not state the year it was launched.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the new reimbursement rates but contains several unverified claims regarding export shares, processing timelines, and the launch year of RoDTEP. Additionally, the 'Key Number Card' incorrectly cites the previous cap as 25% when the source explicitly states it was 30%.",
-      "digestHash": "cbd5a024b325f258"
-    },
-    {
-      "slug": "unmannd-defence-tech-startup-raises-5-million",
-      "headline": "Why did investors just put $5 million into drone software?",
+      "slug": "us-strikes-cuba-india-diplomatic-restraint",
+      "headline": "Why Is India Warning Against US Military Strikes on Cuba?",
       "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "premier-explosives-mod-order-shares-rally",
-      "headline": "Why did a defence stock jump after winning a ₹375 crore deal?",
-      "verdict": "FAIL",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "including a separate ₹311 crore international export deal finalized earlier in the month",
-          "status": "WRONG",
-          "detail": "Source 1 states that the ₹311 crore export deal was secured 'Earlier in November', not earlier in the current month of December 2026.",
-          "correction": "including a separate ₹311 crore international export deal finalized in November",
-          "source": "SOURCE 1",
+          "claim": "Cuban leadership strongly denied the claims, stating the factory produced household goods like alternative fuel stoves.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts mention Cuba's denial of the threat and the claim that the strike was a violation of international law, but they do not mention the specific claim that the facility produced 'household goods like alternative fuel stoves'.",
+          "correction": null,
+          "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "This order win reflects the impact of the 2016 Defence Procurement Procedure reforms, which established the 'Buy (Indian-IDDM)' category giving preference to products designed, developed, and manufactured domestically.",
+          "claim": "US leadership asserted that the targeted location was secretly assembling attack drones and aquatic torpedoes intended to threaten Western shipping lanes.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text contains no mention of the 2016 Defence Procurement Procedure reforms or the 'Buy (Indian-IDDM)' policy classification.",
+          "detail": "The sources state the US targeted missile and drone programs, but they do not mention 'aquatic torpedoes' or the specific intent to 'threaten Western shipping lanes'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Cuban officials forcefully denied these claims, asserting that the facility manufactured basic domestic goods including sawdust-fueled heating stoves and floating harbor docks.",
+          "status": "UNVERIFIABLE",
+          "detail": "The sources do not contain any mention of 'sawdust-fueled heating stoves' or 'floating harbor docks'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "$14 billion: Estimated annual increase in India's import bill for every $10 rise in crude oil.",
+          "status": "UNVERIFIABLE",
+          "detail": "This figure is not mentioned in the provided source texts.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Brent crude volatility jumped significantly following the strikes.",
+          "status": "UNVERIFIABLE",
+          "detail": "The sources do not mention Brent crude volatility or market reactions regarding volatility.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Brent crude oil benchmark price per barrel following military strikes in the Caribbean... $90+... $90 per barrel",
+          "status": "UNVERIFIABLE",
+          "detail": "The source texts do not mention the price of Brent crude oil.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the US military strikes on Cuba and India's diplomatic response. However, it includes several specific economic and technical claims (such as the specific products manufactured at the site and the impact of oil prices on India's import bill) that are not supported by the provided source texts.",
+      "digestHash": "dbe8e6c25d06bc64"
+    },
+    {
+      "slug": "rbi-deploys-mulehunter-ai-across-31-banks",
+      "headline": "Why is India's central bank unleashing AI across 31 major banks?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "66,700 cases",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this figure or any specific number of cybercrime complaints.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "66,772 digital financial fraud complaints registered in the first 10 months of 2026",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this figure or any specific number of cybercrime complaints.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "29,142 — Full Year FY23",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Deploying MuleHunter.ai across 31 major institutions simultaneously creates a unified defense shield covering over 80% of India's commercial banking volume.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the tool is deployed in 31 banks but does not state that this covers 80% of commercial banking volume.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Over 80% of commercial banking transaction volume covered under the new AI framework.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this percentage or coverage metric.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the deployment of MuleHunter.ai in 31 banks as reported by the source. However, it includes several specific statistics regarding fraud complaint volumes and market share percentages that are not present in the provided source text.",
+      "digestHash": "2d4cdb92bd7d4b4a"
+    },
+    {
+      "slug": "singapore-charges-megaspeed-nvidia-chip-smuggling",
+      "headline": "Why did Singapore charge a firm over $162 million chip smuggling?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Singapore’s Strategic Goods Control Act imposes severe penalties on firms that export or transship restricted technology without explicit government permits.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions Megaspeed was charged for handling proceeds from criminal conduct under 'serious crimes legislation', but it does not mention the 'Strategic Goods Control Act' or its specific penalty structure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "1st major industrial-scale semiconductor diversion prosecution filed under Singapore's strategic goods laws in 2026.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not state this is the first such prosecution under 'strategic goods laws' in 2026; it notes Singapore previously brought charges against Aperia and Superphi earlier in the year.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This enforcement surge echoes 2018's crackdown on ZTE Corporation",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention ZTE Corporation or the 2018 crackdown.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What legal framework governs restricted hardware transfers in Singapore? — stated correct answer: \"The Strategic Goods Control Act\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the Strategic Goods Control Act.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the core event (the charges against Megaspeed regarding the $162 million transfer). However, it introduces external legal frameworks and historical comparisons (ZTE/2018) that are not present in the provided source text.",
+      "digestHash": "c84f52b0dc68917b"
+    },
+    {
+      "slug": "govt-raises-msme-freight-reimbursement-limit-lift-scheme",
+      "headline": "Why is India boosting freight subsidies to 40% for small exporters?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Small enterprises—which contribute over 40% of India's total merchandise exports",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any data regarding the percentage contribution of MSMEs to India's total merchandise exports.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to 2022, when post-pandemic supply chain bottlenecks pushed freight rates to record highs without targeted relief",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention 2022 or the status of freight relief during that period.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This logistics intervention aligns with historic trade policy pivots, such as 2015's introduction of the Merchandise Exports from India Scheme (MEIS)",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention the MEIS or the year 2015.",
           "correction": null,
           "source": null,
           "inBroaderConnections": true,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The central event (Premier Explosives receiving a ₹375 crore MoD contract for countermeasures) is confirmed by the source. However, the story incorrectly states that the previous ₹311 crore export contract was secured 'earlier in the month' (December 2026) when the source specifies it was secured in November. It also includes unverified details regarding 2016 defense procurement policy reforms.",
-      "digestHash": "de9acff431c87759"
+      "notes": "The core factual claims regarding the DGFT's increase of the freight reimbursement limit to 40% for MSEs and 30% for medium enterprises are verified by the source. However, the story includes several background statistics and historical comparisons that are not present in the provided source text.",
+      "digestHash": "e6a7af0d816caaba"
     },
     {
-      "slug": "jakson-powergen-confidential-ipo-filing",
-      "headline": "Why is a solar generator maker keeping its IPO hidden?",
+      "slug": "tata-trusts-given-jan-15-deadline-to-resolve-trustee-differences",
+      "headline": "Why were Tata Trusts given a Jan 15 deadline over internal disputes?",
       "verdict": "WARN",
-      "neverVerified": true,
+      "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "(entire story)",
+          "claim": "66% combined equity stake held by Tata Trusts in Tata Sons.",
           "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "detail": "The source text does not mention the 66% figure or any specific percentage of equity stake held by Tata Trusts in Tata Sons.",
           "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "ficci-economic-outlook-survey-fy27-growth-inflation",
-      "headline": "Why are experts warning of high inflation despite 7.5% economic growth?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
         {
-          "claim": "(entire story)",
+          "claim": "66% voting interest in parent company Tata Sons.",
           "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "detail": "The source text does not mention the 66% figure or any specific percentage of voting interest held by Tata Trusts in Tata Sons.",
           "correction": null,
-          "source": null
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to 2016, when governance friction manifested in a high-profile boardroom clash at Tata Sons",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention 2016 or any historical boardroom clashes.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This regulatory intervention echoes 2018's corporate governance reforms under the Uday Kotak Committee",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the 2018 Uday Kotak Committee reforms.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What percentage of Tata Sons equity is held collectively by Tata Trusts? — stated correct answer: 66%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain this information.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
         }
       ],
-      "notes": "Re-run with --mode grounded once quota resets."
+      "notes": "The story correctly identifies the Charity Commissioner's directive and the January 15 deadline. However, it includes several specific figures and historical references (66% stake, 2016 clash, 2018 reforms) that are not present in the provided source text.",
+      "digestHash": "31bb8a68110025a3"
     }
   ]
 }
