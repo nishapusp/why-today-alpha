@@ -4,7 +4,7 @@
   "themeDescription": "Indian finance closes 2026 under pressure from several directions at once: a wave of cyberattacks on banks, a cash squeeze that pushed money-market rates above a 6% repo rate, and a world of 5% US yields. The responses, from a T-bill auction the RBI chose to fail to new rules for village bank agents and a possible foreign takeover of Yes Bank, show how the system is adapting.",
   "numberValue": "₹3.76 lakh crore",
   "numberLabel": "Banking-system liquidity deficit on December 21, the widest in more than a decade",
-  "numberTrend": "From an average surplus of ₹2.39 lakh crore in October",
+  "numberTrend": "From an average daily surplus of about ₹96,778 crore in November",
   "vocabulary": [
     {
       "term": "Treasury bill",
@@ -35,12 +35,12 @@
       "slug": "bank-cyber-incidents-axis-saraswat-ten-in-fortnight",
       "category": "Banking",
       "summary": "Axis Bank disclosed a cyber incident on December 27, the latest in a run that PTI counts as 10 incidents at seven banks and a life insurer in a fortnight, seven of them in one week. Most were contained without loss, but the pattern, attacks on internet-facing apps and payment interfaces, points to a new kind of threat that CERT-In has already warned is AI-assisted.",
-      "quickRead": "Axis Bank told the exchanges on December 27 it had detected a cyber incident and that operations were unaffected. Since December 14, Kotak Mahindra Bank, Bank of Maharashtra, Punjab & Sind Bank, Bank of India, CSB Bank, Karur Vysya Bank, Saraswat Co-operative Bank and SBI Life have reported incidents, 10 in all. The costliest: an alleged ₹92.54 crore siphoned from Bank of Maharashtra in 1,113 transactions, since reversed. Several banks shut digital channels for hours as a precaution.",
-      "whatHappened": "Axis Bank said in an exchange filing on Sunday, December 27 that, on detecting a cyber incident, it 'promptly initiated necessary precautionary and remedial measures'; its preliminary assessment found no impact on operations and digital banking stayed up. A PTI tally published the same day lists 10 incidents at seven banks and one insurer over the past fortnight: Kotak Mahindra Bank (December 14, suspicious activity in parts of its cloud infrastructure; net banking, Kotak 811 and UPI suspended and restored the same evening, no customer-data compromise found); Bank of Maharashtra (December 19, alleged siphoning of ₹92.54 crore through 1,113 unauthorised transactions, which the bank says it has reversed); Punjab & Sind Bank (December 22, attempt contained, no loss); Bank of India (December 24, an incident in its Universal Application, credentials of a few customers likely compromised, fund transfers and beneficiary addition suspended); CSB Bank (December 24, unauthorised transactions in some accounts); SBI Life (December 24, unusually high traffic from a few IP addresses on an internet-facing application); Karur Vysya Bank (December 26, suspicious IP addresses on its DLite mobile app); and Saraswat Co-operative Bank, which suspended mobile and internet banking and its website after an incident, saying no customer account was hit.",
+      "quickRead": "Axis Bank told the exchanges on December 27 it had detected a cyber incident and that operations were unaffected. Since December 14, Kotak Mahindra Bank, Bank of Maharashtra, Punjab & Sind Bank, Bank of India, CSB Bank, Karur Vysya Bank, Saraswat Co-operative Bank and SBI Life have reported incidents, 10 in all. The costliest: an alleged ₹92.54 crore siphoned from Bank of Maharashtra in 1,113 transactions. Several banks shut digital channels for hours as a precaution.",
+      "whatHappened": "Axis Bank said in an exchange filing on Sunday, December 27 that, on detecting a cyber incident, it 'promptly initiated necessary precautionary and remedial measures'; its preliminary assessment found no impact on operations and digital banking stayed up. A PTI tally published the same day lists 10 incidents at at least seven banks and one insurer over the past fortnight: Kotak Mahindra Bank (December 14, suspicious activity in its cloud infrastructure; digital banking suspended as a precaution and later restored, no customer-data compromise found); Bank of Maharashtra (December 19, alleged siphoning of ₹92.54 crore through 1,113 unauthorised transactions); Punjab & Sind Bank (December 22, attempt contained, no loss); Bank of India (December 24, an incident in its Universal Application, credentials of a few customers likely compromised, fund transfers and beneficiary addition suspended); CSB Bank (December 24, unauthorised transactions in some accounts); SBI Life (December 24, unusually high traffic from a few IP addresses on an internet-facing application); Karur Vysya Bank (December 26, suspicious IP addresses on its DLite mobile app); and Saraswat Co-operative Bank, which suspended mobile and internet banking and its website after an incident, saying no customer account was hit. On Sunday, December 27, Saraswat Co-operative Bank suspended its mobile and internet banking and website (PTI dates it December 27). On Monday, December 28, HDFC Bank said merchant soundbox alerts and merchant verification apps were disrupted by problems at a third-party technology provider; it said NetBanking, Mobile Banking and static UPI QR payments were working normally. Bank of India's shares fell nearly 5% intraday on December 28 as fund transfers and beneficiary additions on its internet and mobile banking stayed suspended.",
       "whyToday": "Background: earlier in 2026, the SBI (October: 3,897 records with customer personal data among 3,75,000 found on the dark web), Bank of Baroda (July: a compromised employee email account) and AU Small Finance Bank (November: a possible leak of 2.85 million vehicle-loan records from a third-party platform) disclosed breaches. In October CERT-In issued a critical alert that threat actors were 'actively weaponising open-source agentic AI tools', and in November it warned of 'Crafty Falcon', an AI-assisted financial threat actor that 'strikes by invoking the victim's own payment and disbursement APIs'. RBI Deputy Governor Swaminathan J said after the December policy that incidents at two state-owned lenders may have come from unguarded internet-facing systems or weak control of third-party access, and asked banks to have auditors verify such gaps were closed.",
       "whyCare": "Banks: the RBI is asking for auditor-verified fixes, and the cost of security, already cited by bankers as a reason business-correspondent outlets are shutting, keeps rising. Fintechs and merchants: banks are moving fintech payouts off automated APIs back to file uploads over FTP; executives told Business Standard payouts may be delayed by about half an hour and some banks may add another authentication step. Customers: precautionary shutdowns mean hours without net banking or UPI; Bank of India customers could not add beneficiaries or transfer funds. Investors: each disclosure so far has said impact is not material, but repeated suspensions are a reputational and operational risk. Regulators: the RBI's new liability rules from January 1, 2027 put more of the cost of unauthorised transactions on banks when they are at fault.",
-      "whatNext": "Watch for root-cause disclosures from Bank of India, CSB Bank and Saraswat Bank, any RBI advisory or supervisory action after its root-cause reviews, the RBI's customer-liability framework that takes effect on January 1, 2027, and whether more banks restrict API-based payouts. The government has said it is weighing a legal framework for cybersecurity.",
-      "deepDiveRead": "## Background\nIndian banks have had cyber incidents before; what is different in December 2026 is the cadence. PTI's tally shows 10 incidents at seven banks and SBI Life in about two weeks, seven of them in the week to December 27. The targets are consistent: internet-facing applications (Bank of India's Universal Application, Karur Vysya's mobile app, SBI Life's web application), cloud infrastructure (Kotak) and the payment pipes that move money out of accounts (CSB Bank, Bank of Maharashtra). That matches what CERT-In described in November: an AI-assisted actor that uses a victim's own payment and disbursement APIs. Axis Bank's head of internal vigilance, Gaurav Gupta, put it bluntly to Business Today: \"The actors are not just humans.\"\n\n## The numbers in context\n- **10 incidents** at seven banks and one insurer in a fortnight; **7** in the past week alone (PTI, December 27).\n- **₹92.54 crore**: alleged siphoning at Bank of Maharashtra through **1,113** transactions, about **₹8.3 lakh per transaction** (Why Today's calculation), reversed by the bank.\n- **1.075 million** incidents handled by CERT-In in H1 2026, against **2.944 million** in all of 2025 and **2.041 million** in 2024.\n- **2.403 million** financial-fraud complaints on the national cybercrime portal in 2025, up **25%** from 1.919 million in 2024, while the amount reported slipped to **₹22,495 crore** from ₹22,848 crore. The average loss per complaint fell about **21%**, to roughly ₹93,600 from ₹1.19 lakh (Why Today's calculation): more attacks, smaller bites.\n\n## What it means\nMost of these disclosures say no customer money was lost and the impact is not material. That is reassuring but incomplete. The common response, switching off net banking, UPI or beneficiary addition for hours, is itself a cost: banks are trading availability for safety, and customers notice. The deeper shift is in plumbing. Fintechs told Business Standard that partner banks are asking them to go back to file-based payouts over FTP instead of instant API transfers. For a decade the direction of travel was towards real-time, API-driven banking; the attacks are pushing some of it into reverse. The second-order effect falls on cost. Bankers already cite rising cybersecurity and technology bills among the reasons rural business-correspondent outlets are closing. And from January 1, 2027, the RBI's new liability framework makes banks bear more of the loss when a fraud stems from their own lapses, so weak controls will show up in the profit and loss account, not just in a filing. What is not known: who is behind the December wave, whether the incidents are linked, and how many customer credentials were exposed. None of the disclosures names an attacker.\n\n## What to watch\n- Root-cause disclosures from Bank of India, CSB Bank and Saraswat Bank in the coming weeks.\n- January 1, 2027: the RBI's revised customer-liability rules for electronic banking take effect.\n- Any RBI supervisory advisory after its root-cause analysis, and auditor certifications it has asked for.\n- Whether more banks curb API-based payouts, and what that does to merchant settlement times.\n- The government's proposed legal framework for cybersecurity.",
+      "whatNext": "Watch for root-cause disclosures from Bank of India, CSB Bank and Saraswat Bank, any RBI advisory or supervisory action after its root-cause reviews, the RBI's customer-liability framework that takes effect on January 1, 2027, and whether more banks restrict API-based payouts. The government has said it is weighing a legal framework for cybersecurity. Also watch when Bank of India restores fund transfers and HDFC Bank restores merchant soundbox services.",
+      "deepDiveRead": "## Background\nIndian banks have had cyber incidents before; what is different in December 2026 is the cadence. PTI's tally shows 10 incidents at seven banks and SBI Life in about two weeks, seven of them in the week to December 27. The targets are consistent: internet-facing applications (Bank of India's Universal Application, Karur Vysya's mobile app, SBI Life's web application), cloud infrastructure (Kotak) and the payment pipes that move money out of accounts (CSB Bank, Bank of Maharashtra). That matches what CERT-In described in November: an AI-assisted actor that uses a victim's own payment and disbursement APIs. Axis Bank's head of internal vigilance, Gaurav Gupta, put it bluntly to Business Today: \"The actors are not just humans.\"\n\n## The numbers in context\n- **10 incidents** at seven banks and one insurer in a fortnight; **7** in the past week alone (PTI, December 27).\n- **₹92.54 crore**: alleged siphoning at Bank of Maharashtra through **1,113** transactions, about **₹8.3 lakh per transaction** (Why Today's calculation).\n- **1.075 million** incidents handled by CERT-In in H1 2026, against **2.944 million** in all of 2025 and **2.041 million** in 2024.\n- **2.403 million** financial-fraud complaints on the national cybercrime portal in 2025, up **25%** from 1.919 million in 2024, while the amount reported slipped to **₹22,495 crore** from ₹22,848 crore. The average loss per complaint fell about **21%**, to roughly ₹93,600 from ₹1.19 lakh (Why Today's calculation): more attacks, smaller bites.\n\n## What it means\nMost of these disclosures say no customer money was lost and the impact is not material. That is reassuring but incomplete. The common response, switching off net banking, UPI or beneficiary addition for hours, is itself a cost: banks are trading availability for safety, and customers notice. The deeper shift is in plumbing. Fintechs told Business Standard that partner banks are asking them to go back to file-based payouts over FTP instead of instant API transfers. For a decade the direction of travel was towards real-time, API-driven banking; the attacks are pushing some of it into reverse. The second-order effect falls on cost. Bankers already cite rising cybersecurity and technology bills among the reasons rural business-correspondent outlets are closing. And from January 1, 2027, the RBI's new liability framework makes banks bear more of the loss when a fraud stems from their own lapses, so weak controls will show up in the profit and loss account, not just in a filing. What is not known: who is behind the December wave, whether the incidents are linked, and how many customer credentials were exposed. None of the disclosures names an attacker.\n\n## What to watch\n- Root-cause disclosures from Bank of India, CSB Bank and Saraswat Bank in the coming weeks.\n- January 1, 2027: the RBI's revised customer-liability rules for electronic banking take effect.\n- Any RBI supervisory advisory after its root-cause analysis, and auditor certifications it has asked for.\n- Whether more banks curb API-based payouts, and what that does to merchant settlement times.\n- The government's proposed legal framework for cybersecurity.",
       "keyNumbers": [
         {
           "label": "Cyber incidents at financial firms, past fortnight",
@@ -52,7 +52,7 @@
         {
           "label": "Alleged siphoning at Bank of Maharashtra",
           "value": "₹92.54 cr",
-          "trendNote": "1,113 transactions, about ₹8.3 lakh each (Why Today calculation); reversed"
+          "trendNote": "1,113 transactions, about ₹8.3 lakh each (Why Today calculation)"
         },
         {
           "label": "CERT-In incidents handled, H1 2026",
@@ -94,7 +94,7 @@
       "ifYoureWondering": [
         {
           "q": "Is my money at risk if my bank reported an incident?",
-          "a": "The banks say customer losses were nil or reversed in most cases. Bank of India said a few customers' credentials may have been compromised. Change passwords if your bank asks, and report any unauthorised debit at once: under the RBI's liability rules, how fast you report affects how much you bear."
+          "a": "Most banks say there was no customer loss or that the incident was contained. Bank of India said a few customers' credentials may have been compromised. Change passwords if your bank asks, and report any unauthorised debit at once: under the RBI's liability rules, how fast you report affects how much you bear."
         },
         {
           "q": "Why do banks shut down net banking during an incident?",
@@ -126,7 +126,7 @@
             "CSB Bank"
           ],
           "answerIndex": 0,
-          "explanation": "Bank of Maharashtra's incident (December 19) was the costliest; the bank says the funds were reversed."
+          "explanation": "Bank of Maharashtra's incident (December 19) was the costliest by the amount alleged."
         },
         {
           "question": "What did CERT-In say 'Crafty Falcon' does?",
@@ -162,7 +162,7 @@
           {
             "period": "Dec 14, 2026",
             "headline": "Kotak suspends digital services",
-            "detail": "Suspicious cloud activity led to a precautionary suspension of net banking, 811 and UPI, restored the same evening."
+            "detail": "Suspicious cloud activity led to a precautionary suspension of digital banking, later restored."
           },
           {
             "period": "Dec 19-27, 2026",
@@ -195,6 +195,14 @@
         {
           "label": "Business Standard: Fintechs return to old-school payouts amid cyber risks",
           "url": "https://www.business-standard.com/finance/news/banking-on-basics-fintechs-return-to-old-school-payouts-amid-cyber-risks-126122700628_1.html"
+        },
+        {
+          "label": "Business Standard: HDFC Bank merchant services hit by third-party disruption (Dec 28)",
+          "url": "https://business-standard.com/amp/industry/banking/hdfc-bank-merchant-services-third-party-disruption-core-banking-unaffected-126122800414_1.html"
+        },
+        {
+          "label": "Lapaas Voice: Bank of India shares fall as cyber incident disrupts online banking (Dec 28)",
+          "url": "https://lapaasvoice.com/bank-of-india-shares-fall-5-as-cyber-incident-disrupts-online-banking"
         }
       ],
       "readMinutes": 6,
@@ -205,7 +213,7 @@
         "heroLabel": "Seven banks and a life insurer reported incidents between December 14 and 27; seven came in one week.",
         "hook": "The attacks target the same thing: apps and payment pipes that move money out",
         "insights": [
-          "Bank of Maharashtra's alleged ₹92.54 crore loss came through 1,113 transactions; the bank says it reversed them.",
+          "Bank of Maharashtra's alleged ₹92.54 crore loss came through 1,113 transactions.",
           "Banks are pushing fintech payouts back from instant APIs to file uploads, adding delay.",
           "From Jan 1, 2027 the RBI's liability rules put more of a fraud's cost on banks at fault."
         ],
@@ -224,6 +232,23 @@
         "alt": "Close-up of Scrabble tiles spelling 'data breach' on a blurred background",
         "credit": "Markus Winkler",
         "creditUrl": "https://www.pexels.com/@markus-winkler-1430818"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+          "https://www.business-standard.com/industry/banking/rising-cyber-incidents-put-banks-digital-defences-under-scrutiny-126122700409_1.html",
+          "https://www.business-standard.com/industry/news/ai-driven-cyber-threats-hit-multiple-sectors-in-2026-govt-tightens-rules-126122700275_1.html",
+          "https://business-standard.com/amp/industry/banking/hdfc-bank-merchant-services-third-party-disruption-core-banking-unaffected-126122800414_1.html",
+          "https://lapaasvoice.com/bank-of-india-shares-fall-5-as-cyber-incident-disrupts-online-banking"
+        ],
+        "changes": [
+          "Removed unsupported details: Kotak's suspension of 811/UPI 'restored the same evening' (sources say digital banking suspended and later restored)",
+          "Removed claim that Bank of Maharashtra's ₹92.54 crore was reversed (not in the PTI tally; the siphoning is 'alleged')",
+          "PTI tally is 'at least' seven banks and a life insurer",
+          "added background: HDFC Bank merchant-service disruption (Dec 28) and Bank of India's continuing suspension"
+        ]
       }
     },
     {
@@ -234,11 +259,11 @@
       "category": "Banking",
       "summary": "On December 23 the RBI rejected every bid for 182-day and 364-day treasury bills and accepted only ₹3,625 crore against ₹23,000 crore on offer, even though investors bid ₹1.18 lakh crore. With banking-system liquidity short by more than ₹3.5 lakh crore, the widest in over a decade, and the government sitting on about ₹8 lakh crore of cash, borrowing less is a quiet way of leaving money in the system.",
       "quickRead": "The RBI accepted just ₹3,625 crore of the ₹23,000 crore of treasury bills it offered on December 23, rejecting all bids for 182- and 364-day bills. Bids totalled ₹1.18 lakh crore, so the problem was price, not demand. The 91-day cut-off of 6.11% sat above the 6% repo rate. The banking system's liquidity deficit hit ₹3.76 lakh crore on December 21, its highest in more than a decade, after advance tax and GST payments.",
-      "whatHappened": "At the weekly treasury bill auction on Wednesday, December 23, the government sought ₹23,000 crore across 91-day, 182-day and 364-day bills and received bids of about ₹1.18 lakh crore. The RBI, which runs the auction for the government, rejected all bids for the 182-day and 364-day bills and accepted ₹3,625 crore of 91-day bills, less than half the ₹8,000 crore notified for that tenor, at a cut-off of 6.11%. In the previous week the cut-offs were 6.13% (91-day), 6.64% (182-day) and 6.73% (364-day). The banking system's liquidity deficit was ₹3.76 lakh crore on December 21 and ₹3.52 lakh crore on December 22. The overnight weighted average call rate rose to 6.15% from 6.07%. The same day the RBI offered ₹50,000 crore each in overnight and 14-day variable rate repos; banks took ₹14,615 crore and ₹45,590 crore at 6.01%. Government cash balances were about ₹8 lakh crore.",
-      "whyToday": "Background: liquidity has swung from surplus to deficit in two months. System liquidity averaged a surplus of ₹2.39 lakh crore in October and ₹96,775 crore in November, then a deficit averaging ₹82,152 crore in December to the 23rd. Mid-December advance tax and GST payments moved money from bank accounts to the government's account at the RBI, adding to the drain from currency in circulation and from the RBI's dollar sales earlier in the year. On December 4 the RBI raised the repo rate by 50 bps to 6%, and bank deposits fell sharply in the fortnight to December 15 even as loans grew. Banks have turned to certificates of deposit to fund themselves.",
+      "whatHappened": "At the weekly treasury bill auction on Wednesday, December 23, the government sought ₹23,000 crore across 91-day, 182-day and 364-day bills and received bids of about ₹1.18 lakh crore. The RBI, which runs the auction for the government, rejected all bids for the 182-day and 364-day bills and accepted ₹3,625 crore of 91-day bills, less than half the amount notified for that tenor, at a cut-off of 6.11%. Reuters described the outcome as the government cancelling the bulk of the T-bill sale. The banking system's liquidity deficit was ₹3.76 lakh crore on December 21 and ₹3.52 lakh crore on December 22. The overnight weighted average call rate rose to 6.15% from 6.07%. The same day the RBI offered ₹50,000 crore each in overnight and 14-day variable rate repos; banks took ₹14,615 crore and ₹45,590 crore at 6.01%. Government cash balances were about ₹8 lakh crore.",
+      "whyToday": "Background: liquidity has swung from surplus to deficit in two months. System liquidity averaged a daily surplus of about ₹96,778 crore in November; the deficit reached about ₹2.85 lakh crore on December 16 and ₹3.76 lakh crore on December 21, the largest shortfall since March 2010 by Moneylife's count. Mid-December advance tax and GST payments moved money from bank accounts to the government's account at the RBI, adding to the drain from currency in circulation and from the RBI's dollar sales earlier in the year. On December 4 the RBI raised the repo rate by 50 bps to 6%, and bank deposits fell sharply in the fortnight to December 15 even as loans grew. Banks have turned to certificates of deposit to fund themselves.",
       "whyCare": "Banks: overnight money now costs more than the repo rate, and year-end balance-sheet needs will keep demand for funds high; the RBI's rejection leaves about ₹19,000 crore more in the system this week, according to Choice Wealth's Mataprasad Pandey. Borrowers: tight liquidity pushes up short-term rates such as CD and commercial paper yields, and in time the MCLR. Depositors: banks short of funds bid up deposit rates. Government: by rejecting bids it is choosing not to borrow at 6.6%-6.7% for six months to a year when it already holds large cash balances. Treasury and bond investors: fewer bills means scarcer short-term paper.",
       "whatNext": "Watch whether the RBI moves from short-term repos to durable liquidity, open market purchases of government bonds or forex swaps, which market participants told Business Standard may be needed if conditions do not improve in January. The next weekly T-bill auction, the government's T-bill calendar for January-March, the daily liquidity figure and the call rate relative to the 6.25% MSF rate are the gauges.",
-      "deepDiveRead": "## Background\nTreasury bills are the government's short-term IOUs, sold every week by the RBI. Normally the auction is routine. On December 23 it was not: investors bid five times the amount on offer, but the RBI rejected every bid for 182-day and 364-day paper and took less than half of the 91-day amount. The reason is the state of the money market. The banking system, which ran a surplus of ₹2.39 lakh crore on average in October, swung to a deficit of ₹3.76 lakh crore on December 21, the widest in more than a decade, after advance-tax and GST payments drew cash out of banks and into the government's account at the RBI.\n\n## The numbers in context\n- **₹3,625 crore** accepted against **₹23,000 crore** notified, about **16%** (Why Today's calculation); bids were **₹1.18 lakh crore**.\n- **6.11%**: the 91-day cut-off, above the **6%** repo rate; it was 6.13% a week earlier.\n- **6.64% and 6.73%**: the previous week's 182-day and 364-day cut-offs, the price the RBI chose not to pay this time.\n- **₹3.76 lakh crore**: liquidity deficit on December 21; **₹82,152 crore** average deficit in December to the 23rd, against a **₹96,775 crore** surplus in November.\n- **About ₹8 lakh crore**: the government's cash balances, more than twice the system's deficit (Why Today's comparison).\n- **₹60,205 crore**: what banks borrowed in the RBI's two repo auctions on December 23, out of ₹1 lakh crore offered.\n\n## What it means\nThe headline looks like a failed auction. It is closer to a deliberate one. Money the government holds at the RBI is money outside the banking system, so when it borrows more than it needs, it deepens the liquidity hole. Rejecting expensive bids does two things at once: it saves the government from locking in 6.6%-6.7% on paper it does not need, and it leaves roughly ₹19,000 crore with banks that would otherwise have gone to the government. That is a small offset against a ₹3.5 lakh crore deficit, which is why the bigger question is what the RBI does next. Short-term repos at the repo rate help day to day but have to be rolled over. Durable tools, buying bonds or doing buy-sell dollar swaps, inject money for longer, but they sit awkwardly with a central bank that has just raised rates by 75 bps in two meetings to fight inflation above 6%. The tension is the story: the RBI wants tight policy but not a money-market seizure. The uncomfortable implication for borrowers is that the effective cost of money is above the repo rate even before banks reprice loans.\n\n## What to watch\n- The next weekly T-bill auction and the RBI's January-March T-bill calendar.\n- Any announcement of open market purchases or forex buy-sell swaps.\n- Daily liquidity and the call rate against the MSF ceiling of 6.25%.\n- Government spending in late December, which returns cash to banks.\n- Year-end funding demand at the March 31, 2027 close.",
+      "deepDiveRead": "## Background\nTreasury bills are the government's short-term IOUs, sold every week by the RBI. Normally the auction is routine. On December 23 it was not: investors bid five times the amount on offer, but the RBI rejected every bid for 182-day and 364-day paper and took less than half of the 91-day amount. The reason is the state of the money market. The banking system, which ran an average daily surplus of about ₹96,778 crore in November, swung to a deficit of ₹3.76 lakh crore on December 21, the widest in more than a decade, after advance-tax and GST payments drew cash out of banks and into the government's account at the RBI.\n\n## The numbers in context\n- **₹3,625 crore** accepted against **₹23,000 crore** notified, about **16%** (Why Today's calculation); bids were **₹1.18 lakh crore**.\n- **6.11%**: the 91-day cut-off, above the **6%** repo rate; the overnight call rate rose to 6.15% from 6.07%.\n- **Largest since March 2010**: how Moneylife describes the size of the shortfall.\n- **₹3.76 lakh crore**: liquidity deficit on December 21; **₹3.52 lakh crore** a day later, against an average daily surplus of about **₹96,778 crore** in November.\n- **About ₹8 lakh crore**: the government's cash balances, more than twice the system's deficit (Why Today's comparison).\n- **₹60,205 crore**: what banks borrowed in the RBI's two repo auctions on December 23, out of ₹1 lakh crore offered.\n\n## What it means\nThe headline looks like a failed auction. It is closer to a deliberate one. Money the government holds at the RBI is money outside the banking system, so when it borrows more than it needs, it deepens the liquidity hole. Rejecting expensive bids does two things at once: it saves the government from locking in higher yields on paper it does not need, and it leaves roughly ₹19,000 crore with banks that would otherwise have gone to the government. That is a small offset against a ₹3.5 lakh crore deficit, which is why the bigger question is what the RBI does next. Short-term repos at the repo rate help day to day but have to be rolled over. Durable tools, buying bonds or doing buy-sell dollar swaps, inject money for longer, but they sit awkwardly with a central bank that has just raised rates by 75 bps in two meetings to fight inflation above 6%. The tension is the story: the RBI wants tight policy but not a money-market seizure. The uncomfortable implication for borrowers is that the effective cost of money is above the repo rate even before banks reprice loans.\n\n## What to watch\n- The next weekly T-bill auction and the RBI's January-March T-bill calendar.\n- Any announcement of open market purchases or forex buy-sell swaps.\n- Daily liquidity and the call rate against the MSF ceiling of 6.25%.\n- Government spending in late December, which returns cash to banks.\n- Year-end funding demand at the March 31, 2027 close.",
       "keyNumbers": [
         {
           "label": "T-bills accepted, Dec 23",
@@ -250,8 +275,8 @@
         {
           "label": "Liquidity deficit, Dec 21",
           "value": "₹3.76 lakh cr",
-          "previousValue": "₹96,775 cr surplus",
-          "previousLabel": "November average",
+          "previousValue": "₹96,778 cr surplus",
+          "previousLabel": "November daily average",
           "trendNote": "Highest in more than a decade"
         },
         {
@@ -271,18 +296,18 @@
         "title": "Banking-system liquidity",
         "unit": "₹ lakh crore",
         "labels": [
-          "Oct avg",
           "Nov avg",
-          "Dec avg (to 23rd)",
-          "Dec 21"
+          "Dec 16",
+          "Dec 21",
+          "Dec 22"
         ],
         "values": [
-          2.39,
           0.97,
-          -0.82,
-          -3.76
+          -2.85,
+          -3.76,
+          -3.52
         ],
-        "takeaway": "A surplus of ₹2.39 lakh crore in October turned into a single-day deficit of ₹3.76 lakh crore by December 21."
+        "takeaway": "An average daily surplus of about ₹97,000 crore in November became a deficit of ₹3.76 lakh crore by December 21."
       },
       "knowledgeChain": [
         "Treasury bill",
@@ -320,13 +345,13 @@
         {
           "question": "What was the banking-system liquidity deficit on December 21, 2026?",
           "options": [
-            "₹82,152 crore",
+            "₹2.85 lakh crore",
             "₹3.76 lakh crore",
-            "₹96,775 crore",
+            "₹96,778 crore",
             "₹8 lakh crore"
           ],
           "answerIndex": 1,
-          "explanation": "₹3.76 lakh crore, the highest in more than a decade; ₹82,152 crore is December's average to the 23rd."
+          "explanation": "₹3.76 lakh crore on December 21, the largest shortfall in more than a decade; it was about ₹2.85 lakh crore on December 16."
         },
         {
           "question": "Why can the government afford to reject T-bill bids?",
@@ -345,24 +370,24 @@
         "future": "Market participants expect durable liquidity steps, bond purchases or forex swaps, if the squeeze persists into January.",
         "pastEvents": [
           {
-            "period": "Oct 2026",
-            "headline": "Liquidity in surplus",
-            "detail": "System liquidity averaged a surplus of ₹2.39 lakh crore."
-          },
-          {
             "period": "Nov 2026",
-            "headline": "Surplus thins",
-            "detail": "The average surplus fell to ₹96,775 crore as currency demand and government balances rose."
+            "headline": "Liquidity still in surplus",
+            "detail": "System liquidity averaged a daily surplus of about ₹96,778 crore."
           },
           {
             "period": "Dec 4, 2026",
             "headline": "Repo raised to 6%",
-            "detail": "The RBI's 50 bp hike took cumulative 2026 tightening to 75 bps."
+            "detail": "The RBI's 50 bp hike, after 25 bps in October, took 2026 tightening to 75 bps."
+          },
+          {
+            "period": "Dec 16, 2026",
+            "headline": "Deficit opens up",
+            "detail": "Advance-tax and GST outflows push the deficit to about ₹2.85 lakh crore."
           },
           {
             "period": "Dec 21, 2026",
             "headline": "Deficit peaks",
-            "detail": "Liquidity deficit reaches ₹3.76 lakh crore after advance-tax and GST outflows."
+            "detail": "Liquidity deficit reaches ₹3.76 lakh crore, the largest since March 2010."
           }
         ]
       },
@@ -378,6 +403,14 @@
         {
           "label": "Business Recorder (Reuters): India bonds hemmed in by debt supply, oil-led caution",
           "url": "https://www.brecorder.com/news/40455136/india-bonds-hemmed-in-by-debt-supply-oil-led-caution"
+        },
+        {
+          "label": "Moneylife: worst cash crunch for banks since 2010 (Dec 23)",
+          "url": "https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html"
+        },
+        {
+          "label": "Lapaas Voice: RBI may buy bonds as Q4 funding pressure builds (Nov liquidity average)",
+          "url": "https://lapaasvoice.com/rbi-may-buy-government-bonds-to-inject-liquidity-as-q4-funding-pressure-builds"
         }
       ],
       "readMinutes": 5,
@@ -392,7 +425,7 @@
           "The 91-day bill cleared at 6.11%, above the 6% repo rate: money costs more than policy says.",
           "The government holds about ₹8 lakh crore in cash, more than twice the system's deficit."
         ],
-        "chartTitle": "From ₹2.39 lakh crore surplus to ₹3.76 lakh crore deficit",
+        "chartTitle": "From a November surplus to a ₹3.76 lakh crore deficit",
         "chartTakeaway": "Liquidity flipped in two months; December's average deficit hides a far deeper single-day low on Dec 21.",
         "chartSource": "RBI data via Financial Express and Business Standard",
         "watch": "Whether the RBI announces bond purchases or forex swaps in January, and the next weekly T-bill auction."
@@ -407,6 +440,22 @@
         "alt": "Stylish man in casual attire posing alongside industrial train cars.",
         "credit": "Flávio Santos",
         "creditUrl": "https://www.pexels.com/@officialflavio"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://www.business-standard.com/amp/finance/news/rbi-rejects-bids-for-two-t-bills-as-liquidity-crunch-pushes-yields-higher-126122301119_1.html",
+          "https://www.brecorder.com/news/40455136/india-bonds-hemmed-in-by-debt-supply-oil-led-caution",
+          "https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html",
+          "https://lapaasvoice.com/rbi-may-buy-government-bonds-to-inject-liquidity-as-q4-funding-pressure-builds"
+        ],
+        "changes": [
+          "Removed unsupported ₹8,000 crore 91-day notified amount and the previous week's cut-offs (6.13%/6.64%/6.73%)",
+          "Removed unsupported October average surplus of ₹2.39 lakh crore and December average deficit of ₹82,152 crore; November average corrected to ₹96,778 crore",
+          "Chart, quiz and timeline rebuilt from confirmed figures",
+          "added background: Dec 16 deficit, 'largest since March 2010', Reuters' account that the government cancelled most of the sale"
+        ]
       }
     },
     {
@@ -417,11 +466,11 @@
       "category": "Banking",
       "summary": "Japan's Sumitomo Mitsui is planning to raise its 24.99% stake in Yes Bank to over 51%, with total investment of about 1.3 trillion yen ($8 billion), Nikkei reported on December 27. Reports say the plan combines an open offer for 26% and up to ₹40,000 crore of fresh capital. If the RBI agrees, it would be a rare case of foreign control of an Indian bank and a template for others.",
       "quickRead": "Nikkei reported on December 27 that SMBC plans to invest more than 1.3 trillion yen ($8 billion), including its existing stake, to take majority control of Yes Bank. Business Today, citing the Economic Times, reported an open offer for 26%, worth about ₹16,079 crore at market prices, plus up to ₹40,000 crore of fresh capital. SMBC already paid over ₹16,300 crore for 24.99%. Yes Bank shares rose 7% to ₹19.70 on December 24. RBI approval is required; Reuters could not verify the report.",
-      "whatHappened": "Nikkei reported on Sunday, December 27 that Sumitomo Mitsui Banking Corporation (SMBC), part of Sumitomo Mitsui Financial Group (SMFG), plans to invest 'more than 1.3 trillion yen ($8 billion), including its existing investment' to make Yes Bank a subsidiary; Reuters said it could not immediately verify the report. Earlier, on December 25, Business Today, citing the Economic Times, reported that SMFG wants to raise its stake to over 51% through an open offer for an additional 26%, which would cost about ₹16,078.6 crore at current prices if fully subscribed, plus up to ₹40,000 crore of fresh capital, and that the plan had an informal nod from the RBI. The boards of both banks were expected to meet within a week. SMBC holds 24.99% after paying more than ₹16,300 crore. Yes Bank shares rose as much as 10% on December 24, above ₹20 for the first time in over two months, and closed 7% higher at ₹19.70. Neither bank nor the RBI has commented.",
-      "whyToday": "Background: Yes Bank was rescued in March 2020 when the RBI superseded its board; SBI put in ₹7,250 crore and other private banks joined, and SBI held 49% after the reconstruction. In May 2025 SMBC agreed to buy 20% from SBI (13.19% for ₹8,889 crore) and seven private banks (6.81% for ₹4,594 crore) at ₹21.50 a share, an ₹13,482 crore deal that valued Yes Bank at $7.9 billion, later rising to 24.99%. The bank has since recovered: in July-September 2026 it earned ₹1,080 crore, up 65% from a year earlier, with gross NPA at 1.2% and deposits of ₹3.54 lakh crore. But on October 15 the Supreme Court upheld the 2020 write-down of ₹8,415 crore of AT-1 bonds; Yes Bank said that, if fully recognised, its CET1 ratio would fall to 11.4% from 13.7%.",
+      "whatHappened": "Nikkei reported on Sunday, December 27 that Sumitomo Mitsui Banking Corporation (SMBC), part of Sumitomo Mitsui Financial Group (SMFG), plans to invest 'more than 1.3 trillion yen ($8 billion), including its existing investment' to make Yes Bank a subsidiary; Reuters said it could not immediately verify the report. Earlier, on December 25, Business Today, citing the Economic Times, reported that SMFG wants to raise its stake to over 51% through an open offer for an additional 26%, which would cost about ₹16,078.6 crore at current prices if fully subscribed, plus up to ₹40,000 crore of fresh capital, and that the plan had an informal nod from the RBI. The boards of both banks were expected to meet within a week. SMBC holds 24.99% after paying more than ₹16,300 crore. Yes Bank shares rose as much as 10% on December 24, above ₹20 for the first time in over two months, and closed 7% higher at ₹19.70. Yes Bank told the exchanges on December 27 that its board will meet on December 30 to consider raising equity through a preferential allotment or other permissible mode, subject to regulatory approvals. On Monday, December 28, SMFG said the reports were not based on any announcement by it but that it is 'considering the additional acquisition of shares in Yes Bank', with no facts requiring disclosure yet; Yes Bank shares rose more than 4% to about ₹20.58.",
+      "whyToday": "Background: Yes Bank was rescued in March 2020 when the RBI superseded its board; SBI put in ₹7,250 crore and other private banks joined, and SBI held 49% after the reconstruction. In May 2025 SMBC agreed to buy 20% from SBI (13.19% for ₹8,889 crore) and seven private banks (6.81% for ₹4,594 crore) at ₹21.50 a share, an ₹13,482 crore deal that valued Yes Bank at $7.9 billion, later rising to 24.99%. The bank has since recovered: in July-September 2026 it earned ₹1,080 crore, up 65% from a year earlier, with gross NPA at 1.2% and deposits of ₹3.54 lakh crore. But on October 15 the Supreme Court upheld the Bombay High Court ruling that set aside the 2020 write-down of ₹8,415 crore of AT-1 bonds; Yes Bank said that, if fully recognised, its CET1 ratio would fall to 11.4% from 13.7%.",
       "whyCare": "Banks and regulators: a foreign bank holding a majority in a listed Indian private bank would test the 26% promoter voting cap and set a precedent the RBI has so far allowed only once, for Fairfax in CSB Bank. Yes Bank: ₹40,000 crore of new equity would more than absorb any AT-1 hit and fund faster loan growth. Shareholders: an open offer gives minority investors an exit price; the stock at ₹19.70 is still below SMBC's 2025 purchase price of ₹21.50. SBI: holds about 10.8% and could gain on its residual stake. Borrowers and depositors: a better-capitalised Yes Bank with Japanese ownership could compete harder for corporate and Japanese-linked business.",
-      "whatNext": "Watch the board meetings of Yes Bank and SMBC expected within a week of the report, the exact structure (preferential issue price, open offer price under SEBI takeover rules), the RBI's formal approval and any conditions on voting rights or dilution over time, and SMBC's plan to convert its Indian branches into a wholly owned subsidiary by March 2027 and merge it with Yes Bank.",
-      "deepDiveRead": "## Background\nIndia allows foreign investors to own up to 74% of a private bank, but the RBI has kept a tight grip on who controls one. Promoter voting rights are capped at 26%, and acquiring 5% or more needs RBI approval. Until now the only foreign entity allowed a controlling stake in an Indian bank was Fairfax in CSB Bank. SMBC took the first step in May 2025, buying 20% of Yes Bank from SBI and seven private lenders at ₹21.50 a share, later rising to 24.99%. The December reports describe the next step: majority control, through an open offer for 26% and up to ₹40,000 crore of fresh capital, with SMBC's Indian branches later folded in.\n\n## The numbers in context\n- **1.3 trillion yen ($8 billion)**: SMBC's total planned investment including its existing stake (Nikkei).\n- **About ₹72,380 crore**: Why Today's sum of the reported pieces (over ₹16,300 crore already invested, a ₹16,079 crore open offer and up to ₹40,000 crore of fresh capital); at ₹92.83 per dollar that is about $7.8 billion, consistent with Nikkei's figure.\n- **About ₹61,800 crore**: the market value implied by a 26% offer worth ₹16,079 crore (Why Today's calculation).\n- **₹19.70**: Yes Bank's close on December 24, still **8% below** SMBC's 2025 price of ₹21.50.\n- **₹1,080 crore**: Q2 FY27 net profit, up **65%** YoY; gross NPA **1.2%**, net NPA **0.2%**; deposits **₹3.54 lakh crore** (+19.5%), advances **₹3.10 lakh crore** (+23.7%).\n- **13.7% vs 11.4%**: reported CET1 against the pro forma ratio if the ₹8,415 crore AT-1 write-down upheld by the Supreme Court is fully recognised.\n\n## What it means\nThe size of the fresh capital matters more than the stake. ₹40,000 crore is nearly five times the AT-1 amount that hangs over Yes Bank's capital, so the deal would turn a lingering legal risk into a non-issue and give the bank room to grow loans well above the system. For the RBI, approval would be a policy statement: that strong foreign banks can own Indian private lenders outright when it helps stability. That fits a year in which the government has proposed raising the FDI limit in public sector banks to 49%. The open questions are the ones the RBI has fought over before: whether SMBC's voting rights will be capped at 26% despite a 51% holding, whether it must dilute over time, and how the merger of SMBC's branches fits the RBI's subsidiary rules. Nothing is final: the report is unverified, and the RBI has said nothing.\n\n## What to watch\n- Yes Bank and SMBC board meetings, expected within a week of the report.\n- The open-offer price and the price of any preferential issue.\n- Formal RBI approval and conditions on voting rights and dilution.\n- Conversion of SMBC's Indian branches into a subsidiary by March 2027.",
+      "whatNext": "Yes Bank's board meets on December 30 to consider an equity raise by preferential allotment or another route; any SMFG announcement, RBI approval for control above 26%, and the open-offer terms come next. Watch the board meetings of Yes Bank and SMBC expected within a week of the report, the exact structure (preferential issue price, open offer price under SEBI takeover rules), the RBI's formal approval and any conditions on voting rights or dilution over time, and SMBC's plan to convert its Indian branches into a wholly owned subsidiary by March 2027 and merge it with Yes Bank.",
+      "deepDiveRead": "## Background\nIndia allows foreign investors to own up to 74% of a private bank, but the RBI has kept a tight grip on who controls one. Promoter voting rights are capped at 26%, and acquiring 5% or more needs RBI approval. Until now the only foreign entity allowed a controlling stake in an Indian bank was Fairfax in CSB Bank. SMBC took the first step in May 2025, buying 20% of Yes Bank from SBI and seven private lenders at ₹21.50 a share, later rising to 24.99%. The December reports describe the next step: majority control, through an open offer for 26% and up to ₹40,000 crore of fresh capital, with SMBC's Indian branches later folded in.\n\n## The numbers in context\n- **1.3 trillion yen ($8 billion)**: SMBC's total planned investment including its existing stake (Nikkei).\n- **About ₹72,380 crore**: Why Today's sum of the reported pieces (over ₹16,300 crore already invested, a ₹16,079 crore open offer and up to ₹40,000 crore of fresh capital); at ₹92.83 per dollar that is about $7.8 billion, consistent with Nikkei's figure.\n- **About ₹61,800 crore**: the market value implied by a 26% offer worth ₹16,079 crore (Why Today's calculation).\n- **₹19.70**: Yes Bank's close on December 24, still **8% below** SMBC's 2025 price of ₹21.50.\n- **₹1,080 crore**: Q2 FY27 net profit, up **65%** YoY; gross NPA **1.2%**, net NPA **0.2%**; deposits **₹3.54 lakh crore** (+19.5%), advances **₹3.10 lakh crore** (+23.7%).\n- **13.7% vs 11.4%**: reported CET1 against the pro forma ratio if the ₹8,415 crore AT-1 liability from the Supreme Court ruling is fully recognised.\n\n## What it means\nThe size of the fresh capital matters more than the stake. ₹40,000 crore is nearly five times the AT-1 amount that hangs over Yes Bank's capital, so the deal would turn a lingering legal risk into a non-issue and give the bank room to grow loans well above the system. For the RBI, approval would be a policy statement: that strong foreign banks can own Indian private lenders outright when it helps stability. That fits a year in which the government has proposed raising the FDI limit in public sector banks to 49%. The open questions are the ones the RBI has fought over before: whether SMBC's voting rights will be capped at 26% despite a 51% holding, whether it must dilute over time, and how the merger of SMBC's branches fits the RBI's subsidiary rules. Nothing is final: the report is unverified, and the RBI has said nothing.\n\n## What to watch\n- Yes Bank and SMBC board meetings, expected within a week of the report.\n- The open-offer price and the price of any preferential issue.\n- Formal RBI approval and conditions on voting rights and dilution.\n- Conversion of SMBC's Indian branches into a subsidiary by March 2027.",
       "keyNumbers": [
         {
           "label": "SMBC's planned total investment",
@@ -438,7 +487,7 @@
         {
           "label": "Reported fresh capital",
           "value": "₹40,000 cr",
-          "trendNote": "Nearly five times the ₹8,415 crore AT-1 write-down"
+          "trendNote": "Nearly five times the ₹8,415 crore AT-1 liability"
         },
         {
           "label": "Yes Bank share price, Dec 24",
@@ -520,8 +569,8 @@
           },
           {
             "period": "Oct 15, 2026",
-            "headline": "AT-1 write-down upheld",
-            "detail": "The Supreme Court upheld the ₹8,415 crore AT-1 write-down; pro forma CET1 would be 11.4%."
+            "headline": "AT-1 write-down set aside",
+            "detail": "The Supreme Court upheld the High Court order setting aside the ₹8,415 crore AT-1 write-down; pro forma CET1 would be 11.4%."
           },
           {
             "period": "Oct 2026",
@@ -546,6 +595,10 @@
         {
           "label": "Equitybulls: Yes Bank net profit up 65% YoY to ₹1,080 crore in Q2 FY27",
           "url": "https://www.equitybulls.com/news/377187/yes-bank-net-profit-surges-65-yoy-to-1-080-crore-in-q2-fy27-total-assets-cross-5"
+        },
+        {
+          "label": "Business Standard: SMFG confirms plans under consideration to raise Yes Bank stake (Dec 28)",
+          "url": "https://www.business-standard.com/amp/companies/news/japan-smfg-confirms-plans-under-consideration-to-raise-stake-in-yes-bank-126122800238_1.html"
         }
       ],
       "readMinutes": 5,
@@ -572,6 +625,21 @@
         "alt": "Modern building exterior in Brasília, Brazil, featuring reflective glass and iconic Banco logo.",
         "credit": "Matheus Natan",
         "creditUrl": "https://www.pexels.com/@matheusnatan"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
+          "https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25",
+          "https://www.equitybulls.com/news/377187/yes-bank-net-profit-surges-65-yoy-to-1-080-crore-in-q2-fy27-total-assets-cross-5",
+          "https://www.business-standard.com/amp/companies/news/japan-smfg-confirms-plans-under-consideration-to-raise-stake-in-yes-bank-126122800238_1.html"
+        ],
+        "changes": [
+          "Corrected 'neither bank nor the RBI has commented': Yes Bank filed on Dec 27 about a Dec 30 board meeting on fundraising, and SMFG confirmed on Dec 28 it is considering buying more shares",
+          "Corrected AT-1 description: the Supreme Court (Oct 15) upheld the Bombay High Court order setting aside the write-down, so it is a liability for Yes Bank, not an upheld write-down",
+          "added background: Dec 30 board meeting and Dec 28 share move"
+        ]
       }
     },
     {
@@ -582,7 +650,7 @@
       "category": "Banking",
       "summary": "The RBI began 2026 holding the repo rate at 5.25% and ends it at 6%, after hikes of 25 bps in October and 50 bps on December 4 as inflation crossed 6%. Even so, with November CPI at 6.17%, the real policy rate is slightly negative. The year also brought the biggest clean-up of its rulebook: 628 circulars folded into 64 Master Directions.",
       "quickRead": "The repo rate stood at 5.25% through August, rose to 5.50% in October and to 6% on December 4, the biggest single increase since September 2022. Inflation drove it: CPI hit 6.09% in October and 6.17% in November, above the 6% upper limit. The RBI expects CPI of 6.3% in October-December and 6.1% in January-March, so policy is roughly neutral in real terms. Growth is strong: the FY27 forecast was raised to 7.5%.",
-      "whatHappened": "In year-end reviews published on December 27, Business Standard columnists traced how the RBI moved from a neutral stance with the repo rate at 5.25% through August to 6% by December. The MPC raised the rate by 25 bps to 5.50% in October, its first hike in four years, and shifted to a 'calibrated tightening' stance; on December 4 it raised it by 50 bps to 6%, by a 5-1 vote (one member preferred 25 bps), with the SDF at 5.75% and MSF at 6.25%. Governor Sanjay Malhotra said: 'The quantum and duration of the tightening cycle is unknown at this juncture and will depend on incoming data.' The RBI raised its FY27 GDP forecast to 7.5% from 7.1% and projected CPI at 5.3% for FY27, 6.3% for Q3 and 6.1% for Q4. On regulation, the RBI consolidated 628 circulars into 64 entity-specific Master Directions, allowed banks to fund acquisitions from February 13, and set up a Regulatory Review Cell to revisit each rule every five to seven years.",
+      "whatHappened": "In year-end reviews published on December 27, Business Standard columnists traced how the RBI moved from a neutral stance with the repo rate at 5.25% through August to 6% by December. The MPC raised the rate by 25 bps to 5.50% in October, its first hike since February 2023, and shifted to a 'calibrated tightening' stance; on December 4 it raised it by 50 bps to 6%, by a 5-1 vote (one member preferred 25 bps), with the SDF at 5.75% and MSF at 6.25%. Governor Sanjay Malhotra said: 'The quantum and duration of the tightening cycle is unknown at this juncture and will depend on incoming data.' The RBI raised its FY27 GDP forecast to 7.5% from 7.1% and projected CPI at 5.3% for FY27, 6.3% for Q3 and 6.1% for Q4. On regulation, the RBI consolidated 628 circulars into 64 entity-specific Master Directions, allowed banks to fund acquisitions from February 13, and has a Regulatory Review Cell, in place since October 1, 2025, to revisit each rule every five to seven years. The December 50 bp move was the largest single increase since September 2022.",
       "whyToday": "Background: in 2025 the RBI cut rates as inflation fell, bringing the repo rate to 5.25%. In 2026 a West Asia conflict pushed oil near $90 a barrel and the rupee to record lows, and inflation broadened: CPI rose from 5.5% in September to 6.09% in October, wholesale inflation reached 12.29% and core inflation 4.5%. The RBI first defended the rupee through supply measures (a dollar swap window linked to FCNR(B) deposits, higher deposit rate ceilings, easier foreign borrowing), then in October through restraint (curbs on rebooking cancelled derivative contracts, tighter limits on unhedged exposure), and partly rolled those curbs back in December. Rate hikes followed once inflation breached the band.",
       "whyCare": "Borrowers: a 75 bp rise in repo feeds directly into repo-linked home and MSME loans, which reset within a quarter; expect higher EMIs or longer tenures. Depositors: fixed deposit rates are rising, helped by a liquidity squeeze. Banks: margins on repo-linked loans widen first, but funding costs are rising fast through CDs and deposits. Companies: acquisition finance is now available from banks, but at higher rates. Government: higher yields raise borrowing costs as it seeks more spending. Savers in real terms: with CPI at 6.17% and repo at 6%, cash returns barely keep pace with prices.",
       "whatNext": "The next MPC decision is due in early 2027, after the Union Budget. December CPI, due in mid-January, will show whether inflation has peaked near the RBI's 6.3% Q3 projection. Watch also the US Federal Reserve, which markets expect to raise rates again in January, and the RBI's liquidity response to a deficit above ₹3.5 lakh crore.",
@@ -628,7 +696,7 @@
           5.5,
           6
         ],
-        "takeaway": "Two hikes in two meetings took the repo rate up 75 bps, the first tightening in four years."
+        "takeaway": "Two hikes in two meetings took the repo rate up 75 bps, the first tightening since February 2023."
       },
       "knowledgeChain": [
         "Repo rate",
@@ -702,7 +770,7 @@
           },
           {
             "period": "Oct 2026",
-            "headline": "First hike in four years",
+            "headline": "First hike since February 2023",
             "detail": "Repo raised 25 bps to 5.50%; stance changed to calibrated tightening."
           },
           {
@@ -765,6 +833,22 @@
         "alt": "Male adventurer in denim coat and shorts touching leg of black friend and frowning in lush forest in daytime",
         "credit": "Kamaji Ogino",
         "creditUrl": "https://www.pexels.com/@kamaji-ogino"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://www.business-standard.com/opinion/columns/rbi-2026-rewriting-the-rule-book-amid-economic-and-global-pressures-126122700750_1.html",
+          "https://www.business-standard.com/finance/news/how-rbi-s-regulations-and-policies-reshaped-the-banking-landscape-in-2026-126122700752_1.html",
+          "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html",
+          "https://www.policyedge.in/p/rbi-raises-repo-rate-to-6-as-inflation-broadens-despite-strong-growth",
+          "https://www.brecorder.com/news/40454775"
+        ],
+        "changes": [
+          "October hike was the first since February 2023, not 'in four years'",
+          "Regulatory Review Cell was set up effective October 1, 2025, not in 2026",
+          "added background: December move was the largest single hike since September 2022"
+        ]
       }
     },
     {
@@ -778,7 +862,7 @@
       "whatHappened": "Co-operation Minister Babasaheb Patil introduced the bill in the Assembly on December 16 after cabinet approval on December 15. It was passed by voice vote on December 18, the last day of the Nagpur winter session, and cleared by both houses. It covers loans up to ₹5 lakh (or a limit the state sets) for farming, household needs and livelihoods, and micro loans to families with annual income up to ₹3 lakh. Lenders must register with a competent authority (existing lenders within 90 days of the law taking effect; certificates valid three years) and keep an office in the state; RBI-licensed NBFCs must give mandatory intimation. Prohibited practices include threats, public humiliation, forced entry, repeated visits at odd hours, seizing household goods, livestock or farm equipment, holding Aadhaar or land records, and posting loan details on social media. Serious coercion carries 5-10 years' prison and a fine up to ₹15 lakh; other violations 3-5 years and up to ₹5 lakh. Recovery agents need police verification and training; lenders are liable for them. The state may suspend recovery in notified disaster areas for up to six months. Mint reported on December 24 that microlenders and NBFCs have sought RBI intervention.",
       "whyToday": "Background: microfinance borrowers in drought-hit Maharashtra have faced repayment stress; the state declared drought in more than 300 talukas, and MLAs cited interest rates of 26%-28% and higher plus 18% GST on charges. In October 2026 media reports of a farmer's death in Nanded put recovery practices in the spotlight; MFIN responded that its members are RBI-regulated. Other states have legislated first: Karnataka's 2025 ordinance and Tamil Nadu's 2025 bill on coercive recovery both affected collections, and Bihar passed a microfinance bill in February 2026 requiring all lenders, including RBI-licensed ones, to register with the state, and limiting borrowers to two MFIs. On December 18 Sa-Dhan, an RBI-recognised self-regulatory organisation, asked for a statutory definition of 'microfinance' to keep unregulated lenders from using the name.",
       "whyCare": "NBFC-MFIs and small finance banks: a state registration layer, criminal liability for agents' conduct and possible recovery freezes in disaster areas raise compliance costs and could slow collections, as happened in Karnataka. Banks: they lend to MFIs and run microfinance books themselves; the bill covers 'financing entities' broadly. Borrowers: clearer protection against harassment, grievance officers with 30-day deadlines and district committees, but a risk that lenders cut credit to riskier districts. Investors: listed microlenders' shares have fallen on past state laws. The RBI: its 2022 microfinance framework and conduct rules already cover recovery hours, visits and borrower dignity.",
-      "whatNext": "The law takes effect only after the Governor's assent and a Gazette notification; the bill text was not yet on the Assembly website as of December 19. Watch the RBI's response to lenders, whether the Centre or industry bodies challenge state jurisdiction, the rules that define registration and the competent authority, collection data from Maharashtra in the January-March quarter, and the state's next session from March 1, 2027.",
+      "whatNext": "The law takes effect only after the Governor's assent and a Gazette notification; the bill text was not yet on the Assembly website as of December 19. Watch the RBI's response to lenders, whether the Centre or industry bodies challenge state jurisdiction, the rules that define registration and the competent authority, collection data from Maharashtra in the January-March quarter, and the state's next session from March 1, 2027. The bill still needs the Governor's assent and a Gazette notification before it becomes law; the legislature's next session opens on March 1, 2027.",
       "deepDiveRead": "## Background\nMicrofinance lending in India is regulated by the RBI. Its March 2022 Master Directions define a microfinance loan as a collateral-free loan to a household with annual income up to ₹3 lakh, and its conduct rules govern recovery: visits only at agreed places, no calls before 9 am or after 6 pm, no public naming of borrowers. States, however, regulate money-lending and public order, and when recovery practices turn abusive they act. Maharashtra's bill is the latest and among the toughest: it criminalises coercion with jail terms of up to 10 years and requires every lender, regulated or not, to register or notify the state.\n\n## The numbers in context\n- **₹5 lakh**: the loan ceiling covered by the bill; micro loans are those to families earning up to **₹3 lakh** a year, the same income line as the RBI's definition.\n- **5-10 years and up to ₹15 lakh**: penalty for serious coercive recovery; **3-5 years and ₹5 lakh** for other violations.\n- **90 days**: time existing lenders get to register once the law takes effect; certificates last **three years**.\n- **26%-28%**: interest rates some MLAs said microlenders charge, plus **18%** GST on charges.\n- **₹57,712 crore**: Bihar's microfinance loans outstanding in March 2025, about **15%** of the industry, when it passed its own bill in February 2026: an indication of how much of the sector these state laws can touch.\n\n## What it means\nTwo legitimate concerns collide. Borrower harassment is real, and the state has a duty to stop it. But microlending depends on regular collections from millions of small, unsecured loans; when Karnataka acted in 2025, field collections suffered, and lenders responded by tightening credit. The bill's most consequential clauses may not be the jail terms, which target conduct the RBI already bans, but the state registration and the power to freeze recovery in disaster-hit areas, which could cover large parts of rural Maharashtra in a drought year. That introduces a second regulator whose priorities can shift with the season. The lenders' worry, reported by Mint, is precisely this dual oversight. Sa-Dhan's proposal for a legal definition of 'microfinance' is the industry's counter: confine the label to RBI-regulated lenders and supervised SRO members, so that states target unregulated operators instead. What is unresolved is jurisdiction: whether a state law can impose registration on RBI-licensed NBFCs, and whether the RBI or the Centre will push back.\n\n## What to watch\n- Governor's assent and Gazette notification, and the rules defining registration.\n- The RBI's response to lenders' representations.\n- Collection efficiency in Maharashtra in the January-March 2027 quarter.\n- Any legal challenge on jurisdiction.\n- Maharashtra legislature's next session from March 1, 2027.",
       "keyNumbers": [
         {
@@ -940,6 +1024,19 @@
         "alt": "Creative graphic illustration of golden coin spinning above credit card on violet background",
         "credit": "Monstera Production",
         "creditUrl": "https://www.pexels.com/@gabby-k"
+      },
+      "review": {
+        "status": "verified",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://menafn.com/1112163341/Microlenders-Dial-RBI-On-Maharashtras-Recovery-Curbs",
+          "https://mymaharashtra.in/en/maharashtra/maharashtra-microfinance-law-coercive-recovery-rbi-304-drought-talukas-babasaheb-11134",
+          "https://www.gktoday.in/maharashtra-tables-micro-and-small-loans-bill-2026-to-regulate-loan-recovery/",
+          "https://upstox.com/news/business-news/latest-updates/bihar-microfinance-bill-2026-what-the-law-mandates-and-what-changes-for-mf-is/article-190057"
+        ],
+        "changes": [
+          "added background: Governor's assent and Gazette notification still pending"
+        ]
       }
     },
     {
@@ -948,23 +1045,23 @@
       "notificationHeadline": "Rupee heads for ninth yearly fall",
       "slug": "rupee-ninth-year-depreciation-2026-forecasts-2027",
       "category": "Economy",
-      "summary": "The rupee has weakened 2.7% against the dollar in 2026, by PTI's count, moving from 89.97 on January 1 to 92.83 on December 24, its ninth consecutive yearly decline. That understates the year's swings: it hit a record low of 96.84 in May and has since recovered more than 4%. Analysts' 2027 ranges centre on 91-96, with oil, US rates and foreign flows deciding where in that band it ends up.",
-      "quickRead": "The rupee closed at 92.83 per dollar on December 24, 2.7% weaker than its January 1 level of 89.97, according to PTI. It touched a record low of 96.84 on May 20 and recovered over 4% in November alone as foreign investors bought a record $16.8 billion. Forex reserves stood at $700.87 billion on December 18, about $85 billion below the record set in September. Brokerages see a 2027 range of roughly 89-98.",
-      "whatHappened": "A PTI review published on December 27 says the rupee depreciated 2.7% against the dollar in 2026, from 89.97 on January 1 to 92.83 on December 24, after touching a historic low of 96.84 on May 20. It gained more than 4% in November from its record-low close as foreign portfolio investors put in about $16.8 billion, a record. Net FPI flows for the year to December 24 were an outflow of $11.2 billion. Net FDI to October was $9.6 billion, up 60% from a year earlier. India's current account deficit for April-October was $44.5 billion, the capital account surplus $90.2 billion and the overall balance-of-payments surplus $45.7 billion. The merchandise trade deficit hit a record $50 billion in November. RBI data released on December 25 show forex reserves fell $1.17 billion to $700.87 billion in the week to December 18, with gold down $2.09 billion to $93.29 billion; the record was $785.7 billion in the week to September 4. For 2027, Kotak Neo's Anindya Banerjee sees 89-95, LKP Securities' Jateen Trivedi 91-95, Mirae Asset Sharekhan's Anuj Choudhary 87-98 and HDFC Securities' Dilip Parmar 91-96.50.",
+      "summary": "The rupee has weakened 2.7% against the dollar in 2026, by PTI's count, moving from 89.97 on January 1 to 92.83 on December 24, its ninth consecutive yearly decline. That understates the year's swings: it hit a low of 96.84 in May and has since recovered more than 4%. Analysts' 2027 ranges centre on 91-96, with oil, US rates and foreign flows deciding where in that band it ends up.",
+      "quickRead": "The rupee closed at 92.83 per dollar on December 24, 2.7% weaker than its January 1 level of 89.97, according to PTI. It touched a low of 96.84 on May 20 and recovered over 4% in November alone as foreign investors bought a record $16.8 billion. Forex reserves stood at $700.87 billion on December 18, about $85 billion below the record set in September. Brokerages see a 2027 range of roughly 89-98.",
+      "whatHappened": "A PTI review published on December 27 says the rupee depreciated 2.7% against the dollar in 2026, from 89.97 on January 1 to 92.83 on December 24, after touching a low of 96.84 on May 20. It gained more than 4% in November from its record-low close as foreign portfolio investors put in about $16.8 billion, a record. Net FPI flows for the year to December 24 were an outflow of $11.2 billion. Net FDI to October was $9.6 billion, up 60% from a year earlier. India's current account deficit for April-October was $44.5 billion, the capital account surplus $90.2 billion and the overall balance-of-payments surplus $45.7 billion. The merchandise trade deficit hit a record $50 billion in November. RBI data released on December 25 show forex reserves fell $1.17 billion to $700.87 billion in the week to December 18, with gold down $2.09 billion to $93.29 billion; the record was $785.7 billion in the week to September 4. For 2027, Kotak Neo's Anindya Banerjee sees 89-95, LKP Securities' Jateen Trivedi 91-95, Mirae Asset Sharekhan's Anuj Choudhary 87-98 and HDFC Securities' Dilip Parmar 91-96.50. (The January 1 and December 24 levels PTI gives imply a fall of about 3.1%; the 'ninth consecutive year' description comes from HDFC Securities' Dilip Parmar.)",
       "whyToday": "Background: the rupee came under pressure in early 2026 as a West Asia conflict lifted oil prices, US Treasury yields rose above 5% and foreign investors sold Indian shares. The RBI responded in stages: a concessional swap window for FCNR(B) deposits and foreign loans from June, higher deposit rate ceilings for NRIs, curbs on speculative derivative positions in October (partly rolled back in December), and rate hikes of 75 bps in October and December. External commercial borrowing repayments of a record $46.4 billion in April-October added to dollar demand. The India-US interim trade agreement in mid-December improved sentiment.",
       "whyCare": "Importers and oil companies: each rupee of depreciation raises the landed cost of crude, which feeds into inflation already above 6%. Exporters: a weaker rupee helps margins, though the record trade deficit shows imports are outrunning exports. Companies with foreign debt: hedging costs rose as the one-year forward premium climbed from 2.84% in August to 4.22% in November, per Kotak Neo. Banks: NRI deposits reached $126.3 billion, boosted by the FCNR(B) window; those deposits and the RBI's swaps must eventually be repaid. Students and travellers: fees and spending abroad cost more. Government and RBI: reserves are adequate but smaller than in September.",
       "whatNext": "Watch the US Federal Reserve's January decision, Brent crude near $90, December FPI flows, the RBI's weekly reserves data every Friday, the December 31 close of the RBI's ECB and overseas borrowing swap window, and the Union Budget. HDFC Securities' Parmar expects 'a relatively calmer year in 2027' after nine years of depreciation.",
-      "deepDiveRead": "## Background\nA 2.7% yearly fall sounds mild for a year that felt like a currency crisis. The path explains the gap. The rupee began 2026 at 89.97, slid to a record 96.84 on May 20 as oil, US yields and foreign selling hit together, and was defended with every tool the RBI had: dollar sales, swap windows for NRI deposits and foreign loans, curbs on speculation and, finally, interest rate hikes. November's record foreign inflow and December's India-US trade deal then pulled it back to about 92.8.\n\n## The numbers in context\n- **2.7%**: PTI's figure for the rupee's depreciation in 2026; it closed at **92.83** on December 24 against **89.97** on January 1.\n- **96.84**: the record low on May 20; the rupee has since gained about **4.3%** (Why Today's calculation from 96.84 to 92.83).\n- **$700.87 billion**: forex reserves in the week to December 18, **$84.8 billion below** the record **$785.7 billion** of September 4.\n- **$44.5 billion**: current account deficit in April-October, more than covered by a **$90.2 billion** capital account surplus, for an overall BoP surplus of **$45.7 billion**.\n- **$50 billion**: record merchandise trade deficit in November alone.\n- **2.84% to 4.22%**: rise in the one-year forward premium between August and November, the cost of hedging dollar debt.\n\n## What it means\nThe capital account saved the rupee in 2026, not trade. A $45.7 billion BoP surplus in seven months is healthy, but much of it came from NRI deposits drawn in by the RBI's concessional swaps, $126.3 billion of NRI deposits in all. That money is repayable, and the swaps leave the RBI with forward commitments. Meanwhile, a record $50 billion trade gap in a single month shows the underlying imbalance is widening with oil near $90. So the calm that analysts expect in 2027 depends on things outside India's control: US rates (the Fed is still hiking), oil and global appetite for risk. The forecast ranges say as much. They are wide, 87-98 at the extremes, and lean slightly weaker than today. The uncomfortable point for the RBI is that reserves, while large, are about $85 billion lower than in September, and part of what remains is already promised under swaps. Nine years of uninterrupted depreciation also shows the trend: the rupee tends to lose a few percent a year against the dollar, in line with India's higher inflation.\n\n## What to watch\n- The Fed's January decision and US 10-year yields above 5%.\n- Brent crude near $90 and the December trade deficit (mid-January).\n- Weekly forex reserves every Friday.\n- The December 31 close of the RBI's ECB and overseas borrowing swap window.\n- The Union Budget for 2027-28.",
+      "deepDiveRead": "## Background\nA 2.7% yearly fall sounds mild for a year that felt like a currency crisis. The path explains the gap. The rupee began 2026 at 89.97, slid to 96.84 on May 20 as oil, US yields and foreign selling hit together, and was defended with every tool the RBI had: dollar sales, swap windows for NRI deposits and foreign loans, curbs on speculation and, finally, interest rate hikes. November's record foreign inflow and December's India-US trade deal then pulled it back to about 92.8.\n\n## The numbers in context\n- **2.7%**: PTI's figure for the rupee's depreciation in 2026; it closed at **92.83** on December 24 against **89.97** on January 1.\n- **96.84**: the low PTI reports for May 20; the rupee has since gained about **4.3%** (Why Today's calculation from 96.84 to 92.83).\n- **$700.87 billion**: forex reserves in the week to December 18, **$84.8 billion below** the record **$785.7 billion** of September 4.\n- **$44.5 billion**: current account deficit in April-October, more than covered by a **$90.2 billion** capital account surplus, for an overall BoP surplus of **$45.7 billion**.\n- **$50 billion**: record merchandise trade deficit in November alone.\n- **2.84% to 4.22%**: rise in the one-year forward premium between August and November, the cost of hedging dollar debt.\n\n## What it means\nThe capital account saved the rupee in 2026, not trade. A $45.7 billion BoP surplus in seven months is healthy, but much of it came from NRI deposits drawn in by the RBI's concessional swaps, $126.3 billion of NRI deposits in all. That money is repayable, and the swaps leave the RBI with forward commitments. Meanwhile, a record $50 billion trade gap in a single month shows the underlying imbalance is widening with oil near $90. So the calm that analysts expect in 2027 depends on things outside India's control: US rates (the Fed is still hiking), oil and global appetite for risk. The forecast ranges say as much. They are wide, 87-98 at the extremes, and lean slightly weaker than today. The uncomfortable point for the RBI is that reserves, while large, are about $85 billion lower than in September, and part of what remains is already promised under swaps. Nine years of uninterrupted depreciation also shows the trend: the rupee tends to lose a few percent a year against the dollar, in line with India's higher inflation.\n\n## What to watch\n- The Fed's January decision and US 10-year yields above 5%.\n- Brent crude near $90 and the December trade deficit (mid-January).\n- Weekly forex reserves every Friday.\n- The December 31 close of the RBI's ECB and overseas borrowing swap window.\n- The Union Budget for 2027-28.",
       "keyNumbers": [
         {
           "label": "Rupee per dollar, Dec 24",
           "value": "92.83",
           "previousValue": "89.97",
           "previousLabel": "January 1, 2026",
-          "trendNote": "2.7% weaker; ninth straight yearly fall"
+          "trendNote": "PTI puts the fall at 2.7%; the two levels imply about 3.1% (Why Today calculation)"
         },
         {
-          "label": "Record low, May 20",
+          "label": "Low on May 20 (PTI)",
           "value": "96.84",
           "trendNote": "Rupee has since recovered about 4.3% (Why Today calculation)"
         },
@@ -1048,7 +1145,7 @@
           },
           {
             "period": "May 20, 2026",
-            "headline": "Record low of 96.84",
+            "headline": "Low of 96.84",
             "detail": "Oil, US yields and foreign selling push the rupee to its weakest level."
           },
           {
@@ -1087,7 +1184,7 @@
       "social": {
         "heroKicker": "Rupee's fall against the dollar in 2026",
         "heroValue": "2.7%",
-        "heroLabel": "From 89.97 to 92.83, a ninth straight yearly decline, after a record low of 96.84 in May.",
+        "heroLabel": "From 89.97 to 92.83, a ninth straight yearly decline, after a low of 96.84 in May.",
         "hook": "Capital inflows rescued the rupee in 2026; trade made things worse",
         "insights": [
           "A $45.7 bn BoP surplus in Apr-Oct came from capital flows; the trade gap hit a record $50 bn in November.",
@@ -1106,6 +1203,20 @@
         "alt": "Detailed close-up of Indian rupee notes and coins showcasing currency design.",
         "credit": "Ravi Roshan",
         "creditUrl": "https://www.pexels.com/@ravi-roshan-2875998"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
+          "https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-rbi-data-126122500570_1.html",
+          "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+        ],
+        "changes": [
+          "96.84 on May 20 no longer called a 'record' low: the same PTI report says the rupee hit a fresh lowest level on October 8",
+          "Noted that PTI's 2.7% does not match its own levels (89.97 to 92.83 is about 3.1%)",
+          "'Ninth consecutive year' attributed to HDFC Securities' Dilip Parmar"
+        ]
       }
     },
     {
@@ -1116,11 +1227,11 @@
       "category": "World",
       "summary": "The US 10-year Treasury yield climbed back above 5% on December 21 after the Federal Reserve raised rates in December, its second hike since September, and markets priced another in January. India's 10-year yield, at about 7.24%, now offers only about 2.2 percentage points more, which limits how far Indian yields and the rupee can fall and keeps borrowing costs high for the government and companies.",
       "quickRead": "The US 10-year yield reached 5.011% on December 21 and held near 5.02% on December 24. The Fed raised rates by 25 bps in December and markets put about an 83% chance on another 25 bp hike in January, with core PCE inflation at 3.4%, a three-year high. India's benchmark 10-year bond yielded about 7.24% on December 24, a gap of about 2.2 points. Heavy government bond supply and oil near $90 keep Indian yields close to 7.30%.",
-      "whatHappened": "The US 10-year Treasury yield rose to 5.011% on Monday, December 21, with the 30-year at 5.402% and the 2-year at 4.852%. It held near 5.02%-5.03% on December 23-24. The Federal Reserve raised its benchmark rate by a quarter point at its December meeting, its second increase since Labor Day; policymakers indicated at least two more were possible in 2027, and CME FedWatch put about an 83% probability on a 25 bp hike in January. US November PCE inflation was 3.8% and core PCE 3.4%, a three-year high; weekly jobless claims of 181,000 pointed to a resilient labour market. In India, the benchmark 6.94% 2036 bond yielded 7.2426% on December 24, up about 2.5 bps for the week, after failing to break 7.30%. States sold ₹36,550 crore of bonds on December 22 and the Centre ₹33,000 crore on December 24.",
+      "whatHappened": "The US 10-year Treasury yield rose to 5.011% on Monday, December 21. It held near 5.02%-5.03% on December 23-24. The Federal Reserve raised its benchmark rate by a quarter point at its December meeting, its second hike of 2026 after September, taking the target range to 4%-4.25%; policymakers indicated at least two more were possible in 2027, and market pricing cited by Trading Economics put the chance of a 25 bp hike in January at about 83%-85%. US November PCE inflation was 3.8% and core PCE 3.4%, a three-year high; weekly jobless claims of 181,000 pointed to a resilient labour market. In India, the benchmark 6.94% 2036 bond yielded 7.2426% on December 24, up about 2.5 bps for the week, after failing to break 7.30%. States sold ₹36,550 crore of bonds on December 22 and the Centre ₹33,000 crore on December 24.",
       "whyToday": "Background: US yields rose through 2026 as inflation proved sticky, fuelled in part by heavy AI-related investment and an oil shock. New York Fed President John Williams said the US is 'seeing a pretty significant and more persistent demand shock through the AI-related investments and spending'. Higher US yields pulled money out of emerging markets: foreign investors sold a record ₹3.08 lakh crore of Indian shares in 2026 up to October 12. In India, inflation crossed 6%, the RBI raised the repo rate by 75 bps in two meetings, and the government sought Parliament's approval for about ₹1.1 lakh crore of extra spending, raising worries about more borrowing.",
       "whyCare": "Government: a 7.2%-7.3% 10-year yield sets the cost of its borrowing and of state loans. Companies: corporate bond and loan rates price off government yields; dollar borrowing is costlier with US rates high and hedging premiums up. Banks: they hold large government bond portfolios; rising yields cut their value. Foreign investors: a narrower India-US gap makes Indian bonds less attractive after currency hedging; the RBI's December move to a single access route for foreign investment in corporate bonds aims to offset this. Rupee: a smaller yield cushion means less support from debt inflows.",
       "whatNext": "At the Fed's next meeting in January, markets expect a 25 bp hike. Watch the US December CPI, India's 10-year yield relative to 7.30%, the Centre's borrowing calendar for January-March, state bond auctions every Tuesday, and Brent crude, which traded near $90-93 in late December.",
-      "deepDiveRead": "## Background\nGlobal bond markets take their cue from the US 10-year Treasury. When it rises, investors demand more from riskier borrowers, including emerging markets like India. In 2026 the US yield crossed 5% several times, most recently on December 21, as the Fed turned from cutting to hiking. The Fed raised rates in December, its second increase since September, and signalled more. India has been tightening at the same time, with the repo rate up 75 bps to 6%, but its long-term yield has risen less, so the gap between the two has narrowed.\n\n## The numbers in context\n- **5.011%**: US 10-year yield on December 21; about **5.02%** on December 24. The 30-year was **5.402%**.\n- **7.2426%**: India's benchmark 10-year yield on December 24; traders see **7.30%** as the ceiling to watch.\n- **About 2.2 percentage points**: the India-US 10-year gap (7.24% minus 5.02%), Why Today's calculation.\n- **About 83%**: the market-implied chance of a 25 bp Fed hike in January (CME FedWatch, December 21).\n- **3.4%**: US core PCE inflation, a three-year high; headline PCE **3.8%**.\n- **₹69,550 crore**: state (₹36,550 crore) and central (₹33,000 crore) bonds auctioned on December 22 and 24 alone.\n\n## What it means\nIndia's yields are being held up from two sides. From abroad, a 5% US yield leaves foreign investors only about 2.2 points of extra return for taking rupee risk, at a time when hedging that risk costs more than 4% a year in the forward market. On a hedged basis, Indian bonds look unattractive to many foreign funds, which is why the RBI keeps easing access routes. At home, supply is heavy: weekly state and central auctions, extra government spending and banks short of liquidity all limit demand. The result is a 10-year yield stuck in a 7.24%-7.30% band even as the RBI signals no rush to hike again. The uncomfortable implication is that India's borrowing costs are increasingly set in Washington. If the Fed hikes in January and US yields push higher, Indian yields have little room to fall, whatever domestic inflation does; if US inflation cools, India gains room. The precise historical range of the India-US spread is not covered by the sources we opened, so we do not claim a record.\n\n## What to watch\n- The Fed's January 2027 decision.\n- US December CPI in mid-January.\n- India's 10-year against the 7.30% level.\n- The Centre's January-March borrowing calendar and weekly state auctions.\n- Brent crude near $90.",
+      "deepDiveRead": "## Background\nGlobal bond markets take their cue from the US 10-year Treasury. When it rises, investors demand more from riskier borrowers, including emerging markets like India. In 2026 the US yield crossed 5% several times, most recently on December 21, as the Fed turned from cutting to hiking. The Fed raised rates in December, its second increase since September, and signalled more. India has been tightening at the same time, with the repo rate up 75 bps to 6%, but its long-term yield has risen less, so the gap between the two has narrowed.\n\n## The numbers in context\n- **5.011%**: US 10-year yield on December 21; about **5.02%** on December 24.\n- **7.2426%**: India's benchmark 10-year yield on December 24; traders see **7.30%** as the ceiling to watch.\n- **About 2.2 percentage points**: the India-US 10-year gap (7.24% minus 5.02%), Why Today's calculation.\n- **About 83%**: the market-implied chance of a 25 bp Fed hike in January (market pricing cited by Trading Economics, December 23-24).\n- **3.4%**: US core PCE inflation, a three-year high; headline PCE **3.8%**.\n- **₹69,550 crore**: state (₹36,550 crore) and central (₹33,000 crore) bonds auctioned on December 22 and 24 alone.\n\n## What it means\nIndia's yields are being held up from two sides. From abroad, a 5% US yield leaves foreign investors only about 2.2 points of extra return for taking rupee risk, at a time when hedging that risk costs more than 4% a year in the forward market. On a hedged basis, Indian bonds look unattractive to many foreign funds, which is why the RBI keeps easing access routes. At home, supply is heavy: weekly state and central auctions, extra government spending and banks short of liquidity all limit demand. The result is a 10-year yield stuck in a 7.24%-7.30% band even as the RBI signals no rush to hike again. The uncomfortable implication is that India's borrowing costs are increasingly set in Washington. If the Fed hikes in January and US yields push higher, Indian yields have little room to fall, whatever domestic inflation does; if US inflation cools, India gains room. The precise historical range of the India-US spread is not covered by the sources we opened, so we do not claim a record.\n\n## What to watch\n- The Fed's January 2027 decision.\n- US December CPI in mid-January.\n- India's 10-year against the 7.30% level.\n- The Centre's January-March borrowing calendar and weekly state auctions.\n- Brent crude near $90.",
       "keyNumbers": [
         {
           "label": "US 10-year yield, Dec 21",
@@ -1171,12 +1282,12 @@
           "question": "What was the US 10-year Treasury yield on December 21, 2026?",
           "options": [
             "4.25%",
-            "4.85%",
+            "4.75%",
             "5.011%",
-            "5.40%"
+            "5.50%"
           ],
           "answerIndex": 2,
-          "explanation": "It rose to 5.011%; 5.402% was the 30-year yield and 4.852% the 2-year."
+          "explanation": "It rose to 5.011%, its highest close of the move after five straight daily rises."
         },
         {
           "question": "What is the approximate gap between India's and the US 10-year yields?",
@@ -1198,7 +1309,7 @@
             "Raised by 25 bps"
           ],
           "answerIndex": 3,
-          "explanation": "It raised rates by a quarter point, its second hike since Labor Day."
+          "explanation": "It raised rates by a quarter point, its second hike of 2026, to a range of 4%-4.25%."
         }
       ],
       "timeMachine": {
@@ -1228,10 +1339,6 @@
         ]
       },
       "officialSources": [
-        {
-          "label": "The Cryptonomist: 10-year Treasury yield tops 5%",
-          "url": "https://en.cryptonomist.ch/2026/12/21/10-year-treasury-yield/"
-        },
         {
           "label": "Trading Economics: US 10-year Treasury yield remains above 5%",
           "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/606128"
@@ -1281,6 +1388,22 @@
         "alt": "From above ten dollar banknote with inscription and United States treasury building placed on table",
         "credit": "kaboompics",
         "creditUrl": "https://www.pexels.com/@karola-g"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://tradingeconomics.com/united-states/government-bond-yield/news/606128",
+          "https://www.brecorder.com/news/40454775",
+          "https://www.brecorder.com/news/40455136/india-bonds-hemmed-in-by-debt-supply-oil-led-caution",
+          "https://www.freepressjournal.in/business/fpi-outflows-hit-record-3-lakh-crore-in-2026-as-us-bond-yields-ai-rally-trigger-foreign-selling",
+          "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
+          "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+        ],
+        "changes": [
+          "Removed unconfirmed 30-year (5.402%) and 2-year (4.852%) yields",
+          "Fed's December 9 hike described as its second of 2026, to 4%-4.25%; January hike odds given as about 83%-85% (Trading Economics), not attributed to CME FedWatch"
+        ]
       }
     },
     {
@@ -1483,6 +1606,17 @@
         "alt": "Vibrant yellow soccer ball on green grass, perfect for sports themes and outdoor activities.",
         "credit": "Kristian  Thomas",
         "creditUrl": "https://www.pexels.com/@thethomaseffect94"
+      },
+      "review": {
+        "status": "verified",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://www.business-standard.com/amp/markets/news/street-signs-govt-tops-2026-ipos-gold-rush-fades-nifty-set-for-1st-loss-126122700777_1.html",
+          "https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25",
+          "https://univest.in/blogs/initial-public-offering-fundraising-2026-record-178-lakh-crore-third-straight-annual-high-jio-platforms-nse",
+          "https://www.freepressjournal.in/business/fpi-outflows-hit-record-3-lakh-crore-in-2026-as-us-bond-yields-ai-rally-trigger-foreign-selling"
+        ],
+        "changes": []
       }
     },
     {
@@ -1493,8 +1627,8 @@
       "category": "Banking",
       "summary": "UPI frauds in April-November 2026 involved ₹1,701 crore in 19.45 lakh cases, already 31% more money than in all of FY26, the government told Parliament. It is not just volume: the fraud rate per million UPI transactions rose from about 7.1 to 10.2, and the average fraud is bigger. The RBI's proposed 'stop switch' and new liability rules are the response.",
       "quickRead": "Minister of State for Finance Pankaj Chaudhary told the Lok Sabha on December 21 that UPI frauds in the first eight months of FY27 numbered 19.45 lakh, involving ₹1,701.29 crore, against 17.25 lakh cases and ₹1,300.43 crore in all of FY26. The monthly loss has nearly doubled. The RBI has proposed an account-level 'stop switch' letting customers freeze outgoing payments, and its new compensation rules take effect on January 1, 2027.",
-      "whatHappened": "In a written reply in the Lok Sabha on December 21, Minister of State for Finance Pankaj Chaudhary said 19.45 lakh UPI fraud cases involving ₹1,701.29 crore were reported in April-November 2026. In FY26 there were 17.25 lakh cases involving ₹1,300.43 crore; in FY25, 12.64 lakh cases and ₹980.92 crore; in FY24, 13.42 lakh cases and ₹1,086.97 crore; in FY23, 2.38 lakh cases and ₹217.67 crore. NPCI data show about 190.68 billion UPI transactions worth ₹239.59 lakh crore in April-November 2026. CIOL's indicative calculation puts frauds at about 10.2 per million transactions in April-November 2026, against 7.1 in FY26 (not an official rate). The RBI issued draft directions on November 23 proposing an account-level 'Stop Switch' to block customer-initiated outgoing payments, customer-set limits and a 'Trusted Person' approval mechanism; comments closed on December 14, and the main provisions are tentatively planned for July 1, 2027.",
-      "whyToday": "Background: UPI has grown into India's dominant retail payment system, processing 24.72 billion transactions worth ₹31.13 lakh crore in November 2026 alone. Fraud has grown with it, from ₹217.67 crore in FY23 to over ₹1,000 crore a year since. Most UPI frauds are 'authorised push payment' scams, where the victim is tricked into approving the payment, which the RBI discussed in an April 2026 paper. In June 2026 the RBI issued a revised customer-liability framework for electronic banking, effective January 1, 2027, under which losses up to ₹50,000 are compensated at 85% of the net loss or ₹25,000, whichever is lower, in specified cases. The RBI and its Innovation Hub are also building a Digital Payment Intelligence Platform to score payment risk before execution.",
+      "whatHappened": "In a written reply in the Lok Sabha on December 21, Minister of State for Finance Pankaj Chaudhary said 19.45 lakh UPI fraud cases involving ₹1,701.29 crore were reported in April-November 2026. In FY26 there were 17.25 lakh cases involving ₹1,300.43 crore; in FY25, 12.64 lakh cases and ₹980.92 crore; in FY24, 13.42 lakh cases and ₹1,086.97 crore. NPCI data show about 190.68 billion UPI transactions worth ₹239.59 lakh crore in April-November 2026. CIOL's indicative calculation puts frauds at about 10.2 per million transactions in April-November 2026, against 7.1 in FY26 (not an official rate). The RBI issued draft directions on November 23 proposing an account-level 'Stop Switch' to block customer-initiated outgoing payments, customer-set limits and a 'Trusted Person' approval mechanism; comments closed on December 14, and the main provisions are tentatively planned for July 1, 2027.",
+      "whyToday": "Background: UPI has grown into India's dominant retail payment system, processing 24.72 billion transactions worth ₹31.13 lakh crore in November 2026 alone. Fraud has grown with it, to more than ₹1,000 crore a year in FY24 and FY26. Most UPI frauds are 'authorised push payment' scams, where the victim is tricked into approving the payment, which the RBI discussed in an April 2026 paper. In June 2026 the RBI issued a revised customer-liability framework for electronic banking, effective January 1, 2027, under which losses up to ₹50,000 are compensated at 85% of the net loss or ₹25,000, whichever is lower, in specified cases. The RBI and its Innovation Hub are also building a Digital Payment Intelligence Platform to score payment risk before execution.",
       "whyCare": "Customers: the average UPI fraud in FY27 is about ₹8,750, up from about ₹7,540 in FY26 (Why Today's calculation), and most scams rely on you approving the payment; a proposed stop switch would let you freeze outgoing payments instantly. Banks: the new liability framework and a wider definition of bank negligence in the draft rules raise their share of losses; they must invest in fraud detection. Payment apps and NPCI: more pressure for device binding, AI-based monitoring and limits. Merchants: the stop switch does not block incoming credits, so merchant collections are unaffected. Regulators: fraud is rising faster than UPI volumes, which threatens trust in digital payments.",
       "whatNext": "The RBI's revised liability framework takes effect on January 1, 2027. Final directions on the stop switch, customer-set limits and the trusted-person mechanism are expected after the December 14 comment deadline, with July 1, 2027 the tentative start. Watch also monthly NPCI data, the RBI's annual report on frauds, and progress on the Digital Payment Intelligence Platform.",
       "deepDiveRead": "## Background\nUPI's design made payments instant and free, and that also made it the main target for small-value fraud. Unlike card skimming, most UPI scams do not break into an account; they persuade the customer to send money or approve a collect request. That is why fraud tends to scale with the number of new users and transactions. The government's latest figures show it is now outpacing UPI's own growth.\n\n## The numbers in context\n- **₹1,701.29 crore** in **19.45 lakh** cases, April-November 2026; FY26 full year was **₹1,300.43 crore** in **17.25 lakh** cases. Eight months already exceed the whole of last year by **31%** by value and **13%** by cases.\n- **About ₹213 crore a month** in FY27 against **about ₹108 crore a month** in FY26, nearly double (Why Today's calculation).\n- **About ₹8,750**: average fraud per case in FY27, against **about ₹7,540** in FY26 and **about ₹7,760** in FY25 (Why Today's calculation).\n- **10.2 vs 7.1**: frauds per million UPI transactions in April-November 2026 against FY26 (CIOL's indicative calculation, not an official rate).\n- **190.68 billion** UPI transactions worth **₹239.59 lakh crore** in April-November 2026.\n\n## What it means\nThree trends point the same way: more cases, a higher rate per transaction and a bigger average loss. That suggests fraudsters are getting better, not just that more people are using UPI. Some of the techniques overlap with the attacks on banks this month: CERT-In has warned of AI-assisted actors abusing payment APIs, and mule accounts are needed to move stolen money in both. The RBI's response has two parts. The first is liability: from January 1, 2027, banks bear more of the loss in specified cases, which gives them a reason to spend on detection. The second is control: the draft stop switch lets a customer freeze all outgoing payments in one step when they realise they are being scammed, and a trusted-person mechanism adds a second approval above a limit the customer sets (UPI and merchant payments are excluded from that one). The gap is timing: the stop switch is a draft, tentatively from July 2027, while the fraud curve is rising now. In context, ₹1,701 crore is a tiny share of ₹239.59 lakh crore of payments, about 0.007% by value, but each case is a household that lost money.\n\n## What to watch\n- January 1, 2027: the RBI's revised liability framework for electronic banking takes effect.\n- Final RBI directions on the stop switch and customer-set limits; July 1, 2027 is the tentative start.\n- Monthly NPCI fraud and transaction data.\n- The Digital Payment Intelligence Platform's rollout.",
@@ -1532,14 +1666,12 @@
         "title": "UPI fraud amount by financial year",
         "unit": "₹ crore",
         "labels": [
-          "FY23",
           "FY24",
           "FY25",
           "FY26",
           "FY27 (Apr-Nov)"
         ],
         "values": [
-          217.67,
           1086.97,
           980.92,
           1300.43,
@@ -1608,14 +1740,14 @@
         "future": "New liability rules start January 1, 2027; the stop switch is tentatively planned for July 1, 2027.",
         "pastEvents": [
           {
-            "period": "FY23",
-            "headline": "₹217.67 crore in UPI frauds",
-            "detail": "2.38 lakh cases."
-          },
-          {
             "period": "FY24",
             "headline": "Fraud crosses ₹1,000 crore",
             "detail": "13.42 lakh cases, ₹1,086.97 crore."
+          },
+          {
+            "period": "FY26",
+            "headline": "Fraud rises 33%",
+            "detail": "17.25 lakh cases, ₹1,300.43 crore."
           },
           {
             "period": "Jun 2026",
@@ -1656,7 +1788,7 @@
           "RBI's draft stop switch would let you freeze outgoing payments in one step."
         ],
         "chartTitle": "Eight months beat every full year",
-        "chartTakeaway": "UPI fraud grew from ₹218 crore in FY23 to ₹1,701 crore in just eight months of FY27.",
+        "chartTakeaway": "UPI fraud rose from ₹1,087 crore in FY24 to ₹1,701 crore in just eight months of FY27.",
         "chartSource": "Ministry of Finance reply in Lok Sabha, Dec 21, 2026",
         "watch": "RBI's liability rules start Jan 1, 2027; final stop-switch directions are due next."
       },
@@ -1670,6 +1802,17 @@
         "alt": "Close-up of hands holding a sign with 'fraud', illuminated in blue light.",
         "credit": "Tima Miroshnichenko",
         "creditUrl": "https://www.pexels.com/@tima-miroshnichenko"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
+          "https://www.ciol.com/news/upi-frauds-cross-1700-crore-amid-rbis-stop-switch-proposal-12936155"
+        ],
+        "changes": [
+          "Removed FY23 figures (2.38 lakh cases, ₹217.67 crore), which the sources do not give; chart and timeline start at FY24"
+        ]
       }
     },
     {
@@ -1680,11 +1823,11 @@
       "category": "Banking",
       "summary": "Banking-correspondent outlets, the village agents who open accounts and hand out cash, fell from 15.47 lakh in FY24 to 13.10 lakh in FY25, and payouts per agent have dropped. The RBI's final directions of December 15 overhaul the model from April 1, 2027: two outlet types, a fixed minimum pay set by an industry committee, mandatory certification and permission to disburse small loans.",
       "quickRead": "BC outlets fell by about 2.37 lakh, or 15%, to 13.10 lakh in FY25, RBI data show. Business Standard reported on December 27 that about 1.2 million agents remain, down nearly 4 lakh, and average monthly pay has fallen to about ₹7,500 from ₹10,000. The RBI's directions, issued December 15 and effective April 1, 2027, create BC Banking Outlets with fixed plus variable pay and Banking Touchpoints, require IIBF certification within nine months, and allow small-value credit disbursal.",
-      "whatHappened": "The RBI issued the Commercial Banks – Branch Authorisation Amendment Directions, 2026 on December 15, with parallel directions for six other bank types; they take effect on April 1, 2027. They replace the business-facilitator category and create two kinds of outlet: the BC Banking Outlet (BC-BO), a fixed point open at least four hours a day, five days a week, dedicated to one bank and linked to a base branch, which can offer deposits, withdrawals, fund transfers and credit services including disbursal of small-value loans; and the BC Banking Touchpoint (BC-BT), with no minimum hours, offering a limited set of services through an end-to-end digital process. BC-BO operators get a fixed component of pay set by an Indian Banks' Association standing committee and benchmarked to an external indicator, plus a variable component that must reflect customer satisfaction and not merely transaction volume. Operators must obtain IIBF certification (advanced for BC-BO, basic for BC-BT) within nine months. An agent with no login or transaction for 60 days is treated as inactive. On December 27 Business Standard reported about 1.2 million BC agents, down nearly 4 lakh, with average monthly payouts of about ₹7,500, down from about ₹10,000.",
+      "whatHappened": "The RBI issued the Commercial Banks – Branch Authorisation Amendment Directions, 2026 on December 15 (circular RBI/2026-27/332); they take effect on April 1, 2027. They replace the business-facilitator category and create two kinds of outlet: the BC Banking Outlet (BC-BO), a fixed point open at least four hours a day, five days a week, which can offer deposits, withdrawals, fund transfers and credit services including disbursal of small-value loans; and the BC Banking Touchpoint (BC-BT), with no minimum hours, offering a limited set of services through an end-to-end digital process. BC-BO operators get a fixed component of pay set by an Indian Banks' Association standing committee and benchmarked to an external indicator, plus a variable component that must reflect customer satisfaction and not merely transaction volume. BC-BO agents must hold IIBF Advanced BC Certification; for BC-BT agents a Basic BC Certification or a training module is optional. An agent with no login or transaction for 60 days is treated as inactive. On December 27 Business Standard reported about 1.2 million BC agents, down nearly 4 lakh, with average monthly payouts of about ₹7,500, down from about ₹10,000.",
       "whyToday": "Background: BCs are the backbone of financial inclusion. Outlets grew from 5.41 lakh in 2020 to 15.47 lakh in FY24, carrying Jan Dhan-era account opening and direct benefit transfers to villages without branches. In FY25 they fell to 13.10 lakh. Bankers and agents' associations blame low transaction volumes and commissions that do not cover rent, electricity, connectivity, biometrics, cash handling and cybersecurity costs. The Maharashtra State Bank Mitras Association cited low pay, high costs and weak institutional support. The RBI released draft directions on April 6, 2026 and finalised them after feedback.",
-      "whyCare": "Rural customers: fewer agents means longer trips to withdraw cash or pension and benefit payments; BCs opened 429 million basic savings accounts in 2023-24, more than branches did. Banks: they must pay BC-BOs a fixed minimum, certify agents and monitor them, raising costs, but can use BCs to disburse small loans and follow up recovery. Agents: a fixed income floor and a role in credit could make the job viable again. Government: DBT and inclusion schemes depend on last-mile cash-out points. Fintech BC operators: corporate BCs face tighter bank oversight; the RBI has also considered a licensing regime for them.",
+      "whyCare": "Rural customers: fewer agents means longer trips to withdraw cash or pension and benefit payments; BCs are many villages' only cash-out point. Banks: they must pay BC-BOs a fixed minimum, certify agents and monitor them, raising costs, but can use BCs to disburse small loans and follow up recovery. Agents: a fixed income floor and a role in credit could make the job viable again. Government: DBT and inclusion schemes depend on last-mile cash-out points. Fintech BC operators: corporate BCs face tighter bank oversight; the RBI has also considered a licensing regime for them.",
       "whatNext": "Banks must align existing BC arrangements with one of the two structures by April 1, 2027, and move business facilitators to the BC framework or other outsourcing. Watch the IBA standing committee's fixed-pay benchmark, banks' board-approved BC policies, the next RBI data on BC outlets in its annual Trend and Progress report, and whether the RBI moves to license corporate BCs.",
-      "deepDiveRead": "## Background\nA business correspondent is a shopkeeper, self-help group member or small agency that acts for a bank in places without a branch: opening accounts, taking deposits, paying out cash and benefits. India's financial-inclusion drive ran through them. Outlets nearly tripled between 2020 and 2024. Then the economics caught up. BCs earn commissions per transaction; in villages with thin volumes and rising costs for biometrics, connectivity and cybersecurity, many stopped covering costs and shut. The RBI's December 15 directions are an attempt to rebuild the model before the network shrinks further.\n\n## The numbers in context\n- **13.10 lakh**: BC outlets in FY25, down from **15.47 lakh** in FY24, a fall of about **2.37 lakh** or **15%** (Why Today's calculation from RBI data); there were **5.41 lakh** in 2020.\n- **About 1.2 million**: BC agents now, down **nearly 4 lakh** (Business Standard, December 27).\n- **About ₹7,500**: average monthly payout, down from about **₹10,000**, a **25%** cut.\n- **429 million**: basic savings accounts opened through BCs in 2023-24, against **276.8 million** through branches; BCs opened about **61%** (Why Today's calculation).\n- **About ₹3,570 vs ₹5,270**: average balance in BC-opened accounts against branch-opened ones (₹1.53 lakh crore over 429 million; ₹1.46 lakh crore over 276.8 million), Why Today's calculation.\n\n## What it means\nThe numbers show why the old model broke. BC accounts hold smaller balances, so they generate little revenue, and the agents who serve them were paid by transaction. When volumes fell and costs rose, the job stopped paying. The RBI's fix changes the incentive in three ways: a fixed pay floor for dedicated outlets, a variable part tied to customer satisfaction rather than volume, and a new revenue line in small-value credit disbursal and recovery follow-up. That last change matters most for banks: a certified agent who knows the village could become a low-cost channel for small loans, the business that microlenders and fintechs now dominate. The risks are real. Fixed pay raises banks' costs, and some may close marginal outlets rather than pay for them; certification within nine months will weed out some agents. Credit through BCs also needs controls, given the cyber and mule-account problems banks face this month. What is not yet known is the level of the fixed pay, which the IBA committee will set.\n\n## What to watch\n- The IBA standing committee's fixed-pay benchmark for BC-BOs.\n- Banks' board-approved BC policies and outlet classification before April 1, 2027.\n- RBI's next BC outlet data in its Trend and Progress report.\n- Whether the RBI introduces licensing for corporate BCs.",
+      "deepDiveRead": "## Background\nA business correspondent is a shopkeeper, self-help group member or small agency that acts for a bank in places without a branch: opening accounts, taking deposits, paying out cash and benefits. India's financial-inclusion drive ran through them. Outlets nearly tripled between 2020 and 2024. Then the economics caught up. BCs earn commissions per transaction; in villages with thin volumes and rising costs for biometrics, connectivity and cybersecurity, many stopped covering costs and shut. The RBI's December 15 directions are an attempt to rebuild the model before the network shrinks further.\n\n## The numbers in context\n- **13.10 lakh**: BC outlets in FY25, down from **15.47 lakh** in FY24, a fall of about **2.37 lakh** or **15%** (Why Today's calculation from RBI data); there were **5.41 lakh** in 2020.\n- **About 1.2 million**: BC agents now, down **nearly 4 lakh** (Business Standard, December 27).\n- **About ₹7,500**: average monthly payout, down from about **₹10,000**, a **25%** cut.\n- **Urban BCs**: 3.09 lakh in FY25, down from 6.35 lakh in 2020; many closures are in villages of more than 2,000 people (RBI data via KNN).\n\n## What it means\nThe numbers show why the old model broke. BC accounts hold smaller balances, so they generate little revenue, and the agents who serve them were paid by transaction. When volumes fell and costs rose, the job stopped paying. The RBI's fix changes the incentive in three ways: a fixed pay floor for dedicated outlets, a variable part tied to customer satisfaction rather than volume, and a new revenue line in small-value credit disbursal and recovery follow-up. That last change matters most for banks: a certified agent who knows the village could become a low-cost channel for small loans, the business that microlenders and fintechs now dominate. The risks are real. Fixed pay raises banks' costs, and some may close marginal outlets rather than pay for them; certification within nine months will weed out some agents. Credit through BCs also needs controls, given the cyber and mule-account problems banks face this month. What is not yet known is the level of the fixed pay, which the IBA committee will set.\n\n## What to watch\n- The IBA standing committee's fixed-pay benchmark for BC-BOs.\n- Banks' board-approved BC policies and outlet classification before April 1, 2027.\n- RBI's next BC outlet data in its Trend and Progress report.\n- Whether the RBI introduces licensing for corporate BCs.",
       "keyNumbers": [
         {
           "label": "BC outlets, FY25",
@@ -1699,13 +1842,6 @@
           "previousValue": "~₹10,000",
           "previousLabel": "Earlier",
           "trendNote": "A 25% cut, per Business Standard"
-        },
-        {
-          "label": "Basic accounts opened via BCs, 2023-24",
-          "value": "429 mn",
-          "previousValue": "276.8 mn",
-          "previousLabel": "Via branches",
-          "trendNote": "About 61% of the total (Why Today calculation)"
         },
         {
           "label": "New BC framework takes effect",
@@ -1746,7 +1882,7 @@
         },
         {
           "q": "How do I know an agent is genuine?",
-          "a": "Each outlet must be linked to a bank's base branch and registered with the bank; ask for identification and check with your branch."
+          "a": "Banks must register their BCs; an agent with no login or transaction for 60 days is marked inactive on the IBA BC registry. Ask for identification and check with your branch."
         }
       ],
       "quiz": [
@@ -1796,7 +1932,7 @@
           {
             "period": "FY24",
             "headline": "Peak of 15.47 lakh outlets",
-            "detail": "BCs open 429 million basic accounts in 2023-24."
+            "detail": "The network peaks after rapid growth from 2020."
           },
           {
             "period": "FY25",
@@ -1811,7 +1947,7 @@
           {
             "period": "Dec 15, 2026",
             "headline": "Final directions",
-            "detail": "Issued for seven bank types, effective April 1, 2027."
+            "detail": "Issued for commercial banks, effective April 1, 2027."
           }
         ]
       },
@@ -1868,6 +2004,22 @@
         "alt": "A detailed close-up of Indian currency notes and coins, highlighting financial themes.",
         "credit": "Ravi Roshan",
         "creditUrl": "https://www.pexels.com/@ravi-roshan-2875998"
+      },
+      "review": {
+        "status": "corrected",
+        "checkedAt": "2026-12-28T09:50:31Z",
+        "checkedSources": [
+          "https://taxguru.in/rbi/rbi-revises-commercial-banks-branch-authorisation-business-correspondent-framework.html",
+          "https://knnindia.co.in/news/newsdetails/sectors/financefintech/banking-correspondent-outlets-fall-by-23-lakh-in-fy25-rbi-data-shows",
+          "https://www.business-standard.com/finance/news/how-rbi-s-regulations-and-policies-reshaped-the-banking-landscape-in-2026-126122700752_1.html"
+        ],
+        "changes": [
+          "Removed unsupported 'parallel directions for six other bank types'",
+          "Removed unsupported 429 million vs 276.8 million basic-account split and the balance calculation built on it",
+          "Certification corrected: Advanced certificate required for BC-BO; Basic certificate optional for BC-BT",
+          "Removed unconfirmed 'dedicated to one bank and linked to a base branch'",
+          "added background: urban BC decline since 2020"
+        ]
       }
     }
   ]
