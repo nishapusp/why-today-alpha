@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T20:39:33.282Z",
+  "results": [
+    {
+      "slug": "rbi-bullion-change",
+      "headline": "RBI Scraps Special Category Client Norms for Bullion Exchange",
+      "verdict": "WARN",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "The Reserve Bank of India has withdrawn the provision allowing banks to operate as Special Category Clients on the India International Bullion Exchange (IIBE)",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text (RBI Circular) does not contain any mention of the India International Bullion Exchange (IIBE), Special Category Client norms, or any policy change regarding bank participation in bullion exchanges.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The decision, reported on December 29, 2026, marks the end of a trial phase for bank participation on the bullion exchange.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a trial phase for bank participation on the IIBE or any decision reported on December 29, 2026, regarding this matter.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story reports on a specific regulatory policy change regarding the India International Bullion Exchange (IIBE). However, the provided source text, which is an official RBI website snapshot, contains no information about the IIBE, bullion exchange regulations, or the alleged withdrawal of 'Special Category Client' norms. Consequently, the central event and all related claims are unverifiable based on the provided source.",
+      "digestHash": "e2e73d04731538b2"
+    },
+    {
+      "slug": "sebi-sme-ipo-norms",
+      "headline": "SEBI Raises Profitability Bar for SME IPOs",
+      "verdict": "WARN",
+      "centralEventConfirmed": false,
+      "issues": [
+        {
+          "claim": "SEBI has announced stricter financial prerequisites for Small and Medium Enterprise (SME) IPOs, requiring higher profitability and opening a Qualified Institutional Buyer (QIB) path for previously ineligible firms",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text, which is the official SEBI website, contains no mention of new SME IPO guidelines, stricter profitability requirements, or a new QIB-driven listing path.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "In 2026, the IPO market saw record-breaking activity, raising over ₹1.78 lakh crore across various tiers.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any data regarding IPO fundraising totals for 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story reports on specific regulatory changes and market data that are entirely absent from the provided source text. The source text is a general overview of the SEBI website and does not contain the policy announcements or financial statistics cited in the article.",
+      "digestHash": "2848fc6a375a7c13"
+    },
+    {
+      "slug": "basmati-export-growth",
+      "headline": "India's Basmati Export Revenue Expected to Surge 18-20%",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "driven by higher realizations despite ongoing supply chain disruptions in West Asia and a slight dip in global demand.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states that demand is 'steady' and does not mention a 'dip in global demand'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The industry is also benefiting from an improved policy framework that has streamlined the export-authorization process",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any changes to the export-authorization process or policy framework.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "With reports that India has also begun booking imports under a duty-free quota to maintain domestic supply levels",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention duty-free import quotas for basmati or rice.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "It helps mitigate the trade deficit by bringing in foreign exchange",
+          "status": "UNVERIFIABLE",
+          "detail": "While the story mentions a 'foreign exchange boost', the source text does not explicitly link this to mitigating the trade deficit.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core revenue growth projection and volume figures are correctly sourced from the CRISIL analysis. However, the story includes several claims regarding global demand dips, policy framework changes, and duty-free import quotas that are not supported by the provided source text.",
+      "digestHash": "11f1a3581b79c127"
+    },
+    {
+      "slug": "new-cbdt-chief",
+      "headline": "Sunil Kumar Singh Appointed CBDT Chairman",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "The story accurately reflects the appointment of Sunil Kumar Singh as CBDT Chairman as reported in the source text, including the timing relative to the upcoming Union Budget.",
+      "digestHash": "0bd3d05076ca8866"
+    },
+    {
+      "slug": "sebi-mandates-risk-warnings-online-bond-platforms",
+      "headline": "Why Is SEBI Forcing Bond Platforms to Warn Investors?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The new rulebook forces platforms to display standardized disclaimers in font sizes equal to the main headline",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text states the warning must be in a 'legible font' and that the range of interest rates must be presented in the same font size as the higher limit, but it does not mandate that the disclaimer font size must equal the main headline.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "0 references to \"guaranteed returns\" allowed unless backed by sovereign government guarantees.",
+          "status": "WRONG",
+          "detail": "The source text states that platforms are permitted to use terms such as 'Fixed Returns' and 'Returns are predictable' subject to conditions, and that phrases like 'predictable returns' must be used to describe the general nature of debt securities, provided they do not imply assured or guaranteed returns. It does not explicitly ban all references to 'guaranteed returns' only if they lack sovereign backing; it prohibits implying that returns are guaranteed.",
+          "correction": "The regulator has permitted platforms to use terms such as 'Fixed Returns' and 'Returns are predictable' subject to conditions, provided they do not imply assured or guaranteed returns.",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The new rulebook forces platforms to display standardized disclaimers... explicitly warning that past performance does not guarantee future repayments.",
+          "status": "WRONG",
+          "detail": "The source text provides the prescribed warning text: 'Fixed returns are not guaranteed returns. Investments in debt securities are subject to market, credit and default risks. Read all offer related documents carefully.' It does not include the phrase 'past performance does not guarantee future repayments'.",
+          "correction": "The prescribed warning is: 'Fixed returns are not guaranteed returns. Investments in debt securities are subject to market, credit and default risks. Read all offer related documents carefully.'",
+          "source": "SOURCE 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately captures the core regulatory change and the effective date. However, it hallucinates specific requirements regarding font size parity with headlines and misquotes the mandatory disclaimer text.",
+      "digestHash": "33aa4c16896cb119"
+    },
+    {
+      "slug": "coca-cola-india-fy26-net-profit-drops",
+      "headline": "Why Did Coca-Cola India's Annual Profit Drop 15%?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "40% estimated share of annual beverage sales normally concentrated in the critical summer quarter.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any percentage or specific share of annual sales attributed to the summer quarter.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "It generates over 40% of their total annual sales",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any percentage or specific share of annual sales attributed to the summer quarter.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the financial figures for Coca-Cola India as provided in the source text. However, it includes claims regarding a '40% share of annual sales' for the summer quarter which are not present in the provided source material.",
+      "digestHash": "aba2c6e45c51838d"
+    },
+    {
+      "slug": "irdai-allows-insurers-unlisted-company-investments",
+      "headline": "Why Is IRDAI Allowing Insurance Companies to Buy Private Shares?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "On Tuesday, IRDAI issued updated directions expanding the universe of permissible assets for insurance companies.",
+          "status": "WRONG",
+          "detail": "The source article is dated December 29, 2026, which was a Tuesday. However, the source states the regulations were issued in March and July 2026, not on the Tuesday of the report.",
+          "correction": "The regulations were issued in March and July 2026.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Compared to the previous regulatory environment, where over 85% of institutional insurance capital was confined to government securities and highly rated public bonds",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention an 85% figure regarding previous capital allocation.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "₹60 lakh crore: Total asset base of the domestic Indian insurance industry.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the total asset base of the Indian insurance industry.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "January 2027: Implementation timeline for updated investment disclosures.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a January 2027 implementation timeline for investment disclosures.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Expected Capital Deployment Horizon = Q2 FY28",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a Q2 FY28 capital deployment horizon.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the regulatory change regarding unlisted companies and AIFs, but it fabricates several specific statistics (the 85% allocation, the ₹60 lakh crore AUM, and specific implementation timelines) that are not present in the provided source text.",
+      "digestHash": "b49efe3e4e92cdab"
+    },
+    {
+      "slug": "india-grants-sarvam-ai-deeptech-funding",
+      "headline": "Why Is India Giving $26.9 Million to an AI Startup?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "fareye-files-ipo-microsoft-dhl-stake-sale",
+      "headline": "Why Are Tech Giants Selling Shares in FarEye's New IPO?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "us-strikes-cuba-un-security-council-market-fallout",
+      "headline": "Why Are US Airstrikes on Cuba Spooking Global Markets Today?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "22-Month High: Strength level achieved by the US dollar index amid safe-haven flows.",
+          "status": "WRONG",
+          "detail": "The source text states the dollar touched a 'near two-week high' and that the dollar index was at its 'highest level since mid-December' (which is less than a month). It does not mention a 22-month high.",
+          "correction": null,
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "$93/barrel: Brent crude oil price benchmark level following the military action.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions the dollar's performance and currency fluctuations but contains no mention of Brent crude oil prices or a $93/barrel figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the geopolitical event and the number of diplomatic supporters, but it fabricates specific financial market data points (Brent crude price and the duration of the dollar index high) that are not present in the provided source texts.",
+      "digestHash": "b174387161ec19d8"
+    }
+  ]
+}
