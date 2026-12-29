@@ -1,332 +1,285 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T21:52:28.385Z",
+  "generatedAt": "2026-12-29T04:53:28.515Z",
   "results": [
     {
-      "slug": "industrial-production-nov-2026",
-      "headline": "India's Industrial Production Growth Moderates to 2.8% in November",
+      "slug": "yes-bank-board-december-30-preferential-allotment-smfg",
+      "headline": "Yes Bank's December 30 board meeting is the first concrete step in SMBC's push for control",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Reuters noted the deal would be the largest cross-border investment in an Indian financial institution this year, larger than Fairfax's $5 billion IDBI Bank deal.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any mention of a $5 billion IDBI Bank deal by Fairfax or any comparison to other cross-border investments.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story is largely accurate and well-supported by the provided source texts. The only issue is an unverifiable claim regarding a comparison to a Fairfax/IDBI deal, which is not mentioned in the source material.",
+      "digestHash": "e617cba22a7f8bb0"
+    },
+    {
+      "slug": "illegal-loan-apps-674-blocked-complaints-rise-mulehunter-31-banks",
+      "headline": "674 loan apps blocked, yet complaints about illegal lenders keep climbing",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Parliamentary data show complaints to the National Cybercrime Reporting Portal about illegal loan apps rose from 29,142 in 2023 to 34,203 in 2024, 54,771 in 2025 and 66,772 in January-October 2026.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain the specific historical complaint figures for 2023, 2024, 2025, or the Jan-Oct 2026 period.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains specific historical complaint data that is not present in the provided source texts. While the current figures (674 blocked apps, 3,207 directory entries, 31 banks for MuleHunter) are verified by the sources, the historical trend data is unverifiable.",
+      "digestHash": "327bf6ba5b4587f9"
+    },
+    {
+      "slug": "ltcg-tax-1-81-lakh-crore-fy26-stt-budget-2027-abolition",
+      "headline": "LTCG tax collections rose tenfold in a decade; that is the obstacle to abolishing it",
       "verdict": "PASS",
       "centralEventConfirmed": true,
       "issues": [],
-      "notes": "All factual claims regarding the November 2026 IIP data, including sector-specific growth rates and the impact of the festive calendar, are fully supported by the provided source text.",
-      "digestHash": "b3bad6e695bc0491"
+      "notes": "All factual claims, including the historical data points and the specific figures regarding tax collections and industry proposals, are supported by the provided source texts. The story correctly attributes the scope of the data and accurately reflects the status of the upcoming Union Budget.",
+      "digestHash": "7dd2064e4bf38a6f"
     },
     {
-      "slug": "ltcg-tax-collections-2026",
-      "headline": "India Records ₹2.6 Lakh Crore in Capital Gains Taxes",
-      "verdict": "PASS",
-      "centralEventConfirmed": true,
-      "issues": [],
-      "notes": "The story accurately reflects the data provided in the source texts regarding FY26 tax collections (LTCG, STCG, and STT) and the context of the government's response to industry representations in Parliament.",
-      "digestHash": "4b7ae1a310ce0002"
-    },
-    {
-      "slug": "kirloskar-brothers-md-feud",
-      "headline": "Kirloskar Industries Opposes Sanjay Kirloskar's Return as MD at KBL",
+      "slug": "hormuz-crude-market-shock",
+      "headline": "Geopolitical Volatility Hits Markets as Hormuz Tanker Attacks Lift Crude",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "If a resolution isn't reached by the January 15 deadline set by observers, expect a high-stakes shareholder vote on January 21",
+          "claim": "Industrial output growth moderating to 2.8% in November",
           "status": "UNVERIFIABLE",
-          "detail": "The source text mentions a January 15 deadline in the context of 'Tata Trusts' (a separate entity), not Kirloskar Brothers Ltd. There is no mention of a January 15 deadline for KBL in the provided source.",
+          "detail": "The provided source texts do not contain any data regarding India's industrial output growth for November 2026.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "KEY NUMBER CARD: Brent Crude Price = $91+ (previous: $87 — Mid Dec)",
+          "status": "UNVERIFIABLE",
+          "detail": "While the current price of $91+ is supported, the source texts do not provide the specific figure of $87 for mid-December.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        }
+      ],
+      "notes": "The story correctly identifies the market impact of the Hormuz tanker attacks and the current crude oil price. However, it includes specific economic data points (industrial output growth and mid-December crude prices) that are not present in the provided source material.",
+      "digestHash": "2a822742b8f3e53b"
+    },
+    {
+      "slug": "us-strikes-cuba-india-diplomatic-response-2026",
+      "headline": "Why did US strikes on Cuba force an urgent Indian diplomatic response?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "spot gold climbing to $3,601 per ounce",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention a gold price of $3,601 per ounce.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Indian rupee to weaken toward 93.50 per dollar",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention the Indian rupee trading at 93.50 per dollar.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The UN Security Council has scheduled an emergency session this week to debate the legitimacy of the military action.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not mention any scheduled UN Security Council emergency session regarding this event.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story accurately reports the Kirloskar Industries opposition and the January 21 ballot deadline. However, it incorrectly attributes a 'January 15' deadline to the KBL situation, which the source text explicitly links to a different matter involving Tata Trusts.",
-      "digestHash": "523c80fce193ed1d"
+      "notes": "The story includes specific financial figures (gold price and rupee exchange rate) and diplomatic developments (UN Security Council session) that are not supported by the provided source texts.",
+      "digestHash": "40e9abe0031ad622"
     },
     {
-      "slug": "lt-nvidia-gigawatt-ai-factory-india",
-      "headline": "Why is an Indian construction giant building a massive AI factory?",
-      "verdict": "WARN",
-      "neverVerified": true,
+      "slug": "lt-nvidia-gigawatt-ai-factory-india-2026",
+      "headline": "Why are L&T and NVIDIA building India's largest AI factory?",
+      "verdict": "FABRICATED",
+      "centralEventConfirmed": false,
       "issues": [
         {
-          "claim": "(entire story)",
+          "claim": "Larsen & Toubro has partnered with chipmaker NVIDIA to build a gigawatt-scale artificial intelligence factory in India.",
           "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "detail": "The provided source text is exclusively about U.S. airstrikes on Cuba and the resulting geopolitical tensions; it contains no mention of L&T, NVIDIA, or an AI factory.",
           "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "rbi-unified-lending-interface-139-banks",
-      "headline": "Why is the RBI connecting 139 banks to one network?",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
         {
-          "claim": "(entire story)",
+          "claim": "The announcement on December 28, 2026, comes at a crucial moment...",
           "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "detail": "The source text for December 28, 2026, only reports on U.S. airstrikes in Havana and the breaking of diplomatic ties between Cuba and the U.S.",
           "correction": null,
-          "source": null
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
         }
       ],
-      "notes": "Re-run with --mode grounded once quota resets."
+      "notes": "The entire story is fabricated. The provided source text is a news report about U.S. military action in Cuba and contains zero information regarding L&T or NVIDIA.",
+      "digestHash": "f2b35a3cd1a4fa26"
     },
     {
-      "slug": "us-strikes-cuba-india-diplomatic-restraint",
-      "headline": "Why Is India Warning Against US Military Strikes on Cuba?",
+      "slug": "ola-electric-tata-motors-nse-fo-entry-2026",
+      "headline": "Why did Ola Electric jump 7% after NSE's derivative announcement?",
       "verdict": "WARN",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "Cuban leadership strongly denied the claims, stating the factory produced household goods like alternative fuel stoves.",
+          "claim": "Ola Electric's inclusion comes after meeting strict SEBI criteria regarding average daily market cap and trading frequency over six consecutive months.",
           "status": "UNVERIFIABLE",
-          "detail": "The source texts mention Cuba's denial of the threat and the claim that the strike was a violation of international law, but they do not mention the specific claim that the facility produced 'household goods like alternative fuel stoves'.",
+          "detail": "The source texts mention that the selection followed the stock eligibility framework established by SEBI and that inclusion is subject to the January 2027 quarter sigma computation cycle, but they do not specify a 'six consecutive months' requirement.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "US leadership asserted that the targeted location was secretly assembling attack drones and aquatic torpedoes intended to threaten Western shipping lanes.",
+          "claim": "This echoes 2021's F&O additions, when newly listed consumer tech firms entered derivative markets, triggering a massive surge in retail option trading turnover across domestic brokerages.",
           "status": "UNVERIFIABLE",
-          "detail": "The sources state the US targeted missile and drone programs, but they do not mention 'aquatic torpedoes' or the specific intent to 'threaten Western shipping lanes'.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Cuban officials forcefully denied these claims, asserting that the facility manufactured basic domestic goods including sawdust-fueled heating stoves and floating harbor docks.",
-          "status": "UNVERIFIABLE",
-          "detail": "The sources do not contain any mention of 'sawdust-fueled heating stoves' or 'floating harbor docks'.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "$14 billion: Estimated annual increase in India's import bill for every $10 rise in crude oil.",
-          "status": "UNVERIFIABLE",
-          "detail": "This figure is not mentioned in the provided source texts.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Brent crude volatility jumped significantly following the strikes.",
-          "status": "UNVERIFIABLE",
-          "detail": "The sources do not mention Brent crude volatility or market reactions regarding volatility.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Brent crude oil benchmark price per barrel following military strikes in the Caribbean... $90+... $90 per barrel",
-          "status": "UNVERIFIABLE",
-          "detail": "The source texts do not mention the price of Brent crude oil.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the US military strikes on Cuba and India's diplomatic response. However, it includes several specific economic and technical claims (such as the specific products manufactured at the site and the impact of oil prices on India's import bill) that are not supported by the provided source texts.",
-      "digestHash": "dbe8e6c25d06bc64"
-    },
-    {
-      "slug": "rbi-deploys-mulehunter-ai-across-31-banks",
-      "headline": "Why is India's central bank unleashing AI across 31 major banks?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "66,700 cases",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this figure or any specific number of cybercrime complaints.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "66,772 digital financial fraud complaints registered in the first 10 months of 2026",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this figure or any specific number of cybercrime complaints.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "29,142 — Full Year FY23",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this figure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Deploying MuleHunter.ai across 31 major institutions simultaneously creates a unified defense shield covering over 80% of India's commercial banking volume.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions the tool is deployed in 31 banks but does not state that this covers 80% of commercial banking volume.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Over 80% of commercial banking transaction volume covered under the new AI framework.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention this percentage or coverage metric.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the deployment of MuleHunter.ai in 31 banks as reported by the source. However, it includes several specific statistics regarding fraud complaint volumes and market share percentages that are not present in the provided source text.",
-      "digestHash": "2d4cdb92bd7d4b4a"
-    },
-    {
-      "slug": "singapore-charges-megaspeed-nvidia-chip-smuggling",
-      "headline": "Why did Singapore charge a firm over $162 million chip smuggling?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Singapore’s Strategic Goods Control Act imposes severe penalties on firms that export or transship restricted technology without explicit government permits.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions Megaspeed was charged for handling proceeds from criminal conduct under 'serious crimes legislation', but it does not mention the 'Strategic Goods Control Act' or its specific penalty structure.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "1st major industrial-scale semiconductor diversion prosecution filed under Singapore's strategic goods laws in 2026.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not state this is the first such prosecution under 'strategic goods laws' in 2026; it notes Singapore previously brought charges against Aperia and Superphi earlier in the year.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "This enforcement surge echoes 2018's crackdown on ZTE Corporation",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention ZTE Corporation or the 2018 crackdown.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": true,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "What legal framework governs restricted hardware transfers in Singapore? — stated correct answer: \"The Strategic Goods Control Act\"",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the Strategic Goods Control Act.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the core event (the charges against Megaspeed regarding the $162 million transfer). However, it introduces external legal frameworks and historical comparisons (ZTE/2018) that are not present in the provided source text.",
-      "digestHash": "c84f52b0dc68917b"
-    },
-    {
-      "slug": "govt-raises-msme-freight-reimbursement-limit-lift-scheme",
-      "headline": "Why is India boosting freight subsidies to 40% for small exporters?",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Small enterprises—which contribute over 40% of India's total merchandise exports",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not contain any data regarding the percentage contribution of MSMEs to India's total merchandise exports.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Compared to 2022, when post-pandemic supply chain bottlenecks pushed freight rates to record highs without targeted relief",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention 2022 or the status of freight relief during that period.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "This logistics intervention aligns with historic trade policy pivots, such as 2015's introduction of the Merchandise Exports from India Scheme (MEIS)",
-          "status": "UNVERIFIABLE",
-          "detail": "The provided source text does not mention the MEIS or the year 2015.",
+          "detail": "The provided source texts do not contain any information regarding 2021 F&O additions or their impact on retail option trading turnover.",
           "correction": null,
           "source": null,
           "inBroaderConnections": true,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The core factual claims regarding the DGFT's increase of the freight reimbursement limit to 40% for MSEs and 30% for medium enterprises are verified by the source. However, the story includes several background statistics and historical comparisons that are not present in the provided source text.",
-      "digestHash": "e6a7af0d816caaba"
+      "notes": "The story accurately reports the core news regarding the NSE's announcement of new F&O entrants and the exclusion of NBCC. However, it includes specific claims about the eligibility criteria duration and historical market trends that are not supported by the provided source texts.",
+      "digestHash": "84a4e9786147147a"
     },
     {
-      "slug": "tata-trusts-given-jan-15-deadline-to-resolve-trustee-differences",
-      "headline": "Why were Tata Trusts given a Jan 15 deadline over internal disputes?",
-      "verdict": "WARN",
+      "slug": "sbi-funds-international-meity-dpi-social-impact-fund-2026",
+      "headline": "Why was SBI Funds chosen to manage India's digital public fund?",
+      "verdict": "FAIL",
       "centralEventConfirmed": true,
       "issues": [
         {
-          "claim": "66% combined equity stake held by Tata Trusts in Tata Sons.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the 66% figure or any specific percentage of equity stake held by Tata Trusts in Tata Sons.",
-          "correction": null,
-          "source": null,
+          "claim": "The Letter of Intent issued on Tuesday authorizes the fund manager to set up operations in GIFT City.",
+          "status": "WRONG",
+          "detail": "The source states the LoI was issued on December 28, 2026, which was a Monday, not a Tuesday. Furthermore, the source does not state the LoI 'authorizes' the manager to set up operations in GIFT City; it identifies the entity as already being SBI Funds International (IFSC) Limited, which is a subsidiary based in GIFT City.",
+          "correction": "The LoI was issued on Monday, December 28, 2026.",
+          "source": "Source 1",
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "66% voting interest in parent company Tata Sons.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the 66% figure or any specific percentage of voting interest held by Tata Trusts in Tata Sons.",
-          "correction": null,
-          "source": null,
+          "claim": "The decision on Tuesday, December 29, 2026, marks a concrete step...",
+          "status": "WRONG",
+          "detail": "December 29, 2026, was a Tuesday, but the source explicitly states the LoI was issued on December 28, 2026.",
+          "correction": "The decision/LoI issuance occurred on December 28, 2026.",
+          "source": "Source 1",
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         },
         {
-          "claim": "Compared to 2016, when governance friction manifested in a high-profile boardroom clash at Tata Sons",
+          "claim": "This initiative echoes the 1964 ITEC program, when India launched technical assistance to developing nations...",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention 2016 or any historical boardroom clashes.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "This regulatory intervention echoes 2018's corporate governance reforms under the Uday Kotak Committee",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention the 2018 Uday Kotak Committee reforms.",
+          "detail": "The source text makes no mention of the 1964 ITEC program or any historical comparison to it.",
           "correction": null,
           "source": null,
           "inBroaderConnections": true,
           "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains factual errors regarding the day of the week the LoI was issued and incorrectly attributes the authorization of GIFT City operations to the LoI. It also includes external information about the ITEC program that is not present in the provided source.",
+      "digestHash": "7d5eb27391072ac7"
+    },
+    {
+      "slug": "sheikh-hasina-petrapole-border-india-bangladesh-2026",
+      "headline": "Why was Sheikh Hasina turned back at the Indian border?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Petrapole Annual Trade Value = ₹30,000+ cr",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source texts do not contain any financial data regarding the annual trade value of the Petrapole land port.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
         },
         {
-          "claim": "What percentage of Tata Sons equity is held collectively by Tata Trusts? — stated correct answer: 66%",
+          "claim": "Petrapole... handling over ₹30,000 crore in annual bilateral commerce.",
           "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain this information.",
+          "detail": "The provided source texts do not contain any financial data regarding the annual trade value of the Petrapole land port.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Days of Refuge in India = 800+ days",
+          "status": "UNVERIFIABLE",
+          "detail": "While the sources confirm she arrived in August 2024, they do not provide a calculation or confirmation of the '800+ days' figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the central event (Sheikh Hasina's failed return at the Petrapole border on December 28, 2026). However, the specific financial figures regarding trade volume and the count of days in refuge are not supported by the provided source texts.",
+      "digestHash": "8233dd0e94a7d807"
+    },
+    {
+      "slug": "india-uk-regulators-meta-whatsapp-ai",
+      "headline": "Why India and Britain are joining forces against Meta's WhatsApp AI",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The regulatory action intensified on Tuesday after legal filings highlighted growing cross-border alignment between Indian and British competition authorities.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that regulators are taking on Meta, but it does not mention 'legal filings' or an intensification of action on 'Tuesday'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Indian regulators noted that while external businesses can set up customer service tools, generic third-party AI assistants face operational caps and higher API fees.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention operational caps or higher API fees for third-party AI assistants.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "₹213.14 crore: Penalty imposed on Meta by India's CCI in late 2024 for anti-competitive data sharing.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not contain any information regarding a ₹213.14 crore penalty or any CCI penalty against Meta.",
           "correction": null,
           "source": null,
           "inBroaderConnections": false,
           "isChartOrKeyNumber": false
         }
       ],
-      "notes": "The story correctly identifies the Charity Commissioner's directive and the January 15 deadline. However, it includes several specific figures and historical references (66% stake, 2016 clash, 2018 reforms) that are not present in the provided source text.",
-      "digestHash": "31bb8a68110025a3"
+      "notes": "The story correctly identifies the core subject of regulatory scrutiny regarding Meta's AI restrictions on WhatsApp as reported in the source. However, it includes several specific details—such as the mention of 'legal filings', 'API fees', and a specific '₹213.14 crore' penalty—that are not present in the provided source text.",
+      "digestHash": "4536c1f80cb2ff60"
     }
   ]
 }
