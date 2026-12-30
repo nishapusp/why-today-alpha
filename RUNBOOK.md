@@ -23,6 +23,14 @@ bankofindia, iob, psb), idbi.bank.in, ippbonline.bank.in, LIC and the public ins
 Finance, credit, risk and treasury posts at PSUs and large private banks and NBFCs are welcome
 when the employer's own page can be found.
 
+**Government deputation posts:** financialservices.gov.in/vacancies (bank and insurer CVOs, debt recovery
+tribunals), sfio.gov.in, ibbi.gov.in, ifsca.gov.in, fiuindia.gov.in, dea.gov.in, dor.gov.in, dopt.gov.in, cvc.gov.in,
+and the employer's own site for PSU and port posts. Include:
+- Chief, Additional and Deputy Chief Vigilance Officer posts in banks, insurers, PSUs and similar bodies.
+- Finance, accounts, audit, risk, banking, fraud, recovery and economic regulation posts.
+
+Skip general deputations (clerks, drivers, engineers, teachers).
+
 **Job trackers (leads only, never a source link):** freejobalert.com/bank-jobs, bankersadda.com,
 adda247.com, testbook.com, hellobanker.in.
 
@@ -38,6 +46,12 @@ and anything whose official page you cannot find.
   `verifiedNote` what was matched.
 - Look hard for who is excluded. Trackers often miss "on deputation" or "serving officers only".
   Say it in `whoFor` and `summary`.
+- Deputation posts: say who may apply (PSB officers, PSU staff, or government officers only). If the notice does not
+  name public sector banks, say so; never assume "PSU" covers them. Give the pay level or scale, term, and whether the
+  form must go through the applicant's own office.
+- Deputation deadlines: "within N days of publication in Employment News" is not a date. List the post only when an
+  official page confirms the closing date. On financialservices.gov.in the "due" date can be the vacancy period, not
+  the application deadline, so open the circular and any extension.
 - PDF tables can come out jumbled. Check that category numbers add up to the total.
 - Never use last year's notice to fill a gap. Never guess.
 
