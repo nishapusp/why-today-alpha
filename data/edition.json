@@ -1,669 +1,1640 @@
 {
   "date": "2026-12-30",
-  "themeTitle": "Year-End Market Turmoil",
-  "themeDescription": "As 2026 concludes, India's financial sector faces a sharp confluence of record-breaking cyber incidents, market volatility on F&O expiry, and lingering anxiety over liquidity and global trade headwinds.",
-  "numberValue": "419",
-  "numberLabel": "₹ crore lost to cyber incidents in 2026",
-  "numberTrend": "upward",
+  "themeTitle": "Paying up for money",
+  "themeDescription": "From gold loans written near peak prices to three-year AAA bonds costing more than ten-year ones, the cost and source of money is the day's thread: banks lean on costlier deposits and bonds, and regulators ask lenders, platforms and AI deployers to show the risk behind the return.",
+  "numberValue": "8.62%",
+  "numberLabel": "Average yield on top-rated three-year company bonds, the highest in at least three years",
+  "numberTrend": "Above the 8.14% on 10-year AAA PSU paper: short money costs more than long money",
   "vocabulary": [
     {
-      "term": "VRR Auction",
-      "definition": "A Variable Rate Repo auction used by the RBI to manage liquidity in the banking system by providing short-term funds to banks against government securities at rates determined by bidding."
+      "term": "Loan-to-value (LTV) ratio",
+      "definition": "A loan as a share of the collateral's value; RBI caps gold-loan LTV at 75-85% depending on loan size."
     },
     {
-      "term": "F&O Expiry",
-      "definition": "The final day of the monthly cycle for Futures and Options contracts, often resulting in heightened market volatility as traders close, rollover, or settle their positions before the deadline."
+      "term": "CASA ratio",
+      "definition": "Current and savings account deposits as a share of total deposits; the cheapest, stickiest bank funding."
     },
     {
-      "term": "TReDS",
-      "definition": "The Trade Receivables Discounting System is a digital platform that allows MSMEs to auction their trade invoices to financiers, providing them with immediate cash flow."
+      "term": "Inverted yield curve",
+      "definition": "When shorter-term borrowing costs more than longer-term borrowing, usually a sign of scarce liquidity or expected rate rises."
     },
     {
-      "term": "QIP",
-      "definition": "A Qualified Institutional Placement is a method used by listed companies to raise capital by issuing shares or convertible securities exclusively to qualified institutional buyers, avoiding lengthy regulatory processes."
+      "term": "Index of Services Production",
+      "definition": "MoSPI's monthly trial index of services activity, begun in July 2026 on a 2024-25 base."
     },
     {
-      "term": "GCC",
-      "definition": "Global Capability Centres are specialized offshore units of multinational companies based in India, often focused on IT, R&D, or financial services, which drive significant employment and capital inflow."
+      "term": "Global capability centre (GCC)",
+      "definition": "A company's own overseas office running technology, analytics or back-office work, as opposed to outsourcing."
     }
   ],
   "stories": [
     {
-      "headline": "RBI Scraps Special Category Client Norms for Bullion Exchange",
-      "whatsappHeadline": "RBI changes rules for bullion trading",
-      "notificationHeadline": "New norms for bullion exchange trade",
-      "slug": "rbi-bullion-change",
+      "headline": "Gold loans hit ₹21.7 lakh crore just as gold's slide squeezes every borrower's cover",
+      "whatsappHeadline": "Gold loans at ₹21.7 lakh crore, gold falling 🪙",
+      "notificationHeadline": "Gold loan book: ₹21.7 lakh crore",
+      "slug": "gold-loans-21-74-lakh-crore-september-ltv-squeeze-gold-fall",
       "category": "Banking",
-      "summary": "The Reserve Bank of India has withdrawn the provision allowing banks to operate as Special Category Clients on the India International Bullion Exchange (IIBE), following a regulatory review by the IFSCA.",
-      "quickRead": "In a regulatory shift, the Reserve Bank of India has revoked the norms that allowed domestic banks to participate as Special Category Clients on the India International Bullion Exchange (IIBE). This decision follows a comprehensive review conducted by the International Financial Services Centres Authority (IFSCA). The move effectively restricts how banks can interact with the nation’s premier bullion trading platform, likely shifting the responsibility for gold-related trade hedging and liquidity management back to traditional domestic frameworks. While the impact on retail gold prices is expected to be minimal, this change could alter how banking institutions manage their physical gold bullion inventories and treasury operations. This step reflects the RBI's broader intent to keep banking oversight strict as the IIBE continues to establish its role in global markets.",
-      "whatHappened": "The RBI has officially scrapped the directions that previously permitted commercial banks to function as Special Category Clients on the India International Bullion Exchange. This administrative change was finalized after the IFSCA performed a review of the operational environment at the exchange, which is situated within GIFT City. By removing this category, the RBI has streamlined the participation hierarchy, ensuring that banks are not bypassing standard risk assessment protocols usually applied to their domestic bullion trade. This does not prevent banks from dealing in gold, but it changes the channel through which they engage with the exchange. The move is seen as an attempt to tighten the link between the RBI’s internal oversight of banks and the exchange’s trading activities.",
-      "whyToday": "The decision, reported on December 29, 2026, marks the end of a trial phase for bank participation on the bullion exchange. As the exchange matures, regulators are auditing all participants to align them with standard financial stability criteria. With the rupee at 93.6424 per 1 USD and liquidity conditions remain tight, the RBI is likely scrutinizing every channel through which foreign currency or precious metal capital flows. Removing the 'Special Category' designation ensures that every transaction is subjected to the standard, more rigorous scrutiny required for bank balance sheets, thereby reducing potential shadow-regulatory gaps that could be exploited during periods of market stress.",
-      "whyCare": "For the average investor or bank customer, this change won't alter the price of gold jewelry. However, for professional treasury desks, it signifies that the 'easy' routes for gold-related hedging are being replaced by stricter compliance frameworks. Gold is a crucial component of India's import bill and the banking system's collateralized assets. By forcing banks to operate through standard channels, the RBI ensures that it has better visibility into how much exposure domestic lenders have to global gold price volatility. This helps the central bank manage systemic risk during times when global bullion prices might spike—an essential function given India's massive physical gold holdings.",
-      "whatNext": "Banks will now need to adjust their treasury operations to ensure they are compliant with the new, stricter reporting requirements. Analysts will be watching to see if this change leads to reduced trading volumes on the IIBE in the short term, or if it simply pushes banks toward other established hedging instruments. Further clarifications from the IFSCA regarding alternative participation routes for institutional investors are likely to follow in early 2027.",
-      "deepDiveRead": "## What Changed\nThe RBI has removed the facility for banks to act as Special Category Clients on the India International Bullion Exchange (IIBE). This policy rollback comes after a **review** of existing operational frameworks by the IFSCA, aiming to ensure tighter regulatory oversight of bank-linked bullion transactions.\n\n## The Backstory\nThe India International Bullion Exchange was set up to make India a global price setter for gold, with banks intended to be anchor participants. Providing 'Special Category Client' status was a way to lower the barrier for these institutions to enter the exchange, fostering liquidity in its early days. However, as the exchange has grown, regulators have become increasingly concerned about the potential for arbitrage or systemic risks when banks trade through these less-stringent client categories.\n\nThen vs. now: Banks previously enjoyed a **simplified** participation route that treated them as special status entities, but now they are treated as standard market participants subject to the full weight of RBI and IFSCA oversight.\n\n## Why It Matters\nGold is not just a commodity in India; it is a systemic financial asset. Banks hold significant gold reserves and provide massive lending against gold collateral. If the RBI cannot monitor how these institutions hedge their exposure on international exchanges, it risks being blind-sided by a major price movement in the global bullion market. By moving everyone to standard channels, the central bank preserves its ability to intervene in the market if it ever becomes necessary to protect the rupee's stability.\n\n## Broader Connections\nThis echoes the 2022 decision by the RBI to tighten oversight on NBFC gold loans when it detected that firms were using relaxed valuation norms to inflate their books. Just as the RBI then stepped in to force a transition to mark-to-market valuation, this move on the IIBE is about bringing all activity under the same standard regulatory umbrella, ensuring no entity is 'above' the standard risk metrics.\n\n## Alternative View\nNot everyone agrees with the tightening. Some traders argue that removing the 'Special' status might reduce the overall liquidity on the exchange, as banks may find the standard regulatory burden too heavy for small-scale hedging needs. They worry this could slow down the IIBE’s ambition to challenge global gold trading hubs like London or Dubai.",
-      "timeMachine": {
-        "today": "RBI withdraws Special Category Client norms for banks on the India International Bullion Exchange.",
-        "future": "Expect banks to adjust their hedging strategies to fit standard regulatory compliance by the end of Q1 2027.",
-        "pastEvents": [
-          {
-            "period": "2025",
-            "headline": "IIBE launch oversight",
-            "detail": "The exchange was launched with a focus on making India a major hub, using simplified rules to encourage initial banking participation."
-          },
-          {
-            "period": "2026",
-            "headline": "Exchange growth review",
-            "detail": "The IFSCA conducted an extensive review of the exchange’s operations, noting areas for regulatory tightening."
-          }
-        ]
-      },
+      "summary": "Banks and larger NBFCs had ₹21.74 lakh crore of gold loans outstanding in September 2026, the government told the Rajya Sabha on December 29, up 18.7% in six months. Most of that was lent near record gold prices. With gold down 16.8% between April 1 and December 17, many loans now breach the RBI's loan-to-value caps, which is why lenders are being nudged to collect rather than auction.",
+      "quickRead": "Gold loans of scheduled commercial banks reached ₹17.30 lakh crore in September 2026 and those of middle- and upper-layer NBFCs ₹4.44 lakh crore, a combined ₹21.74 lakh crore, up from ₹18.31 lakh crore in March. Banks' book has nearly tripled since March 2023. Gold fell 16.8% between April 1 and December 17, so a loan made at the 80% cap in April is now near 96% of the gold's value. The RBI and the Finance Minister have asked lenders to give borrowers time before auctions.",
+      "whatHappened": "Minister of State for Finance Pankaj Chaudhary, in a written Rajya Sabha reply on December 29 to a question from Kamal Haasan, said scheduled commercial banks had ₹17.30 lakh crore of gold loans outstanding in September 2026 and middle- and upper-layer NBFCs ₹4.44 lakh crore, a total of ₹21.74 lakh crore. The banks' figure was ₹6.15 lakh crore in March 2023, ₹9.83 lakh crore in March 2025 and ₹14.63 lakh crore in March 2026, when it was up about 48.8% in a year. NBFCs' gold loans rose from ₹2.10 lakh crore in March 2025 to ₹3.68 lakh crore in March 2026. The combined book grew about 18.7% between March and September 2026. The reply came a week after the RBI, on December 21, asked banks and NBFCs to step up collections and avoid hasty auctions, and the Finance Minister told Parliament the same day that lenders must give borrowers \"that little space\".",
+      "whyToday": "Background: gold lending boomed as prices climbed to a peak above ₹1.8 lakh per 10 grams in January 2026, so the same jewellery supported much bigger loans. The RBI's Lending Against Gold and Silver Collateral Directions, effective April 1, 2026, cap the loan-to-value (LTV) ratio for consumption loans at 85% for loans up to ₹2.5 lakh, 80% up to ₹5 lakh and 75% above that, and require lenders to maintain it through the loan's life. Then prices turned: gold fell 16.8% between April 1 and December 17 and was around ₹1.2 lakh per 10 grams in December. Lenders including Fedbank Financial Services, Bajaj Finance and DCB Bank issued auction notices, prompting the RBI's informal advice and the Finance Minister's appeal on December 21.",
+      "whyCare": "Banks: gold loans now make up a large secured book that was built near peak prices. Margins are safe only if borrowers top up, so collection costs rise. NBFCs: gold-loan specialists depend on auctions to recover dues; an informal two-month delay on overdue accounts, reported by The Economic Times, pushes recoveries into the next quarter. Borrowers: a ₹5 lakh loan against jewellery worth ₹6.25 lakh at an 80% cap needs about ₹84,000 more in repayment or extra gold after a 16.8% fall. Regulators: the RBI has not relaxed LTV rules or ordered a moratorium.",
+      "whatNext": "Watch December-quarter results of gold-loan NBFCs and banks in January for auction losses and overdue gold loans, whether the RBI turns its informal advice into a written instruction, and gold prices: a recovery would ease LTV breaches, a further fall would widen them.",
+      "deepDiveRead": "## Background\nA gold loan looks like the safest loan a bank can make: the collateral sits in its vault and can be sold within days. That safety depends on the price of gold. Indian lenders spent 2025 and early 2026 lending against jewellery valued near record prices, and borrowers took the higher valuations as extra credit. The RBI's directions on lending against gold and silver, in force from April 1, 2026, cap LTV at 85%, 80% or 75% depending on loan size and require it to be maintained throughout the loan, not just on the day of sanction.\n\n## The numbers in context\n- **₹21.74 lakh crore**: banks' and larger NBFCs' gold loans in September 2026, against ₹18.31 lakh crore in March 2026.\n- **₹17.30 lakh crore**: banks' share, up from ₹6.15 lakh crore in March 2023, about 2.8 times in three and a half years (Why Today's calculation).\n- **79.6%**: banks' share of the combined book in September (17.30 ÷ 21.74, Why Today's calculation); NBFCs hold the remaining 20.4%.\n- **16.8%**: fall in gold prices between April 1 and December 17. From the January peak of over ₹1.8 lakh per 10 grams to around ₹1.2 lakh, the fall is over 30%.\n- **96%**: the LTV a loan sanctioned at the 80% cap in early April would now carry (80 ÷ 0.832, Why Today's calculation).\n\n## What it means\nThe headline growth is not, by itself, a sign of reckless lending: part of it reflects gold's own price rise, which lifted the value of the same jewellery. The risk is concentration in time. A large part of the book was written in the year to September, close to peak prices, so it has the thinnest cushion. A bullet loan sanctioned at 75-85% LTV has no room for a 17% fall.\nLenders have three options: ask for more gold or part-repayment, wait, or auction. Auctions crystallise losses when prices are low, and as one executive told Business Today, auctions at current prices could leave lenders with losses. That is why both the RBI and the government have leaned on lenders to be patient, without changing the rules. The uncomfortable implication is that forbearance is being granted informally: accounts that breach the LTV cap remain on books while everyone waits for gold to recover. If it does not, the losses only move to a later quarter.\nDifferent datasets give different totals. CRIF High Mark counts ₹23.3 lakh crore of gold loans in September, and the RBI's sectoral data showed bank loans against gold jewellery at ₹9.7 lakh crore at end-October, a narrower measure that leaves out agricultural gold loans. The Rajya Sabha figure is the official banks-plus-NBFC total.\n\n## What to watch\n- **January 2027**: December-quarter results of gold-loan NBFCs and banks: auction volumes, overdue gold loans and any write-downs.\n- Whether the RBI issues written guidance on auctions or keeps it informal.\n- Gold prices against the ₹1.2 lakh per 10 grams level, which decides how many loans stay above the LTV caps.\n- **February 1, 2027**: the Union Budget, for any measure on gold monetisation or gold loans.\n",
       "keyNumbers": [
         {
-          "label": "Change status",
-          "value": "Withdrawn",
-          "trendNote": "Regulatory tightening"
+          "label": "Gold loans, banks + larger NBFCs, Sep 2026",
+          "value": "₹21.74 lakh cr",
+          "previousValue": "₹18.31 lakh cr",
+          "previousLabel": "March 2026",
+          "trendNote": "Up about 18.7% in six months"
+        },
+        {
+          "label": "Banks' gold loans, Sep 2026",
+          "value": "₹17.30 lakh cr",
+          "previousValue": "₹6.15 lakh cr",
+          "previousLabel": "March 2023",
+          "trendNote": "About 2.8 times in three and a half years"
+        },
+        {
+          "label": "NBFC gold loans, Sep 2026",
+          "value": "₹4.44 lakh cr",
+          "previousValue": "₹2.10 lakh cr",
+          "previousLabel": "March 2025",
+          "trendNote": "More than doubled in 18 months"
+        },
+        {
+          "label": "Gold price fall, Apr 1 to Dec 17, 2026",
+          "value": "16.8%",
+          "trendNote": "Over 30% from the January 2026 peak of more than ₹1.8 lakh per 10 g"
         }
       ],
+      "chart": {
+        "title": "Banks' outstanding gold loans",
+        "unit": "₹ lakh crore",
+        "labels": [
+          "Mar 2023",
+          "Mar 2025",
+          "Mar 2026",
+          "Sep 2026"
+        ],
+        "values": [
+          6.15,
+          9.83,
+          14.63,
+          17.3
+        ],
+        "takeaway": "Banks added ₹2.67 lakh crore of gold loans in just six months of FY27, much of it near peak gold prices."
+      },
       "knowledgeChain": [
-        "Bullion Exchange",
-        "Banking Oversight",
-        "Hedging Liquidity",
-        "Systemic Risk"
+        "Loan-to-value (LTV) ratio",
+        "Bullet repayment gold loan",
+        "Gold loan auction",
+        "Margin call",
+        "Forbearance"
       ],
       "ifYoureWondering": [
         {
-          "q": "Will this affect the price of gold I buy?",
-          "a": "No, this change impacts wholesale trading between banks and the exchange, not the retail market for jewelry or gold coins."
+          "q": "Is the gold loan book about to go bad?",
+          "a": "Not necessarily. The loans are still backed by gold that can be sold. The problem is that many loans now exceed the LTV caps, so lenders must either collect top-ups, wait for prices to recover or auction at a loss. The losses depend on how far gold falls and how many borrowers cannot top up."
         },
         {
-          "q": "Why is the RBI involved in a bullion exchange?",
-          "a": "Gold imports significantly impact the balance of payments and the rupee's value; the RBI monitors bullion trading to maintain economic stability."
-        }
-      ],
-      "officialSources": [
+          "q": "I have a gold loan. Will my jewellery be auctioned?",
+          "a": "Lenders can still auction after due notice; neither the RBI nor the Finance Minister has ordered a moratorium. But both have asked lenders to give borrowers time, and some NBFCs are reported to be delaying auctions on overdue accounts. Part-repaying or pledging more gold restores the LTV."
+        },
         {
-          "label": "RBI Circular",
-          "url": "https://www.rbi.org.in"
+          "q": "Why do different sources give different totals?",
+          "a": "The ₹21.74 lakh crore figure covers scheduled commercial banks and middle- and upper-layer NBFCs. CRIF High Mark's ₹23.3 lakh crore uses credit bureau data, and the RBI's sectoral figure of ₹9.7 lakh crore counts only bank loans against gold jewellery outside agriculture."
         }
       ],
       "quiz": [
         {
-          "question": "Which authority performed the review that led to this RBI decision?",
+          "question": "What were combined gold loans of banks and larger NBFCs in September 2026?",
           "options": [
-            "SEBI",
-            "IFSCA",
-            "Ministry of Finance",
-            "Competition Commission of India"
-          ],
-          "answerIndex": 1,
-          "explanation": "The IFSCA conducted a comprehensive review of the IIBE’s operations, which informed the RBI's decision to withdraw the special status."
-        },
-        {
-          "question": "What is the primary motive behind the RBI's move?",
-          "a": "To ensure banks are subject to standard, robust regulatory oversight rather than special status loopholes.",
-          "options": [
-            "To encourage more gold imports",
-            "To lower bank hedging costs",
-            "To ensure robust and standardized regulatory oversight",
-            "To shut down the bullion exchange"
+            "₹9.7 lakh crore",
+            "₹17.30 lakh crore",
+            "₹21.74 lakh crore",
+            "₹23.3 lakh crore"
           ],
           "answerIndex": 2,
-          "explanation": "The change is designed to bring bank activity on the exchange under the same strict regulatory umbrella as other banking operations."
+          "explanation": "Banks ₹17.30 lakh crore plus NBFCs ₹4.44 lakh crore, per the Rajya Sabha reply on December 29."
         },
         {
-          "question": "Does this directly influence the retail gold price?",
+          "question": "Under the RBI's 2025 directions, what is the maximum LTV for a consumption gold loan of up to ₹2.5 lakh?",
           "options": [
-            "Yes, immediately",
-            "No, it impacts institutional treasury desks",
-            "Only on holidays",
-            "Only when the rupee is weak"
+            "75%",
+            "85%",
+            "80%",
+            "90%"
           ],
           "answerIndex": 1,
-          "explanation": "The change affects institutional bullion trading, not the retail market where consumers purchase jewelry."
-        }
-      ],
-      "readMinutes": 4,
-      "sentiment": "neutral",
-      "generatedAt": "2026-12-29T20:31:28.934Z",
-      "headlineImage": {
-        "url": "https://images.pexels.com/photos/5279334/pexels-photo-5279334.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "alt": "Close-up of intertwined metallic strips showcasing industrial recycling processes.",
-        "credit": "Alex Tepetidis",
-        "creditUrl": "https://www.pexels.com/@alex-tepetidis-3531434"
-      }
-    },
-    {
-      "headline": "SEBI Raises Profitability Bar for SME IPOs",
-      "whatsappHeadline": "Tighter rules for SME IPOs 📉",
-      "notificationHeadline": "SEBI toughens SME IPO norms",
-      "slug": "sebi-sme-ipo-norms",
-      "category": "IPO",
-      "summary": "SEBI has announced stricter financial prerequisites for Small and Medium Enterprise (SME) IPOs, requiring higher profitability and opening a Qualified Institutional Buyer (QIB) path for previously ineligible firms to ensure investor protection.",
-      "quickRead": "Market regulator SEBI has tightened the entry barriers for Small and Medium Enterprise (SME) IPOs, introducing higher profitability thresholds to filter out weaker players. The new guidelines aim to protect retail investors by ensuring that only companies with robust financial histories can tap public markets. Alongside this, SEBI is creating a pathway for ineligible firms to access funds through a Qualified Institutional Buyer (QIB) route, provided they meet specific institutional scrutiny. This move follows a year of record IPO activity and a growing regulatory concern over the valuation of smaller firms. By setting a higher bar, the regulator hopes to stabilize the SME IPO segment, which has recently seen wild price swings and intense volatility. Analysts expect this to lead to fewer, but higher-quality, market listings in 2027.",
-      "whatHappened": "The regulator has formally raised the profit requirements for SMEs looking to list their shares, effectively blocking companies that fail to demonstrate consistent growth from launching an IPO. In a strategic shift, SEBI is simultaneously opening a QIB-driven route for firms that might not strictly meet the new retail-focused profit criteria but can prove their viability to sophisticated, long-term investors. This dual approach acknowledges that the SME segment is vital for capital formation but needs the dampening influence of professional institutional scrutiny to mitigate speculation. These measures come in the wake of a 2026 where IPO activity across all categories raised a massive ₹1.78 lakh crore, a figure that has raised eyebrows regarding market frothiness.",
-      "whyToday": "With the 2026 financial year wrapping up, SEBI is positioning itself to manage the market's enthusiasm heading into 2027. The SME IPO sector has become a hotbed for rapid retail inflows, often driven by 'FOMO' (fear of missing out) rather than underlying company strength. By increasing the profitability requirement, SEBI is taking a proactive step to reduce the number of speculative listings that lack solid backing. Opening the QIB route ensures that high-potential but younger firms aren't completely locked out of the market, provided they can attract professional capital that is better equipped to handle the inherent risks of small-cap investment.",
-      "whyCare": "For the average retail investor, this is a signal that the 'wild west' days of SME IPOs are being reigned in. SME stocks, while offering high growth potential, have been notoriously volatile, often leaving retail participants holding the bag when euphoria subsides. By demanding more robust financials, SEBI is essentially attempting to lower the failure rate of small companies once they hit the secondary market. If you are an investor, this change means that the IPOs you see hitting the market in 2027 will likely have passed a more rigorous financial screening, reducing the risk of 'fly-by-night' firms using the IPO process to cash out early.",
-      "whatNext": "Prospective SME issuers will now be forced to focus on sustained profitability rather than quick market access. We should expect to see a slowdown in the number of fresh IPO filings in early 2027 as companies re-adjust their financial structures to comply with the stricter norms. Conversely, institutional investors may find themselves with more leverage to influence the pricing of new issues as they become the primary gateway for firms that don't meet the new, high-bar retail criteria.",
-      "deepDiveRead": "## What Changed\nSEBI has mandated a **higher** profitability requirement for SME IPOs and introduced an alternative QIB-driven listing pathway for firms that are financially viable but don't meet the new retail profit threshold. This marks a clear pivot toward quality over quantity in the small-cap segment.\n\n## The Backstory\nSmall and Medium Enterprises have long been the engine of India’s economic growth, but their entry into the public market has been fraught with challenges. In 2026, the IPO market saw record-breaking activity, raising over ₹1.78 lakh crore across various tiers. However, the SME segment became increasingly characterized by high turnover, speculative pricing, and poor post-listing performance, raising alarm bells within the regulatory house.\n\nThen vs. now: Previously, SME firms faced lower, more lenient profit bars for entry. The new framework demands a **stricter** track record, forcing companies to prove their long-term viability before asking for public capital.\n\n## Why It Matters\nMarket health depends on the quality of assets that retail investors interact with. When small-cap firms with shaky fundamentals list on the SME exchange, it can create a localized 'bubble' that eventually pops, punishing the very investors the regulator is meant to protect. By mandating higher profit metrics, SEBI is shifting the burden of due diligence onto the company’s internal growth, ensuring that public market participation is a reward for success rather than a solution for capital scarcity.\n\n## Broader Connections\nThis regulation is reminiscent of the 2018 SEBI overhaul that tightened rules for mutual funds to stop excessive risk-taking in small-cap schemes. In both cases, the regulator identified a segment where liquidity was outpacing fundamental health and stepped in to slow the 'rush to market' before it could trigger a widespread retail loss of confidence.\n\n## Alternative View\nNot everyone is a fan of the new 'high bar.' Critics suggest that these rules could inadvertently stifle the next generation of fast-growing startups that are currently profitable in their unit economics but maybe don't yet show a massive net profit. They worry that by forcing an institutional (QIB) pathway, SEBI might be favoring larger, more connected firms over the scrappy, innovative SMEs that need the SME exchange the most.",
-      "timeMachine": {
-        "today": "SEBI introduces stricter profit norms for SME IPOs and new QIB pathways.",
-        "future": "Expect a more consolidated, fewer-IPO environment in the SME segment for the first half of 2027.",
-        "pastEvents": [
-          {
-            "period": "2026",
-            "headline": "Record-breaking IPO year",
-            "detail": "IPOs collectively raised a record ₹1.78 lakh crore, with the SME sector experiencing high, often speculative activity."
-          },
-          {
-            "period": "December 2026",
-            "headline": "SME market volatility",
-            "detail": "Increasing investor concern over price manipulation and wild swings in small-cap listings led to widespread calls for stricter rules."
-          }
-        ]
-      },
-      "keyNumbers": [
-        {
-          "label": "2026 total IPO funds",
-          "value": "₹1.78 lakh crore",
-          "trendNote": "Record level"
-        }
-      ],
-      "knowledgeChain": [
-        "IPO Regulation",
-        "Small Cap Stability",
-        "Retail Investor Protection",
-        "Capital Market Quality"
-      ],
-      "ifYoureWondering": [
-        {
-          "q": "What happens to the SME companies that don't meet the new profit bar?",
-          "a": "They can still potentially list, but must go through the QIB (Qualified Institutional Buyer) route, where large investors like banks and funds have to approve the company's financial potential."
+          "explanation": "85% up to ₹2.5 lakh, 80% above ₹2.5 lakh up to ₹5 lakh, 75% above ₹5 lakh."
         },
         {
-          "q": "Does this mean SME stocks will now become safe?",
-          "a": "No. While these rules aim to filter out weaker firms, SME stocks remain inherently more volatile than large-cap stocks."
-        }
-      ],
-      "officialSources": [
-        {
-          "label": "SEBI Guidelines",
-          "url": "https://www.sebi.gov.in"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "What is the main goal of SEBI's new SME IPO guidelines?",
+          "question": "A loan made at an 80% LTV before a 16.8% fall in gold prices now has an LTV of about:",
           "options": [
-            "To increase IPO fees",
-            "To protect retail investors from weak small-cap listings",
-            "To encourage more speculative trading",
-            "To limit the number of QIBs"
-          ],
-          "answerIndex": 1,
-          "explanation": "SEBI is trying to filter out underperforming companies to prevent retail investors from suffering through speculative, low-quality IPOs."
-        },
-        {
-          "question": "What alternative route exists for SMEs that don't meet the retail profit bar?",
-          "options": [
-            "A crowdfunding platform",
-            "The QIB-driven listing path",
-            "Direct retail bidding",
-            "A tax-subsidized loan"
-          ],
-          "answerIndex": 1,
-          "explanation": "Firms that don't meet the strict profit requirements can still list if they attract QIBs, which provide a layer of institutional validation."
-        },
-        {
-          "question": "How did 2026 performance in the IPO market influence this decision?",
-          "options": [
-            "2026 saw a record amount raised and high market froth",
-            "There were no SME IPOs in 2026",
-            "IPOs raised the lowest capital in a decade",
-            "Institutional interest in IPOs hit zero"
+            "96%",
+            "80%",
+            "88%",
+            "104%"
           ],
           "answerIndex": 0,
-          "explanation": "The record-shattering ₹1.78 lakh crore raised during 2026 led to concerns about excessive market speculation, justifying tighter regulatory control."
+          "explanation": "80 divided by (1 − 0.168) is about 96%."
         }
       ],
-      "readMinutes": 4,
-      "sentiment": "positive",
-      "generatedAt": "2026-12-29T20:31:28.934Z",
-      "headlineImage": {
-        "url": "https://images.pexels.com/photos/7172830/pexels-photo-7172830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "alt": "A person analyzes financial charts and graphs at a desk, indicating business trading activity.",
-        "credit": "Nataliya Vaitkevich",
-        "creditUrl": "https://www.pexels.com/@n-voitkevich"
-      }
-    },
-    {
-      "headline": "India's Basmati Export Revenue Expected to Surge 18-20%",
-      "whatsappHeadline": "Basmati rice exports looking sweet 🌾",
-      "notificationHeadline": "Basmati exports to grow 20%",
-      "slug": "basmati-export-growth",
-      "category": "Economy",
-      "summary": "India's basmati export earnings are projected to rise 18–20% in the current fiscal year, driven by higher realizations despite ongoing supply chain disruptions in West Asia and a slight dip in global demand.",
-      "quickRead": "Despite the persistent conflict in West Asia and volatile shipping costs, India’s basmati rice exports are showing remarkable resilience. CRISIL forecasts an 18–20% surge in export revenue for FY27, as higher global pricing offsets the impact of localized logistics headaches. While volumes are expected to remain steady at approximately 6.5 million tonnes, the industry's ability to command premium prices in core markets is proving to be the real driver of top-line growth. Even as India faces a tighter domestic crop outlook, the demand for premium Indian rice remains inelastic among its top international buyers. This export strength is critical for balancing the country's broader agricultural trade account and supporting the rural economy, which relies on the high-value returns basmati generates.",
-      "whatHappened": "The basmati industry is managing to thrive by focusing on high-value segments that are less sensitive to price spikes. Despite the disruption caused by the West Asian conflict, export earnings are expected to scale 18-20% higher by the end of the fiscal year. This growth is largely being supported by Indian exporters maintaining their market share in key GCC countries and parts of Europe, where basmati is viewed as an essential premium product. The industry is also benefiting from an improved policy framework that has streamlined the export-authorization process, keeping the momentum alive even when global container freight rates fluctuate wildly due to regional geopolitical instability.",
-      "whyToday": "The fiscal year is closing, and the industry is assessing the impact of both climate risk and trade headwinds. The resilience of basmati exports acts as a stabilizer for the agricultural sector, which has been under pressure from inconsistent monsoons. With reports that India has also begun booking imports under a duty-free quota to maintain domestic supply levels, the export performance highlights India’s dual position as a massive global exporter of premium rice while simultaneously managing local stock requirements. The double-digit revenue growth forecast is a positive indicator of India's enduring competitive advantage in the premium global food trade, providing a much-needed foreign exchange boost as the year ends.",
-      "whyCare": "For the rural economy, basmati exports are a vital source of income that is significantly higher per acre than standard food grains. If these revenues grow by 18-20% as predicted, it translates into better margins for millions of farmers in the rice-growing regions of Punjab, Haryana, and Uttar Pradesh. For the macro economy, this export success helps mitigate the trade deficit, which has been widened by high oil imports. As global markets fluctuate, India’s ability to remain the 'go-to' for high-quality basmati proves that its agricultural produce has built a loyal, premium consumer base that continues to prioritize quality even during economic uncertainty.",
-      "whatNext": "The industry will remain heavily dependent on the geopolitical environment in West Asia, as any escalation could further push up insurance and shipping costs for containerized cargo. We should look for sustained policy support regarding stock-holding limits and export quotas as the government balances domestic food price inflation against the need for high-value export revenue in early 2027.",
-      "deepDiveRead": "## What Changed\nIndia’s basmati export earnings are projected to grow **18–20%** in FY27. This revenue growth is fueled by premium pricing rather than volume expansion, proving that Indian basmati has a unique, inelastic demand in global premium markets.\n\n## The Backstory\nBasmati rice is one of the most successful high-value agricultural exports from India. Unlike standard commodities, it operates as a branded and high-quality food item in many global markets, allowing Indian exporters to exert significant pricing power. Despite localized geopolitical disruptions in West Asia, these markets remain the largest consumers of Indian basmati, viewing it as a staple for both households and high-end hospitality.\n\nThen vs. now: While previous growth periods were driven by massive volume increases, the current growth cycle is defined by **higher realization rates per tonne**, as global supply constraints allow Indian exporters to maintain premium price tags.\n\n## Why It Matters\nThis is about more than just food; it’s about agricultural capital formation. The 18–20% increase in revenue directly injects wealth into the rural economy, insulating rice farmers from some of the volatility caused by erratic monsoons or poor soil moisture. Furthermore, it demonstrates that India can transition from being a 'commodity supplier' to a 'premium food exporter,' a critical shift for the long-term success of the agricultural sector.\n\n## Broader Connections\nThis story connects to India's agricultural history, specifically the shift after the 1990s reforms when the country moved toward targeting high-end international markets for rice, rather than just feeding the domestic PDS. The basmati industry's current success is the culmination of three decades of branding and quality-control efforts that have made Indian rice the benchmark in global trade.\n\n## Alternative View\nNot every analyst is bullish. There is a clear risk that if global prices drop too far or if regional conflict makes logistics impossible, the basmati export momentum could stall. Some argue that focusing on volume rather than price realization might be a safer strategy to ensure long-term sustainability if the current price-premium becomes unsustainable.",
       "timeMachine": {
-        "today": "CRISIL confirms basmati export revenue growth is tracking at 18–20% for the current fiscal year.",
-        "future": "Export revenue will likely remain strong, but shipping costs will be the main variable to watch in Q1 2027.",
-        "pastEvents": [
-          {
-            "period": "2023-2024",
-            "headline": "Volume peak",
-            "detail": "Exports established a baseline of roughly 6.5 million tonnes annually, creating the current foundation."
-          },
-          {
-            "period": "September 2026",
-            "headline": "West Asian conflict impact",
-            "detail": "Geopolitical tensions began impacting logistics, but premium rice pricing remained robust."
-          }
-        ]
-      },
-      "keyNumbers": [
-        {
-          "label": "Revenue growth forecast",
-          "value": "18-20%",
-          "trendNote": "Upward"
-        },
-        {
-          "label": "Annual export volume",
-          "value": "6.5 million tonnes",
-          "trendNote": "Stable"
-        }
-      ],
-      "knowledgeChain": [
-        "Agricultural Exports",
-        "Pricing Power",
-        "Trade Deficit",
-        "Rural Income"
-      ],
-      "ifYoureWondering": [
-        {
-          "q": "Why is the revenue growing if volume is steady?",
-          "a": "Indian exporters are charging higher prices (realizations per tonne), reflecting strong brand demand in high-end global markets."
-        },
-        {
-          "q": "Is the conflict in West Asia hurting this trade?",
-          "a": "It has increased shipping and insurance costs, but the strong global demand for premium rice has allowed exporters to pass on most costs to the consumer."
-        }
-      ],
-      "officialSources": [
-        {
-          "label": "CRISIL/Industry Reports",
-          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-basmati-rice-export-revenue-seen-rising-18-20-despite-west-asia-disruptions/articleshow/137134866.cms"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "What is primarily driving the revenue growth in basmati exports?",
-          "options": [
-            "A massive increase in volume",
-            "Higher price realizations per tonne",
-            "Government subsidies",
-            "A drop in international shipping costs"
-          ],
-          "answerIndex": 1,
-          "explanation": "Revenue is growing primarily because exporters can command higher premium prices in international markets despite relatively flat volumes."
-        },
-        {
-          "question": "What role does this export success play in the broader Indian economy?",
-          "options": [
-            "It adds to the trade deficit",
-            "It helps mitigate the trade deficit by bringing in foreign exchange",
-            "It makes rice more expensive domestically",
-            "It has no impact"
-          ],
-          "answerIndex": 1,
-          "explanation": "Higher-value agricultural exports like basmati rice bring in valuable foreign exchange, helping to balance the country's high oil-import costs."
-        },
-        {
-          "question": "What has been the impact of the West Asian conflict on basmati exports?",
-          "options": [
-            "It stopped all trade",
-            "It forced exporters to lower prices",
-            "It increased logistical costs, but demand remained resilient",
-            "It had zero impact"
-          ],
-          "answerIndex": 2,
-          "explanation": "Despite rising insurance and shipping costs, the premium nature of the product allowed it to weather the logistical challenges."
-        }
-      ],
-      "readMinutes": 4,
-      "sentiment": "positive",
-      "generatedAt": "2026-12-29T20:31:28.934Z",
-      "headlineImage": {
-        "url": "https://images.pexels.com/photos/8108170/pexels-photo-8108170.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "alt": "High-angle shot of uncooked white rice spilling from a ceramic cup onto a smooth surface.",
-        "credit": "MART  PRODUCTION",
-        "creditUrl": "https://www.pexels.com/@mart-production"
-      }
-    },
-    {
-      "headline": "Sunil Kumar Singh Appointed CBDT Chairman",
-      "whatsappHeadline": "New CBDT Chief appointed 💼",
-      "notificationHeadline": "New CBDT Chairman appointed",
-      "slug": "new-cbdt-chief",
-      "category": "Economy",
-      "summary": "Sunil Kumar Singh has been appointed as the new Chairman of the Central Board of Direct Taxes (CBDT). The appointment takes place just one month before the presentation of the Union Budget for 2027-28.",
-      "quickRead": "The government has appointed Sunil Kumar Singh as the new Chairman of the Central Board of Direct Taxes, the key body responsible for administering direct tax laws in India. His appointment comes at a critical juncture, with the Union Budget for 2027-28 scheduled to be presented in just over a month. As the head of CBDT, Singh will be responsible for overseeing the final stages of the government's tax collection efforts for the current fiscal year and managing the implementation of the complex tax reforms planned for the upcoming budget. His leadership will be crucial in ensuring that tax buoyancy remains high and that the government’s revenue targets, essential for sustaining capital expenditure in 2027, remain on track.",
-      "whatHappened": "Sunil Kumar Singh, a senior official, has taken the reins of the Central Board of Direct Taxes, replacing the outgoing chief. This high-level appointment is strategic, coming at a time when the revenue department is under intense pressure to improve tax realization and crack down on evasion ahead of the Budget. The CBDT is the apex administrative body for direct taxes, including income tax and corporate tax. Its new leader will play an instrumental role in shaping the language and fiscal priorities of the upcoming budget, acting as the primary advisor on what is sustainable from a direct tax revenue perspective for the coming financial year.",
-      "whyToday": "With the Budget presentation just one month away, the leadership at the CBDT is pivotal for both administrative continuity and policy innovation. The government needs a steady hand to finish the fiscal year’s tax collection targets, especially given the rising welfare expenditure that states are facing. Sunil Kumar Singh steps into a role where he must manage both the enforcement of existing laws and the design of the tax framework for 2027-28. His presence ensures that the Budget team has a veteran administrator who can provide precise estimates on how different tax slabs or corporate changes will impact the national exchequer’s health.",
-      "whyCare": "For taxpayers and businesses, the Chairman of the CBDT is a name they will hear often as the budget approach unfolds. Every tax deduction, corporate filing rule, and amnesty scheme passes through the CBDT's administrative lens. Having a new head at this stage suggests that the government is aiming for a fresh focus on tax administration efficiency as it tries to hit ambitious revenue goals. If you are a business owner or a professional investor, changes in the CBDT’s enforcement style or policy advice will directly influence how you calculate your post-tax returns for the upcoming year.",
-      "whatNext": "Over the next month, the new Chairman will be heavily involved in the final Budget deliberations with the Finance Minister. We should expect his influence to be felt in the upcoming Budget document, particularly in areas regarding tax enforcement, the simplification of filing processes, and any new schemes aimed at curbing tax evasion. Taxpayers should watch for his first set of public comments on revenue collection targets for 2027.",
-      "deepDiveRead": "## What Changed\nSunil Kumar Singh has been appointed as the new Chairman of the Central Board of Direct Taxes (CBDT). This leadership change at the top of India’s revenue administration occurs 30 days before the most important fiscal document of the year—the Union Budget—is presented.\n\n## The Backstory\nThe CBDT has been central to India’s tax collection drive over the past few years, successfully moving the country toward higher tax-to-GDP ratios through digital integration and stricter oversight. The position of CBDT Chairman is not merely administrative; it is a critical role that sits at the intersection of political fiscal goals and the day-to-day enforcement of tax laws across the nation.\n\nThen vs. now: The administration has transitioned from a focus on legacy compliance to a technology-led enforcement model, where the CBDT Chairman is expected to be as much an architect of software-based auditing as a veteran tax official.\n\n## Why It Matters\nThe Chairman of the CBDT is one of the most powerful people in the government’s financial machinery. The board he leads oversees the vast network of tax officers, shapes the interpretation of Finance Acts, and is responsible for making sure the national treasury has enough money to pay for the massive infrastructure projects the government has promised. His work during this crucial one-month window will dictate how aggressive the government's tax collection stance is for the rest of 2027.\n\n## Broader Connections\nThis appointment recalls the 2017 period, when the CBDT was tasked with the immense administrative burden of post-demonetization tax investigations. That period showed that the CBDT Chairman's role is not just to collect revenue, but to serve as a key stabilizer during times of major financial policy shifts—a precedent that makes this current leadership change during a high-welfare-spend environment particularly significant.\n\n## Alternative View\nSome policy watchers suggest that changing the leadership so close to the Budget could create short-term frictions, as the new Chairman will have very little time to 'own' the administrative strategy behind the new tax proposals. They argue that stability might have been preferred at a time when the government is aiming to reach high growth targets through steady fiscal policy.",
-      "timeMachine": {
-        "today": "Sunil Kumar Singh is appointed as the new Chairman of the Central Board of Direct Taxes.",
-        "future": "Expect his first set of policy directions to influence the Union Budget for 2027-28, due in February.",
-        "pastEvents": [
-          {
-            "period": "2017",
-            "headline": "Post-demonetization shift",
-            "detail": "The CBDT handled the historic administrative burden of reconciling millions of new tax returns after demonetization."
-          },
-          {
-            "period": "2024",
-            "headline": "Budget tax reforms",
-            "detail": "CBDT implemented significant changes to the tax regime, including new slabs that pushed up tax revenue collection."
-          }
-        ]
-      },
-      "keyNumbers": [
-        {
-          "label": "Time until Budget",
-          "value": "1 month",
-          "trendNote": "High-pressure window"
-        }
-      ],
-      "knowledgeChain": [
-        "Tax Administration",
-        "Revenue Realization",
-        "Fiscal Policy",
-        "Budget Deliberation"
-      ],
-      "ifYoureWondering": [
-        {
-          "q": "What exactly does the CBDT do?",
-          "a": "The CBDT formulates policies for direct taxes (like income and corporate tax) and ensures their implementation through the Income Tax Department."
-        },
-        {
-          "q": "Does the Chairman change policy?",
-          "a": "He advises the government on tax strategy, influences how tax laws are interpreted, and oversees the entire collection apparatus."
-        }
-      ],
-      "officialSources": [
-        {
-          "label": "Ministry of Finance Appointment Order",
-          "url": "https://www.livemint.com/news/sunil-kumar-singh-chairman-of-cbdt-income-tax-finance-ministry-11798562099479.html"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "What is the primary role of the CBDT?",
-          "options": [
-            "Regulating the stock market",
-            "Managing India’s foreign exchange reserves",
-            "Administering direct tax laws",
-            "Setting the repo rate"
-          ],
-          "answerIndex": 2,
-          "explanation": "The Central Board of Direct Taxes is responsible for all matters relating to direct taxes, such as income and corporate tax administration."
-        },
-        {
-          "question": "Why is the timing of Sunil Kumar Singh's appointment particularly significant?",
-          "options": [
-            "Because the Budget is due in one month",
-            "Because the stock market is crashing",
-            "Because the RBI has just raised interest rates",
-            "Because he has the longest tenure of any Chairman"
-          ],
-          "answerIndex": 0,
-          "explanation": "With the Budget for 2027-28 only a month away, the new Chairman will be immediately involved in shaping fiscal priorities."
-        },
-        {
-          "question": "Who is the primary advisor on whether the government can afford tax changes?",
-          "options": [
-            "The RBI Governor",
-            "The SEBI Chairman",
-            "The CBDT Chairman",
-            "The Chief Justice of India"
-          ],
-          "answerIndex": 2,
-          "explanation": "The CBDT Chairman provides essential input on how tax policy changes will impact revenue, making him a key advisor in budget planning."
-        }
-      ],
-      "readMinutes": 3,
-      "sentiment": "neutral",
-      "generatedAt": "2026-12-29T20:31:28.934Z",
-      "headlineImage": {
-        "url": "https://images.pexels.com/photos/39284636/pexels-photo-39284636.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "alt": "Portrait of a smiling middle-aged man in a blue vest taken outdoors on a bright day.",
-        "credit": "Ravinder Ravi",
-        "creditUrl": "https://www.pexels.com/@ravinder-ravi-108844465"
-      }
-    },
-    {
-      "headline": "Why Is SEBI Forcing Bond Platforms to Warn Investors?",
-      "whatsappHeadline": "⚠️ SEBI mandates risk warnings for online bond ads",
-      "notificationHeadline": "SEBI mandates risk warnings on bond ads",
-      "slug": "sebi-mandates-risk-warnings-online-bond-platforms",
-      "category": "Policy",
-      "summary": "SEBI mandated strict new advertising rules for online bond platforms, requiring clear disclaimers that fixed debt returns are not guaranteed. Effective April 8, 2027, the rules aim to protect retail investors from misleading yields.",
-      "quickRead": "The Securities and Exchange Board of India (SEBI) issued comprehensive new advertising guidelines for online bond platform providers on December 29, 2026. Under the revised framework taking effect on April 8, 2027, all digital bond platforms must display prominent risk warnings stating that fixed returns on corporate debt instruments are subject to issuer default risks and are not government-guaranteed.\n\nThe regulatory move comes following a surge in retail participation across online bond platforms. Market regulators noticed that several digital portals promoted corporate bonds using high-yield headlines reminiscent of bank fixed deposits, potentially misleading small investors about underlying credit risks. SEBI's mandate restricts aggressive promotional claims, standardizes return calculations, and forces platforms to explicitly state issuer credit ratings in all customer-facing communications.",
-      "whatHappened": "SEBI published updated operational guidelines for Online Bond Platform Providers (OBPPs) on December 29, 2026, introducing mandatory risk disclaimers across all advertising media. Starting April 8, 2027, platforms cannot portray corporate debt as risk-free or directly comparable to bank deposits.\n\nCompared to bank fixed deposits that enjoy sovereign insurance up to ₹5 lakh per depositor, corporate bonds carry credit default and liquidity risks that retail buyers often overlook. SEBI observed that marketing materials frequently highlighted attractive yield-to-maturity figures while obscuring issuer credit ratings or illiquidity warnings. The new rulebook forces platforms to display standardized disclaimers in font sizes equal to the main headline, explicitly warning that past performance does not guarantee future repayments. Furthermore, platforms must refrain from using deceptive terminology like \"guaranteed income\" unless backed by explicit sovereign guarantees.",
-      "whyToday": "The regulatory framework was officially notified on December 29, 2026, granting online platforms a three-month transition window to align their marketing campaigns before enforcement begins in April 2027.\n\nCompared to traditional offline debt brokerage, digital bond platforms have democratized retail access to corporate debt over the past three years. However, rapid retail inflows into high-yield, lower-rated corporate papers raised red flags at SEBI. As interest rates fluctuate, retail buyers purchasing corporate debt online often fail to understand how interest rate movements impact bond market prices. By issuing these rules today, SEBI aims to curb mis-selling before potential corporate defaults cause widespread retail losses. The regulator's preemptive action underscores a broader push to bring retail financial digitisation under strict investor protection guardrails.",
-      "whyCare": "For everyday retail investors looking for higher returns than standard savings accounts, online bond platforms offer tempting options. However, confusing a high-yield corporate bond with a risk-free deposit can lead to unexpected capital loss if the corporate issuer defaults.\n\nCompared to stock market trading where volatility is widely understood, fixed-income products are often assumed to be entirely safe. Mandatory risk warnings force digital platforms to present complete information, including credit ratings, default history, and liquidity constraints. This transparency prevents small investors from unknowingly chasing unsafe double-digit yields offered by financially strained companies. Clear advertising rules help build long-term trust in India's corporate bond market by ensuring that retail buyers make informed asset allocation choices grounded in accurate risk-return profiles.",
-      "whatNext": "Online bond platform operators must audit their marketing materials, mobile application interfaces, and social media campaigns before the April 8, 2027 deadline. SEBI will conduct compliance reviews of digital ad campaigns and can penalize non-compliant platforms. Industry association leaders expect platforms to introduce educational tools explaining credit rating scales to help retail investors assess risk levels before completing transactions.",
-      "deepDiveRead": "## What Changed\n- 1 updated regulatory framework published by SEBI for online bond platform providers on December 29, 2026.\n- 1 mandatory risk warning required on all bond advertisements starting April 8, 2027.\n- 0 references to \"guaranteed returns\" allowed unless backed by sovereign government guarantees.\n- ₹5 lakh ceiling for bank deposit insurance highlighting the structural difference between deposits and corporate bonds.\n\nSEBI issued strict advertising rules for online bond platforms, mandating clear disclaimers that fixed corporate debt returns carry default risk and are not guaranteed. The regulations take effect on April 8, 2027.\n\n## The Backstory\nUntil recently, retail participation in India's corporate bond market was negligible due to high minimum ticket sizes and complex manual clearing processes. SEBI introduced the Online Bond Platform Provider framework to enable small investors to buy debt securities digitally.\n\nWhile digital platforms boosted liquidity, aggressive marketing tactics emerged. Platforms frequently advertised annualized yields of 11% or 12% without prominently explaining that higher yields reflect higher credit default risk.\n\nCompared to traditional bank fixed deposits backed by DICGC insurance, corporate debt instruments carry real issuer credit risks that retail investors frequently misunderstood.\n\n## Why It Matters\nMis-selling in financial products erodes retail investor trust and destabilizes capital markets. When small investors confuse high-yield corporate bonds with safe bank deposits, systemic credit shocks can trigger panic sell-offs.\n\nSEBI's mandate requires disclaimers warning that **fixed returns are not guaranteed** to appear in font sizes matching main promotion headlines.\n\nPlatforms must also explicitly display the issuer's credit rating, such as **AAA or BBB**, alongside every advertised yield figure. This forces platforms to compete on transparency rather than deceptive promotional slogans.\n\n## Broader Connections\nThis intervention fits SEBI's historical pattern of tightening retail financial marketing. This echoes 2017's Mutual Fund Sahi Hai campaign regulations, when SEBI mandated standardized audio and visual risk disclaimers on all mutual fund advertisements — showing how regulators continuously mandate warning labels as asset classes gain mass retail adoption.\n\n## Alternative View\nNot everyone reads this the same way. Industry platform founders argue that overly restrictive advertising warnings could discourage retail investors from participating in corporate debt altogether. They maintain that corporate bonds offer crucial diversification and that excessive disclaimers might push risk-averse savers back into low-yielding traditional bank deposits.",
-      "timeMachine": {
-        "today": "SEBI mandated strict risk disclaimers for online bond platform advertisements.",
-        "future": "Mandatory enforcement of bond advertising disclaimers begins on April 8, 2027.",
-        "pastEvents": [
-          {
-            "period": "March 2017",
-            "headline": "Mandatory Mutual Fund Warnings",
-            "detail": "SEBI mandated standardized risk disclaimers across all visual and audio mutual fund promotional campaigns."
-          },
-          {
-            "period": "November 2022",
-            "headline": "OBPP Framework Introduced",
-            "detail": "SEBI created a formal regulatory category for Online Bond Platform Providers to democratize retail corporate debt access."
-          },
-          {
-            "period": "December 2026",
-            "headline": "Bond Ad Rules Tightened",
-            "detail": "SEBI ordered all digital bond platforms to clearly disclose that fixed corporate debt returns carry default risks."
-          }
-        ]
-      },
-      "keyNumbers": [
-        {
-          "label": "Effective Date",
-          "value": "April 8, 2027"
-        },
-        {
-          "label": "Regulator",
-          "value": "SEBI"
-        },
-        {
-          "label": "Deposit Insurance Cap",
-          "value": "₹5 lakh"
-        }
-      ],
-      "knowledgeChain": [
-        "Online Bond Platform",
-        "Credit Rating",
-        "Investor Protection"
-      ],
-      "ifYoureWondering": [
-        {
-          "q": "Are corporate bond returns guaranteed by the government?",
-          "a": "No, corporate bonds are debt obligations of private or public companies and carry credit default risk, unlike government bonds or insured bank deposits."
-        }
-      ],
-      "officialSources": [
-        {
-          "label": "Economic Times - SEBI Bond Rules",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms"
-        }
-      ],
-      "quiz": [
-        {
-          "question": "What key disclaimer must online bond platforms include under SEBI's new rules?",
-          "options": [
-            "Bond returns are backed by the RBI",
-            "Fixed returns are not guaranteed and carry credit risk",
-            "Bond investments carry zero risk of capital loss",
-            "All corporate bonds convert into equity after one year"
-          ],
-          "answerIndex": 1,
-          "explanation": "SEBI requires platforms to explicitly warn investors that corporate bond returns carry default risk and are not guaranteed."
-        },
-        {
-          "question": "Why did SEBI intervene in online bond platform advertising?",
-          "options": [
-            "Platforms were charging zero transaction fees",
-            "Foreign investors were banned from buying bonds",
-            "Promotional ads blurred the line between risky corporate debt and safe bank deposits",
-            "Bond platforms refused to build mobile apps"
-          ],
-          "answerIndex": 2,
-          "explanation": "Regulators acted because aggressive ads highlighted high yields while hiding credit default risks from retail investors."
-        },
-        {
-          "question": "What does an issuer credit rating indicate on a corporate bond?",
-          "options": [
-            "An independent assessment of the issuer's ability to repay debt",
-            "The age of the company's CEO",
-            "The daily trading volume on stock exchanges",
-            "The exact tax percentage deducted at source"
-          ],
-          "answerIndex": 0,
-          "explanation": "A credit rating measures an issuer's financial strength and creditworthiness, indicating the likelihood of timely debt repayment."
-        }
-      ],
-      "readMinutes": 4,
-      "sentiment": "caution",
-      "generatedAt": "2026-12-29T20:34:44.910Z",
-      "headlineImage": {
-        "url": "https://images.pexels.com/photos/19768241/pexels-photo-19768241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "alt": "Offshore oil platform in urban harbor, showcasing industrial scenery and oceanic platform structure.",
-        "credit": "Paul Uchechukwu 🇳🇬",
-        "creditUrl": "https://www.pexels.com/@paul-uchechukwu-246994638"
-      }
-    },
-    {
-      "headline": "Why Did Coca-Cola India's Annual Profit Drop 15%?",
-      "whatsappHeadline": "🥤 Coca-Cola India FY26 net profit drops 15%",
-      "notificationHeadline": "Coca-Cola India FY26 net profit falls 15%",
-      "slug": "coca-cola-india-fy26-net-profit-drops",
-      "category": "Corporate",
-      "summary": "Coca-Cola India reported a 15% decline in FY26 net profit to ₹524.39 crore as unseasonal summer rains and rising regional competition weighed on beverage demand. Total revenues also faced headwinds during peak selling months.",
-      "quickRead": "Beverage giant Coca-Cola India reported a 15% year-on-year drop in net profit to ₹524 crore for the financial year FY26, according to financial filings released on December 29, 2026. The profit decline was primarily driven by unseasonal weather patterns during peak summer months, early monsoon arrivals, and intensifying competition from regional beverage makers across key Indian states.\n\nThe summer quarter typically generates over 40% of annual beverage sales in India. Unusually heavy rainfall and cooler temperatures during April and May suppressed consumer demand for cold carbonated drinks. Simultaneously, local and regional beverage brands gained market share in tier-2 and tier-3 towns by offering lower price points. Despite the top-line pressure, Coca-Cola India continued investing in supply chain logistics and expanded its non-sugar portfolio to capture long-term consumer shifts.",
-      "whatHappened": "Coca-Cola India's financial statements filed on December 29, 2026, revealed that net profit fell 15% to ₹524.39 crore in FY26, down from the previous fiscal year. Overall revenue growth moderated significantly as core carbonated beverage volumes faced unseasonal weather disruptions.\n\nCompared to typical financial years where hot summer months drive double-digit volume growth, FY26 experienced abnormal weather events across North and Central India. Heavy unseasonal rains in April and May directly lowered out-of-home consumption during peak sales weeks. In addition, aggressive pricing strategies by regional beverage competitors squeezed operating margins. Regional players expanded distribution in rural markets with low-cost alternatives, forcing national brands to increase promotional spending and trade discounts to defend shelf space. Consequently, elevated marketing overheads combined with softer volume growth impacted overall annual profitability.",
-      "whyToday": "The financial results became public today following official regulatory filings with the Registrar of Companies on December 29, 2026, giving analysts their first complete view of the beverage leader's full-year performance.\n\nCompared to steady consumer staples sectors like personal care, the fast-moving beverage industry is acutely vulnerable to seasonal weather anomalies. Today's data release confirms how climate unpredictability can disrupt earnings even for global market leaders. The 15% profit decline highlights broader challenges facing India's consumer goods sector in FY26, where rural demand recovery remained uneven and raw material packaging costs fluctuated. For industry observers, Coca-Cola India's results offer critical insights into consumer discretionary spending trends and competitive dynamics between multinational corporations and nimble domestic regional brands.",
-      "whyCare": "Corporate earnings from market leaders serve as a barometer for general consumer demand and macroeconomic health. When a major beverage maker experiences a 15% profit decline, it reflects underlying shifts in household discretionary spending and weather-related supply chain impacts.\n\nCompared to essential grocery items, out-of-home beverage consumption is highly sensitive to weather variations and discretionary budgets. The rise of regional competitors offering lower-priced drinks shows that price-conscious Indian consumers are increasingly willing to try local alternatives when living costs rise. For retail distribution networks and local bottle suppliers, slower volume growth directly affects trade margins and inventory turnover. Tracking corporate performance in fast-moving consumer goods helps investors evaluate how climate variations and regional competitive dynamics shape corporate earnings across India's retail landscape.",
-      "whatNext": "Coca-Cola India plans to recalibrate its regional pricing strategy and expand its affordable single-serve packaging options ahead of the 2027 summer season. The company is accelerating investments in non-carbonated categories, including fruit juices, hydration drinks, and low-sugar alternatives, to reduce reliance on seasonal carbonated soft drink sales. Analysts will closely monitor first-quarter FY27 volume recoveries to assess whether promotional adjustments successfully counter regional brand competition.",
-      "deepDiveRead": "## What Changed\n- 15% year-on-year decline in net profit reported by Coca-Cola India for FY26.\n- **₹524.39 crore** net profit posted in FY26, down from higher earnings in the previous fiscal year.\n- 40% estimated share of annual beverage sales normally concentrated in the critical summer quarter.\n- 2 main headwinds cited: unseasonal summer rainfall and expanding regional brand competition.\n\nCoca-Cola India reported a 15% drop in FY26 net profit to ₹524.39 crore as unseasonal summer rains and aggressive regional competition dampened beverage demand. Top-line volume growth softened during core sales months.\n\n## The Backstory\nIndia represents one of the fastest-growing volume markets globally for multinational beverage manufacturers, driven by a young demographic and expanding electrification in rural distribution. The industry relies heavily on peak summer demand between April and June.\n\nHowever, weather patterns in FY26 proved challenging. Extended unseasonal rainfall and lower-than-average summer temperatures across Northern and Western India curtailed out-of-home mobility and cold beverage consumption.\n\nCompared to FY25, when prolonged heatwaves triggered record beverage sales across urban and rural markets, FY26 saw unseasonal rains disrupt peak seasonal demand.\n\n## Why It Matters\nA 15% profit decline at a dominant market player underscores how climate unpredictability directly impacts corporate earnings. Unseasonal weather shrinks the narrow summer sales window that beverage companies rely on to generate annual profits.\n\nSimultaneously, regional drink makers expanded presence in smaller towns. By offering ₹10 price-point beverages, domestic regional brands gained traction among cost-conscious consumers.\n\nCoca-Cola India's net profit of **₹524.39 crore** reflects higher promotional spending needed to protect market share against local rivals, squeezing net profit margins despite continued supply chain investments.\n\n## Broader Connections\nThis financial performance illustrates the growing challenge climate volatility poses to seasonal consumer goods. This echoes 2023's unseasonal March rains, when unexpected spring showers disrupted summer ice-cream and beverage sales across North India — demonstrating how recurring weather anomalies create earnings volatility for seasonal FMCG companies.\n\n## Alternative View\nNot everyone reads this the same way. Industry optimists argue that a single weather-impacted fiscal year does not alter India's long-term beverage consumption growth story. They contend that ongoing investments in cold-chain infrastructure, localized flavors, and affordable packaging will drive rapid volume recovery during normal summer weather cycles.",
-      "timeMachine": {
-        "today": "Coca-Cola India reported a 15% drop in FY26 net profit to ₹524 crore due to weather and competition.",
-        "future": "Coca-Cola India plans to roll out affordable ₹10 pack sizes ahead of summer 2027.",
+        "today": "Banks and larger NBFCs hold ₹21.74 lakh crore of gold loans as gold prices fall.",
+        "future": "December-quarter results in January 2027 will show how many loans were auctioned and at what loss.",
         "pastEvents": [
           {
             "period": "March 2023",
-            "headline": "Unseasonal Spring Rains",
-            "detail": "Sudden rainfall across North India depressed early summer sales for ice cream and beverage manufacturers."
+            "headline": "Banks' gold loans at ₹6.15 lakh crore",
+            "detail": "The starting point of the boom, per the government's Rajya Sabha reply."
           },
           {
-            "period": "May 2025",
-            "headline": "Heatwave Drives Record Sales",
-            "detail": "Severe heatwaves across India drove record quarterly volume growth for national beverage companies."
+            "period": "January 2026",
+            "headline": "Gold peaks",
+            "detail": "Domestic gold prices top ₹1.8 lakh per 10 grams."
           },
           {
-            "period": "December 2026",
-            "headline": "FY26 Profit Declines 15%",
-            "detail": "Regulatory filings showed Coca-Cola India's annual net profit fell to ₹524 crore amid unseasonal rains and regional competition."
+            "period": "April 1, 2026",
+            "headline": "New RBI gold lending rules take effect",
+            "detail": "LTV caps of 85%, 80% and 75% by loan size, to be maintained throughout the loan."
+          },
+          {
+            "period": "December 21, 2026",
+            "headline": "RBI and FM urge patience",
+            "detail": "The RBI asks lenders to step up collections and avoid hasty auctions; the Finance Minister asks banks to give borrowers time."
+          },
+          {
+            "period": "December 29, 2026",
+            "headline": "Rajya Sabha reply",
+            "detail": "Government puts gold loans at ₹21.74 lakh crore in September 2026."
           }
         ]
       },
+      "officialSources": [
+        {
+          "label": "Free Press Journal: Gold loans surge to ₹21.74 lakh crore across banks, NBFCs by Sep 2026",
+          "url": "https://www.freepressjournal.in/business/gold-loans-surge-to-2174-lakh-crore-across-banks-nbfcs-by-sep-2026"
+        },
+        {
+          "label": "Business Today: RBI asks banks, NBFCs to step up gold loan collections as gold prices fall 16.8%",
+          "url": "https://www.businesstoday.in/industry/banks/story/rbi-asks-banks-nbfcs-to-step-up-gold-loan-collections-as-gold-prices-fall-16-8-574807-2026-12-21"
+        },
+        {
+          "label": "Business Today: Gold loan auctions after FM Sitharaman, RBI's intervention",
+          "url": "https://www.businesstoday.in/personal-finance/story/gold-loan-auctions-can-borrowers-get-more-time-to-repay-after-fm-sitharaman-rbis-intervention-574824-2026-12-22"
+        },
+        {
+          "label": "Business Today: NBFCs may give borrowers two extra months before auction",
+          "url": "https://www.businesstoday.in/personal-finance/story/missed-your-gold-loan-repayment-nbfcs-may-give-borrowers-two-extra-months-before-auction-report-575211-2026-12-23"
+        },
+        {
+          "label": "CNBC-TV18 via TradingView: Key triggers before the December 30 session",
+          "url": "https://www.tradingview.com/news/cnbctv:a1f4acb71094b:0/"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "caution",
+      "social": {
+        "heroKicker": "Gold loans, banks + larger NBFCs",
+        "heroValue": "₹21.74L cr",
+        "heroLabel": "outstanding in September 2026, up 18.7% in six months, much of it lent near peak gold prices.",
+        "hook": "Gold loans boomed near the price peak; a 16.8% fall has thinned every loan's cover.",
+        "chartTitle": "Banks' gold book nearly tripled since March 2023",
+        "chartTakeaway": "Banks added ₹2.67 lakh crore in six months of FY27, the loans with the thinnest cushion now.",
+        "chartSource": "Government reply in the Rajya Sabha, December 29, 2026",
+        "insights": [
+          "A loan made at an 80% LTV in April is near 96% after gold's 16.8% fall.",
+          "Lenders are being asked to collect, not auction: forbearance by nudge, not by rule.",
+          "Losses depend on gold: a recovery heals the book, a further fall moves losses to later quarters."
+        ],
+        "watch": "January 2027: December-quarter results of gold-loan lenders for auctions and overdue loans."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 5
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/4968668/pexels-photo-4968668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of hands holding and counting US dollar bills indoors.",
+        "credit": "kaboompics",
+        "creditUrl": "https://www.pexels.com/@karola-g"
+      }
+    },
+    {
+      "headline": "Households still own 58% of bank deposits; the growth is coming from costlier money",
+      "whatsappHeadline": "Who funds Indian banks? Households, but less 🏦",
+      "notificationHeadline": "Households' share of deposits: 58.3%",
+      "slug": "households-58-3-percent-deposits-casa-37-percent-trend-progress",
+      "category": "Banking",
+      "summary": "Households held 58.3% of scheduled commercial banks' deposits at end-March 2026, the RBI's Trend and Progress report shows, while companies and financial firms have been taking a larger share. Current and savings deposits fell to 37% of the total. The cheap, sticky household base still dominates, but the marginal rupee banks raise is increasingly a term deposit, a bulk deposit or a certificate of deposit.",
+      "quickRead": "The RBI's Report on Trend and Progress of Banking in India 2025-26, released on December 28, shows households held 58.3% of banks' deposits at end-March 2026. Non-financial companies held 19% and financial firms 7.9%, both shares rising since 2021-22. Current and savings (CASA) deposits were 37% of the total; term deposits, including certificates of deposit, 63%. Deposits funded 76% of banks' liabilities, down from 77.1%. The mix explains why funding costs rise even when deposits grow.",
+      "whatHappened": "The RBI's Report on Trend and Progress of Banking in India 2025-26, released on December 28, gives the ownership of scheduled commercial banks' deposits at end-March 2026: households 58.3%, non-financial corporations 19% and financial corporations 7.9%. The share of non-financial corporations has risen since 2021-22. CASA deposits grew 10.2% in 2025-26, faster than 6.4% a year earlier, but made up 37% of deposits; term deposits, including certificates of deposit (CDs), were 63%. CDs rose to 2.7% of deposits at end-March 2026 from 2.3% a year earlier, then fell to 2.2% by end-September. Deposits were 76% of banks' total liabilities, down from 77.1%. Credit grew 15.4% in 2025-26 against 11.5% a year earlier, and the credit-deposit ratio rose to 82.1% from 79.4%. Net interest margin slipped to 2.9% from 3.1% and return on equity to 13.2% from 14.2%.",
+      "whyToday": "Background: for decades Indian banks have funded themselves mainly with household savings, which are spread across millions of accounts and rarely move all at once. The RBI cut the repo rate by a cumulative 100 bps in 2025-26, which lowered deposit rates, before raising it by 50 bps to 6% in December 2026 as inflation exceeded its tolerance band. The RBI's separate Annual Basic Statistical Return for March 2026, published in June, had already shown that term deposits of ₹1 crore and above made up 46.3% of all term deposits, up from 43.66% two years earlier.",
+      "whyCare": "Banks: a corporate or financial-firm deposit is larger, more rate-sensitive and quicker to leave than a household deposit, so a rising share of such money raises both cost and liquidity risk. Borrowers: when banks pay more for marginal funds, lending rates linked to MCLR follow; the one-year median MCLR rose to 8.70% in November from 8.55%, according to Alpha Alternatives. Depositors: banks competing for bulk money pay more on large and short-term deposits than on small savings accounts. Policymakers: households' falling share of bank funding weakens the transmission of rate changes through savings accounts.",
+      "whatNext": "Fortnightly RBI data will show whether the gap between credit growth (19.5%) and deposit growth (16.2%) in the fortnight to December 15 narrows. The RBI's next half-yearly Financial Stability Report will update funding and liquidity stress tests. Watch CD rates as short-term paper matures before March 2027.",
+      "deepDiveRead": "## Background\nWho owns a bank's deposits matters as much as how many it has. A savings account of a salaried household moves slowly and pays little. A treasury deposit from a company or a mutual fund is large, prices off market rates and can be withdrawn quickly. The RBI's annual Trend and Progress report, released on December 28, gives the split for scheduled commercial banks at end-March 2026.\n\n## The numbers in context\n- **58.3%**: households' share of deposits, still the largest by far. The RBI's Annual Basic Statistical Return puts the figure at 59.3% for the same date, on a different classification.\n- **19%**: non-financial corporations' share, rising since 2021-22; financial corporations held **7.9%**.\n- **37%**: CASA deposits' share of the total, even though CASA grew 10.2% in 2025-26, up from 6.4%.\n- **2.7%**: CDs as a share of deposits at end-March 2026, up from 2.3%; they fell to **2.2%** by end-September.\n- **76%**: deposits as a share of banks' liabilities, down from 77.1%.\n- **82.1%**: credit-deposit ratio at end-March 2026, up from 79.4%, as credit grew 15.4% against 11.5% a year earlier.\n\n## What it means\nThe headline that households remain the largest depositors hides the direction of travel. Banks grew loans faster than deposits in 2025-26, and the gap was filled by money that costs more: term deposits, large-ticket deposits from companies and financial firms, CDs and, increasingly, bonds. The June return showed term deposits of ₹1 crore and above at 46.3% of all term deposits, and deposits of ₹5 crore and above at 34.8% while making up 0.05% of accounts. That concentration means a sliver of accounts sets the marginal cost of funds for the system.\nThe cost shows up in margins. Net interest margin fell to 2.9% from 3.1% even before the RBI's December rate rise, and return on equity to 13.2% from 14.2%. When liquidity tightened in December, one-year CD rates rose to 8.48-8.55%, according to Alpha Alternatives, above many three-year bond yields. A bank with a high share of household savings can wait; one that depends on bulk deposits must pay the market rate every time money rolls over.\nThere is a policy angle too. Savings-account rates barely move, so a shrinking CASA share means rate rises pass through to borrowers faster than before, which matters in a tightening cycle.\n\n## What to watch\n- **Next release**: the RBI's half-yearly Financial Stability Report, for system funding and liquidity stress tests.\n- **Fortnightly data**: whether the credit-deposit growth gap, 19.5% against 16.2% in the fortnight to December 15, narrows.\n- **January 2027**: December-quarter results for banks' CASA ratios and cost of deposits.\n- **February 2027**: the RBI's policy decision, after the December rise to 6%.\n",
       "keyNumbers": [
         {
-          "label": "FY26 Net Profit",
-          "value": "₹524 crore"
+          "label": "Households' share of bank deposits, Mar 2026",
+          "value": "58.3%",
+          "trendNote": "Still the largest depositor group; companies' share rising since 2021-22"
         },
         {
-          "label": "Profit Growth YoY",
-          "value": "-15%"
+          "label": "Non-financial corporations' share",
+          "value": "19%",
+          "trendNote": "Financial corporations add another 7.9%"
         },
         {
-          "label": "Summer Sales Share",
-          "value": "~40% of annual revenue"
+          "label": "CASA share of deposits, Mar 2026",
+          "value": "37%",
+          "trendNote": "Even though CASA grew 10.2%, up from 6.4% a year earlier"
+        },
+        {
+          "label": "Credit-deposit ratio, Mar 2026",
+          "value": "82.1%",
+          "previousValue": "79.4%",
+          "previousLabel": "March 2025",
+          "trendNote": "Credit grew 15.4% in 2025-26"
         }
       ],
       "knowledgeChain": [
-        "FMCG Earnings",
-        "Seasonal Demand",
-        "Regional Competition"
+        "CASA ratio",
+        "Bulk deposit",
+        "Certificate of deposit",
+        "Credit-deposit ratio",
+        "Marginal cost of funds (MCLR)"
       ],
       "ifYoureWondering": [
         {
-          "q": "Why do summer weather patterns matter so much to beverage companies?",
-          "a": "Beverage sales are heavily concentrated in April-June; unseasonal rain or cooler weather during these weeks sharply reduces out-of-home consumption."
-        }
-      ],
-      "officialSources": [
+          "q": "Is a 58% household share a problem?",
+          "a": "No. It is a strength: household deposits are stable and cheap. The concern is the trend: growth is coming from costlier, more mobile money such as corporate deposits and CDs, which raises banks' funding costs and liquidity risk."
+        },
         {
-          "label": "Hindu BusinessLine - Coca-Cola India FY26 Results",
-          "url": "https://www.thehindubusinessline.com/companies/coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-crore/article71869060.ece"
+          "q": "What does this mean for my fixed deposit?",
+          "a": "Banks short of cheap funds compete for term money, especially large and short-term deposits. With the RBI raising rates in December, depositors may see better term-deposit offers, while savings-account rates move little."
         }
       ],
       "quiz": [
         {
-          "question": "What main factors caused Coca-Cola India's net profit to fall 15% in FY26?",
+          "question": "What share of banks' deposits did households hold at end-March 2026, per the Trend and Progress report?",
           "options": [
-            "Unseasonal summer rains and regional brand competition",
-            "A nationwide sugar ban",
-            "High export tariffs imposed by the US",
-            "A complete shutdown of bottling factories"
-          ],
-          "answerIndex": 0,
-          "explanation": "Unseasonal summer rains depressed cold drink demand while low-cost regional competitors squeezed operating margins."
-        },
-        {
-          "question": "Why is the summer quarter uniquely critical for beverage makers in India?",
-          "options": [
-            "Raw material costs drop to zero during summer",
-            "Government taxes are waived during summer months",
-            "It generates over 40% of their total annual sales",
-            "Bottling plants only operate between April and June"
-          ],
-          "answerIndex": 2,
-          "explanation": "Peak summer months generate about 40% of annual beverage volume sales in India."
-        },
-        {
-          "question": "How did regional beverage competitors gain market share in FY26?",
-          "options": [
-            "By acquiring international patent rights",
-            "By offering lower price-point drinks in tier-2 and tier-3 markets",
-            "By selling beverages exclusively through online apps",
-            "By importing expensive packaging machinery"
+            "37%",
+            "58.3%",
+            "63%",
+            "76%"
           ],
           "answerIndex": 1,
-          "explanation": "Regional makers expanded distribution with affordable, lower-priced drinks that appealed to price-sensitive rural consumers."
+          "explanation": "58.3%; the 37% is the CASA share and 76% is deposits' share of liabilities."
+        },
+        {
+          "question": "Which group's share of deposits has been rising since 2021-22?",
+          "options": [
+            "Non-financial corporations",
+            "Senior citizens",
+            "Government",
+            "Non-resident Indians"
+          ],
+          "answerIndex": 0,
+          "explanation": "Non-financial corporations held 19% of deposits at end-March 2026, a share that has risen since 2021-22."
+        },
+        {
+          "question": "Why does a shrinking CASA share raise banks' costs?",
+          "options": [
+            "CASA is taxed",
+            "CASA must be kept with the RBI",
+            "Savings and current accounts pay less than term deposits",
+            "CASA cannot be lent"
+          ],
+          "answerIndex": 2,
+          "explanation": "Savings and current accounts pay little or no interest, so replacing them with term deposits or CDs raises the average cost of funds."
+        }
+      ],
+      "timeMachine": {
+        "today": "Households hold 58.3% of deposits; CASA is 37% and companies' share is rising.",
+        "future": "The RBI's Financial Stability Report and December-quarter results will show how funding costs moved after the December rate rise.",
+        "pastEvents": [
+          {
+            "period": "2021-22",
+            "headline": "Corporate share starts rising",
+            "detail": "Non-financial corporations' share of deposits has risen since this year, the RBI report says."
+          },
+          {
+            "period": "2025-26",
+            "headline": "RBI cuts repo rate by 100 bps",
+            "detail": "Lower policy rates bring deposit rates down; credit grows 15.4% against 11.5% a year earlier."
+          },
+          {
+            "period": "June 2026",
+            "headline": "Big deposits dominate term money",
+            "detail": "RBI's annual return shows ₹1 crore-plus deposits at 46.3% of term deposits."
+          },
+          {
+            "period": "December 2026",
+            "headline": "RBI raises repo rate to 6%",
+            "detail": "A 50 bp rise as inflation exceeds the tolerance band."
+          },
+          {
+            "period": "December 28, 2026",
+            "headline": "Trend and Progress report released",
+            "detail": "Shows households at 58.3% of deposits and CASA at 37%."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "RBI press releases: Report on Trend and Progress of Banking in India 2025-26 (December 28 listing)",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+        },
+        {
+          "label": "KhanList (The Hindu): Households account for 58.3% of deposits",
+          "url": "https://khanlist.com/story/households-account-for-583-of-deposits-banks-remained-d6925c22"
+        },
+        {
+          "label": "Business Standard: Over a third of term deposits in ₹5 crore+ accounts",
+          "url": "https://www.business-standard.com/finance/news/now-over-a-third-of-term-deposits-5-crore-accounts-rbi-data-126060102126_1.html"
+        },
+        {
+          "label": "Outlook Money: Large deposits in demand, RBI report",
+          "url": "https://www.outlookmoney.com/banking/indians-move-savings-to-fds-large-deposits-in-demand-senior-citizens-share-remains-steady-rbi-report"
+        },
+        {
+          "label": "Business Standard (Bloomberg): RBI raised rates to 6%; corporate bond rush",
+          "url": "https://www.business-standard.com/amp/markets/news/india-s-corporate-bond-market-heads-for-record-december-quarter-sales-126122300310_1.html"
+        },
+        {
+          "label": "Alpha Alternatives weekly note, December 28, 2026",
+          "url": "https://alt-alpha.com/2026/12/28/all-sack-no-santa-bonds-wait-on-delhis-cash/"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "neutral",
+      "social": {
+        "heroKicker": "Households' share of bank deposits",
+        "heroValue": "58.3%",
+        "heroLabel": "still the biggest source of bank funding, but companies' and financial firms' shares are rising.",
+        "hook": "The cheap household base still dominates; the growth comes from costlier money.",
+        "insights": [
+          "CASA is just 37% of deposits even after growing 10.2% in 2025-26.",
+          "₹1 crore-plus deposits are 46.3% of all term deposits: a few accounts set the marginal cost.",
+          "Margins slipped to 2.9% from 3.1% before the December rate rise."
+        ],
+        "watch": "January 2027: December-quarter bank results for CASA ratios and the cost of deposits."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 6
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/3833052/pexels-photo-3833052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a person's hand placing coins into a transparent piggy bank to save money.",
+        "credit": "Joslyn Pickens",
+        "creditUrl": "https://www.pexels.com/@joslyn-pickens-2185980"
+      }
+    },
+    {
+      "headline": "Three-year AAA money now costs more than ten-year money: what an inverted curve says",
+      "whatsappHeadline": "AAA firms pay 8.6% for 3-year money 📈",
+      "notificationHeadline": "3-year AAA yields hit 8.62%",
+      "slug": "aaa-3-year-yield-8-62-percent-record-december-quarter-bond-sales-nabard",
+      "category": "Corporate",
+      "summary": "Indian companies and lenders sold ₹3.1 trillion of rupee bonds in October-December up to December 23, close to the record ₹3.3 trillion of the same quarter in 2024, as the average top-rated three-year yield rose to 8.62%, its highest in at least three years. NABARD paid 8.49% for three-year money on December 28, more than state-run issuers pay for 10 or 20 years. The short end, not credit risk, is where the squeeze is.",
+      "quickRead": "Corporate bond sales in the December quarter reached ₹3.1 trillion by December 23, near the record ₹3.3 trillion of October-December 2024, Bloomberg data show. The average yield on AAA three-year notes rose to 8.62%, the highest in at least three years. NABARD raised ₹7,524 crore of three-year bonds at 8.49%, its third issue in four weeks, while 10-year AAA PSU paper traded near 8.14%. Short-term money costs more than long-term money because bank liquidity is scarce.",
+      "whatHappened": "Domestic corporate bond sales in October-December 2026 reached ₹3.1 trillion by December 23, according to Bloomberg data reported by Business Standard, against the record ₹3.3 trillion in the same quarter of 2024. The average yield on top-rated three-year company notes rose to 8.62% that week, the highest in at least three years. On December 28 NABARD accepted bids for ₹7,524 crore of bonds maturing in three years and two months at an 8.49% coupon, its third issue in four weeks, taking the total to ₹20,171 crore, Reuters reported. In the same week SBI sold 10-year bonds at 7.86%, Indian Bank at 7.98% and Canara Bank Tier II bonds at 8.18%, and the 10-year AAA PSU yield was about 8.14%, according to Alpha Alternatives. The benchmark 10-year government bond ended at 7.27% on December 28. Soumyajit Niyogi of India Ratings said issuers \"know borrowing costs will remain elevated and may rise further\".",
+      "whyToday": "Background: banking-system liquidity swung from a large surplus in September to a deficit that set a fresh record on December 24, as advance tax and GST payments drained cash. The RBI raised the repo rate by 50 bps to 6% in December and kept a tightening stance after retail inflation stayed above 6% for a second month (6.17% in November). Banks, with loans growing faster than deposits, competed for funds through certificates of deposit; one-year CDs priced at 8.48-8.55%. With bank money scarce and expected to get costlier, companies and state-run lenders rushed to lock in bond funding before further rate rises.",
+      "whyCare": "Banks: they are both issuers and competitors here. Long bonds such as SBI's at 7.86% are cheaper than one-year CDs at about 8.5%, which is why banks are raising 10-year money. Companies: AAA borrowers can still raise long money below 8.2%, but short-term needs cost over 8.5%; AA+ issuers paid 9.40-9.75% for short paper. NBFCs and housing finance firms: top-rated ones borrowed short-term at 8.70-8.80%, which feeds into loan rates. Investors: three-year AAA bonds now pay more than 10-year paper, a rare chance to lock in high short yields. Government: state borrowing at up to 8.12% shows the squeeze reaches sovereign borrowers too.",
+      "whatNext": "The government's January-March borrowing calendars for T-bills and state bonds, due by the end of this week, will show how much supply hits a tight market. The RBI's liquidity operations into the year-end and its February policy decide whether the short end eases. Watch whether quarter-end bond sales beat the ₹3.3 trillion record.",
+      "deepDiveRead": "## Background\nNormally a borrower pays more to borrow for longer, because lenders want compensation for tying up money and for uncertainty. In December 2026 that order broke at the short end of India's bond market. Banking-system liquidity, in surplus as late as September, slipped into a record deficit on December 24. The RBI raised its policy rate by 50 bps to 6% and signalled more tightening. Banks, whose lending has outrun deposits, bid up the price of short-term money.\n\n## The numbers in context\n- **₹3.1 trillion**: corporate bond sales in October-December up to December 23, against the record **₹3.3 trillion** in the same quarter of 2024.\n- **8.62%**: average yield on AAA three-year company notes, the highest in at least three years.\n- **8.49%**: NABARD's coupon on three-year-two-month bonds on December 28, against **8.14%** on 10-year AAA PSU paper.\n- **48 bps**: how much more three-year AAA money costs than 10-year AAA PSU money (8.62% − 8.14%, Why Today's calculation; different issuers and dates, so indicative).\n- **87 bps**: spread of 10-year AAA PSU paper over the 7.27% 10-year government bond (Why Today's calculation).\n- **8.48-8.55%**: one-year CD rates, above the 7.86% SBI paid for 10-year bonds.\n\n## What it means\nAn inverted curve at the short end is a liquidity signal, not a credit scare. Long-dated AAA spreads over government bonds are moderate; what is expensive is money for one to three years, the tenor where banks' CDs, NBFC borrowing and government T-bills compete for the same scarce cash. The government itself rejected all bids for 182-day and 364-day T-bills in the latest auction rather than pay up.\nThe rush to issue has a logic. If issuers expect the RBI to raise rates again, as most economists expect by April, locking in now is cheaper. Banks are doing the same: SBI, Indian Bank and Canara Bank raised about ₹19,000 crore of 10-year money in a week, according to Alpha Alternatives, because it is cheaper than rolling CDs.\nThe uncomfortable implication is for borrowers further down the rating scale. When AAA paper pays 8.5-8.6% for three years, AA and A-rated companies and smaller NBFCs face much higher costs or no market at all, and turn back to banks that are themselves short of funds. That is how a liquidity squeeze becomes a credit squeeze.\n\n## What to watch\n- **This week**: the January-March T-bill and state bond calendars.\n- **December 31**: quarter-end, and whether December-quarter sales beat the ₹3.3 trillion record.\n- **Weekly**: RBI liquidity operations and the three-year AAA yield against 8.62%.\n- **February 2027**: the RBI's policy meeting; a further rise would push short yields higher.\n",
+      "keyNumbers": [
+        {
+          "label": "AAA three-year average yield",
+          "value": "8.62%",
+          "trendNote": "Highest in at least three years (week to December 23)"
+        },
+        {
+          "label": "Corporate bond sales, Oct-Dec 2026 (to Dec 23)",
+          "value": "₹3.1 trillion",
+          "previousValue": "₹3.3 trillion",
+          "previousLabel": "Record, Oct-Dec 2024",
+          "trendNote": "Within reach of a quarterly record"
+        },
+        {
+          "label": "NABARD three-year coupon, Dec 28",
+          "value": "8.49%",
+          "previousValue": "8.14%",
+          "previousLabel": "10-year AAA PSU yield",
+          "trendNote": "Short money costs more than long money"
+        },
+        {
+          "label": "10-year government bond yield",
+          "value": "7.27%",
+          "trendNote": "2026 range 6.58% to 7.50%"
+        }
+      ],
+      "knowledgeChain": [
+        "Inverted yield curve",
+        "Credit spread",
+        "Certificate of deposit",
+        "Electronic bidding platform (EBP)",
+        "Banking-system liquidity"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Is an inverted curve a recession signal here?",
+          "a": "Not in the usual sense. The inversion is at the short end of the corporate curve and reflects scarce bank liquidity and expected rate rises, not fears about long-run growth. It would ease if the RBI adds liquidity."
+        },
+        {
+          "q": "Should I buy short-term bonds now?",
+          "a": "High short yields are attractive for investors who can hold to maturity, but prices fall if yields rise further, and lower-rated paper carries more risk. This is not investment advice; check ratings and liquidity."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What was the average AAA three-year corporate bond yield in the week to December 23?",
+          "options": [
+            "7.27%",
+            "8.14%",
+            "8.49%",
+            "8.62%"
+          ],
+          "answerIndex": 3,
+          "explanation": "8.62%, the highest in at least three years, per Bloomberg data."
+        },
+        {
+          "question": "What is the record quarterly corporate bond sale that December 2026 is approaching?",
+          "options": [
+            "₹3.3 trillion",
+            "₹3.1 trillion",
+            "₹13 trillion",
+            "₹13.7 trillion"
+          ],
+          "answerIndex": 0,
+          "explanation": "₹3.3 trillion in October-December 2024; ₹13.7 trillion was the record full year (2025)."
+        },
+        {
+          "question": "Why are banks issuing 10-year bonds rather than rolling certificates of deposit?",
+          "options": [
+            "CDs are banned",
+            "10-year bonds at 7.86-8.18% are cheaper than one-year CDs at about 8.5%",
+            "Bonds need no RBI approval",
+            "CDs count as capital"
+          ],
+          "answerIndex": 1,
+          "explanation": "With short rates above long rates, long bonds are the cheaper source of funds."
+        }
+      ],
+      "timeMachine": {
+        "today": "AAA three-year yields hit 8.62% as December-quarter bond sales near a record.",
+        "future": "January-March borrowing calendars this week and the RBI's February policy decide the short end.",
+        "pastEvents": [
+          {
+            "period": "October-December 2024",
+            "headline": "Record quarter",
+            "detail": "Corporate bond sales of ₹3.3 trillion, the quarterly record."
+          },
+          {
+            "period": "2025",
+            "headline": "Record year",
+            "detail": "Full-year corporate bond sales of ₹13.7 trillion."
+          },
+          {
+            "period": "September 2026",
+            "headline": "Liquidity surplus",
+            "detail": "Banking-system liquidity was in surplus of over ₹11 trillion, according to Alpha Alternatives."
+          },
+          {
+            "period": "December 2026",
+            "headline": "RBI raises repo to 6%",
+            "detail": "A 50 bp rise with a tightening stance as inflation exceeds 6%."
+          },
+          {
+            "period": "December 24, 2026",
+            "headline": "Record liquidity deficit",
+            "detail": "The system deficit sets a fresh record as tax outflows drain cash."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "Business Standard (Bloomberg): Corporate bond market heads for record December-quarter sales",
+          "url": "https://www.business-standard.com/amp/markets/news/india-s-corporate-bond-market-heads-for-record-december-quarter-sales-126122300310_1.html"
+        },
+        {
+          "label": "The Edge Malaysia (Bloomberg): India's company bond rush",
+          "url": "https://theedgemalaysia.com/node/830812"
+        },
+        {
+          "label": "Alpha Alternatives: weekly fixed-income note, December 28, 2026",
+          "url": "https://alt-alpha.com/2026/12/28/all-sack-no-santa-bonds-wait-on-delhis-cash/"
+        },
+        {
+          "label": "PropNewsTime (Reuters): NABARD raises ₹75.24 billion through three-year bonds at 8.49%",
+          "url": "https://propnewstime.com/latestnewsstories/NDM2Mzc=/nabard-raises-inr-75-24-billion-through-three-year-bonds-at-8-49-coupon"
+        },
+        {
+          "label": "Business Recorder (Reuters): India bonds to be rangebound amid thin volumes",
+          "url": "https://www.brecorder.com/news/40455817/india-bonds-to-be-rangebound-amid-thin-volumes"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "caution",
+      "social": {
+        "heroKicker": "AAA three-year bond yield",
+        "heroValue": "8.62%",
+        "heroLabel": "highest in at least three years, above what state-run issuers pay for 10-year money.",
+        "hook": "Short money now costs more than long money: a liquidity squeeze, not a credit scare.",
+        "insights": [
+          "NABARD paid 8.49% for three years; 10-year AAA PSU paper trades near 8.14%.",
+          "Banks raise 10-year bonds because one-year CDs cost about 8.5%.",
+          "Lower-rated borrowers get squeezed hardest when AAA pays 8.6%."
+        ],
+        "watch": "This week: the government's January-March T-bill and state bond calendars."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 5
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/5942523/pexels-photo-5942523.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A red envelope containing U.S. dollar bills, symbolizing wealth and gifting.",
+        "credit": "kaboompics",
+        "creditUrl": "https://www.pexels.com/@karola-g"
+      }
+    },
+    {
+      "headline": "When an AI agent moves a customer's money, who is liable? The RBI wants banks to decide now",
+      "whatsappHeadline": "RBI: who answers when bank AI agents err? 🤖",
+      "notificationHeadline": "RBI flags AI agent accountability gaps",
+      "slug": "rbi-trend-progress-autonomous-ai-agents-accountability-banks",
+      "category": "Banking",
+      "summary": "The RBI's Trend and Progress report for 2025-26 says AI in banking is moving towards autonomous agents that act across systems with little human involvement, and that this raises unresolved questions: who is responsible when an agent errs, how to stop agents being manipulated, and how to tell an agent's action from a customer's. It asks banks to set limits on agent autonomy before they deploy.",
+      "quickRead": "In its Trend and Progress of Banking report for 2025-26, the RBI warns that autonomous AI agents raise new accountability problems: fixing responsibility when an agent acts wrongly, preventing manipulation, supervising systems working at machine speed and telling customers whether they deal with a human or a machine. Its 2025 FREE-AI framework already says banks stay liable for customer losses. A 2025 RBI survey found only 15% of AI users applied explainability tools. Banks are asked to cap agent autonomy and define human checkpoints.",
+      "whatHappened": "The RBI's Report on Trend and Progress of Banking in India 2025-26, released on December 28 and reported on December 29, says technology \"is moving from being an enabler of banking to shaping its architecture\" and that AI is moving towards greater autonomy, with agents that work across systems, weigh alternatives and act with limited human involvement. It lists open questions: fixing responsibility when an agent acts incorrectly, preventing agents from being manipulated, supervising systems operating at machine speed and ensuring customers know whether they are dealing with a human or a machine. It warns that speed, concentration of dependencies and opacity could amplify risks. Under its voluntary guidance on responsible AI, banks should judge whether a task suits autonomous operation, set clear limits on an agent's independence, define when a human must step in and monitor agents' actions. The report also says the RBI itself uses machine-learning models in supervision, for KYC compliance, governance and social-media checks.",
+      "whyToday": "Background: on August 13, 2025 an RBI committee published the Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI), setting out seven principles (\"sutras\") and 26 recommendations, including a board-approved AI policy, an AI incident-reporting framework and a liability rule under which regulated entities remain liable for customer losses. An RBI survey of regulated entities between February and May 2025 found 67% exploring at least one generative-AI use case, but only 15% of AI users using interpretation tools such as SHAP or LIME and 35% validating models for bias. The 2025-26 report names credit assessment, customer support, marketing and cybersecurity among banks' current uses of AI.",
+      "whyCare": "Banks: deploying an agent that can initiate payments or change account settings now needs a written decision on what it may do alone, when a human intervenes and who answers for errors; transaction monitoring must separate what a customer authorised from what an agent started with valid credentials. Customers: in disputes, the key question becomes whether you authorised the agent's action; the FREE-AI framework places liability on the bank. Technology vendors: dependence on a few model providers is a named concentration risk, so expect due-diligence and exit-plan demands. Boards and auditors: AI governance becomes a supervisory item, not just an IT matter.",
+      "whatNext": "The guidance is voluntary for now. Watch whether the RBI turns the FREE-AI recommendations, such as AI incident reporting and the liability framework, into directions, and how banks disclose AI use in annual reports.",
+      "deepDiveRead": "## Background\nMost AI in Indian banks today is assistive: a chatbot answers a question, a model scores a loan application and a person decides. Agentic AI is different. An agent can be given a goal, such as \"move my idle balance into the best deposit\", and then log in, compare options and execute, across several systems, without a human approving each step. The RBI's Trend and Progress report for 2025-26 is the first time the central bank has set out the supervisory problems this creates.\n\n## The numbers in context\n- **7 sutras, 26 recommendations**: the RBI's FREE-AI framework of August 13, 2025, which includes a liability rule that regulated entities remain liable for customer losses.\n- **67%**: regulated entities exploring at least one generative-AI use case in the RBI's February-May 2025 survey.\n- **15%**: AI users that applied explainability tools such as SHAP or LIME; only **35%** validated models for bias, mostly at development rather than deployment.\n- **15.6% and 13.7%**: shares of AI applications in customer support and credit underwriting, the two most common uses in that survey.\n\n## What it means\nThe report's hardest question is about authorisation. Fraud controls are built to ask whether the person using valid credentials is the customer. With an agent, valid credentials are used legitimately by software, so the question becomes what the customer authorised the agent to do. A bank that cannot answer that will struggle to settle disputes, and under the FREE-AI liability principle the default loser is the bank.\nSecond, speed changes supervision. An agent that makes a wrong call can repeat it thousands of times before anyone notices, so controls must be automated limits, not after-the-fact reviews. Third, concentration: if many banks use agents built on the same few models, a single flaw or manipulation technique could hit the system at once.\nWhat the headline misses is that the RBI is not discouraging adoption. It calls AI a capability to be \"responsibly harnessed rather than merely a risk to be contained\". The message is sequencing: governance first, autonomy second. Banks that deploy agents before writing down limits and escalation rules will find the regulator's expectations arrive after the incidents.\n\n## What to watch\n- Whether FREE-AI's AI incident-reporting framework and liability rules become binding directions.\n- **Annual reports for FY27**: banks' disclosures of AI use and governance, which FREE-AI recommends.\n- How bank customer agreements start to define authorised agent actions.\n",
+      "keyNumbers": [
+        {
+          "label": "Entities exploring generative AI (RBI survey, 2025)",
+          "value": "67%",
+          "trendNote": "Survey of regulated entities, February to May 2025"
+        },
+        {
+          "label": "AI users applying explainability tools",
+          "value": "15%",
+          "trendNote": "Tools such as SHAP or LIME; a gap the RBI flags"
+        },
+        {
+          "label": "AI users validating for bias",
+          "value": "35%",
+          "trendNote": "Mostly at development, not after deployment"
+        },
+        {
+          "label": "FREE-AI recommendations",
+          "value": "26",
+          "trendNote": "Under 7 principles, published August 13, 2025"
+        }
+      ],
+      "knowledgeChain": [
+        "Agentic AI",
+        "FREE-AI framework",
+        "Explainability (SHAP, LIME)",
+        "Third-party concentration risk",
+        "Customer authorisation"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Are banks already using autonomous agents?",
+          "a": "The report says AI is moving towards greater autonomy and is used in credit assessment, customer support, marketing and cybersecurity. It does not give a count of banks running fully autonomous agents; the concern is forward-looking."
+        },
+        {
+          "q": "If a bank's AI makes a mistake with my money, who pays?",
+          "a": "The RBI's FREE-AI framework says regulated entities remain liable for customer losses, with a graded approach where safety mechanisms are in place. The new report asks banks to define what customers authorise agents to do, which will matter in disputes."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Which RBI publication flagged accountability risks from autonomous AI agents in December 2026?",
+          "options": [
+            "Monetary Policy Report",
+            "Report on Trend and Progress of Banking in India 2025-26",
+            "Annual Report",
+            "Payments Vision"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Trend and Progress report for 2025-26, released December 28."
+        },
+        {
+          "question": "In the RBI's 2025 survey, what share of AI users applied explainability tools?",
+          "options": [
+            "67%",
+            "35%",
+            "50%",
+            "15%"
+          ],
+          "answerIndex": 3,
+          "explanation": "15%; 67% was the share exploring generative AI and 35% validated for bias."
+        },
+        {
+          "question": "Under the FREE-AI framework, who remains liable for customer losses from AI?",
+          "options": [
+            "The regulated entity",
+            "The model vendor",
+            "The customer",
+            "The RBI"
+          ],
+          "answerIndex": 0,
+          "explanation": "Regulated entities remain liable, with a graded approach where safety mechanisms exist."
+        }
+      ],
+      "timeMachine": {
+        "today": "The RBI asks banks to set limits and human checkpoints before deploying autonomous AI agents.",
+        "future": "Possible conversion of FREE-AI recommendations into binding directions.",
+        "pastEvents": [
+          {
+            "period": "February-May 2025",
+            "headline": "RBI surveys AI use",
+            "detail": "67% of regulated entities explore generative AI; 15% use explainability tools."
+          },
+          {
+            "period": "August 13, 2025",
+            "headline": "FREE-AI framework published",
+            "detail": "Seven sutras and 26 recommendations, including AI incident reporting and a liability rule."
+          },
+          {
+            "period": "December 28, 2026",
+            "headline": "Trend and Progress report",
+            "detail": "RBI sets out accountability questions for autonomous AI agents."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "The Tribune (ANI): RBI flags accountability risks as autonomous AI agents gain ground in banking",
+          "url": "https://www.tribuneindia.com/news/business/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking"
+        },
+        {
+          "label": "AI Affairs: RBI warns banks over autonomous AI accountability",
+          "url": "https://www.aiaffairs.com/government/rbi-autonomous-ai-agents-banking-accountability/"
+        },
+        {
+          "label": "KPMG: RBI's FREE-AI committee report in the financial sector",
+          "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/09/rbis-free-ai-committee-report-in-the-financial-sector.pdf"
+        },
+        {
+          "label": "RBI press releases: Trend and Progress report listing, December 28",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "neutral",
+      "social": {
+        "heroKicker": "AI users applying explainability tools",
+        "heroValue": "15%",
+        "heroLabel": "of AI-using lenders in the RBI's 2025 survey, as agents that act on their own arrive.",
+        "hook": "The RBI wants banks to decide who answers for an AI agent before deploying one.",
+        "insights": [
+          "The key dispute question becomes: what did the customer authorise the agent to do?",
+          "An agent's error can repeat thousands of times at machine speed.",
+          "Under FREE-AI, the bank, not the vendor, stays liable for customer losses."
+        ],
+        "watch": "Whether FREE-AI's incident-reporting and liability rules become binding directions."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 4
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/8962332/pexels-photo-8962332.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A couple moving into a new rental house as a real estate agent places a sign outside.",
+        "credit": "Ivan S",
+        "creditUrl": "https://www.pexels.com/@ivan-s"
+      }
+    },
+    {
+      "headline": "India's new monthly services index grew 9.9% in October, with 20 of 22 sectors up",
+      "whatsappHeadline": "Services output up 9.9% in October 📊",
+      "notificationHeadline": "Services index: 9.9% growth in October",
+      "slug": "index-of-services-production-october-2026-9-9-percent-mospi",
+      "category": "Economy",
+      "summary": "MoSPI's trial Index of Services Production rose 9.9% year on year in October 2026, faster than 8.6% in September, with 20 of 22 sub-sectors growing. The release, on December 29, also widened coverage to about 78% of services output. It gives India its first monthly gauge of the sector that makes up most of the economy, and it is telling a stronger story than industry.",
+      "quickRead": "The Index of Services Production, a monthly trial index MoSPI began in July 2026, stood at 128.5 in October against 116.9 a year earlier, growth of 9.9%, up from 8.6% in September. Fourteen of 22 sub-sectors grew in double digits, led by administrative and support services (20.8%) and water transport (19%). Coverage rose to about 78.4% of services gross value added from about 57%. For comparison, industrial output grew 2.8% in November.",
+      "whatHappened": "The Ministry of Statistics and Programme Implementation released the Index of Services Production (ISP) for October 2026 on December 29. The index, on a 2024-25 base, stood at 128.5 against 116.9 in October 2025, growth of 9.9%, compared with 8.6% in September. Of 22 sub-sectors, 20 grew and 14 grew by more than 10%. The fastest were administrative and support services (20.8%), water transport (19%), road transport (18.8%), arts, entertainment and recreation (17.8%) and real estate (17.3%). This release added three sub-sectors on a trial basis (human health and care, education, and public administration and defence), raising coverage to about 78.4% of services gross value added (GVA) from about 57.24% when the index began.",
+      "whyToday": "Background: services make up most of India's GVA, yet until 2026 the only monthly activity gauges were the Index of Industrial Production (IIP) for factories, mines and power, and private purchasing managers' surveys. MoSPI said in April it would launch a services index drawing on GST data, and began compiling a monthly trial ISP for the formal sector from July 2026 with 19 sub-sectors. On October 6, 2026 it published an approach paper for comments on widening the scope, which led to the three new sub-sectors in this release. Several sub-sectors, including ownership of dwellings, financial services other than banking and insurance, and personal services, are still excluded for lack of data.",
+      "whyCare": "Banks: 9.9% activity growth supports credit demand in transport, real estate and business services. Economists and the RBI: a monthly services gauge narrows the guesswork in nowcasting GDP; a strong services print alongside weak industry and 6.17% inflation complicates the rate debate. Markets: transport and real estate strength matters for logistics, housing finance and REITs. Government: a monthly services reading helps track the formal economy between GDP releases.",
+      "whatNext": "If MoSPI keeps the same two-month lag, the November ISP would follow in late January. The next GDP estimate for October-December comes at the end of February 2027. Watch whether ISP growth stays near 10% as November factory output slowed to 2.8%, and how MoSPI firms up the trial sub-sectors.",
+      "deepDiveRead": "## Background\nIndia's GDP is mostly services, but its monthly data have always been mostly about industry. The IIP tracks factories, mines and electricity every month; services, from trucking and shipping to real estate and business outsourcing, were visible only in quarterly GDP. MoSPI's Index of Services Production fills that gap. It started as a monthly trial index in July 2026 with 19 sub-sectors covering about 57% of services GVA, and the October release, published on December 29, widened coverage to about 78.4%.\n\n## The numbers in context\n- **9.9%**: year-on-year growth in October 2026, up from **8.6%** in September.\n- **128.5**: index value in October, against **116.9** in October 2025 (base 2024-25 = 100).\n- **20 of 22**: sub-sectors that grew; **14** grew by more than 10%.\n- **20.8%**: growth in administrative and support services, the fastest; water transport **19%**, road transport **18.8%**, real estate **17.3%**.\n- **78.4%**: share of services GVA now covered, from about **57.24%** at launch.\n- **2.8%**: growth in industrial output in November, a month later than the ISP reading, so the comparison is indicative.\n\n## What it means\nThe first message is breadth. Growth is not driven by one or two sectors: 14 of 22 sub-sectors grew in double digits. Road and water transport both grew near 19%. Administrative and support services, which includes staffing and outsourcing, is the fastest.\nThe second is the gap with industry. A services sector near 10% and factory output near 3% points to an economy where demand is being met by services and where manufacturing remains the weak link, which matters for the RBI as it weighs rate rises against growth.\nCaution is needed. The index is a trial with only months of history, it covers the formal sector and leans on GST data, and the three newest sub-sectors are experimental. The releases reported so far do not say whether the index measures real volumes or nominal values; with inflation above 6%, that difference is large. It is a useful new signal, not yet a settled one.\n\n## What to watch\n- **Next release**: the November ISP (late January if the current lag holds), to see whether growth holds near 10%.\n- **End-February 2027**: the October-December GDP estimate, the first quarter for which the ISP can be checked against national accounts.\n- MoSPI's finalisation of the trial sub-sectors and any methodology note on deflation.\n",
+      "keyNumbers": [
+        {
+          "label": "Services index growth, October 2026",
+          "value": "9.9%",
+          "previousValue": "8.6%",
+          "previousLabel": "September 2026",
+          "trendNote": "Year on year; trial index begun in July 2026"
+        },
+        {
+          "label": "Index value, October 2026",
+          "value": "128.5",
+          "previousValue": "116.9",
+          "previousLabel": "October 2025",
+          "trendNote": "Base 2024-25 = 100"
+        },
+        {
+          "label": "Sub-sectors with double-digit growth",
+          "value": "14 of 22",
+          "trendNote": "20 of 22 grew"
+        },
+        {
+          "label": "Coverage of services GVA",
+          "value": "78.4%",
+          "previousValue": "57.24%",
+          "previousLabel": "At launch",
+          "trendNote": "Three trial sub-sectors added"
+        }
+      ],
+      "knowledgeChain": [
+        "Index of Services Production",
+        "Gross value added (GVA)",
+        "Index of Industrial Production",
+        "Base year",
+        "Nowcasting"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Why didn't India have a services index before?",
+          "a": "Services are hard to measure monthly because output is spread across millions of firms with no single physical unit. GST data now make it possible to track formal-sector activity each month, which MoSPI uses for the trial index."
+        },
+        {
+          "q": "Does 9.9% mean GDP will grow near 10%?",
+          "a": "No. The index is a trial, covers about 78% of services GVA, leaves out several sub-sectors and may not be fully adjusted for prices. Industry is growing much more slowly. It signals strong services activity, not a GDP forecast."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What was the ISP's year-on-year growth in October 2026?",
+          "options": [
+            "8.6%",
+            "2.8%",
+            "9.9%",
+            "20.8%"
+          ],
+          "answerIndex": 2,
+          "explanation": "9.9%, up from 8.6% in September."
+        },
+        {
+          "question": "Which sub-sector grew fastest in October?",
+          "options": [
+            "Administrative and support services",
+            "Real estate",
+            "Water transport",
+            "Education"
+          ],
+          "answerIndex": 0,
+          "explanation": "Administrative and support services grew 20.8%."
+        },
+        {
+          "question": "What share of services GVA does the ISP now cover?",
+          "options": [
+            "57.24%",
+            "100%",
+            "65%",
+            "78.4%"
+          ],
+          "answerIndex": 3,
+          "explanation": "About 78.4%, after adding three trial sub-sectors; it covered about 57% at launch."
+        }
+      ],
+      "timeMachine": {
+        "today": "The trial services index grows 9.9% in October and widens coverage to 78.4% of services GVA.",
+        "future": "The November ISP reading, then October-December GDP at end-February 2027.",
+        "pastEvents": [
+          {
+            "period": "July 2026",
+            "headline": "Trial ISP begins",
+            "detail": "MoSPI starts a monthly services index with 19 sub-sectors covering about 57% of services GVA."
+          },
+          {
+            "period": "October 6, 2026",
+            "headline": "Approach paper",
+            "detail": "MoSPI seeks comments on widening the index's scope."
+          },
+          {
+            "period": "December 29, 2026",
+            "headline": "October release",
+            "detail": "9.9% growth; three sub-sectors added on trial."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "The Hans India: Services sector growth quickens to 9.9% in October",
+          "url": "https://www.thehansindia.com/business/services-sector-growth-quickens-to-99-in-oct-1157443"
+        },
+        {
+          "label": "NationPress: India services sector grows 9.9% in October",
+          "url": "https://www.nationpress.com/all/services-output-jumps-99percent-in-october"
+        },
+        {
+          "label": "CNBC-TV18 via TradingView: Key triggers before the December 30 session",
+          "url": "https://www.tradingview.com/news/cnbctv:a1f4acb71094b:0/"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "positive",
+      "social": {
+        "heroKicker": "Services index growth, October",
+        "heroValue": "9.9%",
+        "heroLabel": "year on year in MoSPI's new monthly services index, up from 8.6% in September.",
+        "hook": "India finally has a monthly services gauge, and it is far stronger than factories.",
+        "insights": [
+          "14 of 22 sub-sectors grew in double digits: growth is broad, not narrow.",
+          "Road and water transport grew near 19% as trade routes lengthened.",
+          "A trial index: coverage just rose to 78% and price adjustment is unclear."
+        ],
+        "watch": "Next: the November services index reading, and October-December GDP at end-February 2027."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 3
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/19224101/pexels-photo-19224101.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A woman refuels an auto rickshaw at a gas station, showcasing everyday life in India.",
+        "credit": "GOWTHAM AGM",
+        "creditUrl": "https://www.pexels.com/@gowtham-agm-609630353"
+      }
+    },
+    {
+      "headline": "Washington's offshoring review reaches companies' own Indian centres, not just IT outsourcers",
+      "whatsappHeadline": "US reviews offshoring; India's GCCs in focus 🇺🇸",
+      "notificationHeadline": "US offshoring review puts GCCs on notice",
+      "slug": "us-offshoring-memo-cea-review-february-7-india-gcc-it-services",
+      "category": "World",
+      "summary": "A White House memorandum signed on December 24 orders the Council of Economic Advisers to report by February 7 on how many American white-collar jobs have moved abroad, including to companies' own overseas centres, and a second review by March 24 on curbing offshoring by federal contractors. Nothing is banned yet, but the review reaches the global capability centre model US companies use in India, and Indian IT shares fell on December 29.",
+      "quickRead": "A presidential memorandum signed on December 24 asks the US Council of Economic Advisers to assess, within 45 days, the extent of white-collar job offshoring, including to companies' own overseas centres, and a second review by March 24 on whether presidential powers can restrict offshoring by federal contractors. The White House estimates nearly 1,800 US corporate capability centres abroad employ about 2 million people. No ban is in place, but IT and banking stocks led Indian markets lower on December 29.",
+      "whatHappened": "A presidential memorandum signed on December 24, 2026 directs the chairman of the Council of Economic Advisers to assess within 45 days, by February 7, 2027, the extent of white-collar job offshoring, the industries and occupations most affected and the effect on US jobs and wages. It covers work done by third-party contractors and by companies' own overseas operations. A second review, due March 24, 2027, will examine whether existing presidential authority can restrict offshoring by federal contractors and subcontractors, which could lead to an executive order. The White House estimates nearly 1,800 US corporate global capability centres (GCCs) abroad employing about 2 million people. Labour Secretary Keith Sonderling said his department would use \"every tool at its disposal\". On December 29, India's Sensex fell 337 points to 82,181.98, with analysts at Motilal Oswal citing selling in heavyweight IT and banking stocks.",
+      "whyToday": "Background: the memo cites Kroger's plan to cut 3,000 US corporate jobs, 37% of its corporate workforce, while opening an office in Bengaluru. It follows months of pressure on Indian IT: on October 8 the US Labour Department suspended Microsoft, Cognizant, Infosys and five other companies from its permanent labour certification programme, and Vice President JD Vance has accused Microsoft of relying on foreign workers while laying off Americans. Indian IT firms are already growing slowly: Infosys, which earns about 54.6% of its revenue from North America, has cut its FY27 constant-currency growth guidance to 1-2%. GCCs, where US companies run their own technology and back-office work in India, are the alternative to outsourcing.",
+      "whyCare": "IT services companies: a curb on offshoring by federal contractors would hit firms with US government-linked work first; broader action would reach commercial clients. GCC operators and employees: the review explicitly covers companies' own overseas centres, the model many US companies use in India. Commercial real estate and REITs: office demand from GCCs underpins leasing in India's technology hubs. Banks: exposure through office developers, REITs and salaried tech borrowers in home and personal loans. The rupee and current account: services exports are a major source of foreign exchange; any slowdown matters with the rupee near 93.6 per dollar.",
+      "whatNext": "The CEA's report is due February 7, 2027 and the federal-contractor review March 24, 2027. Watch January results of Indian IT firms for client commentary, any US legislation on outsourcing, and whether US companies slow GCC expansion announcements.",
+      "deepDiveRead": "## Background\nFor two decades, US companies sent work to India mainly through outsourcers such as TCS and Infosys. In recent years, more have set up their own global capability centres instead: wholly owned offices running technology, analytics, finance and support functions. The White House memorandum of December 24 is the first US policy action aimed squarely at both routes. It orders a study first and restrictions later, if at all.\n\n## The numbers in context\n- **February 7, 2027**: deadline for the Council of Economic Advisers' review of offshoring, 45 days from the memo.\n- **March 24, 2027**: deadline for the review of restricting offshoring by federal contractors and subcontractors.\n- **About 1,800**: US corporate capability centres abroad, by the White House's estimate, employing about **2 million** people, roughly 1,100 people per centre on average (Why Today's calculation).\n- **3,000**: US jobs Kroger plans to cut, **37%** of its corporate workforce, while opening an office in Bengaluru.\n- **54.6%**: share of Infosys's revenue from North America; its FY27 growth guidance is **1-2%** in constant currency.\n\n## What it means\nThe legal reach is narrow for now. The only restriction under study is on federal contractors, which covers a slice of US corporate work. The White House cannot easily stop private companies from hiring abroad without legislation. But the memo's significance is in what it names: companies' own overseas operations, not just outsourcers. That puts the GCC model, through which US companies employ staff in India directly, in the political spotlight.\nThe second-order effects run through Indian finance. Office REITs and developers depend on GCC leasing; staffing firms and salaried tech workers are large borrower groups for banks; and services exports help fund India's current account at a time when the rupee is near 93.6 per dollar. Companies may not cancel plans, but even a pause in new GCC announcements while the review runs would show up in hiring and leasing in 2027.\nThere is no close precedent of a US administration directly targeting captive offshore centres, so investors are pricing uncertainty rather than a known rule.\n\n## What to watch\n- **January 2027**: December-quarter results and commentary from TCS, Infosys, Wipro and HCLTech.\n- **February 7, 2027**: the CEA's offshoring report.\n- **March 24, 2027**: the federal-contractor review and any executive order.\n- Office leasing and GCC announcements in early 2027.\n",
+      "keyNumbers": [
+        {
+          "label": "US corporate capability centres abroad",
+          "value": "About 1,800",
+          "trendNote": "White House estimate; about 2 million employees"
+        },
+        {
+          "label": "CEA review deadline",
+          "value": "Feb 7, 2027",
+          "trendNote": "45 days from the December 24 memo"
+        },
+        {
+          "label": "Infosys revenue from North America",
+          "value": "54.6%",
+          "trendNote": "FY27 constant-currency guidance cut to 1-2%"
+        },
+        {
+          "label": "Sensex close, Dec 29",
+          "value": "82,181.98",
+          "previousValue": "-337 points",
+          "previousLabel": "Daily change",
+          "trendNote": "IT and banking stocks led selling"
+        }
+      ],
+      "knowledgeChain": [
+        "Global capability centre (GCC)",
+        "Offshoring",
+        "Presidential memorandum",
+        "Services exports",
+        "Permanent labour certification (PERM)"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Has the US banned offshoring to India?",
+          "a": "No. The memo orders reviews: one on how much white-collar work has moved abroad, due February 7, and one on whether federal contractors' offshoring can be restricted, due March 24. Any restriction would come later and would initially cover federal contractors."
+        },
+        {
+          "q": "Why does this matter to a banker?",
+          "a": "GCC growth supports office leasing, REIT income, tech salaries and services exports. Banks lend to developers and REITs and to salaried tech workers, and services exports support the rupee. A slowdown in GCC expansion would touch all of these."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "By when must the US Council of Economic Advisers report on offshoring?",
+          "options": [
+            "December 31, 2026",
+            "February 7, 2027",
+            "March 24, 2027",
+            "April 1, 2027"
+          ],
+          "answerIndex": 1,
+          "explanation": "Within 45 days of the December 24 memo, by February 7, 2027."
+        },
+        {
+          "question": "The second review, due March 24, 2027, covers offshoring by:",
+          "options": [
+            "All US companies",
+            "Indian IT firms only",
+            "Banks",
+            "Federal contractors and subcontractors"
+          ],
+          "answerIndex": 3,
+          "explanation": "It examines whether presidential authority can restrict offshoring by federal contractors."
+        },
+        {
+          "question": "How many people do US corporate capability centres abroad employ, by the White House estimate?",
+          "options": [
+            "About 2 million",
+            "About 200,000",
+            "About 20 million",
+            "About 1,800"
+          ],
+          "answerIndex": 0,
+          "explanation": "About 2 million people in nearly 1,800 centres."
+        }
+      ],
+      "timeMachine": {
+        "today": "The US begins a review of white-collar offshoring that covers companies' own overseas centres.",
+        "future": "CEA report by February 7, 2027; federal-contractor review by March 24, 2027.",
+        "pastEvents": [
+          {
+            "period": "October 8, 2026",
+            "headline": "Labour certification suspensions",
+            "detail": "US Labour Department suspends Microsoft, Cognizant, Infosys and five others from the permanent labour certification programme."
+          },
+          {
+            "period": "December 24, 2026",
+            "headline": "Offshoring memo signed",
+            "detail": "White House orders reviews of white-collar job offshoring."
+          },
+          {
+            "period": "December 29, 2026",
+            "headline": "Indian markets fall",
+            "detail": "Sensex falls 337 points as IT and banking stocks lead selling."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "Upstox: Trump's US jobs push: what it means for Indian IT and GCC stocks",
+          "url": "https://upstox.com/news/market-news/stocks/trump-s-us-jobs-push-what-it-means-for-indian-it-and-gcc-stocks/article-205662/"
+        },
+        {
+          "label": "TIKR: Trump moves to stop the corporate offshoring of white-collar jobs",
+          "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?tlnk=yf-261229-m4wvcc69"
+        },
+        {
+          "label": "Business Standard: Stock market close, December 29",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+        },
+        {
+          "label": "Business Recorder (Reuters): India rupee hits over one-month low, recovers",
+          "url": "https://www.brecorder.com/news/40455833/india-rupee-hits-over-one-month-low-recovers-to-end-little-changed"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "caution",
+      "social": {
+        "heroKicker": "US capability centres abroad",
+        "heroValue": "About 1,800",
+        "heroLabel": "employing about 2 million people, per the White House: now the subject of a US offshoring review.",
+        "hook": "Washington's review names companies' own overseas centres, not just outsourcers.",
+        "insights": [
+          "Nothing is banned yet: the first restriction studied covers only federal contractors.",
+          "GCC demand feeds Indian office leasing, REIT income and tech jobs.",
+          "Services exports matter more with the rupee near 93.6 per dollar."
+        ],
+        "watch": "February 7, 2027: the US Council of Economic Advisers' offshoring report."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 4
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/4594990/pexels-photo-4594990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Close-up of a vintage typewriter writing 'Offshore Company' on a paper sheet.",
+        "credit": "Markus Winkler",
+        "creditUrl": "https://www.pexels.com/@markus-winkler-1430818"
+      }
+    },
+    {
+      "headline": "No crypto law is coming: India will keep regulating it through tax and anti-laundering rules",
+      "whatsappHeadline": "No crypto law; tax and AML rules stay 🪙",
+      "notificationHeadline": "Govt rules out crypto exchange law",
+      "slug": "no-comprehensive-crypto-framework-rajya-sabha-30-percent-tax-pmla",
+      "category": "Policy",
+      "summary": "The government told the Rajya Sabha on December 29 that it does not propose a comprehensive regulatory framework for crypto exchanges and that crypto assets, including stablecoins, remain unregulated. Instead, India will keep controlling the sector through a 30% tax, 1% TDS, anti-money-laundering registration and new reporting rules. The number of taxpayers declaring crypto income has nearly quadrupled in two years.",
+      "quickRead": "Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha on December 29 that the government \"does not propose to introduce a comprehensive regulatory framework\" for crypto exchanges, and that crypto assets including stablecoins are unregulated. Exchanges stay under anti-money-laundering rules since March 2023, gains are taxed at 30% with 1% TDS, and a new crypto transaction reporting rule applies from April 2026. Taxpayers reporting crypto in returns rose from 1.75 lakh to 6.92 lakh in two assessment years.",
+      "whatHappened": "Replying in writing to Unstarred Question No. 857 from S.R. Sivalingam in the Rajya Sabha on December 29, Minister of State for Finance Pankaj Chaudhary said: \"The Government does not propose to introduce a comprehensive regulatory framework for cryptocurrency exchanges.\" He said crypto assets, including stablecoins, are unregulated in India. He listed existing controls: a March 7, 2023 notification bringing virtual digital asset service providers under the Prevention of Money Laundering Act as reporting entities that must register with FIU-IND; updated FIU-IND guidelines of January 8, 2026 covering the travel rule, customer due diligence and sanctions screening; a 30% tax on gains and 1% TDS from the Finance Act, 2022, applying whether trades happen on Indian or overseas exchanges; and Section 509 of the Income-tax Act, 2025, under which prescribed entities must file crypto transaction statements from April 1, 2026, with the first due May 31, 2027. Taxpayers disclosing crypto transactions in returns rose from 1.75 lakh in AY 2023-24 to 6.92 lakh in AY 2025-26.",
+      "whyToday": "Background: India has never settled on a crypto law; a promised government discussion paper has been repeatedly delayed. Instead, the government built controls piece by piece: tax in 2022, anti-money-laundering registration in 2023, tighter FIU guidelines in January 2026 and reporting rules from April 2026. The Parliamentary Standing Committee on Finance adopted a draft report on digital assets on December 16, 2026; its chairman, Bhartruhari Mahtab, said legalising them now would be the wrong step. No crypto bill is listed for the Winter Session, which opened on December 21.",
+      "whyCare": "Banks: crypto exchanges remain lawful but unregulated businesses, so banks must apply enhanced due diligence on exchange accounts and watch for mule activity. Investors: there is no investor protection framework, deposit insurance or regulator to complain to; losses on unregulated platforms are hard to recover. Exchanges: registration with FIU-IND and tax deduction remain the price of operating; the ministry says income from overseas platforms is taxable too. Payments and stablecoin projects: with stablecoins unregulated, rupee-linked or dollar stablecoin services have no licensing route. Tax department: the 1% TDS and new reporting statements give it a growing trail of transactions.",
+      "whatNext": "The first crypto transaction statements under Section 509 are due May 31, 2027. Watch the Standing Committee's final report, the February 1 Budget for any change to the 30% tax or 1% TDS, and whether India commits to the OECD's Crypto-Asset Reporting Framework.",
+      "deepDiveRead": "## Background\nMost large economies have chosen either to license crypto exchanges or to ban them. India has done neither. It taxes crypto heavily, brings exchanges under money-laundering law and watches transactions, but it has no law that defines who may run an exchange, how customer assets must be held or who protects investors. The December 29 Rajya Sabha reply makes that choice explicit: no comprehensive framework is planned.\n\n## The numbers in context\n- **30%**: flat tax on gains from crypto transfers, plus **1% TDS** on transactions, both from the Finance Act, 2022.\n- **6.92 lakh**: taxpayers disclosing crypto transactions in AY 2025-26, up from **1.75 lakh** in AY 2023-24, about four times (Why Today's calculation).\n- **March 7, 2023**: date exchanges became reporting entities under the anti-money-laundering law.\n- **May 31, 2027**: first deadline for crypto transaction statements under Section 509 of the new Income-tax Act.\n\n## What it means\nThe government is regulating crypto as a tax and crime-prevention problem, not as a financial-stability or investor-protection one. That has a logic: a licensing law would give crypto a legitimacy that the RBI has repeatedly cautioned against, and the 30% tax plus 1% TDS has made trading costly enough to limit speculation while creating a data trail. The fourfold rise in taxpayers declaring crypto income shows the trail is working.\nThe gaps are elsewhere. Investors on unregistered offshore platforms have no recourse, and the Standing Committee's figures, as reported, point to about ₹2,243 crore lost in crypto frauds across 2,380 complaints in 2026. Stablecoins have no licensing route in India, which keeps payment innovation in this area outside the formal system. For banks, the practical meaning is that exchange accounts remain high-risk relationships to be monitored, not licensed businesses to be relied on.\nThe uncomfortable implication is that the status quo depends on tax and blocking to keep activity onshore. If users shift to overseas platforms or self-custody wallets, both the tax trail and anti-money-laundering controls weaken.\n\n## What to watch\n- **February 1, 2027**: the Union Budget, for any change to the 30% tax or 1% TDS.\n- The Standing Committee on Finance's final report on digital assets.\n- Whether India joins the OECD Crypto-Asset Reporting Framework for cross-border data.\n- **May 31, 2027**: first crypto transaction statements under Section 509.\n",
+      "keyNumbers": [
+        {
+          "label": "Taxpayers declaring crypto, AY 2025-26",
+          "value": "6.92 lakh",
+          "previousValue": "1.75 lakh",
+          "previousLabel": "AY 2023-24",
+          "trendNote": "About four times in two years"
+        },
+        {
+          "label": "Tax on crypto gains",
+          "value": "30%",
+          "trendNote": "Plus 1% TDS on transactions since 2022"
+        },
+        {
+          "label": "Exchanges under PMLA since",
+          "value": "Mar 7, 2023",
+          "trendNote": "Must register with FIU-IND"
+        },
+        {
+          "label": "First crypto reporting deadline",
+          "value": "May 31, 2027",
+          "trendNote": "Section 509, Income-tax Act, 2025"
+        }
+      ],
+      "knowledgeChain": [
+        "Virtual digital asset (VDA)",
+        "FIU-IND registration",
+        "Tax deducted at source (TDS)",
+        "Stablecoin",
+        "Crypto-Asset Reporting Framework"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Is crypto illegal in India?",
+          "a": "No. Buying, selling and holding crypto is legal, but the assets are unregulated: there is no investor protection regime. Gains are taxed at 30% and exchanges must register under anti-money-laundering law."
+        },
+        {
+          "q": "Does this make stablecoins safe to use?",
+          "a": "No. The government said stablecoins are unregulated in India, so there is no licensed issuer, reserve requirement or regulator. Users bear the full risk."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What did the government tell the Rajya Sabha on December 29 about crypto exchanges?",
+          "options": [
+            "A licensing law is coming in 2027",
+            "Exchanges will be banned",
+            "It does not propose a comprehensive regulatory framework",
+            "SEBI will regulate them"
+          ],
+          "answerIndex": 2,
+          "explanation": "The government does not propose a comprehensive regulatory framework for crypto exchanges."
+        },
+        {
+          "question": "Since when have crypto service providers been reporting entities under the PMLA?",
+          "options": [
+            "March 7, 2023",
+            "April 1, 2022",
+            "January 8, 2026",
+            "April 1, 2026"
+          ],
+          "answerIndex": 0,
+          "explanation": "A notification of March 7, 2023 brought them under the anti-money-laundering law."
+        },
+        {
+          "question": "How many taxpayers disclosed crypto transactions in AY 2025-26?",
+          "options": [
+            "1.75 lakh",
+            "2,380",
+            "2,243",
+            "6.92 lakh"
+          ],
+          "answerIndex": 3,
+          "explanation": "6.92 lakh, up from 1.75 lakh in AY 2023-24."
+        }
+      ],
+      "timeMachine": {
+        "today": "The government rules out a comprehensive crypto exchange law and keeps tax and AML controls.",
+        "future": "First Section 509 crypto statements due May 31, 2027; Budget on February 1.",
+        "pastEvents": [
+          {
+            "period": "2022",
+            "headline": "Crypto tax regime",
+            "detail": "Finance Act, 2022 brings a 30% tax on gains and 1% TDS."
+          },
+          {
+            "period": "March 7, 2023",
+            "headline": "PMLA coverage",
+            "detail": "Crypto service providers become reporting entities and must register with FIU-IND."
+          },
+          {
+            "period": "January 8, 2026",
+            "headline": "FIU guidelines updated",
+            "detail": "Travel rule, due diligence and sanctions screening tightened."
+          },
+          {
+            "period": "April 1, 2026",
+            "headline": "Reporting rule starts",
+            "detail": "Section 509 of the Income-tax Act, 2025 requires crypto transaction statements."
+          },
+          {
+            "period": "December 16, 2026",
+            "headline": "Committee adopts draft report",
+            "detail": "Standing Committee on Finance's chairman says legalising digital assets now would be wrong."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "The Crypto Times: No crypto regulation framework for exchanges, stablecoins unregulated: Govt in Rajya Sabha",
+          "url": "https://www.cryptotimes.io/2026/12/29/no-crypto-regulation-framework-for-exchanges-in-india-stablecoins-unregulated-govt-in-rajya-sabha/"
+        },
+        {
+          "label": "Particle: India rules out full crypto regulation while keeping AML, tax and reporting controls",
+          "url": "https://particle.news/story/india-rules-out-full-crypto-regulation-while-keeping-aml-tax-and-reporting-controls"
+        }
+      ],
+      "readMinutes": 5,
+      "sentiment": "neutral",
+      "social": {
+        "heroKicker": "Taxpayers declaring crypto income",
+        "heroValue": "6.92 lakh",
+        "heroLabel": "in AY 2025-26, up from 1.75 lakh two years earlier, as India regulates crypto through tax, not law.",
+        "hook": "India won't license crypto exchanges; it will tax and track them instead.",
+        "insights": [
+          "Stablecoins are officially unregulated: no licensing route exists.",
+          "30% tax and 1% TDS create a data trail but no investor protection.",
+          "Banks must still treat exchange accounts as high-risk relationships."
+        ],
+        "watch": "February 1, 2027: the Budget, for any change to the 30% crypto tax or 1% TDS."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 2
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/6764230/pexels-photo-6764230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Closeup of three Bitcoin coins on a shimmering gold glitter background, symbolizing digital wealth.",
+        "credit": "Alesia  Kozik",
+        "creditUrl": "https://www.pexels.com/@alesiakozik"
+      }
+    },
+    {
+      "headline": "SEBI makes bond apps say it plainly: 'fixed returns are not guaranteed returns'",
+      "whatsappHeadline": "Bond apps must warn: fixed isn't guaranteed ⚠️",
+      "notificationHeadline": "SEBI tightens bond platform ads",
+      "slug": "sebi-obpp-advertisement-code-fixed-returns-not-guaranteed-april-2027",
+      "category": "Policy",
+      "summary": "SEBI has issued a revised advertisement code for online bond platform providers, effective April 8, 2027, that requires a prominent warning that \"fixed returns are not guaranteed returns\", bars any suggestion of assured returns and requires yield ranges, prices and a credit risk-o-meter to be shown fairly. It targets the gap between how bonds are sold on apps and the credit risk that retail buyers actually carry.",
+      "quickRead": "SEBI on December 29 tightened advertising rules for online bond platform providers (OBPPs). From April 8, 2027, ads must carry, in legible font, the warning \"Fixed returns are not guaranteed returns\", and terms like \"fixed returns\" or \"predictable returns\" may describe debt only in general and must not imply assurance. Yield ranges must be shown without highlighting the higher end, and ads for specific bonds must show prices, yield to maturity and a credit risk-o-meter. The code replaces the October 2025 version.",
+      "whatHappened": "SEBI on December 29 issued a revised advertisement code for online bond platform providers, reported by ANI, replacing the code in its master circular of October 15, 2025 and supplementing its new Common Advertisement Code. It takes effect on April 8, 2027. Ads must display, in a legible font, a warning that begins \"Fixed returns are not guaranteed returns\" and states that debt investments carry market, credit and default risks. Platforms may use terms such as \"Fixed Returns\", \"Returns are predictable\" and \"Passive Income\" only to describe the general nature of debt securities, without implying assured or guaranteed returns. Where a range of yields is advertised, the full range must appear in the same font size and format, without highlighting the higher limit. Ads for specific bonds must show prices and yield to maturity, and platforms must show a credit risk-o-meter.",
+      "whyToday": "Background: online bond platforms, registered with SEBI and operating through stock exchanges, have made corporate bonds available to retail investors through apps. SEBI's August 21, 2026 consultation paper said some ads used FOMO messaging and implied guaranteed returns, and proposed banning adjectives such as \"high yield\" and \"high returns\", showing ratings and rating changes, and mandatory warnings. On December 18 SEBI notified a Common Advertisement Code for intermediaries, also effective April 8, 2027, under which celebrity-endorsed ads need prior approval from the supervisory body, which for bond platforms is the stock exchange, within four working days. The OBPP code is the product-specific layer on top.",
+      "whyCare": "Retail investors: the rules force the trade-off into view. A higher yield on a bond app usually means a weaker or unsecured issuer, and the warning makes clear that a fixed coupon is a promise by the issuer, not a guarantee. Bond platforms: marketing that leaned on headline yields and urgency must be redesigned by April 8, 2027, and celebrity ads need exchange approval. Issuers, including NBFCs that raise money through platforms: fairer comparison may raise the cost for weaker issuers. Banks: insured bank deposits compete with these products for the same savers.",
+      "whatNext": "Platforms have until April 8, 2027 to comply with both the OBPP code and the Common Advertisement Code. Watch stock exchanges' processes for pre-approving celebrity ads, and whether SEBI follows with disclosure rules on default history for bonds sold on platforms.",
+      "deepDiveRead": "## Background\nA corporate bond pays a fixed coupon, which is why it is often sold as a \"fixed income\" product. But the coupon is fixed only if the issuer pays. If the company defaults, the investor can lose interest and principal. Online bond platform providers (OBPPs) have brought these bonds to retail investors through apps, and their ads have tended to lead with the yield. SEBI's revised advertisement code, issued on December 29 and effective April 8, 2027, is designed to make the risk as visible as the return.\n\n## The numbers in context\n- **April 8, 2027**: effective date of the OBPP code and of SEBI's Common Advertisement Code for intermediaries.\n- **August 21, 2026**: date of SEBI's consultation paper, which proposed a 10-point minimum font for warnings and a ban on adjectives such as \"high yield\".\n- **Four working days**: time the supervisory body (the stock exchange, for bond platforms) has to approve celebrity-endorsed ads under the Common Advertisement Code.\n- **October 15, 2025**: date of the master circular whose advertising code the new rules replace.\n\n## What it means\nThe key change is semantic but important. \"Fixed\" describes the coupon; \"guaranteed\" describes the certainty of being paid. Many retail buyers treat the two as the same because bank deposits, the product they know, are both fixed and insured. By forcing the words \"fixed returns are not guaranteed returns\" onto every ad, SEBI is trying to break that association.\nThe rule on yield ranges targets a common practice: advertising \"up to\" a high yield when most bonds on the platform yield less and the top end belongs to the riskiest paper. The risk-o-meter and price disclosure do the same job from the other side.\nWhat the headline misses is a trade-off. Retail access to corporate bonds helps deepen the market, and tighter advertising may slow that growth. The bet is that informed investors who stay are worth more to the market than many who leave after their first default.\nThe final circular differs from the draft in places. Reports of the final text do not repeat the draft's ban on celebrities endorsing bond-platform products; the Common Advertisement Code instead requires prior approval for celebrity ads.\n\n## What to watch\n- **Before April 8, 2027**: platforms' redesigned apps and ads.\n- Stock exchanges' procedures for approving celebrity ads within four working days.\n- Any SEBI move on disclosing issuers' default and rating history on platforms.\n",
+      "keyNumbers": [
+        {
+          "label": "Effective date of new code",
+          "value": "Apr 8, 2027",
+          "trendNote": "Same date as SEBI's Common Advertisement Code"
+        },
+        {
+          "label": "Celebrity ad approval window",
+          "value": "4 working days",
+          "trendNote": "Exchange approval needed before issue"
+        },
+        {
+          "label": "Consultation paper",
+          "value": "Aug 21, 2026",
+          "trendNote": "Proposed banning 'high yield' and 'high returns' wording"
+        }
+      ],
+      "knowledgeChain": [
+        "Online bond platform provider (OBPP)",
+        "Yield to maturity",
+        "Credit risk-o-meter",
+        "Default risk",
+        "Common Advertisement Code"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Are bonds on these apps unsafe?",
+          "a": "Not necessarily, but they carry credit risk: if the issuer defaults, you can lose interest and principal. Unlike bank deposits, they have no deposit insurance. Higher yields usually mean weaker issuers."
+        },
+        {
+          "q": "Does this change anything before April 2027?",
+          "a": "The rules apply from April 8, 2027. Until then, existing rules apply, so investors should check the rating, whether the bond is secured and the yield to maturity before buying."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "From when must online bond platforms follow SEBI's revised advertisement code?",
+          "options": [
+            "January 1, 2027",
+            "April 8, 2027",
+            "October 15, 2025",
+            "December 29, 2026"
+          ],
+          "answerIndex": 1,
+          "explanation": "April 8, 2027, the same date as the Common Advertisement Code."
+        },
+        {
+          "question": "What must the mandatory warning on bond platform ads begin with?",
+          "options": [
+            "Past performance is no guide",
+            "Bonds are safer than equity",
+            "Fixed returns are not guaranteed returns",
+            "Invest only surplus money"
+          ],
+          "answerIndex": 2,
+          "explanation": "It begins \"Fixed returns are not guaranteed returns\"."
+        },
+        {
+          "question": "Under the Common Advertisement Code, who approves celebrity ads by bond platforms?",
+          "options": [
+            "SEBI's board",
+            "The RBI",
+            "The issuer",
+            "The stock exchange"
+          ],
+          "answerIndex": 3,
+          "explanation": "Stock exchanges are the supervisory body for bond platforms and must process approvals within four working days."
+        }
+      ],
+      "timeMachine": {
+        "today": "SEBI issues a stricter advertisement code for online bond platforms.",
+        "future": "Compliance deadline April 8, 2027.",
+        "pastEvents": [
+          {
+            "period": "October 15, 2025",
+            "headline": "Master circular",
+            "detail": "SEBI's master circular for bond platforms includes the first advertisement code."
+          },
+          {
+            "period": "August 21, 2026",
+            "headline": "Consultation paper",
+            "detail": "SEBI proposes a revamped ad code, citing FOMO messaging and implied guaranteed returns."
+          },
+          {
+            "period": "December 18, 2026",
+            "headline": "Common Advertisement Code",
+            "detail": "Celebrity-endorsed ads by intermediaries will need prior approval from April 8, 2027."
+          },
+          {
+            "period": "December 29, 2026",
+            "headline": "OBPP code issued",
+            "detail": "Mandatory warning that fixed returns are not guaranteed returns."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "Punjab Kesari (ANI): SEBI tightens advertising rules for online bond platforms",
+          "url": "https://english.punjabkesari.com/business/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed"
+        },
+        {
+          "label": "Business Today: SEBI proposes revamped ad code for bond portals",
+          "url": "https://www.businesstoday.in/markets/story/fomo-fixed-return-sebi-proposes-revamped-ad-code-for-bond-portals-from-misleading-investors-550776-2026-08-22"
+        },
+        {
+          "label": "Business Standard (PTI): SEBI mandates regulatory nods for financial ads with celebrities",
+          "url": "https://www.business-standard.com/amp/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html"
+        }
+      ],
+      "readMinutes": 4,
+      "sentiment": "neutral",
+      "social": {
+        "heroKicker": "SEBI's new bond-app warning",
+        "heroValue": "Apr 8, 2027",
+        "heroLabel": "from when every bond platform ad must say fixed returns are not guaranteed returns.",
+        "hook": "A fixed coupon is a promise, not a guarantee; SEBI wants every bond ad to say so.",
+        "insights": [
+          "'Up to' yield ads must show the full range without highlighting the top.",
+          "Ads for specific bonds must show price, yield to maturity and a risk-o-meter.",
+          "Celebrity ads by bond platforms will need exchange approval."
+        ],
+        "watch": "April 8, 2027: the OBPP code and Common Advertisement Code take effect."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 3
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/40193375/pexels-photo-40193375.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Colorful close-up of AI app icons on a smartphone screen featuring Muse, ChatGPT, Gemini, Siri, Flow, and Suno.",
+        "credit": "Caleb Oquendo",
+        "creditUrl": "https://www.pexels.com/@caleboquendo"
+      }
+    },
+    {
+      "headline": "Basmati exporters will earn 18-20% more selling the same rice: West Asia's war premium",
+      "whatsappHeadline": "Basmati earnings up 20%, volumes flat 🌾",
+      "notificationHeadline": "Basmati revenue up 18-20%: Crisil",
+      "slug": "basmati-export-revenue-18-20-percent-crisil-west-asia-realisations",
+      "category": "Economy",
+      "summary": "Crisil Ratings expects India's basmati export revenue to rise 18-20% this fiscal even though volumes stay flat at about 6.5 million tonnes, because buyers in West Asia, which takes about 70% of exports, are paying more for assured supply amid longer, costlier shipping. The catch is a 15-20% rise in working capital as transit times stretch to 80-90 days and payments from Iraq and Iran slow.",
+      "quickRead": "Crisil Ratings said on December 29 that basmati export revenue will rise 18-20% in FY27 from ₹50,138 crore, entirely on prices: volumes are expected at 6.5-6.55 million tonnes against 6.52 million. West Asia buys about 70% of exports, and longer routes around Hormuz have pushed transit times up nearly 50% to 80-90 days. Exporters can pass on freight and insurance costs, but working capital needs will rise 15-20%. Growth could slow to 5-7% next fiscal.",
+      "whatHappened": "Crisil Ratings said on December 29 that basmati rice export revenue will rise 18-20% this fiscal, driven by realisations, after a flat FY26 in which export sales were ₹50,138 crore against ₹50,312 crore in FY25. Volumes are expected to be broadly stable at 6.5-6.55 million tonnes against 6.52 million tonnes in FY26. West Asia accounts for about 70% of export demand. Exporters have rerouted shipments around disruptions near the Strait of Hormuz; transit times have risen nearly 50% to 80-90 days, with vessel shortages and port congestion. Higher freight and insurance costs are being passed on, and importers are paying premiums for assured supply. Crisil expects operating margins to widen 50-75 bps to 8.5-8.75%, working capital needs to rise 15-20%, gearing to stay near 0.9 times and interest cover above 4 times. Its analysis covers 47 rated companies, about 60% of industry revenue. Director Nitin Kansal said disruptions \"have done little to diminish underlying demand\".",
+      "whyToday": "Background: West Asia is basmati's core market, and the conflict around the Strait of Hormuz in 2026 disrupted shipping, pushing up freight, insurance and Brent crude, which has stayed above $90 a barrel. FY26 was a flat year for exporters, with revenue slightly lower than in FY25. When supply routes became uncertain, Gulf importers chose to pay more to secure stock rather than cut purchases, which lifted realisations. Paddy prices are expected to rise 15-18%, but realisations are expected to rise faster, which is why margins can improve.",
+      "whyCare": "Banks: basmati exporters are heavy users of working capital and packing credit; a 15-20% rise in requirements means larger limits, and slower payments from Iraq and Iran raise receivable risk. Exporters: margins improve but cash is tied up longer in transit and receivables. Farmers: paddy prices are expected to rise 15-18%. The rupee and trade balance: higher export earnings from an agricultural product with 70% concentration in West Asia help, but concentration is also the risk. Government: stable paddy availability is supported by irrigation in Punjab, Haryana and Madhya Pradesh despite a weaker monsoon.",
+      "whatNext": "Crisil's monitorables are West Asia developments, paddy availability and the working-capital cycle. Watch the new crop's arrival prices, any change in Hormuz shipping conditions, and whether payment delays from Iraq and Iran widen. Growth is expected to moderate to 5-7% next fiscal as prices stabilise.",
+      "deepDiveRead": "## Background\nAbout 70% of India's basmati export demand comes from West Asia. In 2026, conflict around the Strait of Hormuz disrupted the shipping lanes that carry that trade. Instead of losing volume, exporters rerouted, and importers paid more. Crisil Ratings' December 29 analysis of 47 rated exporters puts numbers on the result.\n\n## The numbers in context\n- **18-20%**: expected rise in export revenue in FY27, after **₹50,138 crore** in FY26, which was flat against ₹50,312 crore in FY25.\n- **₹59,200-60,200 crore**: implied FY27 export revenue (Why Today's calculation: ₹50,138 crore × 1.18 to 1.20).\n- **6.5-6.55 million tonnes**: expected volume, against **6.52 million tonnes** in FY26.\n- **About ₹76,900 per tonne**: average FY26 realisation (₹50,138 crore ÷ 6.52 million tonnes, Why Today's calculation), implying roughly ₹90,700-92,300 per tonne in FY27 if volume is flat.\n- **80-90 days**: transit times, up nearly **50%**.\n- **15-20%**: rise in working-capital needs; margins seen at **8.5-8.75%**, up 50-75 bps.\n\n## What it means\nThis is a price story, not a demand story. Growth comes entirely from realisations, and part of that is cost pass-through: higher freight and insurance are being added to prices. The genuine gain is the premium importers pay for certainty of supply, which lifts margins.\nThe financing picture is where bankers should look. A cargo that took two months now takes nearly three, and payment delays from Iraq and Iran stretch receivables further. Crisil expects exporters to fund the 15-20% rise in working capital from cash flows without much new debt, keeping gearing near 0.9 times and interest cover above 4 times. That holds for rated, larger exporters; smaller ones with thinner cash buffers will lean on bank limits.\nThe uncomfortable implication is concentration. With about 70% of demand from one region, a change in that region, whether peace that removes the premium or escalation that cuts payments, moves the whole sector. Crisil describes underlying demand as intact.\n\n## What to watch\n- **Next fiscal (FY28)**: Crisil expects growth to moderate to 5-7% as prices stabilise.\n- Shipping and insurance conditions around the Strait of Hormuz.\n- Payment delays from Iraq and Iran and exporters' receivable days.\n- Paddy prices for the new crop, expected 15-18% higher.\n",
+      "keyNumbers": [
+        {
+          "label": "Basmati export revenue growth, FY27 (Crisil est.)",
+          "value": "18-20%",
+          "previousValue": "₹50,138 cr",
+          "previousLabel": "FY26 revenue (flat)",
+          "trendNote": "All from higher realisations"
+        },
+        {
+          "label": "Export volume, FY27 est.",
+          "value": "6.5-6.55 mt",
+          "previousValue": "6.52 mt",
+          "previousLabel": "FY26",
+          "trendNote": "Broadly stable"
+        },
+        {
+          "label": "West Asia's share of demand",
+          "value": "About 70%",
+          "trendNote": "The source of both the premium and the risk"
+        },
+        {
+          "label": "Working-capital need rise",
+          "value": "15-20%",
+          "trendNote": "Transit times up nearly 50% to 80-90 days"
+        }
+      ],
+      "knowledgeChain": [
+        "Export realisation",
+        "Packing credit",
+        "Working-capital cycle",
+        "Gearing",
+        "Freight and insurance pass-through"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Is basmati demand falling because of the West Asia conflict?",
+          "a": "No, according to Crisil. Volumes are stable and importers are paying premiums for assured supply. The disruption has raised costs and transit times, not cut demand."
+        },
+        {
+          "q": "What does this mean for lenders to rice exporters?",
+          "a": "Larger working-capital needs and longer receivables, especially from Iraq and Iran. Rated exporters have room, with gearing near 0.9 times, but lenders should watch receivable days and concentration in West Asian buyers."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What was India's basmati export revenue in FY26?",
+          "options": [
+            "₹50,138 crore",
+            "₹50,312 crore",
+            "₹60,000 crore",
+            "₹45,000 crore"
+          ],
+          "answerIndex": 0,
+          "explanation": "₹50,138 crore, largely flat against ₹50,312 crore in FY25."
+        },
+        {
+          "question": "What share of basmati export demand comes from West Asia?",
+          "options": [
+            "About 30%",
+            "About 50%",
+            "About 70%",
+            "About 90%"
+          ],
+          "answerIndex": 2,
+          "explanation": "About 70%, according to Crisil Ratings."
+        },
+        {
+          "question": "Why will revenue rise 18-20% when volumes are flat?",
+          "options": [
+            "A weaker rupee only",
+            "Higher realisations as importers pay for assured supply and costs are passed on",
+            "Government subsidies",
+            "New markets in Europe"
+          ],
+          "answerIndex": 1,
+          "explanation": "Higher realisations from premiums and pass-through of freight and insurance costs."
+        }
+      ],
+      "timeMachine": {
+        "today": "Crisil expects basmati export revenue to rise 18-20% with flat volumes.",
+        "future": "Growth seen moderating to 5-7% next fiscal as prices stabilise.",
+        "pastEvents": [
+          {
+            "period": "FY25",
+            "headline": "Export revenue ₹50,312 crore",
+            "detail": "The base year for FY26's flat performance."
+          },
+          {
+            "period": "FY26",
+            "headline": "A flat year",
+            "detail": "Export sales of ₹50,138 crore on 6.52 million tonnes."
+          },
+          {
+            "period": "2026",
+            "headline": "Hormuz disruption",
+            "detail": "Exporters reroute shipments; transit times rise nearly 50% to 80-90 days."
+          },
+          {
+            "period": "December 29, 2026",
+            "headline": "Crisil outlook",
+            "detail": "Revenue to rise 18-20% on realisations; working capital up 15-20%."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "EquityBulls: Crisil Ratings: Basmati export revenues set to rise 18-20%",
+          "url": "https://www.equitybulls.com/news/381290/crisil-ratings-basmati-export-revenues-set-rise-18"
+        },
+        {
+          "label": "The Tribune (ANI): Basmati export revenues to rise 18-20% this fiscal despite West Asia disruptions",
+          "url": "https://www.tribuneindia.com/news/basmati-export-volumes/basmati-export-revenues-to-rise-18-20-this-fiscal-despite-west-asia-disruptions-crisil"
+        },
+        {
+          "label": "Business Recorder (Reuters): India bonds to be rangebound (Brent above $90)",
+          "url": "https://www.brecorder.com/news/40455817/india-bonds-to-be-rangebound-amid-thin-volumes"
+        }
+      ],
+      "readMinutes": 4,
+      "sentiment": "positive",
+      "social": {
+        "heroKicker": "Basmati export revenue growth, FY27",
+        "heroValue": "18-20%",
+        "heroLabel": "expected by Crisil on flat volumes: Gulf buyers are paying more for assured supply.",
+        "hook": "Exporters will earn about a fifth more selling the same amount of rice.",
+        "insights": [
+          "Transit times are up nearly 50% to 80-90 days, tying up cash.",
+          "Working-capital needs rise 15-20%: bigger limits, longer receivables.",
+          "70% of demand from West Asia is both the premium and the risk."
+        ],
+        "watch": "Next fiscal: Crisil sees growth slowing to 5-7% as prices stabilise."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 3
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
+      "headlineImage": {
+        "url": "https://images.pexels.com/photos/7421207/pexels-photo-7421207.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "A detailed macro shot of uncooked basmati rice scattered on brown paper, showcasing its natural texture and organic grains.",
+        "credit": "Vie Studio",
+        "creditUrl": "https://www.pexels.com/@vie-studio"
+      }
+    },
+    {
+      "headline": "Two Vedanta finance chiefs quit in a day, six months after the demerger created new borrowers",
+      "whatsappHeadline": "Two Vedanta CFOs quit on the same day 📉",
+      "notificationHeadline": "Vedanta units lose two CFOs",
+      "slug": "vedanta-aluminium-oil-gas-cfos-resign-interim-cfo-buyback-record-date",
+      "category": "Corporate",
+      "summary": "The chief financial officers of Vedanta Aluminium Metal and Vedanta Oil and Gas, two of the four companies spun off from Vedanta in June, left on December 28 for jobs outside the group. Vedanta Aluminium named its deputy CFO as interim CFO on December 29, the record date of its ₹3,400 crore buyback. For lenders and investors, the exits test whether the newly separate companies have finance teams of their own.",
+      "quickRead": "Anup Agarwal, CFO of Vedanta Aluminium Metal for more than five years, and Arpit Mundra, CFO of Vedanta Oil and Gas since February 2022, were relieved on December 28 to pursue opportunities outside the group. Rahul Arora, deputy CFO since November, became interim CFO of the aluminium company on December 29, the record date of its ₹3,400 crore buyback at ₹425 a share. Vedanta Oil and Gas has named no replacement. Both companies listed separately on June 15, 2026.",
+      "whatHappened": "Vedanta told stock exchanges that the CFOs of two demerged companies stepped down with effect from the close of business on December 28. Anup Agarwal, CFO and key managerial person of Vedanta Aluminium Metal Ltd (VAML) for more than five years, resigned by a letter dated December 28 to \"pursue opportunities outside the organisation\". Arpit Mundra, CFO of Vedanta Oil and Gas since February 2022, had resigned by a letter dated December 17. VAML's board appointed Rahul Arora, deputy CFO since November 2026 and earlier head of financial reporting at Vedanta Ltd, as interim CFO from December 29, on the recommendation of its audit and nomination committees. Vedanta Oil and Gas has not named a successor. On December 29 VAML shares fell 1.91% to ₹341.50 while Vedanta Oil and Gas rose 1.64% to ₹23.55. VAML's board had approved on December 22 a tender-offer buyback of up to 8 crore shares at ₹425 each, about ₹3,400 crore, with December 29 as the record date.",
+      "whyToday": "Background: Vedanta split its businesses into separately listed companies. Vedanta Aluminium Metal, Vedanta Power, Vedanta Oil and Gas and Vedanta Iron and Steel debuted on the exchanges on June 15, 2026, alongside the existing Vedanta Ltd. Each needs its own board, treasury, lenders and reporting. The two CFOs who left led the finance functions of the aluminium and oil businesses through that separation. Their exits come in the quarter before the companies' December-quarter results and as VAML returns cash to shareholders through a buyback.",
+      "whyCare": "Lenders: each demerged company now borrows on its own balance sheet; continuity in the finance function matters for covenant reporting, refinancing and rating discussions, and an interim CFO at the aluminium unit and a vacancy at the oil unit add execution risk. Shareholders: VAML's buyback at ₹425, about 24.5% above its December 29 price, proceeds with an interim CFO in charge. Auditors and audit committees: the companies must close December-quarter accounts during the transition.",
+      "whatNext": "Watch whether Vedanta Oil and Gas names a CFO and whether VAML makes Rahul Arora's role permanent, the buyback's tender schedule, and December-quarter results in January-February 2027 for any comment on the finance leadership.",
+      "deepDiveRead": "## Background\nA demerger turns one borrower into several. Before June 2026, Vedanta's aluminium and oil businesses were divisions financed and reported through the parent. Since the four new companies listed on June 15, 2026, each has its own lenders, investors and disclosure obligations. The finance chief is central to that: the person who signs off results, negotiates with banks and explains the balance sheet to rating agencies. On December 28, two of those finance chiefs left on the same day.\n\n## The numbers in context\n- **2 of 4**: demerged Vedanta companies that lost their CFO on December 28 (Vedanta Aluminium Metal and Vedanta Oil and Gas).\n- **More than five years**: Anup Agarwal's tenure as VAML's CFO; Arpit Mundra had been Vedanta Oil and Gas's CFO since **February 2022**.\n- **₹3,400 crore**: VAML's buyback of up to 8 crore shares at **₹425**, approved December 22, with December 29 as the record date.\n- **24.5%**: the buyback price's premium over VAML's December 29 close of ₹341.50 (Why Today's calculation).\n- **1.91%**: VAML's share fall on December 29; Vedanta Oil and Gas rose **1.64%**.\n\n## What it means\nResignations for opportunities elsewhere are routine, and both companies say handovers were orderly: Agarwal confirmed handover work was complete, and Mundra said he remained committed to a smooth transition. The aluminium company moved within a day, promoting a deputy with long audit experience.\nWhat makes the exits worth noting is timing. They come six months into the companies' separate lives, weeks before December-quarter results, and in the middle of a ₹3,400 crore buyback at the aluminium unit. For a lender, the question is not whether the CFOs were replaceable but whether the new companies have built finance teams deep enough to run treasury, reporting and covenant compliance without the parent's support. Vedanta Oil and Gas has named no successor yet.\nThe market reaction was muted, which suggests investors see this as a governance signal to watch rather than a sign of financial stress. The companies have given no reason beyond the CFOs' own letters, and there is nothing in the disclosures to link the exits to any accounting or financial issue.\n\n## What to watch\n- Appointment of a CFO at Vedanta Oil and Gas and a permanent CFO at VAML.\n- VAML's buyback tender schedule and acceptance ratio.\n- **January-February 2027**: December-quarter results of the demerged companies.\n- Any comment from lenders or rating agencies on the leadership changes.\n",
+      "keyNumbers": [
+        {
+          "label": "VAML buyback size",
+          "value": "₹3,400 cr",
+          "trendNote": "Up to 8 crore shares at ₹425; record date December 29"
+        },
+        {
+          "label": "Buyback premium to Dec 29 close",
+          "value": "24.5%",
+          "previousValue": "₹341.50",
+          "previousLabel": "VAML close, Dec 29",
+          "trendNote": "Why Today's calculation"
+        },
+        {
+          "label": "Demerged companies listed",
+          "value": "4",
+          "trendNote": "All debuted June 15, 2026; two lost CFOs on December 28"
+        }
+      ],
+      "knowledgeChain": [
+        "Demerger",
+        "Key managerial personnel",
+        "Interim CFO",
+        "Tender-offer buyback",
+        "Record date"
+      ],
+      "ifYoureWondering": [
+        {
+          "q": "Is this a red flag?",
+          "a": "Not by itself. Both CFOs cited opportunities outside the group and handovers are described as orderly. It is a governance signal for newly separate companies, especially with one CFO post still vacant and a buyback under way."
+        },
+        {
+          "q": "Does the buyback still go ahead?",
+          "a": "Nothing in the disclosures suggests otherwise. The board approved it on December 22 with December 29 as the record date, and an interim CFO is in place at VAML."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "When did the four demerged Vedanta companies list?",
+          "options": [
+            "June 15, 2026",
+            "December 28, 2026",
+            "April 1, 2026",
+            "February 1, 2027"
+          ],
+          "answerIndex": 0,
+          "explanation": "They debuted on June 15, 2026."
+        },
+        {
+          "question": "What is the size of Vedanta Aluminium Metal's buyback?",
+          "options": [
+            "₹425 crore",
+            "₹8,000 crore",
+            "₹3,400 crore",
+            "₹341.50 crore"
+          ],
+          "answerIndex": 2,
+          "explanation": "Up to 8 crore shares at ₹425 each, about ₹3,400 crore."
+        },
+        {
+          "question": "Who became VAML's interim CFO?",
+          "options": [
+            "Arpit Mundra",
+            "Rahul Arora",
+            "Anup Agarwal",
+            "Anil Agarwal"
+          ],
+          "answerIndex": 1,
+          "explanation": "Rahul Arora, deputy CFO since November 2026, from December 29."
+        }
+      ],
+      "timeMachine": {
+        "today": "Two demerged Vedanta companies lose their CFOs; VAML names an interim CFO.",
+        "future": "December-quarter results and VAML's buyback tender in early 2027.",
+        "pastEvents": [
+          {
+            "period": "February 2022",
+            "headline": "Mundra becomes CFO",
+            "detail": "Arpit Mundra takes over as CFO of the oil and gas business."
+          },
+          {
+            "period": "June 15, 2026",
+            "headline": "Demerged companies list",
+            "detail": "Vedanta Aluminium Metal, Vedanta Power, Vedanta Oil and Gas and Vedanta Iron and Steel debut."
+          },
+          {
+            "period": "December 22, 2026",
+            "headline": "Buyback approved",
+            "detail": "VAML board approves a ₹3,400 crore tender-offer buyback at ₹425 a share."
+          },
+          {
+            "period": "December 28, 2026",
+            "headline": "Two CFOs leave",
+            "detail": "Anup Agarwal and Arpit Mundra relieved at close of business."
+          }
+        ]
+      },
+      "officialSources": [
+        {
+          "label": "Business Today: Vedanta Group: CFOs of two demerged companies step down",
+          "url": "https://www.businesstoday.in/markets/stocks/story/vedanta-group-cfos-of-two-demerged-companies-step-down-what-we-know-576088-2026-12-29"
+        },
+        {
+          "label": "Entrepreneur India (Reuters): Vedanta aluminium and oil units' CFOs resign",
+          "url": "https://india.entrepreneur.com/business-news/vedanta-aluminium-oil-gas-cfos-resign"
+        },
+        {
+          "label": "The Pioneer: Two Vedanta group CFOs resign in a day; Rahul Arora named interim CFO",
+          "url": "https://dailypioneer.com/business/two-vedanta-group-cfos-resign-in-a-day-rahul-arora-named-interim-cfo"
         }
       ],
       "readMinutes": 4,
       "sentiment": "caution",
-      "generatedAt": "2026-12-29T20:34:44.910Z",
+      "social": {
+        "heroKicker": "Vedanta Aluminium's buyback",
+        "heroValue": "₹3,400 cr",
+        "heroLabel": "at ₹425 a share, 24.5% above the stock, now run by an interim CFO after a same-day double exit.",
+        "hook": "Six months after the demerger, two Vedanta companies lost their CFOs on one day.",
+        "insights": [
+          "Each demerged company now borrows on its own balance sheet.",
+          "Vedanta Oil and Gas has named no successor CFO yet.",
+          "Markets shrugged: VAML fell 1.91%, Vedanta Oil and Gas rose 1.64%."
+        ],
+        "watch": "January-February 2027: December-quarter results of the demerged companies."
+      },
+      "desk": {
+        "writtenAt": "2026-12-30T01:30:00Z",
+        "sources": 3
+      },
+      "generatedAt": "2026-12-30T01:30:00Z",
       "headlineImage": {
-        "url": "https://images.pexels.com/photos/37345331/pexels-photo-37345331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-        "alt": "A woman in traditional attire stands near a red Coca-Cola cooler in a rustic street setting.",
-        "credit": "momentsbymanan",
-        "creditUrl": "https://www.pexels.com/@mananmaheshwari"
+        "url": "https://images.pexels.com/photos/5685981/pexels-photo-5685981.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+        "alt": "Focused man in office environment analyzing business documents at night.",
+        "credit": "Tima Miroshnichenko",
+        "creditUrl": "https://www.pexels.com/@tima-miroshnichenko"
       }
     }
   ]
