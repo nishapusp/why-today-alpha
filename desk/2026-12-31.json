@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T02:30:00Z",
+  "stories": [
+    {
+      "slug": "rbi-fsr-dec-2026-gnpa-1-6-stress-test-3-8-20261231",
+      "date": "2026-12-31",
+      "kind": "Credit",
+      "headline": "RBI stability report: bad loans seen at 1.6% in 2028, 3.8% under severe stress",
+      "dek": "The December Financial Stability Report says banks can absorb a serious shock, but one bank would slip below the capital floor in the worst scenario, and stress-testing moves to a once-a-year cycle.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Released 30 December 2026",
+      "appliesTo": ["Scheduled commercial banks"],
+      "atAGlance": [
+        "Gross NPAs of 46 scheduled commercial banks stood at 1.6% in September 2026, down from 1.8% in March 2026.",
+        "In the baseline stress test the ratio stays at 1.6% by March 2028; two adverse scenarios push it to 2.9% and 3.8%.",
+        "No bank breaches the 9% minimum capital ratio except one, and only under the harshest scenario."
+      ],
+      "keyNumbers": [
+        { "value": "1.6%", "label": "Gross NPA ratio, September 2026" },
+        { "value": "3.8%", "label": "Gross NPA by March 2028 in the worst scenario" },
+        { "value": "17.5%", "label": "Capital adequacy ratio (CRAR), September 2026" },
+        { "value": "15.6%", "label": "Core equity (CET1) ratio, September 2026" }
+      ],
+      "whatChanged": "The RBI published its December 2026 Financial Stability Report on 30 December. It covers 46 scheduled commercial banks and finds their balance sheets in the best shape in decades. Gross bad loans were 1.6% of advances in September 2026, against 1.8% in March. Capital is thick: the capital adequacy ratio (CRAR) was 17.5% and core equity (CET1) 15.6%. The RBI's Trend and Progress report earlier this week put the gross NPA figure at 1.5%; the FSR's 46-bank sample shows 1.6%.\n\nThe stress test asks what happens by March 2028. If the economy follows the expected path, gross NPAs hold at 1.6% and CRAR eases to 15.6%. In the first adverse scenario NPAs rise to 2.9% and CRAR falls to 13.6%. In the second, which assumes a long or renewed escalation of geopolitical conflict, NPAs reach 3.8% and CRAR 13.0%. CET1 stays above the 5.5% floor for every bank in every scenario, but one bank would fall below the 9% CRAR minimum in the second adverse case. Public sector banks lose more capital than private and foreign banks in these tests.\n\nA separate, harsher credit shock that lifts gross NPAs to 8.2% would cut system CRAR by 420 basis points and push six banks, holding 15% of bank assets, below the minimum. Concentration risk is also tested: if each bank's top three borrowers defaulted, gross NPAs would rise by 350 basis points.\n\nThe report also flags early stress in unsecured consumer loans and gold loans, cyber attacks that could hit several institutions at once, and the risk that heavy AI-linked investment fails to deliver expected returns. From 2027, the RBI will run its macro stress test once a year, publish it only in the June report, and use a fixed two-year horizon.",
+      "forBankers": "For credit and risk teams, the message is that headline asset quality is not the worry; the pockets are. Unsecured personal loans, credit cards and gold loans are where the RBI sees stress building, and borrower concentration still matters: three large defaults per bank would add 3.5 percentage points to NPAs. Public sector banks take the bigger capital hit in the tests, so expect boards to keep pressing on provisioning and on growth in risk-weighted assets. Branches should watch early overdue signals (SMA-0 and SMA-1) in retail books, and keep loan-to-value discipline on gold loans when prices move. Cyber readiness is now a stability issue, not just an IT one.",
+      "forCustomers": "Your deposits sit in a banking system the RBI calls resilient, with capital well above the legal minimum even in a severe downturn. The report's warnings are about lending standards for unsecured and gold loans, so expect lenders to be a little more careful about how much they lend against income or gold.",
+      "actionPoints": [
+        "Review SMA-0 and SMA-1 lists in unsecured retail and credit card portfolios this month.",
+        "Check gold loan LTV and margin-call triggers against current gold prices.",
+        "Brief credit staff on the bank's top borrower exposures and concentration limits.",
+        "Make sure cyber incident drills and escalation contacts are current at branch level."
+      ],
+      "timeMachine": {
+        "today": "Bank bad loans are near a multi-decade low and the RBI's worst-case projection, 3.8%, is barely above where NPAs were in early 2024.",
+        "pastEvents": [
+          { "period": "June 2024", "headline": "NPAs fall below 3%", "detail": "The June 2024 FSR showed gross NPAs at 2.8% at end-March 2024, a 12-year low, with a severe-stress projection of 3.4% for March 2025." },
+          { "period": "December 2025", "headline": "Capital buffers tested", "detail": "The December 2025 FSR put gross NPAs at 1.8% in September 2025 and CRAR at 17.1%, projected to stay at 14.1% even in the second adverse scenario by March 2027." },
+          { "period": "June 2026", "headline": "Baseline at 1.9%", "detail": "The June 2026 FSR, released on 30 June, reported gross NPAs of 1.8% at end-March 2026 and a baseline projection of 1.9% for March 2028." },
+          { "period": "December 2026", "headline": "Trend and Progress report", "detail": "The RBI's Trend and Progress of Banking report put gross NPAs at 1.5% in September 2026 and RoA at 1.4% for 2025-26." }
+        ],
+        "future": "The next FSR is due in June 2027, and from then the full macro stress test will appear only in the June edition, with a fixed two-year horizon."
+      },
+      "sources": [
+        { "name": "RBI press releases, 30 December 2026: Financial Stability Report, December 2026", "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx", "primary": true },
+        { "name": "Business Standard: Banks' gross NPA ratio may remain at 1.6% by March 2028", "url": "https://www.business-standard.com/finance/news/banks-gross-npa-ratio-may-remain-at-1-6-by-march-2028-rbi-126123001189_1.html", "primary": false },
+        { "name": "Mint (via KioskNews): RBI warns prolonged conflicts could push bad loans to 3.8%", "url": "https://kiosknews.app/article/294db2a7dd5c9b40", "primary": false },
+        { "name": "Business Upturn: RBI warns of AI-linked risks, cyber threats and global debt", "url": "https://businessupturn.com/finance/rbi-sees-indias-financial-system-resilient-but-warns-of-ai-linked-risks-cyber-threats-and-global-debt/", "primary": false }
+      ],
+      "readMinutes": 3
+    },
+    {
+      "slug": "rbi-14-day-vrr-1-5-lakh-crore-dec-30-20261231",
+      "date": "2026-12-31",
+      "kind": "Rates & markets",
+      "headline": "RBI offers ₹1.5 lakh crore for 14 days as year-end cash stays tight",
+      "dek": "A two-week repo auction on 30 December, maturing on 13 January, shows the RBI is still pumping in cash after December's tax outflows left banks short.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Auction 30 December 2026; reverses 13 January 2027",
+      "appliesTo": ["Banks eligible for RBI liquidity operations"],
+      "atAGlance": [
+        "The RBI held a 14-day variable rate repo (VRR) auction of ₹1,50,000 crore on 30 December, between 9:30 and 10:00 am.",
+        "The money is repaid on 13 January 2027, carrying banks through the year-end and the first fortnight of January.",
+        "Liquidity turned into deficit in mid-December after advance tax and GST payments drained bank reserves."
+      ],
+      "keyNumbers": [
+        { "value": "₹1.5 lakh crore", "label": "Notified amount, 14-day VRR on 30 December" },
+        { "value": "13 Jan 2027", "label": "Reversal date" },
+        { "value": "6%", "label": "Policy repo rate" },
+        { "value": "6.21%", "label": "Weighted average call rate, mid-December" }
+      ],
+      "whatChanged": "On 29 December the RBI announced a 14-day variable rate repo auction for 30 December, with a notified amount of ₹1,50,000 crore. In a VRR, banks bid for RBI money against government securities, and the rate is set by the bids, at or above the repo rate. The RBI said it acted after reviewing current and evolving liquidity conditions. The funds fall due on 13 January 2027.\n\nThe background is a sharp swing in banking system cash. Around 15 December, advance tax and GST payments moved large sums from bank accounts into the government's account with the RBI, and liquidity slipped into deficit. The RBI ran a 14-day VRR in mid-December as well; bids then came to ₹1,83,708 crore, at a rate of 6.01%. By 16 December the deficit was about ₹2.5 lakh crore on one widely tracked measure, and the overnight call rate had risen to 6.21%, above the 6% repo rate.\n\nOther pressures add to the squeeze. The rupee was near 92.4 to the dollar in mid-December, and the 10-year government bond yield was around 7.23%.\n\nThe 30 December auction is an ordinary liquidity tool, not a change in policy rates. But its size and timing tell treasuries that the RBI is willing to keep the overnight rate from drifting far above the repo rate while government spending catches up.",
+      "forBankers": "Treasury and ALM teams should plan for funds from this auction to be repaid on 13 January and keep an eye on whether the RBI rolls it over. Tight liquidity tends to push up short-term borrowing costs, which feeds into bulk deposit pricing. At branches, this is the season when bulk and term deposit rates are competitive, so expect head office pushes on deposit mobilisation. Lending rates linked to external benchmarks do not change, because the repo rate has not moved, but MCLR reviews may reflect higher funding costs.",
+      "forCustomers": "The repo rate has not changed, so external-benchmark home and car loan EMIs stay the same. Tight cash can, however, make banks offer better rates on bulk and short-term fixed deposits for a few weeks.",
+      "actionPoints": [
+        "Treasury: note the 13 January reversal in the liquidity calendar.",
+        "Track daily call rate against the 6% repo rate for signs of further easing or tightening.",
+        "Branches: follow any revised bulk deposit card issued this week."
+      ],
+      "timeMachine": {
+        "today": "The RBI is using two-week repo auctions to cover a cash shortage that opened up in mid-December.",
+        "pastEvents": [
+          { "period": "20 January 2022", "headline": "VRR rules set", "detail": "The RBI issued the operational guidelines for variable rate repo auctions that it still follows, including for the 30 December auction." },
+          { "period": "15 December 2026", "headline": "Tax outflows bite", "detail": "Advance tax and GST payments pushed system liquidity into a shortage of ₹42,088 crore." },
+          { "period": "16 December 2026", "headline": "Deficit widens", "detail": "A 14-day VRR drew bids of ₹1,83,708 crore at 6.01%, and the deficit reached about ₹2.5 lakh crore with the call rate at 6.21%." }
+        ],
+        "future": "The 30 December money returns to the RBI on 13 January 2027. Whether the RBI rolls it over will depend on government spending and deposit flows in early January."
+      },
+      "sources": [
+        { "name": "RBI press release: 14-day VRR auction under LAF on 30 December 2026", "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283", "primary": true },
+        { "name": "Business Today: Why India's banks face their biggest liquidity deficit since March 2025", "url": "https://www.businesstoday.in/industry/banks/story/why-indias-banks-are-facing-their-biggest-liquidity-deficit-since-march-2025-574218-2026-12-18", "primary": false },
+        { "name": "NewsBytes: RBI holds 14-day VRR auction amid shortage", "url": "https://www.newsbytesapp.com/news/business/rbi-holds-rs2-lakh-crore-14-day-vrr-auction-amid-shortage/tldr", "primary": false }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "treds-first-co-originated-abs-unity-sfb-rxil-20261231",
+      "date": "2026-12-31",
+      "kind": "Credit",
+      "headline": "Unity SFB and a factoring firm do first co-originated TReDS securitisation",
+      "dek": "MSME invoices already financed on the RXIL platform were pooled and sold to an investor fund, opening a new way for banks to free up money tied in short-term trade finance.",
+      "issuedBy": "DFS / RXIL",
+      "effectiveDate": "Executed 29 December 2026",
+      "appliesTo": ["Banks and NBFC-factors financing on TReDS", "MSME suppliers"],
+      "atAGlance": [
+        "On 29 December, Unity Small Finance Bank and Arth Padarth Factors and Finance pooled MSME receivables they had financed on RXIL and sold them as asset-backed securities.",
+        "The securities were bought by an alternative investment fund of Neo Wealth.",
+        "The deal, done in the presence of DFS Secretary Sanjay Lohiya, follows a Budget 2026-27 measure allowing TReDS receivables to be securitised."
+      ],
+      "keyNumbers": [
+        { "value": "2", "label": "TReDS platforms now running securitisation: RXIL and M1xchange" },
+        { "value": "2", "label": "Co-originators: Unity SFB and AP Factors" }
+      ],
+      "whatChanged": "TReDS, the Trade Receivables Discounting System, lets MSMEs sell invoices raised on large buyers to banks and factoring companies at auction, so they get paid quickly. Until now the financier simply held that receivable until the buyer paid. On 29 December, two financiers took the next step on the RXIL platform. Unity Small Finance Bank and Arth Padarth Factors and Finance (AP Factors) jointly put together a pool of MSME trade receivables they had financed and sold it as asset-backed securities. Neo Wealth bought them through its alternative investment fund.\n\nThis is the first co-originated asset-backed deal on a TReDS platform, meaning two lenders pooled their assets into one transaction. It took place in the presence of Sanjay Lohiya, Secretary of the Department of Financial Services. The Union Budget for 2026-27 had listed securitisation of TReDS receivables as one of four steps to improve MSME working capital, and the RBI enabled it.\n\nA week earlier, on 21 December, M1xchange, another TReDS platform, reported the first securitisation of TReDS receivables, with SG Finserve as originator and Aditya Birla Capital investing in the securities. With both platforms now live, financiers can recycle money faster: once a pool is sold, the lender gets cash back and can discount fresh invoices. Investors gain a short-term asset backed by payments due from large corporate buyers.\n\nThe size, tenor and rating of the 29 December deal were not disclosed in the reports available.",
+      "forBankers": "For banks active on TReDS, this creates an exit route. Instead of holding discounted invoices to maturity, a bank can pool them and sell them, freeing capital and limits to finance more MSMEs. Small finance banks and smaller lenders, which hit exposure limits faster, gain the most. Credit teams will need clean data on buyer concentration and payment history, because investors will price the pool on the quality of the corporate buyers. MSME relationship staff can use this to encourage more suppliers to register on TReDS.",
+      "forCustomers": "For MSME suppliers, more money flowing into TReDS should mean more bids on their invoices and, over time, a lower discount rate. Nothing changes in how an invoice is uploaded or accepted.",
+      "actionPoints": [
+        "Check whether your bank's TReDS financing policy covers selling pools of receivables.",
+        "Identify MSME borrowers who sell to large buyers and are not yet on TReDS.",
+        "Track buyer-wise concentration in the TReDS book, which investors will examine."
+      ],
+      "timeMachine": {
+        "today": "Both TReDS platforms have now completed securitisation deals within a week of each other.",
+        "pastEvents": [
+          { "period": "Union Budget 2026-27", "headline": "Securitisation announced", "detail": "The Budget listed securitisation of TReDS receivables as one of four measures to improve MSME working capital and credit flow." },
+          { "period": "21 December 2026", "headline": "M1xchange goes first", "detail": "M1xchange reported the first TReDS receivables securitisation, with SG Finserve pooling financed invoices and Aditya Birla Capital buying the securities." }
+        ],
+        "future": "M1xchange has said it plans more pools with more originators in the coming months; more banks are likely to test the route on RXIL too."
+      },
+      "sources": [
+        { "name": "BW Businessworld: First TReDS receivables securitisation deal unlocks new MSME funding route", "url": "https://www.businessworld.in/article/first-treds-receivables-securitisation-deal-unlocks-new-msme-funding-route-640557", "primary": false },
+        { "name": "KNN India: First TReDS receivables securitisation transaction executed", "url": "https://knnindia.co.in/news/newsdetails/msme/first-treds-receivables-securitisation-transaction-executed-to-boost-msme-liquidity", "primary": false },
+        { "name": "SMEStreet: M1xchange completes India's first TReDS receivables securitisation", "url": "https://smestreet.in/technology/m1xchange-india-first-treds-receivables-securitisation-12932745", "primary": false }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "rbi-iibx-special-category-client-banks-removed-20261231",
+      "date": "2026-12-31",
+      "kind": "RBI circular",
+      "headline": "RBI drops banks' 'special category client' route for bullion trading on IIBX",
+      "dek": "After IFSCA ended direct trading on the bullion exchange, the RBI has deleted the matching provision from its rules on banks' financial services, so banks now trade only through a bullion trading member.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Immediately (29 December 2026)",
+      "appliesTo": ["Commercial banks dealing in bullion on IIBX"],
+      "atAGlance": [
+        "RBI's Fourth Amendment Directions to its Undertaking of Financial Services rules, dated 29 December 2026, delete the paragraph that let banks act as special category clients (SCC) on IIBX.",
+        "This follows an IFSCA circular of 27 October 2026 saying no participant may trade on IIBX unless it is a client of a bullion trading member.",
+        "Existing SCCs could trade directly only until 13 November 2026."
+      ],
+      "keyNumbers": [
+        { "value": "29 Dec 2026", "label": "RBI amendment, effective immediately" },
+        { "value": "13 Nov 2026", "label": "Last day of direct SCC trading on IIBX" }
+      ],
+      "whatChanged": "The India International Bullion Exchange (IIBX) in GIFT City lets eligible Indian entities buy gold and silver. Some participants, including qualified suppliers and qualified jewellers, were allowed to trade directly as special category clients, without going through a broker. The RBI's rules for commercial banks' financial services also contained a provision dealing with special category client status.\n\nOn 27 October 2026 the International Financial Services Centres Authority (IFSCA), which regulates IIBX, reviewed the framework. Its circular says no participant may trade on the exchange unless it is a client of a bullion trading member. Those already onboarded as SCCs could continue direct trading only until 13 November 2026.\n\nThe RBI has now aligned its own rules. Circular RBI/DOR/2026-27/351, the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 was issued on 29 December. It deletes paragraph 72 of Chapter IV, which dealt with banks as SCCs, and removes the reference to SCC from paragraph 74. The change takes effect immediately.\n\nIn practice, banks that import or deal in bullion through IIBX must route their trades through a registered bullion trading member, like other participants.",
+      "forBankers": "This matters to treasury and bullion desks at nominated banks and to trade finance teams serving jewellers. Any internal process note or board-approved policy that refers to the bank trading on IIBX as an SCC is now out of date. Compliance teams should confirm the bank has a client relationship with a bullion trading member and that the onboarding, margin and settlement arrangements are documented. Relationship managers for jewellery clients may get questions on how the change affects sourcing through IIBX.",
+      "actionPoints": [
+        "Update bullion policy and process notes to remove SCC references.",
+        "Confirm the bank's arrangement with a bullion trading member on IIBX.",
+        "Record the RBI circular RBI/DOR/2026-27/351 in the compliance tracker."
+      ],
+      "timeMachine": {
+        "today": "Banks' IIBX trades must now go through bullion trading members, closing the direct special category client route.",
+        "pastEvents": [
+          { "period": "18 August 2022", "headline": "Qualified suppliers framework", "detail": "IFSCA issued its circular on qualified suppliers of bullion, one basis for the special category client designation." },
+          { "period": "10 October 2025", "headline": "Qualified jewellers added", "detail": "IFSCA's circular covered qualified jewellers and India-UAE CEPA tariff-rate quota holders trading on IIBX." },
+          { "period": "27 October 2026", "headline": "Direct trading ended", "detail": "IFSCA ruled that all IIBX participants must trade as clients of a bullion trading member, with existing SCCs allowed until 13 November 2026." }
+        ],
+        "future": "Banks should complete documentation changes now; RBI inspections and internal audits will check that policies match the amended directions."
+      },
+      "sources": [
+        { "name": "RBI circular RBI/DOR/2026-27/351, Undertaking of Financial Services Fourth Amendment Directions (text on TaxGuru)", "url": "https://taxguru.in/rbi/rbi-amends-banks-financial-services-directions-iibx-trading.html", "primary": true },
+        { "name": "IFSCA circular of 27 October 2026 on SCC framework for IIBX (text on TaxGuru)", "url": "https://taxguru.in/finance/iibx-trading-bullion-trading-members-mandatory-ifsca.html", "primary": true },
+        { "name": "CorpLawUpdates: IFSCA ends direct IIBX trading by SCCs", "url": "https://www.corplawupdates.in/updates/ifsca-ends-direct-iibx-trading-scc-bullion-trading-members", "primary": false }
+      ],
+      "readMinutes": 2
+    },
+    {
+      "slug": "rbi-draft-nbfc-branch-closure-comments-jan-19-20261231",
+      "date": "2026-12-31",
+      "kind": "Compliance",
+      "headline": "RBI proposes easier branch-closure rules for NBFCs; comments due 19 January",
+      "dek": "A draft second amendment to the NBFC branch authorisation directions aims to give non-banks more operational flexibility when shutting branches, and invites feedback before it is finalised.",
+      "issuedBy": "RBI",
+      "effectiveDate": "Draft; comments by 19 January 2027",
+      "appliesTo": ["Non-banking financial companies", "Housing finance companies"],
+      "atAGlance": [
+        "On 29 December the RBI released draft NBFC (Branch Authorisation) Second Amendment Directions, 2026, covering how NBFCs close branches.",
+        "The RBI says the aim is operational flexibility and ease of doing business.",
+        "Comments can be sent until 19 January 2027 through the RBI's Connect 2 Regulate page or by email."
+      ],
+      "keyNumbers": [
+        { "value": "19 Jan 2027", "label": "Last date for comments" },
+        { "value": "28 Nov 2025", "label": "Date of the master directions being amended" }
+      ],
+      "whatChanged": "The RBI has put out a draft change to the rules on how non-banking financial companies close branches. The draft is called the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026. It amends the branch authorisation directions first issued on 28 November 2025 and updated on 15 April 2026.\n\nAccording to the RBI's press release of 29 December, the changes are meant to give NBFCs more operational flexibility and make it easier to do business. Matching cross-references in two other rulebooks, the NBFC Acceptance of Public Deposits Directions, 2025 and the Housing Finance Companies Directions, 2025, will also be updated, so deposit-taking NBFCs and housing finance companies should read it too.\n\nThe RBI has asked for comments by 19 January 2027. Feedback can be filed through the Connect 2 Regulate section of the RBI website, emailed to the Department of Regulation with the subject line about the second amendment, or posted to the Registration and Authorisation Group at the RBI's central office in Mumbai.\n\nThe press release does not spell out the detailed conditions, such as notice periods to customers. Those are in the draft text on the RBI website. Final rules usually follow once the RBI has reviewed comments.",
+      "forBankers": "Banks lend heavily to NBFCs and co-lend with them, so branch footprint changes can affect collections, sourcing and customer servicing in co-lending pools. Credit officers handling NBFC exposures should note the draft and ask partner NBFCs how they plan to use any new flexibility. Banks that sponsor or own NBFC or housing finance subsidiaries should get their compliance teams to read the draft text and file comments before 19 January if the changes affect them.",
+      "forCustomers": "If you borrow from or hold deposits with an NBFC or housing finance company, branch closures may become simpler for them. Existing rules on informing customers stay in force until the final directions are issued.",
+      "actionPoints": [
+        "Share the draft with teams handling NBFC co-lending and exposures.",
+        "Group compliance: review the draft text and file comments by 19 January 2027 if relevant.",
+        "Ask co-lending partners to flag any planned branch closures in shared geographies."
+      ],
+      "timeMachine": {
+        "today": "The RBI is consulting on a second round of changes to NBFC branch rules barely a year after issuing them.",
+        "pastEvents": [
+          { "period": "28 November 2025", "headline": "Branch rules consolidated", "detail": "The RBI issued the NBFC branch authorisation master directions." },
+          { "period": "15 April 2026", "headline": "Directions updated", "detail": "The branch authorisation directions were updated, the version the new draft now amends." }
+        ],
+        "future": "Comments close on 19 January 2027. Final directions are expected after the RBI reviews feedback."
+      },
+      "sources": [
+        { "name": "RBI press release: Draft NBFC (Branch Authorisation) Second Amendment Directions", "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278", "primary": true },
+        { "name": "The Tribune (ANI): RBI invites public comments on draft NBFC branch closure rules", "url": "https://www.tribuneindia.com/news/business/rbi-invites-public-comments-on-draft-nbfc-branch-closure-rules", "primary": false }
+      ],
+      "readMinutes": 2
+    }
+  ]
+}
