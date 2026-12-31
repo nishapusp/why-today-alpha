@@ -41,7 +41,18 @@ edition anyway with today's date. Read archive-index.json and the last 3 days' h
 do not repeat a story unless there is a genuinely new development, and say what is new.
 
 ## 2. Choose the 10 stories
-Scan the last 24 hours, primary sources first:
+Start with one combined sweep (about 10-15 web calls, all sent in the same turn) before
+researching anything in depth:
+- One search each for the day's releases from RBI, SEBI, PIB (Finance, MSME, Commerce), MOSPI,
+  CBDT/GST and IRDAI, using the date (e.g. "RBI press release December 30 2026").
+- One search each for the top business news of the day on Business Standard, Mint and
+  Moneycontrol, plus one for Reuters India and one for markets (Sensex, rupee, bonds).
+- One quick check of each Gemini candidate in base.json.
+From the sweep, list 14-16 candidates with the event, its date and a search-result URL, pick
+the 10, and only then research. Do not search the same topic twice with reworded queries; if a
+search comes back thin, switch to mode "extended" once.
+
+Sources to cover in the sweep, primary first:
 - RBI (press releases, circulars, bulletin, weekly statistical supplement), SEBI, IRDAI, PFRDA,
   IFSCA, PIB and ministries (Finance, MSME, Commerce), MOSPI data releases, CGA, GST Council.
 - NSE / BSE filings for large companies and banks; results, rating actions, big deals.
@@ -59,9 +70,16 @@ Rank by how much the news changes things for the reader, not by how clickable it
 Leave out: single-company IPO filings unless large or a first of its kind; celebrity investors;
 generic tech or AI stories without an Indian finance angle; anything older than 3 days with
 nothing new; rumours and single-source claims. Two stories on the same event are one story.
+At most 3 stories may come from one report or event (for example the Financial Stability Report
+or a policy meeting); pick its three most important angles and fold the rest into them.
 
 ## 3. Research each story
 1. Find the event in a primary source, or in two independent reputable outlets. Open them.
+   Every story needs at least one primary source (regulator, ministry, filing, data release) or
+   wire/major outlet (PTI, Reuters, Business Standard, Mint, ET, BusinessLine, FE, Moneycontrol).
+   Aggregators and AI-written sites (Particle, Multibagg, Finscans, sites marked "AI generated")
+   are leads only: never cite them, and never use a figure that appears only there.
+   Every figure in a story must trace to a page in its officialSources.
 2. Find the context that turns news into understanding:
    - the series: the same figure for the previous period and a year ago, and its record or
      multi-year high/low if relevant;
@@ -97,8 +115,12 @@ and what to watch? If the story only restates the press release, it fails.
   uncomfortable implication, what the headline misses), `## What to watch` (bullets, dated).
 - `keyNumbers` (3-4): `label`, `value`, `previousValue` + `previousLabel` where you have them,
   `trendNote` (one line of context: record, multi-year high, share of total, etc.).
-- `chart` (optional, only with a confirmed series of 3-6 points): `title`, `unit`, `labels`,
-  `values`, `takeaway`. Never estimate a point.
+- `chart` (aim for one in at least 7 of the 10 stories; only with a confirmed series of 3-6
+  points): `title`, `unit`, `labels`, `values`, `takeaway`. Never estimate a point. While
+  researching, look for the series on purpose: the same figure for recent months or quarters,
+  a year ago and the latest; or a like-for-like comparison across groups (bank types, sectors,
+  scenarios). Labels short (<= 14 characters); values as plain numbers in the unit (1.6, not
+  "1.6%"); one unit per chart.
 - `knowledgeChain` (3-5 terms a reader should learn), `ifYoureWondering` (2-3 q/a: the "is
   this a problem?", "what does it mean for me?" questions), `quiz` (3 questions, 4 options,
   `answerIndex`, `explanation`), `timeMachine` (`today`, `future`, `pastEvents` 3-6 items
