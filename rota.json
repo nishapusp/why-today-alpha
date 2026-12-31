@@ -1,16 +1,16 @@
 {
  "groups": [
-  { "id": "trackers", "every": 1, "next": "2026-12-31", "last": null, "sites": ["freejobalert.com", "bankersadda.com", "adda247.com", "testbook.com", "hellobanker.in"] },
-  { "id": "sbi-ibps", "every": 1, "next": "2026-12-31", "last": null, "sites": ["sbi.bank.in", "ibps.in", "ibpsreg.ibps.in"] },
-  { "id": "banks-a", "every": 2, "next": "2026-12-31", "last": null, "sites": ["bankofbaroda.bank.in", "canarabank.bank.in", "pnb.bank.in", "unionbankofindia.bank.in", "bankofindia.bank.in", "idbi.bank.in"] },
-  { "id": "banks-b", "every": 2, "next": "2027-01-01", "last": null, "sites": ["indianbank.bank.in", "centralbank.bank.in", "iob.bank.in", "uco.bank.in", "bankofmaharashtra.bank.in", "psb.bank.in", "ippbonline.bank.in"] },
-  { "id": "rbi-nabard-sidbi", "every": 2, "next": "2027-01-01", "last": null, "sites": ["rbi.org.in", "opportunities.rbi.org.in", "nabard.org", "sidbi.in"] },
-  { "id": "insurers", "every": 4, "next": "2026-12-31", "last": null, "sites": ["licindia.in", "uiic.co.in", "orientalinsurance.org.in", "newindia.co.in", "nationalinsurance.nic.co.in", "gicre.in"] },
-  { "id": "dfs", "every": 4, "next": "2027-01-02", "last": null, "sites": ["financialservices.gov.in"] },
-  { "id": "regulators", "every": 5, "next": "2027-01-01", "last": null, "sites": ["sebi.gov.in", "irdai.gov.in", "pfrda.org.in", "ibbi.gov.in", "ifsca.gov.in"] },
-  { "id": "development-finance", "every": 5, "next": "2027-01-02", "last": null, "sites": ["nabfid.org", "iifcl.in", "eximbankindia.in", "nhb.org.in", "npci.org.in"] },
-  { "id": "govt-deputation", "every": 5, "next": "2027-01-03", "last": null, "sites": ["sfio.gov.in", "fiuindia.gov.in", "dea.gov.in", "dor.gov.in", "dopt.gov.in", "cvc.gov.in"] },
-  { "id": "cvo-psu-ports", "every": 5, "next": "2027-01-04", "last": null, "sites": ["open web search: Chief, Additional and Deputy CVO posts at PSUs, ports and similar bodies"] },
-  { "id": "psu-private-finance", "every": 5, "next": "2027-01-05", "last": null, "sites": ["open web search: finance, credit, risk and treasury posts at PSUs, private banks and NBFCs"] }
+  {"id":"trackers","every":1,"next":"2027-01-01","last":"2026-12-31","sites":["freejobalert.com","bankersadda.com","adda247.com","testbook.com","hellobanker.in"]},
+  {"id":"sbi-ibps","every":1,"next":"2027-01-01","last":"2026-12-31","sites":["sbi.bank.in","ibps.in","ibpsreg.ibps.in"]},
+  {"id":"banks-a","every":2,"next":"2027-01-02","last":"2026-12-31","sites":["bankofbaroda.bank.in","canarabank.bank.in","pnb.bank.in","unionbankofindia.bank.in","bankofindia.bank.in","idbi.bank.in"]},
+  {"id":"banks-b","every":2,"next":"2027-01-01","last":null,"sites":["indianbank.bank.in","centralbank.bank.in","iob.bank.in","uco.bank.in","bankofmaharashtra.bank.in","psb.bank.in","ippbonline.bank.in"]},
+  {"id":"rbi-nabard-sidbi","every":2,"next":"2027-01-01","last":null,"sites":["rbi.org.in","opportunities.rbi.org.in","nabard.org","sidbi.in"]},
+  {"id":"insurers","every":4,"next":"2027-01-04","last":"2026-12-31","sites":["licindia.in","uiic.co.in","orientalinsurance.org.in","newindia.co.in","nationalinsurance.nic.co.in","gicre.in"]},
+  {"id":"dfs","every":4,"next":"2027-01-02","last":null,"sites":["financialservices.gov.in"]},
+  {"id":"regulators","every":5,"next":"2027-01-01","last":null,"sites":["sebi.gov.in","irdai.gov.in","pfrda.org.in","ibbi.gov.in","ifsca.gov.in"]},
+  {"id":"development-finance","every":5,"next":"2027-01-02","last":null,"sites":["nabfid.org","iifcl.in","eximbankindia.in","nhb.org.in","npci.org.in"]},
+  {"id":"govt-deputation","every":5,"next":"2027-01-03","last":null,"sites":["sfio.gov.in","fiuindia.gov.in","dea.gov.in","dor.gov.in","dopt.gov.in","cvc.gov.in"]},
+  {"id":"cvo-psu-ports","every":5,"next":"2027-01-04","last":null,"sites":["open web search: Chief, Additional and Deputy CVO posts at PSUs, ports and similar bodies"]},
+  {"id":"psu-private-finance","every":5,"next":"2027-01-05","last":null,"sites":["open web search: finance, credit, risk and treasury posts at PSUs, private banks and NBFCs"]}
  ]
 }
