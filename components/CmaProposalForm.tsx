@@ -40,6 +40,9 @@ const input =
   "w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-[14.5px] text-[var(--text-primary)] outline-none focus:border-[var(--gold)]";
 const lab = "block text-[12px] font-semibold text-[var(--text-secondary)] mb-1";
 const sub = "rounded-2xl border border-[var(--border)] p-3.5 mt-3";
+// Collapsible optional sections (2026-12-31): closed by default to keep the form short.
+const summ = "flex cursor-pointer list-none items-center justify-between text-[13.5px] font-semibold text-[var(--text-primary)] [&::-webkit-details-marker]:hidden";
+const chev = "text-[var(--text-secondary)] transition-transform group-open:rotate-180";
 const chip = (on: boolean) =>
   `rounded-full px-3.5 py-2 text-[13px] font-semibold border ${on ? "text-white bg-[var(--navy)] border-[var(--navy)]" : "text-[var(--text-secondary)] border-[var(--border)]"}`;
 const addBtn = "mt-3 text-[13px] font-semibold text-[var(--navy)] dark:text-[var(--gold-light)]";
@@ -161,9 +164,12 @@ export default function CmaProposalForm({
         </>
       )}
 
-      <div className={sub}>
-        <span className="block text-[13.5px] font-semibold text-[var(--text-primary)]">Sales (optional, saves a question round)</span>
-        <p className="text-[12px] text-[var(--text-secondary)] mt-1">
+      <details className={`${sub} group`}>
+        <summary className={summ}>
+          Sales accepted (optional)
+          <span className={chev}>▾</span>
+        </summary>
+        <p className="text-[12px] text-[var(--text-secondary)] mt-2">
           Sales you have accepted for the current and next year are used in the CMA exactly as given. Leave them blank and
           the CMA works sales out from the current year&apos;s run-rate and the audited trend. GST returns (GSTR-1/3B) or a
           provisional P&amp;L can go with the documents.
@@ -174,11 +180,14 @@ export default function CmaProposalForm({
           <F label="Sales this year till date (lakh)"><input className={input} inputMode="decimal" value={p.salesTillDate} onChange={(e) => set({ salesTillDate: e.target.value })} /></F>
           <F label="Till the end of (month)"><input className={input} type="month" value={p.salesTillMonth} onChange={(e) => set({ salesTillMonth: e.target.value })} /></F>
         </div>
-      </div>
+      </details>
 
-      <div className="mt-5">
-        <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mb-1">Existing term loans / unsecured business loans (optional)</label>
-        <p className="text-[12px] text-[var(--text-secondary)]">
+      <details className={`${sub} group`} open={p.existing.length > 0 || loansFiles.length > 0}>
+        <summary className={summ}>
+          Existing term loans / unsecured loans (optional)
+          <span className={chev}>▾</span>
+        </summary>
+        <p className="text-[12px] text-[var(--text-secondary)] mt-2">
           Used for instalments due in the next 12 months (CMTL). Skip if the documents show them. If an unsecured loan&apos;s tenor is not
           known, 36 months is taken.
         </p>
@@ -253,7 +262,7 @@ export default function CmaProposalForm({
           </div>
         ))}
         <button type="button" className={addBtn} onClick={() => set({ existing: [...p.existing, newEx()] })}>+ Add an existing loan</button>
-      </div>
+      </details>
     </div>
   );
 }

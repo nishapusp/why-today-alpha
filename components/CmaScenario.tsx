@@ -10,6 +10,9 @@ import { baseScenario, minFunds, runScenario, type CmaModel, type CmaScenario } 
 const input =
   "w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-[14.5px] text-[var(--text-primary)] outline-none focus:border-[var(--gold)]";
 const lab = "block text-[12px] font-semibold text-[var(--text-secondary)] mb-1";
+const box = "mt-2.5 rounded-xl border border-[var(--border)] px-3 py-2.5";
+const summ = "flex cursor-pointer list-none items-center justify-between text-[13px] font-semibold text-[var(--text-primary)] [&::-webkit-details-marker]:hidden";
+const chev = "text-[var(--text-secondary)] transition-transform group-open:rotate-180";
 const fmt = (v: number) => v.toLocaleString("en-IN", { maximumFractionDigits: 0 });
 const num = (s: string) => {
   const x = parseFloat(s);
@@ -106,9 +109,7 @@ export default function CmaScenarioPanel({
         </button>
       </div>
       <p className="text-[12px] leading-relaxed text-[var(--text-secondary)] mt-1">
-        Change any figure; the results update at once. Quick estimate on top of the prepared CMA (Rs lakh): funds first pay creditors down, then stay as
-        cash; a shortfall is carried by creditors up to the highest audited level. Send a scenario to get the CMA rebuilt with it.
-        {model.note ? ` ${model.note}` : ""}
+        Change a figure and the results update at once (Rs lakh, quick estimate). Send the scenario you want to get the CMA rebuilt with it.
       </p>
       {sent?.sentAt && (
         <p className="text-[12.5px] mt-2 text-[var(--text-primary)]">
@@ -138,6 +139,14 @@ export default function CmaScenarioPanel({
             onChange={(e) => set({ drawingsPct: e.target.value.trim() === "" ? -1 : Math.min(100, Math.max(0, num(e.target.value))) })}
           />
         </F>
+      </div>
+
+      <details className={`${box} group`}>
+        <summary className={summ}>
+          {`Margins and use of funds · ${s.stockMargin}% / ${s.debtorMargin}%${hasWhr ? ` / WHR ${s.whrMargin}%` : ""}`}
+          <span className={chev}>▾</span>
+        </summary>
+        <div className="grid grid-cols-2 gap-2.5 mt-2.5">
         <F label="Stock margin %">
           <input className={input} inputMode="decimal" value={String(s.stockMargin)} onChange={(e) => set({ stockMargin: num(e.target.value) })} />
         </F>
@@ -155,10 +164,15 @@ export default function CmaScenarioPanel({
             <option value="cash">Keep as cash</option>
           </select>
         </F>
-      </div>
+        </div>
+      </details>
 
-      <span className={`${lab} mt-3`}>Limits</span>
-      <div className="grid grid-cols-2 gap-2.5">
+      <details className={`${box} group`}>
+        <summary className={summ}>
+          {`Limits · total ${fmt(res.limitTotal)}`}
+          <span className={chev}>▾</span>
+        </summary>
+        <div className="grid grid-cols-2 gap-2.5 mt-2.5">
         {s.limits.map((l, i) => (
           <F key={`${l.name}-${i}`} label={`${l.name}${l.whr ? " (against warehouse stock)" : ""}`}>
             <input
@@ -169,10 +183,15 @@ export default function CmaScenarioPanel({
             />
           </F>
         ))}
-      </div>
+        </div>
+      </details>
 
-      <span className={`${lab} mt-3`}>Sales accepted (blank = as in CMA)</span>
-      <div className="grid grid-cols-2 gap-2.5">
+      <details className={`${box} group`}>
+        <summary className={summ}>
+          {`Sales accepted${s.sales.some((v) => v > 0) ? " · changed" : " · as in CMA"}`}
+          <span className={chev}>▾</span>
+        </summary>
+        <div className="grid grid-cols-2 gap-2.5 mt-2.5">
         {model.years.map((y, i) => (
           <F key={y.label} label={y.label}>
             <input
@@ -184,7 +203,8 @@ export default function CmaScenarioPanel({
             />
           </F>
         ))}
-      </div>
+        </div>
+      </details>
 
       <div className="flex gap-2 mt-3">
         <button
@@ -234,7 +254,12 @@ export default function CmaScenarioPanel({
       </ul>
       <p className="text-[12px] mt-2 text-[var(--text-secondary)]">{`Total limits: ${fmt(res.limitTotal)} · ${res.allOk ? "all norms met" : "some norms not met"}`}</p>
 
-      <div className="mt-3 overflow-x-auto">
+      <details className={`${box} group`}>
+        <summary className={summ}>
+          Year-wise figures
+          <span className={chev}>▾</span>
+        </summary>
+      <div className="mt-2.5 overflow-x-auto">
         <table className="text-[12px] text-[var(--text-primary)] border-collapse">
           <thead>
             <tr>
@@ -260,8 +285,15 @@ export default function CmaScenarioPanel({
           </tbody>
         </table>
       </div>
+      </details>
 
-      <div className="mt-4 grid grid-cols-[1fr_auto] gap-2">
+      <details className={`${box} group`}>
+        <summary className={summ}>
+          {`Save or load scenarios${saved.length ? ` · ${saved.length} saved` : ""}`}
+          <span className={chev}>▾</span>
+        </summary>
+        <div className="mt-2.5">
+      <div className="grid grid-cols-[1fr_auto] gap-2">
         <input className={input} value={s.name} maxLength={40} onChange={(e) => setS({ ...s, name: e.target.value })} placeholder="Scenario name" />
         <button
           type="button"
@@ -293,6 +325,8 @@ export default function CmaScenarioPanel({
           ))}
         </ul>
       )}
+        </div>
+      </details>
       {err && <p className="text-[13px] text-[#c93b3b] mt-2">{err}</p>}
       <button
         type="button"
