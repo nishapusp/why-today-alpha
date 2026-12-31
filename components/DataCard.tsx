@@ -58,7 +58,7 @@ export default function DataCardGrid({
                       </div>
                     </div>
                     {n.trendNote && (
-                      <p className="text-xs text-[var(--text-secondary)] mt-2 leading-relaxed text-justify">{n.trendNote}</p>
+                      <p className="text-xs text-[var(--text-secondary)] mt-2 leading-relaxed text-left">{n.trendNote}</p>
                     )}
                   </>
                 ) : (

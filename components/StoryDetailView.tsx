@@ -122,12 +122,29 @@ export default function StoryDetailView({
             deep={cat.deep}
           />
         ) : (
-          <p className="text-[15px] text-[var(--text-secondary)] leading-relaxed mb-6 text-justify">
+          <p className="text-[15px] text-[var(--text-secondary)] leading-relaxed mb-6 text-left">
             {story.summary}
           </p>
         )}
 
         {heroNumber && <HeroStat number={heroNumber} tint={cat.tint} deep={cat.deep} accent={cat.accent} />}
+
+        <DataCardGrid
+          numbers={heroNumber ? story.keyNumbers?.filter((n) => n !== heroNumber) : story.keyNumbers}
+          tint={cat.tint}
+          deep={cat.deep}
+          accent={cat.accent}
+        />
+
+        <StoryChart chart={story.chart} cat={cat} />
+
+        {/* The story itself comes before the extras (2026-12-31): readers had to scroll past the
+            Time Machine and the visual-story card to reach the text. */}
+        <ReadingLevelToggle story={story} />
+
+        <div className="mt-8">
+          <TimeMachine data={story.timeMachine} cat={cat} slug={story.slug} linkBase={linkBase} terms={terms} story={story} />
+        </div>
 
         {/* /visual-preview/[slug] only resolves today's edition (see
             lib/getData.ts getStoryBySlug) — omit for archived stories
@@ -155,18 +172,6 @@ export default function StoryDetailView({
           </Link>
         )}
 
-        <DataCardGrid
-          numbers={heroNumber ? story.keyNumbers?.filter((n) => n !== heroNumber) : story.keyNumbers}
-          tint={cat.tint}
-          deep={cat.deep}
-          accent={cat.accent}
-        />
-
-        <StoryChart chart={story.chart} cat={cat} />
-
-        <TimeMachine data={story.timeMachine} cat={cat} slug={story.slug} linkBase={linkBase} terms={terms} story={story} />
-
-        <ReadingLevelToggle story={story} />
 
         <StoryFeedback
           slug={story.slug}

@@ -115,13 +115,15 @@ function cover(story, so, date, i, n) {
   return frame(C.dark,
     el("div", { position: "absolute", top: -260, right: -260, width: 720, height: 720, borderRadius: 720, backgroundColor: C.dark2 }),
     header(story, date, true),
-    el("div", { flexDirection: "column", marginTop: 110 },
+    el("div", { flexGrow: 1 }),
+    el("div", { flexDirection: "column" },
       txt({ fontFamily: "Inter", fontWeight: 700, fontSize: 26, color: C.soft, letterSpacing: 4, marginBottom: 18 }, strip(so.heroKicker).toUpperCase()),
       num({ fontFamily: "Fraunces", fontWeight: 900, fontSize: fit(so.heroValue, 232, 920), color: C.accent, letterSpacing: -6, lineHeight: 1 }, strip(so.heroValue)),
       txt({ fontFamily: "Inter", fontWeight: 500, fontSize: 34, color: "rgba(246,241,231,0.85)", lineHeight: 1.35, marginTop: 22, maxWidth: 860 }, strip(so.heroLabel))),
-    el("div", { flexGrow: 1 }),
+    el("div", { flexGrow: 1, minHeight: 60 }),
     el("div", { width: 120, height: 6, backgroundColor: C.accent, marginBottom: 36 }),
-    txt({ fontFamily: "Fraunces", fontWeight: 700, fontSize: strip(so.hook).length > 70 ? 58 : 68, color: ON_DARK, lineHeight: 1.12, letterSpacing: -1, maxWidth: 920, marginBottom: 190 }, strip(so.hook)),
+    txt({ fontFamily: "Fraunces", fontWeight: 700, fontSize: strip(so.hook).length > 70 ? 58 : 68, color: ON_DARK, lineHeight: 1.12, letterSpacing: -1, maxWidth: 920 }, strip(so.hook)),
+    el("div", { flexGrow: 1.3, minHeight: 150 }),
     footer(i, n, true));
 }
 
@@ -131,12 +133,17 @@ function chartCard(story, so, date, i, n) {
   const peak = c.values.indexOf(Math.max(...c.values));
   const last = c.values.length - 1;
   const plotH = 450, slot = Math.floor(920 / c.values.length), barW = Math.min(118, slot - 30);
-  const digits = max >= 100 ? 0 : max >= 10 ? 1 : 2;
+  // Fewest decimals that show every value exactly (1.6, not 1.60), capped at 2; add the unit to
+  // each label when it is a short suffix such as % (and then drop the "In %" line).
+  const decimals = (v) => { const s = String(Math.round(v * 100) / 100); return s.includes(".") ? s.split(".")[1].length : 0; };
+  const digits = Math.min(2, Math.max(...c.values.map(decimals)));
+  const suffix = /^(%|x|bps?)$/i.test(String(c.unit || "").trim()) ? String(c.unit).trim() : "";
+  const fmtV = (v) => `${v < 0 ? "\u2212" : ""}${Math.abs(v).toLocaleString("en-IN", { minimumFractionDigits: digits, maximumFractionDigits: digits })}${suffix === "%" ? "%" : suffix ? " " + suffix : ""}`;
   const bars = c.values.map((v, k) => {
     const h = Math.max(8, Math.round((Math.abs(v) / max) * (plotH - 70)));
     const hot = k === peak || k === last;
     return el("div", { flexDirection: "column", alignItems: "center", justifyContent: "flex-end", height: plotH, width: slot },
-      txt({ fontFamily: "Fraunces", fontWeight: 800, fontSize: hot ? 40 : 32, color: hot ? C.dark : C.muted, marginBottom: 12 }, v.toFixed(digits)),
+      txt({ fontFamily: "Fraunces", fontWeight: 800, fontSize: hot ? 40 : 32, color: hot ? C.dark : C.muted, marginBottom: 12 }, fmtV(v)),
       el("div", { width: barW, height: h, borderRadius: "10px 10px 0 0", backgroundColor: k === last ? C.accent : (k === peak ? C.dark : C.bar) }));
   });
   const labels = c.labels.map((l, k) => txt({ width: slot, justifyContent: "center", fontFamily: "Inter", fontWeight: k === last ? 700 : 500, fontSize: 24, color: k === last ? C.dark : C.muted }, l));
@@ -144,7 +151,7 @@ function chartCard(story, so, date, i, n) {
     header(story, date, false),
     kicker("THE CHART"),
     txt({ fontFamily: "Fraunces", fontWeight: 800, fontSize: strip(so.chartTitle || c.title).length > 60 ? 52 : 60, color: C.dark, lineHeight: 1.1, letterSpacing: -1, marginTop: 14 }, strip(so.chartTitle || c.title)),
-    c.unit ? txt({ fontFamily: "Inter", fontWeight: 500, fontSize: 26, color: C.muted, marginTop: 14 }, `In ${c.unit}`) : null,
+    c.unit && !suffix ? txt({ fontFamily: "Inter", fontWeight: 500, fontSize: 26, color: C.muted, marginTop: 14 }, `In ${c.unit}`) : null,
     el("div", { flexDirection: "column", marginTop: 40 },
       el("div", { alignItems: "flex-end", justifyContent: "space-between", borderBottom: `3px solid ${C.dark}` }, bars),
       el("div", { justifyContent: "space-between", marginTop: 14 }, labels)),
@@ -186,7 +193,9 @@ async function meaningCard(story, so, date) {
       el("div", { flexDirection: "column", width: 640 },
         txt({ fontFamily: "Fraunces", fontWeight: 800, fontSize: 46, color: ON_DARK, lineHeight: 1.15 }, "Read the full story"),
         txt({ fontFamily: "Inter", fontWeight: 500, fontSize: 26, color: "rgba(246,241,231,0.7)", marginTop: 12 }, "Background, history and what it means for you, every morning at whytoday.in")),
-      { type: "img", props: { src: qr, width: 190, height: 190, style: { borderRadius: 14, border: `6px solid ${ON_DARK}` } } }));
+      el("div", { flexDirection: "column", alignItems: "center" },
+        { type: "img", props: { src: qr, width: 200, height: 200, style: { borderRadius: 14, border: `6px solid ${ON_DARK}` } } },
+        txt({ fontFamily: "Inter", fontWeight: 700, fontSize: 20, color: C.soft, letterSpacing: 2, marginTop: 10 }, "SCAN TO READ"))));
 }
 
 function validChart(c) {

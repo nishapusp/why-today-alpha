@@ -82,7 +82,7 @@ export default function ReadingLevelToggle({ story }: { story: Story }) {
       </div>
 
       {level === "quick" && (
-        <p className="text-lg leading-relaxed font-body text-[var(--text-primary)] text-justify">
+        <p className="text-lg leading-relaxed font-body text-[var(--text-primary)] text-left">
           {story.quickRead}
         </p>
       )}
@@ -229,7 +229,7 @@ function renderDeepDive(text: string, cat: ReturnType<typeof getCategoryStyle>):
       return (
         <p
           key={i}
-          className="pl-4 my-3 italic text-[15px] text-justify"
+          className="pl-4 my-3 italic text-[15px] text-left"
           style={{ borderLeft: `3px solid ${cat.accent}`, color: "var(--text-primary)" }}
         >
           {renderInlineBold(block.content)}
@@ -238,7 +238,7 @@ function renderDeepDive(text: string, cat: ReturnType<typeof getCategoryStyle>):
     }
 
     // Ordinary paragraph, with inline bold support
-    return <p key={i} className="text-justify">{renderInlineBold(block.content)}</p>;
+    return <p key={i} className="text-left">{renderInlineBold(block.content)}</p>;
   });
 }
 
@@ -266,7 +266,7 @@ function StructuredBlock({ label, text, color }: { label: string; text: string; 
       <p className="text-xs font-mono uppercase tracking-wide mb-1" style={{ color }}>
         {label}
       </p>
-      <p className="text-[15px] leading-relaxed text-[var(--text-primary)] text-justify">{text}</p>
+      <p className="text-[15px] leading-relaxed text-[var(--text-primary)] text-left">{text}</p>
     </div>
   );
 }

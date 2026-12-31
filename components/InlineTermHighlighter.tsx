@@ -100,7 +100,7 @@ export default function InlineTermHighlighter({
 
   return (
     <div className="mb-6">
-      <p className="text-[15px] text-[var(--text-secondary)] leading-relaxed text-justify">
+      <p className="text-[15px] text-[var(--text-secondary)] leading-relaxed text-left">
         {segments.map((seg, i) =>
           seg.termIndex === null ? (
             <Fragment key={i}>{seg.text}</Fragment>
