@@ -16,6 +16,8 @@ export async function POST(req: NextRequest) {
   job.status = "done";
   job.resultName = safeFileName(decodeURIComponent(req.headers.get("x-result-name") || `CMA ${job.pseudoName}.xlsx`));
   job.message = decodeURIComponent(req.headers.get("x-message") || "").slice(0, 3000) || undefined;
+  // A CMA uploaded after the officer sent a scenario is the one built with it.
+  if (job.scenario?.sentAt && !job.scenario.appliedAt) job.scenario.appliedAt = new Date().toISOString();
   const mail = await sendCmaMail(job, "done");
   await saveJob(job);
   return NextResponse.json({ ok: true, mail });

@@ -54,7 +54,8 @@ export async function sendCmaMail(job: CmaJob, kind: CmaMailKind): Promise<"sent
   if (!key || !from) return "off";
   if (!job.email) return "skipped";
   // One email per state change: re-sending the same status (e.g. a retried call) sends nothing.
-  const stamp = `${kind}:${kind === "needs_info" ? (job.questions || []).map((q) => q.id).join(",") : ""}`;
+  // A CMA rebuilt for a scenario the officer sent is a new "done" (2026-12-31).
+  const stamp = `${kind}:${kind === "needs_info" ? (job.questions || []).map((q) => q.id).join(",") : kind === "done" ? job.scenario?.sentAt || "" : ""}`;
   if (job.mailed === stamp) return "skipped";
   const c = content(job, kind);
   const link = `${SITE}/cma`;

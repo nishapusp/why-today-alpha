@@ -5,6 +5,8 @@ import { SignInButton, useUser } from "@clerk/nextjs";
 import CmaProposalForm, { emptyProposal, LOANS_TABLE_PREFIX, type Proposal } from "@/components/CmaProposalForm";
 import { prepareFiles, isImage } from "@/lib/cmaImage";
 import CmaQuestions, { type Question } from "@/components/CmaQuestions";
+import CmaScenarioPanel from "@/components/CmaScenario";
+import type { CmaModel, CmaScenario } from "@/lib/cmaScenario";
 
 type Job = {
   id: string;
@@ -18,6 +20,9 @@ type Job = {
   resultName?: string;
   message?: string;
   questions?: Question[];
+  model?: CmaModel;
+  scenarios?: CmaScenario[];
+  scenario?: CmaScenario;
 };
 type Me =
   | { access: "signin" | "not-approved"; email: string | null }
@@ -300,6 +305,9 @@ export default function CmaPilot() {
               {j.message && <p className="text-[13.5px] leading-relaxed text-[var(--text-primary)] mt-2 whitespace-pre-line">{j.message}</p>}
               {j.status === "needs_info" && j.questions && j.questions.length > 0 && (
                 <CmaQuestions jobId={j.id} questions={j.questions} takenNames={j.files.map((f) => f.name)} maxFileMb={ok.limits.maxFileMb} onDone={load} />
+              )}
+              {j.status === "done" && j.model && (
+                <CmaScenarioPanel jobId={j.id} model={j.model} saved={j.scenarios || []} sent={j.scenario} canSend={j.status === "done"} onDone={load} />
               )}
               <div className="flex gap-2 mt-3">
                 {j.status === "done" && (

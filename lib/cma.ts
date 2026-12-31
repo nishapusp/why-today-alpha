@@ -1,6 +1,7 @@
 import { getStore } from "@netlify/blobs";
 import { currentUser } from "@clerk/nextjs/server";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
+import type { CmaModel, CmaScenario } from "@/lib/cmaScenario";
 
 /**
  * CMA preparation pilot (2026-12-19).
@@ -108,7 +109,13 @@ export interface CmaJob {
   answers?: CmaAnswer[]; // officer's latest answers (kept for the next run)
   qa?: { questions: CmaQuestion[]; answers: CmaAnswer[]; at: string }[]; // earlier rounds
   mailed?: string; // last status email sent to the officer (lib/cmaMail.ts), to avoid repeats
+  // What-if scenarios (2026-12-31, lib/cmaScenario.ts): the worker uploads the model of the finished CMA;
+  // the officer tries scenarios on /cma, saves a few and sends one back for the final CMA.
+  model?: CmaModel;
+  scenarios?: CmaScenario[]; // saved by the officer (max MAX_SCENARIOS)
+  scenario?: CmaScenario; // the one sent for the final CMA (sentAt; appliedAt once a CMA built with it is uploaded)
 }
+export const MAX_SCENARIOS = 6;
 
 // ── Structured proposal (officer's answers) ───────────────────────────
 // All amounts in Rs lakh; rates in % p.a.; tenors in months.
