@@ -132,7 +132,7 @@ export interface CmaYearResult {
   creditorDays: number;
 }
 export interface CmaCheck {
-  key: "assess" | "dp" | "cr" | "tol" | "iscr" | "dscr" | "cash";
+  key: "assess" | "dp" | "cr" | "tol" | "iscr" | "dscr" | "pat" | "cash";
   name: string;
   norm: string;
   ok: boolean;
@@ -375,6 +375,14 @@ function makeChecks(m: CmaModel, years: CmaYearResult[], f: CmaFormat): CmaCheck
       norm: "avg ≥ 1.5, min ≥ 1.25",
       ok: ds.length === 0 || (sum(ds) / ds.length >= 1.495 && Math.min(...ds) >= 1.245),
       detail: ds.length ? `avg ${fmt2(sum(ds) / ds.length)}, min ${fmt2(Math.min(...ds))}` : "no term loans",
+    },
+    {
+      // Pilot owner (31-Dec-26): projected PAT positive and near or above the previous year (2% tolerance).
+      key: "pat",
+      name: "Profit after tax",
+      norm: "positive, not falling",
+      ok: years.every((y, i) => y.pat > 0 && (i === 0 || y.pat >= years[i - 1].pat * 0.98)),
+      detail: years.map((y) => `${y.label}: ${fmt(y.pat)}`).join(" · "),
     },
     { key: "cash", name: "Cash", norm: "not negative", ok: years.every((y) => y.cash >= -0.5), detail: years.map((y) => `${y.label}: ${fmt(y.cash)}`).join(" · ") },
   ];
