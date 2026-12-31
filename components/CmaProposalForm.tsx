@@ -17,8 +17,9 @@ export type Ex = {
 };
 export type Proposal = {
   type: "wc" | "wc_tl" | "tl"; wc: Wc[]; tl: Tl[]; existing: Ex[]; stockMargin: string; debtorMargin: string;
-  // Sales figures that decide the projections (2026-12-25): applicant's estimate and current-year sales till date.
-  salesEstCurrent: string; salesEstNext: string; salesTillDate: string; salesTillMonth: string;
+  // Sales that decide the projections (2026-12-31): sales accepted by the officer for the current and next year,
+  // used in the CMA as given; and current-year sales till date.
+  salesAccCurrent: string; salesAccNext: string; salesTillDate: string; salesTillMonth: string;
 };
 
 export const newWc = (): Wc => ({ name: "CC", existing: "", proposed: "", roi: "10" });
@@ -32,7 +33,7 @@ export const newEx = (): Ex => ({
 // Uploaded table of existing loans goes with the documents under this file-name prefix.
 export const LOANS_TABLE_PREFIX = "existing-loans-table_";
 export const emptyProposal = (): Proposal => ({ type: "wc", wc: [newWc()], tl: [], existing: [], stockMargin: "25", debtorMargin: "25",
-  salesEstCurrent: "", salesEstNext: "", salesTillDate: "", salesTillMonth: "",
+  salesAccCurrent: "", salesAccNext: "", salesTillDate: "", salesTillMonth: "",
 });
 
 const input =
@@ -163,11 +164,13 @@ export default function CmaProposalForm({
       <div className={sub}>
         <span className="block text-[13.5px] font-semibold text-[var(--text-primary)]">Sales (optional, saves a question round)</span>
         <p className="text-[12px] text-[var(--text-secondary)] mt-1">
-          The applicant&apos;s own estimate and the current year&apos;s sales so far decide the projections. GST returns (GSTR-1/3B) or a provisional P&amp;L can go with the documents.
+          Sales you have accepted for the current and next year are used in the CMA exactly as given. Leave them blank and
+          the CMA works sales out from the current year&apos;s run-rate and the audited trend. GST returns (GSTR-1/3B) or a
+          provisional P&amp;L can go with the documents.
         </p>
         <div className="grid grid-cols-2 gap-2.5 mt-2.5">
-          <F label="Applicant's estimate, current year (lakh)"><input className={input} inputMode="decimal" value={p.salesEstCurrent} onChange={(e) => set({ salesEstCurrent: e.target.value })} /></F>
-          <F label="Applicant's estimate, next year (lakh)"><input className={input} inputMode="decimal" value={p.salesEstNext} onChange={(e) => set({ salesEstNext: e.target.value })} /></F>
+          <F label="Sales accepted by you, current year (lakh)"><input className={input} inputMode="decimal" value={p.salesAccCurrent} onChange={(e) => set({ salesAccCurrent: e.target.value })} /></F>
+          <F label="Sales accepted by you, next year (lakh)"><input className={input} inputMode="decimal" value={p.salesAccNext} onChange={(e) => set({ salesAccNext: e.target.value })} /></F>
           <F label="Sales this year till date (lakh)"><input className={input} inputMode="decimal" value={p.salesTillDate} onChange={(e) => set({ salesTillDate: e.target.value })} /></F>
           <F label="Till the end of (month)"><input className={input} type="month" value={p.salesTillMonth} onChange={(e) => set({ salesTillMonth: e.target.value })} /></F>
         </div>

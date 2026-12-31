@@ -148,11 +148,13 @@ export interface CmaProposal {
   existing: CmaExistingLoan[];
   stockMargin: number; // % for drawing power
   debtorMargin: number; // %
-  sales?: CmaSales; // applicant's estimate and sales till date (2026-12-25)
+  sales?: CmaSales; // officer-accepted sales and sales till date (2026-12-31)
 }
 export interface CmaSales {
-  estCurrent: number; // applicant's estimated sales, current FY (lakh; 0 = not given)
-  estNext: number; // next FY
+  accCurrent?: number; // sales accepted by the officer, current FY (lakh; 0 = not given): used in the CMA as given
+  accNext?: number; // next FY
+  estCurrent?: number; // applicant's estimate, current FY: requests made before 31-Dec-26 only
+  estNext?: number;
   tillDate: number; // current FY sales achieved so far
   tillMonth: string; // "YYYY-MM": sales till the end of this month
 }
@@ -200,7 +202,7 @@ export function cleanProposal(v: unknown): CmaProposal | undefined {
     stockMargin: num(p.stockMargin, 0, 100) || 25,
     debtorMargin: num(p.debtorMargin, 0, 100) || 25,
     sales: {
-      estCurrent: num(p.salesEstCurrent), estNext: num(p.salesEstNext),
+      accCurrent: num(p.salesAccCurrent), accNext: num(p.salesAccNext),
       tillDate: num(p.salesTillDate), tillMonth: month(p.salesTillMonth),
     },
   };
