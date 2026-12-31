@@ -16,6 +16,17 @@ them as a list of candidates only. Do not copy their text or figures without che
 - Budget: about 150 web calls (searches plus page fetches). Spend them on the stories that
   matter most; a strong story needs 8-15 calls.
 - Never invent a figure, date, quote, URL or precedent. If you cannot confirm a fact, leave it out.
+- Opening pages (this run is unattended, so no one can approve a link):
+  - Only open a URL that came from a web search result in this run (or from this runbook). URLs
+    copied from base.json, from the previous edition or from inside another page need an approval
+    nobody can give, and the fetch times out. To read such a page, search for its title first and
+    open the URL the search returns.
+  - Primary sources (RBI, SEBI, PIB, MOSPI, CBDT) work the same way: search for the release by its
+    title, e.g. "RBI releases the Financial Stability Report", then open the result.
+  - If a site refuses automated readers (client error or bot check), do not retry it; use another
+    outlet carrying the same facts and list the site under sources not reached.
+  - The shell (curl) cannot reach news or regulator sites unless they are on the account's allowed
+    domains; do not try other commands to get around a refusal.
 
 ## 1. Set up
 ```bash
