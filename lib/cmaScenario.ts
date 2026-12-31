@@ -72,6 +72,7 @@ export interface CmaModel {
   debtorMargin: number; // %
   whrMargin: number; // %
   wcRate?: number; // % p.a. WC interest rate the CMA used (default 10)
+  auditedPat?: number; // PAT of the latest audited year: projected PAT must be above it (pilot owner's default)
   credMinDays: number; // floor for creditors (days of cost of sales) when funds pay them down
   credMaxDays: number; // cap for creditors when they carry a funding gap
   limits: CmaModelLimit[];
@@ -377,11 +378,12 @@ function makeChecks(m: CmaModel, years: CmaYearResult[], f: CmaFormat): CmaCheck
       detail: ds.length ? `avg ${fmt2(sum(ds) / ds.length)}, min ${fmt2(Math.min(...ds))}` : "no term loans",
     },
     {
-      // Pilot owner (31-Dec-26): projected PAT positive and near or above the previous year (2% tolerance).
+      // Pilot owner's default (31-Dec-26): every projected PAT above the latest audited PAT, and not
+      // falling from one projected year to the next (2% tolerance). Positive in any case.
       key: "pat",
       name: "Profit after tax",
-      norm: "positive, not falling",
-      ok: years.every((y, i) => y.pat > 0 && (i === 0 || y.pat >= years[i - 1].pat * 0.98)),
+      norm: m.auditedPat !== undefined ? `above last audited (${fmt(m.auditedPat)}), not falling` : "positive, not falling",
+      ok: years.every((y, i) => y.pat > Math.max(0, m.auditedPat ?? 0) && (i === 0 || y.pat >= years[i - 1].pat * 0.98)),
       detail: years.map((y) => `${y.label}: ${fmt(y.pat)}`).join(" · "),
     },
     { key: "cash", name: "Cash", norm: "not negative", ok: years.every((y) => y.cash >= -0.5), detail: years.map((y) => `${y.label}: ${fmt(y.cash)}`).join(" · ") },
@@ -464,6 +466,7 @@ export function cleanModel(v: unknown): CmaModel | null {
     debtorMargin: n(o.debtorMargin, 0, 90) || 25,
     whrMargin: n(o.whrMargin, 0, 90) || 25,
     ...(n(o.wcRate, 0, 40) ? { wcRate: n(o.wcRate, 0, 40) } : {}),
+    ...(o.auditedPat !== undefined && o.auditedPat !== null && o.auditedPat !== "" ? { auditedPat: n(o.auditedPat) } : {}),
     credMinDays: n(o.credMinDays, 0, 365),
     credMaxDays: n(o.credMaxDays, 0, 365),
     limits: cleanLimits(o.limits),
