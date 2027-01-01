@@ -1,0 +1,373 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T21:23:48.739Z",
+  "results": [
+    {
+      "slug": "hormuz-crisis-boosts-indian-port-transshipment",
+      "headline": "Red Sea Attacks Reroute Global Cargo to Indian Major Ports",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "gst-december-collection-surge",
+      "headline": "India's GST Mop-up Hits ₹2.16 Lakh Crore as Festive Demand Soars",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Concurrent with this collection spike, the government implemented major procedural changes through three newly assented GST bills. These reforms restrict the arrest powers of GST officials and raise the monetary threshold for initiating prosecution against tax defaulters to ₹5 crore.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of new GST bills, changes to arrest powers, or a change in the prosecution threshold to ₹5 crore.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "New GST bills now prohibit arrests for standard compliance issues.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of new GST bills or changes to arrest powers.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Prosecution thresholds for tax offenses are now set at ₹5 crore.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of a change in the prosecution threshold.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The government will likely focus on administrative implementation of the new GST amendments, specifically how the removal of arrest powers changes the relationship between small businesses and tax authorities.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of new GST amendments or the removal of arrest powers.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Furthermore, the decision to ease arrest powers is a strategic concession to the business community",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of a decision to ease arrest powers.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Some fiscal conservatives argue that raising the prosecution threshold to ₹5 crore might encourage larger entities to delay tax payments",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of a change in the prosecution threshold or any associated arguments.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Which of the following describes the recent change in GST arrest powers? — stated correct answer: \"They were removed for GST officers\"",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text contains no mention of changes to GST arrest powers.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story includes significant claims regarding new GST legislation, arrest powers, and prosecution thresholds that are entirely absent from the provided source text.",
+      "digestHash": "e003704b28e5ad00"
+    },
+    {
+      "slug": "rbi-hiring-ai-cyber-chiefs",
+      "headline": "RBI Hiring Experts to Beef Up AI and Cybersecurity",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "digitalization of payments, which hit a new record of 25.85 billion transactions in December alone",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions 'UPI hits new peak' but does not provide the specific figure of 25.85 billion transactions.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The RBI is effectively building its own 'cyber-war room'",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text describes the hiring of chiefs for AI, tech, and information security, but does not mention the creation of a 'cyber-war room'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "The hiring push happens in parallel with the RBI’s recently issued banking rules, which went into effect on January 1, covering everything from online fraud compensation to customer notification alerts.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention any new banking rules regarding online fraud compensation or customer notification alerts going into effect on January 1.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "ensure that India's digital transformation remains secure enough to support the target 7% GDP growth rate for the coming year.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 7% GDP growth target or the connection between the hiring and this specific growth rate.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "December UPI volume = 25.85 billion",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not contain this figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the RBI's hiring initiative but includes several specific figures and policy details that are not present in the provided source text.",
+      "digestHash": "410876beda04a5bb"
+    },
+    {
+      "slug": "india-windfall-tax-cut-diesel",
+      "headline": "India Slashes Windfall Tax on Diesel Exports to Zero",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "This decision happens concurrently with other industrial-policy initiatives, such as the effort to revamp the RoDTEP scheme",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions other news items (RBI initiatives, GST collections, market forecasts) but contains no mention of the RoDTEP scheme.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "the government's goal of achieving 7% growth through simplified export frameworks",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 7% growth target or the government's specific goals regarding export frameworks.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "It will likely have little to no direct impact [on retail diesel prices]",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not discuss the impact of the windfall tax removal on retail diesel prices.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core factual claims regarding the reduction of the windfall tax on diesel exports to nil from ₹0.5 per litre are verified by the source. However, the story includes several claims about government policy goals, the RoDTEP scheme, and retail price impacts that are not supported by the provided source text.",
+      "digestHash": "fe9c3bc9342f22a4"
+    },
+    {
+      "slug": "india-foreign-travel-rules-2027",
+      "headline": "India's Foreign Travel Rules Simplify with New Digital Pass Option",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Some security hawks have expressed reservations, arguing that manual stamps provide an extra layer of human verification that digital logs might miss. They argue that physical artifacts still offer a form of 'redundant security' that is beneficial in cases of system crashes or digital identity fraud, and that phasing them out completely could introduce new risks that the current digital infrastructure isn't yet ready to handle.",
+          "status": "UNVERIFIABLE",
+          "detail": "The provided source text does not mention any security experts, 'security hawks', or any debate/reservations regarding the removal of boarding pass stamping.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The core factual claims regarding the discontinuation of boarding pass stamping and the introduction of digital boarding passes are verified by the source. However, the 'Alternative View' section contains claims about security concerns that are not present in the provided source text.",
+      "digestHash": "dbac8872210ce4d3"
+    },
+    {
+      "slug": "india-bangladesh-diplomatic-reset-2027",
+      "headline": "Why did India and Bangladesh suddenly hit reset on ties?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "india-uk-ceta-tariff-cuts-spirits-2027",
+      "headline": "Why will imported UK Scotch and gin cost less now?",
+      "verdict": "FAIL",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The tax changes came into effect following the official government notification issued on Friday",
+          "status": "WRONG",
+          "detail": "The source states the notification was dated December 30, 2026. Since the publication date is January 2, 2027, December 30, 2026, was a Wednesday, not a Friday.",
+          "correction": "The notification was issued on Wednesday, December 30, 2026.",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Peak Previous Import Duty = 150%",
+          "status": "WRONG",
+          "detail": "The source text lists the previous peak duty for specified other fermented beverages and undenatured ethyl alcohol as 110%, not 150%.",
+          "correction": "110%",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Procurement Cost Relief = 20%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a 20% procurement cost relief figure.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Previously, a imported bottle carried a tax burden equal to one-and-a-half times its manufacture value",
+          "status": "WRONG",
+          "detail": "The source text does not support the claim that the tax burden was 150% (one-and-a-half times).",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "What was the previous peak basic customs duty on imported spirits in India? — stated correct answer: 150%",
+          "status": "WRONG",
+          "detail": "The source text identifies the previous peak duty as 110%.",
+          "correction": "110%",
+          "source": "Source 1",
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Phase 3 tariff review will take place in 2028",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a Phase 3 tariff review scheduled for 2028.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story contains multiple factual errors regarding the peak duty rates and the day of the week the notification was issued. It also includes figures (20% cost relief, 2028 review) that are not present in the provided source text.",
+      "digestHash": "8ab2bdfa272212a0"
+    },
+    {
+      "slug": "razorpay-files-drhp-100-billion-tpv-2027",
+      "headline": "How did a nine-year-old payment startup reach $100 billion TPV?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "gift-city-direct-listing-framework-2027",
+      "headline": "Why can companies now list at GIFT City without an IPO?",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "GIFT City stock exchanges will onboard the first cohort of direct-listed unlisted tech firms over the next two quarters.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention a timeline for onboarding the first cohort of companies or specifically mention 'tech firms'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "null cost savings: Eliminates traditional IPO underwriting bank fees.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not quantify cost savings or explicitly state that underwriting bank fees are eliminated, only that the framework allows listing without an IPO.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "KEY NUMBER CARD: Traditional IPO Fee Burden = 5-7%",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention this percentage or any specific cost burden for traditional IPOs.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": true
+        },
+        {
+          "claim": "TIME MACHINE (future): First batch of unlisted tech startups expected to list equity on GIFT IFSC boards in Q2 2027.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not provide a timeline for the first batch of listings or specify that they will be 'tech startups'.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "QUIZ CLAIM: 'In what currency are equity transactions primarily settled on GIFT City exchanges?' — stated correct answer: 'US Dollar'",
+          "status": "UNVERIFIABLE",
+          "detail": "While the story mentions foreign institutional investors trading in US dollars, the source text does not explicitly state that all equity transactions are settled in US dollars.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story correctly identifies the IFSCA notification and the core framework details, but includes several specific claims regarding timelines, cost percentages, and currency settlement that are not supported by the provided source text.",
+      "digestHash": "2686baeaac1c1f44"
+    },
+    {
+      "slug": "uttar-pradesh-semiconductor-policy-2026-2027",
+      "headline": "Why is Uttar Pradesh offering big subsidies for computer microchips?",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    }
+  ]
+}
