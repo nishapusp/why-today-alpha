@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T19:14:15.005Z",
+  "generatedAt": "2027-01-01T00:10:33.550Z",
   "results": [
     {
       "slug": "us-copper-tariff-spikes-indian-industrial-costs",
@@ -86,242 +86,6 @@
       "digestHash": "7da0317b3cba12c1"
     },
     {
-      "slug": "ceos-plan-10-percent-capex-hike-in-2027-survey",
-      "headline": "Two in three CEOs plan a budget expansion despite economic friction",
-      "verdict": "WARN",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Corporate leaders cited resilient domestic market consumption, deleveraged balance sheets, and steady capacity utilization as key factors supporting new plant and equipment investments.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text mentions domestic demand and capacity utilization as factors, but it does not mention 'deleveraged balance sheets' as a cited reason by the CEOs in the survey.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Private sector capex readiness reflects deleveraged balance sheets across major industries.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not contain information regarding the state of corporate balance sheets or debt-to-equity ratios.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "By late 2026, corporate balance sheets achieved multi-year health, with debt-to-equity ratios across listed firms dropping significantly.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not provide data or claims regarding corporate balance sheet health or debt-to-equity ratios.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Compared to 2025: when private corporate capex grew at a modest single-digit pace, the 2027 executive outlook marks a decisive shift toward aggressive balance sheet expansion.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not provide data on 2025 private corporate capex growth rates.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Similar to that historical era, current corporate investments are backed by low corporate debt levels and robust domestic capital markets, reducing reliance on volatile foreign currency debt.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention corporate debt levels or reliance on foreign currency debt.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": true,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "What key structural factor is enabling Indian companies to commit fresh capital to expansion? — stated correct answer: 'Deleveraged corporate balance sheets with lower debt levels'",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not identify deleveraged balance sheets as a factor for capital expansion.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story accurately reports the survey's headline figures (66% of CEOs, 10% capex hike, 68% hiring plans). However, it includes significant background claims regarding 'deleveraged balance sheets' and 'debt-to-equity ratios' that are entirely absent from the provided source text.",
-      "digestHash": "aae0b3543ee0d8bb"
-    },
-    {
-      "slug": "trade-deals-tariff-cuts-january-2027",
-      "headline": "Why import taxes on European cars and Scotch fell today",
-      "verdict": "FAIL",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "Why import taxes on European cars and Scotch fell today",
-          "status": "WRONG",
-          "detail": "The source text refers to the India-UK CETA, India-Australia ECTA, and India-New Zealand FTA. The UK is not part of the EU, and the source does not mention European cars.",
-          "correction": "Why import taxes on UK, Australian, and New Zealand goods fell today",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "Importers had held back shipments in late December to take advantage of lower customs duty rates effective on the first day of 2027, creating a noticeable surge in port clearance filings as the new year began.",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention importers holding back shipments or a surge in port clearance filings.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "KEY NUMBER CARD: Tariff Lines Reduced = 3,000+",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not provide a total count of tariff lines reduced.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "KEY NUMBER CARD: Scotch Whisky Duty = 75% (previous: 100% — 2026 rate)",
-          "status": "WRONG",
-          "detail": "The source states the combined duty on Scotch whisky will decline to 71.1% from 75%. It does not state the previous rate was 100%.",
-          "correction": "Scotch Whisky Duty = 71.1% (previous: 75%)",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "KEY NUMBER CARD: Target Auto Duty Quota = 50%",
-          "status": "WRONG",
-          "detail": "The source states the duty for passenger vehicles up to 1,500 cc falls to 40% from 50%. 50% is the previous rate, not the target quota duty.",
-          "correction": "Target Auto Duty = 40%",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "CHART DATA POINT: Pre-FTA = 150",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a 150% duty rate or a 'Pre-FTA' baseline of 150.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "CHART DATA POINT: 2025 = 125",
-          "status": "UNVERIFIABLE",
-          "detail": "The source text does not mention a 125% duty rate for 2025.",
-          "correction": null,
-          "source": null,
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "CHART TAKEAWAY: Customs duties on qualifying imported spirits have halved from 150% to 75% over three years of phased FTA implementation.",
-          "status": "WRONG",
-          "detail": "The source does not support the 150% figure, and the current duty for specified spirit lines is 71.1%, not 75%.",
-          "correction": "Customs duties on specified spirit lines have declined to 71.1% from 75%.",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "TIME MACHINE (today): Phased duty cuts under FTAs with the UK, Australia, and EFTA officially take effect on January 1, 2027.",
-          "status": "WRONG",
-          "detail": "The source mentions the India-New Zealand FTA, not EFTA (European Free Trade Association).",
-          "correction": "Phased duty cuts under FTAs with the UK, Australia, and New Zealand officially take effect on January 1, 2027.",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story contains multiple factual errors regarding the scope of the trade agreements (confusing New Zealand with EFTA and referencing European cars) and includes several fabricated data points in the charts and key number cards that are not present in the source text.",
-      "digestHash": "200c7d5b5425349b"
-    },
-    {
-      "slug": "rbi-raises-state-wma-limits-2027",
-      "headline": "Why RBI gave state governments an emergency cash boost today",
-      "verdict": "FAIL",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "₹6,831 crore in additional immediate liquidity room",
-          "status": "WRONG",
-          "detail": "The source states the previous limit was ₹61,008 crore and the new limit is ₹67,839 crore. The difference is ₹6,831 crore, but the story later claims the net additional headroom is ₹6,839 crore, creating a mathematical inconsistency.",
-          "correction": "₹6,831 crore",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "₹6,839 crore net additional emergency liquidity headroom created.",
-          "status": "WRONG",
-          "detail": "The difference between the new limit (₹67,839 crore) and the old limit (₹61,008 crore) is ₹6,831 crore, not ₹6,839 crore.",
-          "correction": "₹6,831 crore",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        },
-        {
-          "claim": "previous: ₹61,000 Cr — Previous Limit",
-          "status": "WRONG",
-          "detail": "The source explicitly states the existing aggregate WMA limit stood at ₹61,008 crore, not ₹61,000 crore.",
-          "correction": "₹61,008 crore",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story correctly identifies the central event and the primary figures, but contains internal mathematical inconsistencies regarding the calculation of the additional liquidity headroom and misstates the previous WMA limit by rounding it incorrectly.",
-      "digestHash": "fa010b76f071958b"
-    },
-    {
-      "slug": "india-gdp-revised-double-digit-growth",
-      "headline": "Official data rewrites India's pandemic recovery into a double-digit boom",
-      "verdict": "WARN",
-      "neverVerified": true,
-      "issues": [
-        {
-          "claim": "(entire story)",
-          "status": "UNVERIFIABLE",
-          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
-          "correction": null,
-          "source": null
-        }
-      ],
-      "notes": "Re-run with --mode grounded once quota resets."
-    },
-    {
-      "slug": "indian-refiners-cut-us-crude-imports",
-      "headline": "Why Indian refiners cut US oil imports by half overnight",
-      "verdict": "FAIL",
-      "centralEventConfirmed": true,
-      "issues": [
-        {
-          "claim": "KEY NUMBER CARD: Russian Urals Discount = $6+/bbl (previous: <$3/bbl — Mid-2026 level)",
-          "status": "WRONG",
-          "detail": "The source text explicitly states that discounts on Russia's flagship Urals crude have nearly doubled to $12 per barrel, not $6 per barrel.",
-          "correction": "Russian Urals Discount = $12/bbl",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": true
-        },
-        {
-          "claim": "HEADLINE: Why Indian refiners cut US oil imports by half overnight",
-          "status": "WRONG",
-          "detail": "The story claims imports were cut by 'half' (50%), whereas the source text and the story's own data confirm a 45% decline.",
-          "correction": "Why Indian refiners cut US oil imports by 45% in December",
-          "source": "Source 1",
-          "inBroaderConnections": false,
-          "isChartOrKeyNumber": false
-        }
-      ],
-      "notes": "The story contains a factual contradiction regarding the magnitude of the US import decline (headline says 'half' while the data says 45%) and misreports the Russian Urals discount figure in the 'Key Number Card' section.",
-      "digestHash": "70a21650936cd15f"
-    },
-    {
       "slug": "tejas-networks-secures-international-4g-order",
       "headline": "Why Tejas Networks stock jumped on an international 4G deal",
       "verdict": "WARN",
@@ -366,6 +130,121 @@
       ],
       "notes": "The core event (the $77 million contract and the 6% share price surge) is verified by the source. However, the story includes several specific details regarding timelines (Q4 FY27, early 2027) and historical financial data (FY23 export percentage) that are not present in the provided source text.",
       "digestHash": "95bd936518b9a97b"
+    },
+    {
+      "slug": "upi-market-share-extension",
+      "headline": "NPCI Pushes 30% UPI Market Cap Deadline to December 2027",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims, including the extension date, the combined market share percentage, and the number of new TPAPs, are supported by the provided source text.",
+      "digestHash": "98bc3d890f9333f6"
+    },
+    {
+      "slug": "efta-trade-deal-concessions",
+      "headline": "India Implements Third Tranche of Tariff Concessions Under EFTA Trade Deal",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "Number of tariff lines affected = 3000+",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text mentions that India's offer covers 82.7 per cent of tariff lines, but it does not provide a specific numerical count of tariff lines (e.g., 3000+).",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the implementation of the third tranche of tariff concessions as per the source. However, the 'KEY NUMBER CARD' claim regarding '3000+' tariff lines is not supported by the provided source text.",
+      "digestHash": "0da4833482875903"
+    },
+    {
+      "slug": "rbi-fdi-digitization",
+      "headline": "RBI Digitizes Pre-2018 FDI Records for Online Retrieval",
+      "verdict": "PASS",
+      "centralEventConfirmed": true,
+      "issues": [],
+      "notes": "All factual claims regarding the digitization of FC-GPR records, the specific date range (June 1, 2000, to August 31, 2018), the launch date (January 1, 2027), and the portal (FIRMS) are supported by the provided source text.",
+      "digestHash": "e9c5e5c8226dd905"
+    },
+    {
+      "slug": "rbi-forex-help-desks",
+      "headline": "RBI expands forex help as border tensions grow in Hormuz",
+      "verdict": "WARN",
+      "centralEventConfirmed": true,
+      "issues": [
+        {
+          "claim": "The announcement comes as Indian trade faces mounting external pressures. Recent security incidents in the Strait of Hormuz have heightened risks for oil tankers, directly impacting India's energy-heavy import bill.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text makes no mention of the Strait of Hormuz or security incidents involving oil tankers.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "100% of RBI regional offices now feature dedicated forex service desks as of Jan 1.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source states the mechanism is for 'various offices' but does not specify that 100% of regional offices are included.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "Expect automated reporting dashboards for trade bodies to follow this physical initiative within the next 12 months.",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text contains no mention of future automated reporting dashboards.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": false,
+          "isChartOrKeyNumber": false
+        },
+        {
+          "claim": "This policy reflects a pattern of institutional reform similar to the 2018 Insolvency and Bankruptcy Code (IBC) changes",
+          "status": "UNVERIFIABLE",
+          "detail": "The source text does not mention the IBC or compare the new policy to it.",
+          "correction": null,
+          "source": null,
+          "inBroaderConnections": true,
+          "isChartOrKeyNumber": false
+        }
+      ],
+      "notes": "The story accurately reports the RBI's announcement regarding the new forex help desks and the frequency of trade body engagements. However, it introduces significant geopolitical context (Strait of Hormuz) and future policy predictions (automated dashboards) that are entirely absent from the provided source text.",
+      "digestHash": "d4f2a41a75c8c48a"
+    },
+    {
+      "slug": "up-infrastructure-policy-update",
+      "headline": "UP expands expressway to Haridwar, updates semiconductor policy",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
+    },
+    {
+      "slug": "rbi-growth-outlook",
+      "headline": "RBI chief says India's growth path remains strong despite hurdles",
+      "verdict": "WARN",
+      "neverVerified": true,
+      "issues": [
+        {
+          "claim": "(entire story)",
+          "status": "UNVERIFIABLE",
+          "detail": "Source links were unfetchable, and grounding-mode escalation also hit a quota limit.",
+          "correction": null,
+          "source": null
+        }
+      ],
+      "notes": "Re-run with --mode grounded once quota resets."
     }
   ]
 }
