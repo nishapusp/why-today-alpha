@@ -59,6 +59,7 @@ export default function CmaPilot() {
   const [files, setFiles] = useState<File[]>([]);
   const [allow, setAllow] = useState("");
   const [confirmMissing, setConfirmMissing] = useState(false);
+  const [code, setCode] = useState("");
 
   const load = useCallback(async () => {
     const r = await fetch("/api/cma/me", { cache: "no-store" });
@@ -66,6 +67,20 @@ export default function CmaPilot() {
     setMe(d);
     if (d.access === "ok" && d.allowlist) setAllow(d.allowlist.join("\n"));
   }, []);
+
+  async function redeem() {
+    setBusy("code");
+    setErr("");
+    try {
+      const r = await fetch("/api/cma/redeem", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code }) });
+      const d = await r.json();
+      if (r.ok && d.ok) await load();
+      else setErr(d.error || "Could not check the code.");
+    } catch {
+      setErr("Could not check the code. Check your connection.");
+    }
+    setBusy("");
+  }
 
   useEffect(() => {
     if (!isLoaded) return;
@@ -192,6 +207,21 @@ export default function CmaPilot() {
           CMA preparation is in a closed pilot. <span className="font-semibold">{me.email}</span> is not on the approved list yet.
         </p>
         <p className="text-[13.5px] leading-relaxed text-[var(--text-secondary)] mt-2">Ask the Why Today team to approve this email, then reload this page.</p>
+        <div className="mt-5 pt-4 border-t border-[var(--border)]">
+          <label className="block text-[13px] font-semibold text-[var(--text-secondary)] mb-1.5">Have an access code? (for example, from the Why Today 2027 magazine)</label>
+          <div className="flex gap-2">
+            <input className={input} placeholder="Enter code" value={code} onChange={(e) => setCode(e.target.value)} autoCapitalize="characters" />
+            <button
+              className="shrink-0 rounded-xl px-4 text-[14px] font-semibold text-white disabled:opacity-60"
+              style={{ background: "var(--navy)" }}
+              disabled={busy === "code" || !code.trim()}
+              onClick={redeem}
+            >
+              {busy === "code" ? "Checking…" : "Unlock"}
+            </button>
+          </div>
+          {err && <p className="text-[13px] mt-2" style={{ color: "#c93b3b" }}>{err}</p>}
+        </div>
       </div>
     );
 

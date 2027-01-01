@@ -13,6 +13,7 @@ import type { CmaModel, CmaScenario } from "@/lib/cmaScenario";
  *
  * Storage: Netlify Blobs store "why-today-cma"
  *   config/allowlist        string[] of approved emails (admin edits)
+ *   code/<CODE>             string[] of emails that redeemed an access code
  *   job/<id>                CmaJob metadata
  *   file/<id>/<n>           uploaded file bytes
  *   result/<id>             finished .xlsx
@@ -269,6 +270,39 @@ export async function setAllowlist(emails: string[]) {
   const clean = [...new Set(emails.map((e) => e.trim().toLowerCase()).filter((e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)))].sort();
   await store().setJSON("config/allowlist", clean);
   return clean;
+}
+
+// ── Access codes (2027-01-01) ─────────────────────────────────────────
+// A signed-in officer who is not on the allowlist can enter a code (e.g. from
+// the Why Today 2027 magazine) to be approved at once. Each code has a cap on
+// redemptions and an expiry. Override or add codes with the Netlify env
+// CMA_ACCESS_CODES, JSON like {"WHYTODAY2027":{"maxUses":200,"expires":"2027-03-31T23:59:59+05:30"}}.
+type AccessCode = { maxUses: number; expires: string };
+const DEFAULT_CODES: Record<string, AccessCode> = {
+  WHYTODAY2027: { maxUses: 200, expires: "2027-03-31T23:59:59+05:30" },
+};
+function accessCodes(): Record<string, AccessCode> {
+  try {
+    const env = process.env.CMA_ACCESS_CODES;
+    if (env) return JSON.parse(env) as Record<string, AccessCode>;
+  } catch {
+    /* fall back to the defaults */
+  }
+  return DEFAULT_CODES;
+}
+export async function redeemAccessCode(email: string, raw: string): Promise<{ ok: true } | { ok: false; error: string }> {
+  const code = raw.trim().toUpperCase().replace(/\s+/g, "");
+  const def = accessCodes()[code];
+  if (!def) return { ok: false, error: "That code is not valid. Check it and try again." };
+  if (Date.now() > Date.parse(def.expires)) return { ok: false, error: "That code has expired." };
+  const key = `code/${code}`;
+  const used = ((await store().get(key, { type: "json" })) as string[] | null) ?? [];
+  if (!used.includes(email)) {
+    if (used.length >= def.maxUses) return { ok: false, error: "That code has been fully used. Ask the Why Today team for access." };
+    await store().setJSON(key, [...used, email]);
+  }
+  await setAllowlist([...(await getAllowlist()), email]);
+  return { ok: true };
 }
 
 /** Signed-in officer with access, or a reason why not. */
